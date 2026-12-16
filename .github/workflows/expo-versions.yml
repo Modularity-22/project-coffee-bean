@@ -1,0 +1,31 @@
+name: Expo versions
+
+# Fails when Expo has released newer versions of the app's packages, so the
+# maintainer is told once a month. Pull requests skip this check (see ci.yml),
+# because a new Expo release is not the fault of the change under review.
+#
+# To fix a failure: run `npx expo install --fix` in apps/mobile and open a pull request.
+on:
+  schedule:
+    - cron: '0 6 1 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Check Expo package versions
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: apps/mobile
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: apps/mobile/package-lock.json
+      - run: npm ci
+      - run: npx expo install --check

@@ -37,6 +37,9 @@ All notable changes to this project are recorded here. The format follows
 - The app's web version is published to GitHub Pages on every change to the app or its data. A
   small service worker supplies the cross-origin isolation that the in-browser database needs,
   since Pages cannot set response headers.
+- Fixed: on the web, opening a link to the app in a tab that already showed it could say "already
+  open in another browser tab". "Try again" on that message now works too.
+- The app moves to Expo 58.1. New Expo releases are checked monthly and no longer fail pull requests.
 - Start-up animation with the logo (native splash, then an animated intro while the catalogue
   opens), a redesigned home page (logo hero, bean of the day, flavour families, learn-to-taste
   card), a branded header and a new tab bar. The app icon now uses the logo mark.

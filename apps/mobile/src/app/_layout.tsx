@@ -1,9 +1,11 @@
+import '@/release-database-on-leave'; // must come before expo-sqlite
+
 import { Stack, type ErrorBoundaryProps } from 'expo-router';
 import * as SplashScreen from 'expo-splash-screen';
 import { SQLiteProvider } from 'expo-sqlite';
 import { StatusBar } from 'expo-status-bar';
 import { Suspense, useCallback, useEffect, useState } from 'react';
-import { Image, StyleSheet, Text, View } from 'react-native';
+import { Image, Platform, StyleSheet, Text, View } from 'react-native';
 import { Intro } from '@/components/Intro';
 import { Button } from '@/components/ui';
 import { DATABASE_NAME, DATABASE_SOURCE } from '@/db';
@@ -63,6 +65,8 @@ export function ErrorBoundary({ error, retry }: ErrorBoundaryProps) {
   useEffect(() => {
     SplashScreen.hide();
   }, []);
+  // expo-sqlite remembers a failed open, so on the web only a reload tries again.
+  const tryAgain = Platform.OS === 'web' ? () => window.location.reload() : retry;
   const otherTab = /access handle|createSyncAccessHandle|locked|busy/i.test(error.message);
   return (
     <View style={[styles.root, styles.error]}>
@@ -77,7 +81,7 @@ export function ErrorBoundary({ error, retry }: ErrorBoundaryProps) {
           ? 'Coffee Bean is already open in another browser tab. Close that tab, then try again.'
           : 'Something went wrong while loading. Try again, and if it keeps happening, restart the app.'}
       </Text>
-      <Button label="Try again" icon="refresh" variant="primary" onPress={retry} />
+      <Button label="Try again" icon="refresh" variant="primary" onPress={tryAgain} />
       <Text style={[fonts.muted, styles.errorText]}>{error.message}</Text>
     </View>
   );
