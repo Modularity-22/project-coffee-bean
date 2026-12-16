@@ -11,7 +11,16 @@ import {
   TextInput,
   View,
 } from 'react-native';
-import { EVIDENCE, parseNotes, type BeanRow, type CompanyRow, type Note, type ShopRow } from '@/db';
+import {
+  EVIDENCE,
+  parseNotes,
+  searchWithin,
+  type BeanRow,
+  type CompanyRow,
+  type Note,
+  type ShopGroup,
+  type ShopRow,
+} from '@/db';
 import { colors, familyColor, fonts, radius, space } from '@/theme';
 
 /** The app uses one icon set, Material Community Icons. */
@@ -187,21 +196,99 @@ export function CompanyCard({ company }: { company: CompanyRow }) {
   );
 }
 
+function ShopBadges({ shop }: { shop: ShopRow }) {
+  const closed = shop.status !== 'open';
+  if (!closed && shop.evidence !== 'map') return null;
+  return (
+    <View style={[styles.chipRow, styles.cardDetail]}>
+      {closed ? (
+        <Badge label={shop.status === 'closed' ? 'Closed' : 'Temporarily closed'} tone="warn" />
+      ) : null}
+      {shop.evidence === 'map' ? <Badge label={EVIDENCE.map.label} tone="warn" /> : null}
+    </View>
+  );
+}
+
+/** One shop, by name. */
 export function ShopCard({ shop, distance }: { shop: ShopRow; distance?: string | null }) {
   const place = [shop.area, shop.city].filter(Boolean).join(', ');
-  const closed = shop.status !== 'open';
   return (
     <Card
       href={{ pathname: '/shop', params: { id: shop.id } }}
       title={shop.name}
       subtitle={[place, distance].filter(Boolean).join(' · ')}
     >
-      {closed || shop.evidence === 'map' ? (
+      <ShopBadges shop={shop} />
+    </Card>
+  );
+}
+
+/** One shop of a chain, by place, for lists where every name would be the same. */
+export function LocationCard({ shop }: { shop: ShopRow }) {
+  const ownName = shop.name === shop.brand ? null : shop.name;
+  const address = shop.area ? shop.address : null;
+  // Most addresses already end with the city.
+  const city = address?.includes(shop.city) ? null : shop.city;
+  return (
+    <Card
+      href={{ pathname: '/shop', params: { id: shop.id } }}
+      title={shop.area ?? shop.address ?? shop.city}
+      subtitle={[ownName, city].filter(Boolean).join(' · ')}
+    >
+      {address ? (
+        <Text style={fonts.muted} numberOfLines={2}>
+          {address}
+        </Text>
+      ) : null}
+      <ShopBadges shop={shop} />
+    </Card>
+  );
+}
+
+/** A chain as one card that opens its locations, or a single shop. */
+export function ShopGroupCard({
+  group,
+  filter,
+}: {
+  group: ShopGroup;
+  filter: { city?: string | null; search?: string; confirmed?: boolean };
+}) {
+  const { key, name, shops } = group;
+  if (shops.length === 1) return <ShopCard shop={shops[0]!} />;
+
+  const perCity = new Map<string, number>();
+  for (const s of shops) perCity.set(s.city, (perCity.get(s.city) ?? 0) + 1);
+  const cities = [...perCity].sort((a, b) => b[1] - a[1]);
+  const where =
+    cities.length === 1
+      ? `${shops.length} locations in ${cities[0]![0]}`
+      : `${shops.length} locations · ${cities
+          .slice(0, 3)
+          .map(([city, n]) => `${city} ${n}`)
+          .join(', ')}${cities.length > 3 ? ' and more' : ''}`;
+  const confirmed = shops.filter((s) => s.evidence !== 'map').length;
+  const q = searchWithin(filter.search ?? '', name);
+  return (
+    <Card
+      href={{
+        pathname: '/chain',
+        params: {
+          id: key,
+          ...(filter.city ? { city: filter.city } : {}),
+          ...(q ? { q } : {}),
+          ...(filter.confirmed ? { confirmed: '1' } : {}),
+        },
+      }}
+      title={name}
+      subtitle={where}
+    >
+      {confirmed < shops.length ? (
         <View style={[styles.chipRow, styles.cardDetail]}>
-          {closed ? (
-            <Badge label={shop.status === 'closed' ? 'Closed' : 'Temporarily closed'} tone="warn" />
-          ) : null}
-          {shop.evidence === 'map' ? <Badge label={EVIDENCE.map.label} tone="warn" /> : null}
+          {confirmed === 0 ? (
+            <Badge label={EVIDENCE.map.label} tone="warn" />
+          ) : (
+            <Badge label={`${confirmed} of ${shops.length} confirmed`} />
+          )}
         </View>
       ) : null}
     </Card>
@@ -355,6 +442,7 @@ export const listStyles = StyleSheet.create({
   list: { flex: 1, backgroundColor: colors.background },
   content: { padding: space.lg, gap: space.md, paddingBottom: space.xl * 2 },
   header: { gap: space.md },
+  sectionTitle: { marginTop: space.sm },
 });
 
 const styles = StyleSheet.create({

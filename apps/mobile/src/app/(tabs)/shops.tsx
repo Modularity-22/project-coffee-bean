@@ -1,69 +1,67 @@
 import { useLocalSearchParams } from 'expo-router';
 import { useState } from 'react';
-import { FlatList, Text, View } from 'react-native';
+import { SectionList, Text, View } from 'react-native';
 import {
   Empty,
   FilterRow,
   Loading,
   MapCredit,
   SearchBox,
-  ShopCard,
+  ShopGroupCard,
   listStyles,
 } from '@/components/ui';
-import { SHOP_LIST_SQL, shopSearch, useQuery, where, type ShopRow } from '@/db';
+import { SHOP_LIST_SQL, groupShops, shopSearch, useQuery, where, type ShopRow } from '@/db';
 import { fonts } from '@/theme';
 
 type Kind = 'confirmed' | 'beans';
 
 export default function ShopsScreen() {
-  const params = useLocalSearchParams<{ city?: string; brand?: string }>();
+  const params = useLocalSearchParams<{ city?: string }>();
   const [search, setSearch] = useState('');
   const [city, setCity] = useState<string | null>(params.city ?? null);
-  const [brand, setBrand] = useState<string | null>(params.brand ?? null);
   const [kind, setKind] = useState<Kind | null>(null);
 
-  // Arriving from Discover with a city, or from a roaster with its brand.
-  const arrival = `${params.city ?? ''}|${params.brand ?? ''}`;
-  const [linked, setLinked] = useState(arrival);
-  if (linked !== arrival) {
-    setLinked(arrival);
-    if (params.city || params.brand) {
-      setCity(params.city ?? null);
-      setBrand(params.brand ?? null);
-      setKind(null);
-      setSearch('');
-    }
+  // Arriving from Discover with a city chosen.
+  const [linked, setLinked] = useState(params.city);
+  if (linked !== params.city) {
+    setLinked(params.city);
+    if (params.city) setCity(params.city);
   }
 
   const cities = useQuery<{ city: string }>(
     'SELECT city FROM coffee_shop GROUP BY city ORDER BY count(*) DESC, city',
   );
-  const brands = useQuery<{ id: string; name: string }>(
-    `SELECT b.id, b.name FROM coffee_shop s JOIN shop_brand b ON b.id = s.brand_id
-      GROUP BY b.id, b.name HAVING count(*) >= 4 OR b.id = ? ORDER BY count(*) DESC, b.name`,
-    [brand ?? ''],
-  );
   const filter = where([
     ["s.status <> 'closed'", []],
     ...shopSearch(search),
     city && ['s.city = ?', [city]],
-    brand && ['s.brand_id = ?', [brand]],
     kind === 'confirmed' && ["s.evidence <> 'map'", []],
     kind === 'beans' && ['b.company_id IS NOT NULL', []],
   ]);
-  const rows = useQuery<ShopRow>(
-    `${SHOP_LIST_SQL} ${filter.sql} ORDER BY s.area IS NULL, s.area, s.name, s.id`,
-    filter.params,
-  );
+  const rows = useQuery<ShopRow>(`${SHOP_LIST_SQL} ${filter.sql} ORDER BY s.id`, filter.params);
+
+  const groups = groupShops(rows ?? []);
+  const sections = [
+    { title: 'Chains', data: groups.filter((g) => g.shops.length > 1) },
+    { title: 'Other coffee shops', data: groups.filter((g) => g.shops.length === 1) },
+  ].filter((x) => x.data.length > 0);
 
   return (
-    <FlatList
+    <SectionList
       style={listStyles.list}
       contentContainerStyle={listStyles.content}
       keyboardShouldPersistTaps="handled"
-      data={rows ?? []}
-      keyExtractor={(s) => s.id}
-      renderItem={({ item }) => <ShopCard shop={item} />}
+      sections={sections}
+      stickySectionHeadersEnabled={false}
+      renderSectionHeader={({ section }) => (
+        <Text style={[fonts.label, listStyles.sectionTitle]} accessibilityRole="header">
+          {section.title}
+        </Text>
+      )}
+      keyExtractor={(g) => g.key}
+      renderItem={({ item }) => (
+        <ShopGroupCard group={item} filter={{ city, search, confirmed: kind === 'confirmed' }} />
+      )}
       ListHeaderComponent={
         <View style={listStyles.header}>
           <SearchBox
@@ -76,12 +74,6 @@ export default function ShopsScreen() {
             value={city}
             onChange={setCity}
             options={(cities ?? []).map((c) => ({ value: c.city, label: c.city }))}
-          />
-          <FilterRow
-            label="Chain"
-            value={brand}
-            onChange={setBrand}
-            options={(brands ?? []).map((b) => ({ value: b.id, label: b.name }))}
           />
           <FilterRow<Kind>
             label="Show only"

@@ -12,8 +12,9 @@ All notable changes to this project are recorded here. The format follows
   are of it. 386 are confirmed by the business or a published guide; 271 come from open maps only and
   say so. New tables `district`, `shop_brand`, `coffee_shop` and `coffee_shop_source`, and new graph
   nodes `CoffeeShop`, `ShopBrand` and `District`.
-- App: a Shops tab with search and filters by city, chain and confirmed shops; a page for each shop
-  with its address, sources and nearby shops; shops on roaster pages, in search and on Discover.
+- App: a Shops tab with search and filters by city and confirmed shops. A chain is listed once and
+  opens a page with all its locations. Each shop has a page with its address, sources and nearby
+  shops, and shops also appear on roaster pages, in search and on Discover.
 - Caarabi and Roastery Coffee House are now recorded as running cafes. Kaffa Cerrado and Rossette
   Coffee Lab went from "no cafes" to "not known".
 - Issue form for adding, confirming or correcting a coffee shop.

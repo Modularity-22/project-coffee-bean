@@ -8,10 +8,10 @@ import {
   ChipRow,
   Empty,
   Loading,
+  LocationCard,
   Notice,
   Screen,
   Section,
-  ShopCard,
   TextLink,
   cafesLabel,
 } from '@/components/ui';
@@ -35,7 +35,7 @@ interface CafeRow {
   shop_id: string | null;
 }
 
-/** A chain can have dozens of shops; the rest are one tap away in the Shops tab. */
+/** A chain can have dozens of shops; the rest are one tap away. */
 const SHOPS_SHOWN = 5;
 
 interface MenuRow {
@@ -123,13 +123,13 @@ export default function CompanyScreen() {
             shops.length > SHOPS_SHOWN ? (
               <TextLink
                 label="See all"
-                href={{ pathname: '/shops', params: { brand: shops[0]!.brand_id! } }}
+                href={{ pathname: '/chain', params: { id: shops[0]!.brand_id! } }}
               />
             ) : null
           }
         >
           {shops.slice(0, SHOPS_SHOWN).map((s) => (
-            <ShopCard key={s.id} shop={s} />
+            <LocationCard key={s.id} shop={s} />
           ))}
         </Section>
       ) : null}

@@ -146,7 +146,7 @@ export default function ShopScreen() {
       {s.brand_id && others > 0 ? (
         <TextLink
           label={`${others} more ${s.brand} ${others === 1 ? 'shop' : 'shops'} in this list`}
-          href={{ pathname: '/shops', params: { brand: s.brand_id } }}
+          href={{ pathname: '/chain', params: { id: s.brand_id } }}
         />
       ) : null}
 

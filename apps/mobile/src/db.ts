@@ -159,18 +159,56 @@ const SHOP_ALIASES: Record<string, string> = {
  * day" finds "Café Coffee Day".
  */
 export function shopSearch(query: string): [sql: string, params: SQLiteBindValue[]][] {
-  const words = query
+  return searchWords(query).map((w) => [
+    `(s.id || ' ' || s.name || ' ' || coalesce(s.area, '') || ' ' || s.city || ' '
+      || coalesce(s.address, '')) LIKE ?`,
+    [`%${w}%`],
+  ]);
+}
+
+function searchWords(query: string): string[] {
+  return query
     .normalize('NFD')
     .replace(/[\u0300-\u036f'’%_]/g, '')
     .toLowerCase()
     .split(/[\s,]+/)
     .filter(Boolean)
     .flatMap((w) => (SHOP_ALIASES[w] ?? w).split(' '));
-  return words.map((w) => [
-    `(s.id || ' ' || s.name || ' ' || coalesce(s.area, '') || ' ' || s.city || ' '
-      || coalesce(s.address, '')) LIKE ?`,
-    [`%${w}%`],
-  ]);
+}
+
+/** What is left of a search once the chain's own name is taken out: "ccd saket" → "saket". */
+export function searchWithin(query: string, chain: string): string {
+  const own = searchWords(chain);
+  return searchWords(query)
+    .filter((w) => !own.some((o) => o.startsWith(w)))
+    .join(' ');
+}
+
+/** Shops that trade under one name, or a single shop. */
+export interface ShopGroup {
+  key: string;
+  name: string;
+  shops: ShopRow[];
+}
+
+/** Puts each name in the list once: chains first, largest first, then single shops by name. */
+export function groupShops(shops: ShopRow[]): ShopGroup[] {
+  const groups = new Map<string, ShopGroup>();
+  for (const s of shops) {
+    const key = s.brand_id ?? s.id;
+    const group = groups.get(key);
+    if (group) {
+      group.shops.push(s);
+      group.name = s.brand ?? group.name;
+    } else {
+      groups.set(key, { key, name: s.name, shops: [s] });
+    }
+  }
+  return [...groups.values()].sort(
+    (a, b) =>
+      b.shops.length - a.shops.length ||
+      a.name.localeCompare(b.name, 'en', { sensitivity: 'base' }),
+  );
 }
 
 /** Builds "WHERE a AND b" from the conditions that are switched on. */

@@ -12,7 +12,7 @@ import {
   Screen,
   SearchBox,
   Section,
-  ShopCard,
+  ShopGroupCard,
   TextLink,
   Icon,
 } from '@/components/ui';
@@ -20,6 +20,7 @@ import {
   BEAN_LIST_SQL,
   COMPANY_LIST_SQL,
   SHOP_LIST_SQL,
+  groupShops,
   parseNotes,
   shopSearch,
   useQuery,
@@ -54,7 +55,7 @@ function SearchResults({ query }: { query: string }) {
   );
   const shopFilter = where([["s.status <> 'closed'", []], ...shopSearch(query)]);
   const shops = useQuery<ShopRow>(
-    `${SHOP_LIST_SQL} ${shopFilter.sql} ORDER BY s.evidence = 'map', s.name, s.area LIMIT 6`,
+    `${SHOP_LIST_SQL} ${shopFilter.sql} ORDER BY s.id`,
     shopFilter.params,
   );
   if (!roasters || !beans || !notes || !shops) return <Loading />;
@@ -83,9 +84,11 @@ function SearchResults({ query }: { query: string }) {
       ) : null}
       {shops.length > 0 ? (
         <Section title="Coffee shops" action={<TextLink label="All shops" href="/shops" />}>
-          {shops.map((s) => (
-            <ShopCard key={s.id} shop={s} />
-          ))}
+          {groupShops(shops)
+            .slice(0, 6)
+            .map((g) => (
+              <ShopGroupCard key={g.key} group={g} filter={{ search: query }} />
+            ))}
         </Section>
       ) : null}
       {beans.length > 0 ? (
