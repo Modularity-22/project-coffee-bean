@@ -55,3 +55,6 @@ jobs:
       - run: npm run typecheck
       - run: npm run lint
       - run: npx expo-doctor
+        env:
+          # New Expo releases are checked monthly by expo-versions.yml instead.
+          EXPO_DOCTOR_SKIP_DEPENDENCY_VERSION_CHECK: 1
