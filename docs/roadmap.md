@@ -8,6 +8,7 @@
 - [x] First batch of roasters, checked against their own websites
 - [x] Scraper that drafts company files from roasters' online shops ([scraper.md](scraper.md))
 - [x] India: first pass over the company list (41 companies; see the list for what is still missing)
+- [x] Coffee shop directory, starting with Delhi NCR ([coffee-shops.md](coffee-shops.md))
 - [ ] Reach about 150–200 well-known roasters across every region (see coverage below)
 - [x] Put the repository on GitHub, enable CI, Discussions and private vulnerability reporting
 - [ ] First tagged dataset release and first app build through EAS
@@ -18,6 +19,8 @@ The aim is every company that sells roasted coffee beans. No one-off effort gets
 many contributors and a steady review process.
 
 - [ ] Country-by-country drives, starting with countries that have few entries
+- [ ] Confirm the coffee shops found only on open maps, and add more cities
+- [ ] Re-read the chains' outlet lists on a schedule, to catch openings and closures
 - [ ] Cafe menus and the beans used in each drink. This is the thinnest part of the data, because
       few companies publish it online. Contributions from people who work at or visit the cafes,
       with a source, are especially valuable.
@@ -31,7 +34,7 @@ many contributors and a steady review process.
 
 ## Coverage
 
-As of 2026-11-20 (`npm run stats`):
+Roasters, as of 2026-11-20 (`npm run stats`):
 
 | Country       | Companies |   Beans | Menu items |
 | ------------- | --------: | ------: | ---------: |
@@ -49,6 +52,18 @@ As of 2026-11-20 (`npm run stats`):
 Of these, 39 companies were checked by a person against the roaster's own site and 13 are scraped
 drafts marked `verified: false`.
 
+Coffee shops, as of 2026-12-17:
+
+| District                           | Coffee shops | Official | In a guide | Map only |
+| ---------------------------------- | -----------: | -------: | ---------: | -------: |
+| Delhi                              |          340 |      143 |         30 |      167 |
+| Gurugram, Haryana                  |          158 |       88 |         23 |       47 |
+| Gautam Buddha Nagar, Uttar Pradesh |           85 |       54 |         11 |       20 |
+| Faridabad, Haryana                 |           16 |        9 |          0 |        7 |
+| Ghaziabad, Uttar Pradesh           |           15 |       11 |          0 |        4 |
+| 13 other NCR districts             |           43 |       17 |          0 |       26 |
+| **Total**                          |      **657** |  **322** |     **64** |  **271** |
+
 Known gaps:
 
 - **India is not complete.** The list in `tools/scraper/companies/in.yaml` names about 25 more
@@ -59,6 +74,7 @@ Known gaps:
   read so far states it on its website.
 - Outside India the dataset is still the first batch of 11 roasters, with nothing from Latin
   America, Africa, the Middle East, East or South-East Asia, or the UK.
+- 271 of the coffee shops are not confirmed, and 37 have no position on the map.
 - City, founding year and cafes are missing for many companies because the pages read did not state them.
 
 ## Wanted next

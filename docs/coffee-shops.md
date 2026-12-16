@@ -1,0 +1,76 @@
+# Coffee shops
+
+`data/shops/` lists places to drink coffee, whether or not they sell their own beans. The first area
+covered is Delhi and the National Capital Region (NCR): Gurugram, Noida, Greater Noida, Ghaziabad,
+Faridabad and the outer districts.
+
+**657 shops on 2026-12-17.** 386 are confirmed: 322 by the business's own site or outlet list and 64
+by a published guide. The other 271 were found only on open maps and are marked `evidence: map`.
+Run `npm run stats` for the count per district.
+
+No list like this is ever complete. Shops open and close every week, and small ones often appear
+nowhere that can be read openly.
+
+## What counts as a coffee shop
+
+A place people go to for coffee: specialty cafes, roastery cafes, coffee chains and traditional
+coffee houses.
+
+Left out on purpose:
+
+- General cafes and restaurants with no sign that coffee is their focus
+- Tea chains, coffee vending kiosks, brew pubs and internet cafes
+- Kiosks inside private offices that the public cannot enter
+
+## Where the entries come from
+
+| Source                                                                                                                                                                                                                                                                                                                                                                               | Evidence   | Notes                                                                       |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------------------------------------------------------------------- |
+| Outlet lists of [Blue Tokai](https://stores.bluetokaicoffee.com/), [Third Wave Coffee](https://stores.thirdwavecoffeeroasters.com/), [Barista](https://stores.barista.co.in/), [Café Coffee Day](https://www.cafecoffeeday.com/store-locator) and [Costa Coffee](https://www.costacoffee.in/store-locator)                                                                           | `official` | No other shops of these brands are recorded                                 |
+| Guides by [Time Out Delhi](https://www.timeout.com/delhi/restaurants/the-best-coffee-shops-in-delhi), [Outlook Traveller](https://www.outlooktraveller.com/ot-pours/7-unique-coffee-experiences-in-delhi-you-need-to-try), [District](https://www.district.in/blog/specialty-coffee-destinations-gurugram), SHEE Power and Stanza Living. Each shop links to the guides that name it | `guide`    | Address and position added from a matching map listing, where there was one |
+| [OpenStreetMap](https://www.openstreetmap.org/copyright)                                                                                                                                                                                                                                                                                                                             | `map`      | Coffee shops edited since 2023, or also listed in Overture                  |
+| [Overture Maps](https://overturemaps.org/) places, release 2026-12-16.0                                                                                                                                                                                                                                                                                                              | `map`      | Coffee listings with a confidence of 0.75 or more, or also in OpenStreetMap |
+
+Brands such as Starbucks, Tim Hortons and Nothing Before Coffee are `map` entries because their
+store finders do not allow automated reading. Their websites were not worked around.
+
+### How far to trust a map listing
+
+Open maps rarely remove a closed shop. For four chains, we checked how many map listings were within
+250 m of an outlet on the chain's own list:
+
+| Map listings      |    Matched | Share |
+| ----------------- | ---------: | ----: |
+| Café Coffee Day   |  24 of 139 |   17% |
+| Barista           |   20 of 51 |   39% |
+| Third Wave Coffee |   24 of 36 |   67% |
+| Costa Coffee      |   35 of 46 |   76% |
+| **All four**      | 103 of 272 |   38% |
+
+That is why a map listing alone is never called confirmed, and why weaker listings were dropped.
+
+### Area, city and position
+
+- `area` is the market, mall, sector or neighbourhood in the shop's name or address. When neither
+  says, it is the nearest neighbourhood on the map.
+- `city` is the name people use. Delhi is one file, not split into its districts.
+- A chain's own coordinates were dropped when they contradicted its address. Such shops have no
+  `latitude` and `longitude` until someone adds them.
+
+## Confirm, correct or add a shop
+
+The most useful thing you can do is confirm a `map` entry near you.
+
+- **No Git needed:** open a
+  [Coffee shop](https://github.com/Modularity-22/project-coffee-bean/issues/new?template=coffee-shop.yml)
+  issue.
+- **With Git:** edit the district file. To confirm a shop, add a page that shows it is open (its own
+  website is best) to `sources`, set `evidence` to `official` or `guide`, and update `retrieved`.
+- **Closed for good:** set `status: closed`. Do not delete the entry, because ids are permanent.
+- **Another city:** add `data/shops/<country>/<district>.yaml`. Use only sources whose licence allows
+  it. Google Maps, Zomato and similar services do not allow copying their listings.
+
+Leave out phone numbers and email addresses. Run `npm run validate` before you open the pull request.
+
+The fields are described in [data-model.md](data-model.md#coffee-shop-file-reference), and the
+reasons for this design in [ADR 0006](adr/0006-coffee-shop-directory.md).

@@ -2,7 +2,13 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parse } from 'yaml';
-import type { CompanyFile, Dataset, Taxonomy } from '../../../packages/schema/types.ts';
+import type {
+  CompanyFile,
+  Dataset,
+  ShopBrand,
+  ShopFile,
+  Taxonomy,
+} from '../../../packages/schema/types.ts';
 
 export const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../../..');
 export const DATA_DIR = join(ROOT, 'data');
@@ -25,6 +31,28 @@ export function loadTaxonomy(dataDir = DATA_DIR): Taxonomy {
   };
 }
 
+/** data/shops/brands.yaml and every data/shops/<country>/<district>.yaml. */
+export function loadShops(dataDir = DATA_DIR): Pick<Dataset, 'shopBrands' | 'shopFiles'> {
+  const dir = join(dataDir, 'shops');
+  const countries = readdirSync(dir, { withFileTypes: true })
+    .filter((e) => e.isDirectory())
+    .map((e) => e.name)
+    .sort();
+  return {
+    shopBrands: readYaml<ShopBrand[]>(join(dir, 'brands.yaml')),
+    shopFiles: countries.flatMap((country) =>
+      readdirSync(join(dir, country))
+        .filter((f) => f.endsWith('.yaml'))
+        .sort()
+        .map((f) => ({
+          id: `${country}/${f.replace(/\.yaml$/, '')}`,
+          file: `${country}/${f}`,
+          data: readYaml<ShopFile>(join(dir, country, f)),
+        })),
+    ),
+  };
+}
+
 export function loadDataset(dataDir = DATA_DIR): Dataset {
   const companiesDir = join(dataDir, 'companies');
   const files = readdirSync(companiesDir)
@@ -36,5 +64,6 @@ export function loadDataset(dataDir = DATA_DIR): Dataset {
       file,
       data: readYaml<CompanyFile>(join(companiesDir, file)),
     })),
+    ...loadShops(dataDir),
   };
 }

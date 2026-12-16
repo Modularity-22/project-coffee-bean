@@ -1,0 +1,14 @@
+district: Hapur
+state: Uttar Pradesh
+country: IN
+shops:
+  - id: jojoo-coffee-club
+    name: Jojoo Coffee Club
+    city: Hapur
+    latitude: 28.727765
+    longitude: 77.761517
+    url: https://jojoocafe.in/
+    evidence: map
+    sources:
+      - osm:node/10650056528
+    retrieved: 2026-12-17

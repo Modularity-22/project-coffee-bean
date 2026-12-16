@@ -1,0 +1,63 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://projectcoffeebean.org/schema/shops.schema.json",
+  "title": "Coffee shop data file",
+  "description": "One file per district in data/shops/<country>/<district>.yaml.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["district", "state", "country", "shops"],
+  "properties": {
+    "district": { "type": "string", "minLength": 1 },
+    "state": { "type": "string", "minLength": 1 },
+    "country": { "type": "string", "pattern": "^[A-Z]{2}$" },
+    "shops": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "city", "evidence", "sources", "retrieved"],
+        "properties": {
+          "id": { "$ref": "#/definitions/slug" },
+          "name": { "type": "string", "minLength": 1 },
+          "brand": {
+            "$ref": "#/definitions/slug",
+            "description": "Id from data/shops/brands.yaml."
+          },
+          "cafe": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+/[a-z0-9-]+$",
+            "description": "'<company>/<cafe>' when a company file already lists this place."
+          },
+          "area": { "type": "string", "minLength": 1 },
+          "city": { "type": "string", "minLength": 1 },
+          "address": { "type": "string", "minLength": 4 },
+          "postcode": { "type": "string", "minLength": 3 },
+          "latitude": { "type": "number", "minimum": -90, "maximum": 90 },
+          "longitude": { "type": "number", "minimum": -180, "maximum": 180 },
+          "url": { "type": "string", "pattern": "^https?://\\S+$" },
+          "status": { "enum": ["open", "temporarily-closed", "closed"] },
+          "evidence": {
+            "enum": ["official", "guide", "map"],
+            "description": "Best proof that the shop exists: its own site or outlet list, a published guide, or open maps only."
+          },
+          "sources": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "description": "Page URLs, osm:node/123 (OpenStreetMap) or overture:<id> (Overture Maps).",
+            "items": {
+              "type": "string",
+              "pattern": "^(https?://\\S+|osm:(node|way|relation)/\\d+|overture:[0-9a-f-]{36})$"
+            }
+          },
+          "retrieved": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }
+        },
+        "dependencies": { "latitude": ["longitude"], "longitude": ["latitude"] }
+      }
+    }
+  },
+  "definitions": {
+    "slug": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" }
+  }
+}

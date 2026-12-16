@@ -1,0 +1,42 @@
+name: Coffee shop
+description: Add a coffee shop, confirm that a listed one is open, or report that it has closed.
+title: 'data: shop <name, area>'
+labels: [data, coffee-shop]
+body:
+  - type: dropdown
+    id: what
+    attributes:
+      label: What would you like to do?
+      options:
+        - Confirm a shop marked "Not confirmed yet"
+        - Add a missing shop
+        - Report a shop that has closed
+        - Correct a name, address or location
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Shop name
+    validations:
+      required: true
+  - type: input
+    id: place
+    attributes:
+      label: Area and city
+      placeholder: Hauz Khas Market, Delhi
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: A public page that shows it, such as the shop's own website. If you were there yourself, say when.
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Address, or what has changed. Please leave out phone numbers and email addresses.

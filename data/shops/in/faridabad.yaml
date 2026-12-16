@@ -1,0 +1,215 @@
+district: Faridabad
+state: Haryana
+country: IN
+shops:
+  - id: barista-charmwood-plaza
+    name: Barista
+    brand: barista
+    area: Charmwood Plaza
+    city: Faridabad
+    address: UG-72, Charmwood Plaza, Eros Garden, Surajkund Road, Sector 39, Faridabad, Haryana - 121009
+    postcode: '121009'
+    latitude: 28.49464
+    longitude: 77.290459
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/faridabad
+    retrieved: 2026-12-17
+  - id: beige-coffee-sector-15
+    name: Beige Coffee
+    area: Sector 15
+    city: Faridabad
+    address: SCF45 first floor sector 15, Faridabad
+    postcode: '121007'
+    latitude: 28.393251
+    longitude: 77.316402
+    evidence: map
+    sources:
+      - overture:9da1e334-78aa-481c-b4b5-639c196cefe7
+    retrieved: 2026-12-17
+  - id: blue-tokai-faridabad-sector-15
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Faridabad Sector 15
+    city: Faridabad
+    address: 1st Floor, Huda Market, Sector 15, Faridabad, Haryana, 121007
+    postcode: '121007'
+    latitude: 28.395001
+    longitude: 77.322972
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-faridabad-sector-15-coffee-shop-sector-15-faridabad-538556/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-faridabad-sector-15-coffee-shop-sector-15-faridabad-538556/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-omaxe-world-street
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Omaxe World Street
+    city: Faridabad
+    address: Plot No 261, Gr Flr, Omaxe World Street, Sector 79, Faridabad, Haryana, 121002
+    postcode: '121002'
+    latitude: 28.387123
+    longitude: 77.355819
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-omaxe-world-street-coffee-shop-sector-79-faridabad-448103/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-omaxe-world-street-coffee-shop-sector-79-faridabad-448103/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-rps-faridabad
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: RPS Faridabad
+    city: Faridabad
+    address: No 12/6, RPS 12th Avenue, Mathura Road, Sector 27C, Faridabad, Haryana, 121001
+    postcode: '121001'
+    latitude: 28.472445
+    longitude: 77.304194
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-rps-faridabad-coffee-shop-sector-27c-faridabad-505775/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-rps-faridabad-coffee-shop-sector-27c-faridabad-505775/Home
+    retrieved: 2026-12-17
+  - id: brew-berry-nit-5
+    name: Brew-Berry
+    brand: brew-berry
+    area: NIT 5
+    city: Faridabad
+    address: Railway Rd, Faridabad
+    postcode: '121001'
+    latitude: 28.404562
+    longitude: 77.30518
+    url: http://www.thebrewberry.com/
+    evidence: map
+    sources:
+      - overture:472e4fb7-fbf1-4e2a-95c2-1fd9111f5a7e
+    retrieved: 2026-12-17
+  - id: brew-berry-omaxe-world-street
+    name: Brew-Berry
+    brand: brew-berry
+    area: Omaxe World Street
+    city: Faridabad
+    address: Cafe Smiley, Omaxe World Street Road, towards Chandilla Chowk, Faridabad
+    postcode: '121007'
+    latitude: 28.388454
+    longitude: 77.358795
+    evidence: map
+    sources:
+      - overture:c01dbad4-66e1-46ea-a0e5-f5400e96b020
+    retrieved: 2026-12-17
+  - id: buddys-espresso-sector-15
+    name: Café Buddy's Espresso
+    brand: buddys-espresso
+    area: Sector 15
+    city: Faridabad
+    address: SCF 66, 1st Floor, Sector 15 Market, Faridabad
+    latitude: 28.395195
+    longitude: 77.322971
+    evidence: map
+    sources:
+      - overture:07c146bc-6102-4a3c-bd7e-8edf2386c973
+    retrieved: 2026-12-17
+  - id: cafe-crew-brew-new-industrial
+    name: Crew Brew
+    brand: cafe-crew-brew
+    area: New Industrial
+    city: Faridabad
+    latitude: 28.39838
+    longitude: 77.299076
+    evidence: map
+    sources:
+      - osm:node/11696672948
+    retrieved: 2026-12-17
+  - id: costa-coffee-marengo-asia-hospital-faridabad
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Marengo Asia Hospital, Faridabad
+    city: Faridabad
+    address: Marengo Asia Hospital, Plot No.1, HUDA Staff Colony, Sector 16, Faridabad, Haryana 121002
+    postcode: '121002'
+    latitude: 28.41567
+    longitude: 77.31876
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: grnd-coffee-house-huda-market
+    name: GRND. Coffee House
+    area: HUDA Market
+    city: Faridabad
+    address: 216, HUDA Market, Faridabad
+    postcode: '121007'
+    latitude: 28.393918
+    longitude: 77.329489
+    url: https://www.grnd.cafe/
+    evidence: map
+    sources:
+      - osm:node/14490949301
+    retrieved: 2026-12-17
+  - id: hashtag-browns-coffee-and-shakes-sector-16
+    name: Hashtag Browns - Coffee & Shakes
+    area: Sector 16
+    city: Faridabad
+    address: Sco 22-23 sector 16 main market faridabad, Faridabad
+    postcode: '121002'
+    latitude: 28.368279
+    longitude: 77.333843
+    evidence: map
+    sources:
+      - overture:1bb03abd-3907-4f27-88e0-ca5e0e24db33
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-bata-chowk-metro-station
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Bata Chowk Metro Station
+    city: Faridabad
+    address: Bata Chowk Metro Station, NH-19, Sector-12, Faridabad, Haryana - 121007
+    postcode: '121007'
+    latitude: 28.385955
+    longitude: 77.313502
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-bata-chowk-metro-station-faridabad
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-bata-chowk-metro-station-faridabad
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-faridabad-sector-14
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Faridabad Sector 14
+    city: Faridabad
+    address: SCF-18, Ground Floor, Sector-14 Market, Sector-14, Faridabad, Haryana - 121007
+    postcode: '121007'
+    latitude: 28.394458
+    longitude: 77.33076
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-sector-14-faridabad
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-sector-14-faridabad
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-omaxe-world-street
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Omaxe World Street
+    city: Faridabad
+    address: SCO No.259, Ground Floor, Omaxe World Street, Sector-79, Faridabad, Haryana - 121004
+    postcode: '121004'
+    latitude: 28.386878
+    longitude: 77.35584
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-omaxe-world-street-faridabad
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-omaxe-world-street-faridabad
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-rps-12th-avenue
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: RPS 12th Avenue
+    city: Faridabad
+    address: Unit No.01&02, Ground Floor, Tower-4, RPS Infinia, 12th Avenue, NH-19, Pocket C, Sector 27C, Faridabad, Haryana - 121003
+    postcode: '121003'
+    latitude: 28.472055
+    longitude: 77.303606
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-rps-12th-avenue
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-rps-12th-avenue
+    retrieved: 2026-12-17

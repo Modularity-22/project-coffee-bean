@@ -25,6 +25,10 @@ export const TABLE_ORDER = [
   'menu_item',
   'menu_item_bean',
   'menu_item_flavor_note',
+  'district',
+  'shop_brand',
+  'coffee_shop',
+  'coffee_shop_source',
 ] as const;
 
 export type TableName = (typeof TABLE_ORDER)[number];
@@ -47,6 +51,12 @@ const attributes = (p: SensoryProfile | undefined) => ({
   body: orNull(p?.body),
   bitterness: orNull(p?.bitterness),
 });
+
+/** 'osm:node/1' → OpenStreetMap, 'overture:<id>' → Overture Maps, anything else is a page. */
+export function parseShopSource(source: string): { kind: string; ref: string } {
+  const [, kind, ref] = /^(osm|overture):(.+)$/.exec(source) ?? [];
+  return kind && ref ? { kind, ref } : { kind: 'web', ref: source };
+}
 
 /** Turns the YAML dataset into relational rows. Output is deterministic. */
 export function buildTables(dataset: Dataset): Tables {
@@ -183,6 +193,44 @@ export function buildTables(dataset: Dataset): Tables {
       }
       (m.flavor_notes ?? []).forEach((n, i) => {
         t.menu_item_flavor_note.push({ menu_item_id: itemId, flavor_note_id: n, position: i + 1 });
+      });
+    }
+  }
+
+  t.shop_brand = dataset.shopBrands.map((b) => ({
+    id: b.id,
+    name: b.name,
+    company_id: orNull(b.company),
+    outlets_url: orNull(b.outlets_url),
+  }));
+  for (const { id: districtId, data: d } of dataset.shopFiles) {
+    countries.add(d.country);
+    t.district.push({ id: districtId, name: d.district, state: d.state, country_code: d.country });
+    for (const s of d.shops) {
+      const shopId = `${districtId}/${s.id}`;
+      t.coffee_shop.push({
+        id: shopId,
+        district_id: districtId,
+        brand_id: orNull(s.brand),
+        cafe_id: orNull(s.cafe),
+        name: s.name,
+        area: orNull(s.area),
+        city: s.city,
+        address: orNull(s.address),
+        postcode: orNull(s.postcode),
+        latitude: orNull(s.latitude),
+        longitude: orNull(s.longitude),
+        url: orNull(s.url),
+        status: s.status ?? 'open',
+        evidence: s.evidence,
+        retrieved_on: s.retrieved,
+      });
+      s.sources.forEach((source, i) => {
+        t.coffee_shop_source.push({
+          coffee_shop_id: shopId,
+          position: i + 1,
+          ...parseShopSource(source),
+        });
       });
     }
   }

@@ -1,0 +1,57 @@
+district: Sonipat
+state: Haryana
+country: IN
+shops:
+  - id: barista-murthal
+    name: Barista
+    brand: barista
+    area: Murthal
+    city: Sonipat
+    address: THEMIS, Right at the Entrance, GT Road, Murthal, Haryana - 131027
+    postcode: '131027'
+    latitude: 29.074959
+    longitude: 77.060063
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/murthal
+    retrieved: 2026-12-17
+  - id: blue-tokai-sonipat-highway
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Sonipat Highway
+    city: Sonipat
+    address: Unit No 5 & 6, NH 1, Ganaur, Sonipat, Haryana, 131028
+    postcode: '131028'
+    latitude: 29.156367
+    longitude: 77.034343
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-sonipat-highway-cafe-ganaur-sonipat-446554/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-sonipat-highway-cafe-ganaur-sonipat-446554/Home
+    retrieved: 2026-12-17
+  - id: bread-n-beans-mg-mall
+    name: Bread N Beans
+    area: MG Mall
+    city: Sonipat
+    address: Bread N Bean's MG Mall, Sonipat
+    postcode: '131001'
+    latitude: 29.004009
+    longitude: 77.033356
+    evidence: map
+    sources:
+      - overture:4f019478-831d-4f23-b43d-5779bb3c4b70
+    retrieved: 2026-12-17
+  - id: cafe-coffee-day-51-milestone-murthal
+    name: Café Coffee Day
+    brand: cafe-coffee-day
+    area: 51 Milestone Murthal
+    city: Sonipat
+    address: Shop No 1 51 Milestone, Murthal NH1, Murthal 131027
+    postcode: '131027'
+    latitude: 29.048172
+    longitude: 77.066605
+    evidence: official
+    sources:
+      - https://www.cafecoffeeday.com/store-locator/haryana/murthal/nh1-haryana/51-milestone-murthal
+      - overture:efc2ae7d-fe9c-477b-bb08-aba328c3d6a7
+    retrieved: 2026-12-17

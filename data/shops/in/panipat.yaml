@@ -1,0 +1,17 @@
+district: Panipat
+state: Haryana
+country: IN
+shops:
+  - id: barista-samalkha
+    name: Barista
+    brand: barista
+    area: Samalkha
+    city: Panipat
+    address: Rudr Shiva, NH-44, Chandigarh-Delhi Highway, Samalkha, Panipat, Haryana - 132101
+    postcode: '132101'
+    latitude: 29.280911
+    longitude: 77.00088
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/samalkha
+    retrieved: 2026-12-17

@@ -1,0 +1,2038 @@
+district: Gurugram
+state: Haryana
+country: IN
+shops:
+  - id: 1000-percent-artisan-coffee-bar-dlf-galleria
+    name: 1000% Artisan Coffee Bar
+    area: DLF Galleria
+    city: Gurugram
+    address: First Floor, DLF Galleria, DLF Phase 4, Gurugram
+    latitude: 28.467659
+    longitude: 77.081413
+    evidence: guide
+    sources:
+      - https://www.district.in/blog/specialty-coffee-destinations-gurugram
+      - overture:5fd1d1d2-50e9-4e7f-9286-be7fa547dd23
+    retrieved: 2026-12-17
+  - id: 93-degrees-coffee-roasters-sector-65
+    name: 93 Degrees Coffee Roasters
+    area: Sector 65
+    city: Gurugram
+    address: Unit No. 23 Ground floor, Suncity Success Tower, Gurugram
+    latitude: 28.408535
+    longitude: 77.070736
+    url: https://93degreescoffeeroasters.com/
+    evidence: guide
+    sources:
+      - https://www.district.in/blog/specialty-coffee-destinations-gurugram
+      - overture:42daa1d2-d722-41e1-be63-038d144e1243
+    retrieved: 2026-12-17
+  - id: abcoffee-sector-27
+    name: abCoffee
+    brand: abcoffee
+    area: Sector 27
+    city: Gurugram
+    address: Vyapar Kendra, Sushant Lok-1
+    latitude: 28.460023
+    longitude: 77.083765
+    evidence: map
+    sources:
+      - osm:node/14334895536
+    retrieved: 2026-12-17
+  - id: altogether-experimental-sector-59
+    name: ate | Altogether Experimental Omakase
+    brand: altogether-experimental
+    area: Sector 59
+    city: Gurugram
+    address: Sector 59, Gurugram
+    evidence: guide
+    sources:
+      - https://www.district.in/blog/specialty-coffee-destinations-gurugram
+      - https://www.outlooktraveller.com/ot-pours/7-unique-coffee-experiences-in-delhi-you-need-to-try
+    retrieved: 2026-12-17
+  - id: altry-cross-point-mall-dlf-phase-4
+    name: Altry
+    area: Cross Point Mall, DLF Phase 4
+    city: Gurugram
+    address: Cross Point Mall, DLF Phase 4, Gurugram
+    evidence: guide
+    sources:
+      - https://www.district.in/blog/specialty-coffee-destinations-gurugram
+    retrieved: 2026-12-17
+  - id: another-fine-day-sector-43
+    name: Another Fine Day
+    area: Sector 43
+    city: Gurugram
+    address: Ground Floor, Golf Course Rd, Gurugram
+    latitude: 28.454691
+    longitude: 77.097275
+    url: http://www.anotherfineday.net/
+    evidence: guide
+    sources:
+      - https://www.stanzaliving.com/blog/cafes-in-gurgaon
+      - overture:5fc8b7e0-be01-40c9-874a-458ea885b557
+    retrieved: 2026-12-17
+  - id: araku-aroma-coffee-iffco-chowk
+    name: Araku aroma coffee
+    area: IFFCO Chowk
+    city: Gurugram
+    address: Plaza mall, Mehrauli-Gurgaon Rd, Gurugram
+    postcode: '122009'
+    latitude: 28.47789
+    longitude: 77.073048
+    evidence: map
+    sources:
+      - overture:61404cfe-9948-4cc4-b0e0-77dee1ad7f23
+    retrieved: 2026-12-17
+  - id: asap-coffee-sector-14
+    name: ASAP Coffee
+    area: Sector 14
+    city: Gurugram
+    address: Near HDFC Bank, Old Delhi Road, sector 14, Gurugram
+    postcode: '122001'
+    latitude: 28.464972
+    longitude: 77.034397
+    evidence: map
+    sources:
+      - overture:4f3e46e9-3d5d-4d58-98dc-87febb4a614d
+    retrieved: 2026-12-17
+  - id: barista-ambience-mall
+    name: Barista
+    brand: barista
+    area: Ambience Mall
+    city: Gurugram
+    address: Shop No.S-220, Second Floor, Ambience Mall, Ambience Island, NH-8, DLF Phase-3, Gurugram, Haryana - 122002
+    postcode: '122002'
+    latitude: 28.503221
+    longitude: 77.097293
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/gurugram
+    retrieved: 2026-12-17
+  - id: barista-dlf-city-centre
+    name: Barista
+    brand: barista
+    area: DLF City Centre
+    city: Gurugram
+    address: Ground Floor, DLF City Centre, Mehrauli-Gurugram Rd, Sector 28, Maruti Housing Colony, Sarhol, Gurugram, Haryana - 122009
+    postcode: '122009'
+    latitude: 28.479321
+    longitude: 77.08063
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/gurugram
+    retrieved: 2026-12-17
+  - id: barista-dlf-corporate-greens
+    name: Barista
+    brand: barista
+    area: DLF Corporate Greens
+    city: Gurugram
+    address: Shop No.07, Tower 4, DLF Corporate Greens, Sector 74A, Gurugram, Haryana - 122004
+    postcode: '122004'
+    latitude: 28.40748
+    longitude: 76.99816
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/gurugram
+    retrieved: 2026-12-17
+  - id: barista-dt-mega-mall
+    name: Barista
+    brand: barista
+    area: DT Mega Mall
+    city: Gurugram
+    address: Lower Ground Floor, DLF Mega Mall, DLF Phase 1, Gurugram, Haryana - 122001
+    postcode: '122001'
+    latitude: 28.476289
+    longitude: 77.093214
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/gurugram
+    retrieved: 2026-12-17
+  - id: barista-drizzle-and-dust-sector-63
+    name: Barista
+    brand: barista
+    area: Drizzle & Dust - Sector 63
+    city: Gurugram
+    address: Shop No.12A, Ground Floor, Paras Trinity, Golf Course Road Extension, Sector 62, Gurugram, Haryana - 122001
+    postcode: '122001'
+    latitude: 28.401085
+    longitude: 77.091724
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/gurugram
+    retrieved: 2026-12-17
+  - id: barista-drizzle-and-dust-vatika-business-park
+    name: Barista
+    brand: barista
+    area: Drizzle & Dust - Vatika Business Park
+    city: Gurugram
+    address: Shop No.01, Ground Floor, Tower B, Vatika Business Park, Sector 49, Gurugram, Haryana - 122018
+    postcode: '122018'
+    latitude: 28.405403
+    longitude: 77.044582
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/gurugram
+    retrieved: 2026-12-17
+  - id: barista-elan-epic
+    name: Barista
+    brand: barista
+    area: Elan Epic
+    city: Gurugram
+    address: SCO No.25, Ground Floor, Elan Epic, Southern Peripheral Rd, Opposite Tulip Voilet, Sector 70, Gurugram, Haryana - 122101
+    postcode: '122101'
+    latitude: 28.392573
+    longitude: 77.030275
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/gurugram
+    retrieved: 2026-12-17
+  - id: barista-galleria-market
+    name: Barista
+    brand: barista
+    area: Galleria Market
+    city: Gurugram
+    address: Shop No.45, DLF Galleria Rd, Galleria Market, Sector 28, DLF Phase IV, Gurugram, Haryana - 122009
+    postcode: '122009'
+    latitude: 28.467306
+    longitude: 77.081782
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/gurugram
+    retrieved: 2026-12-17
+  - id: barista-huda-market-sector-22
+    name: Barista
+    brand: barista
+    area: HUDA Market, Sector 22
+    city: Gurugram
+    address: SCO No.88, First Floor, Main Market, Sector 22A, Sector 22, Gurugram, Haryana - 122015
+    postcode: '122015'
+    latitude: 28.503
+    longitude: 77.06361
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/gurugram
+    retrieved: 2026-12-17
+  - id: barista-ireo-city-central
+    name: Barista
+    brand: barista
+    area: Ireo City Central
+    city: Gurugram
+    address: Unit No.08, Upper Ground Floor, Ireo City Central, Sector 59, Golf Course Extension, Gurugram, Haryana - 122098
+    postcode: '122098'
+    latitude: 28.408365
+    longitude: 77.102447
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/gurugram
+    retrieved: 2026-12-17
+  - id: barista-mgf-metropolis-mall
+    name: Barista
+    brand: barista
+    area: MGF Metropolis Mall
+    city: Gurugram
+    address: Ground Floor, MGF Metropolis Mall, Mehrauli-Gurugram Rd, Sector 28, Maruti Housing Colony, Gurugram, Sarhol, Haryana - 122009
+    postcode: '122009'
+    latitude: 28.481151
+    longitude: 77.077637
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/gurugram
+    retrieved: 2026-12-17
+  - id: barista-millennium-bpcl-sector-77
+    name: Barista
+    brand: barista
+    area: Millennium BPCL Sector 77
+    city: Gurugram
+    address: Shop No.01, R.C Millenium, Bharat Petroleum Pump, Sector 77, Gurugram, Haryana - 122012
+    postcode: '122012'
+    latitude: 28.38475
+    longitude: 76.98815
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/gurugram
+    retrieved: 2026-12-17
+  - id: barista-newtown-square-mall
+    name: Barista
+    brand: barista
+    area: Newtown Square Mall
+    city: Gurugram
+    address: Newtown Square Sector 95A Gurugram, KPDK, Sector 95A, Gurugram, Haryana - 122505
+    postcode: '122505'
+    latitude: 28.424413
+    longitude: 76.931743
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/gurugram
+    retrieved: 2026-12-17
+  - id: barista-paras-trade-centre
+    name: Barista
+    brand: barista
+    area: Paras Trade Centre
+    city: Gurugram
+    address: Shop No.1&2, Ground Floor, Paras Trade Centre, Gwal Pahari, Gurugram, Haryana - 122003
+    postcode: '122003'
+    latitude: 28.4366
+    longitude: 77.1339
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/gurugram
+    retrieved: 2026-12-17
+  - id: barista-qutub-plaza
+    name: Barista
+    brand: barista
+    area: Qutub Plaza
+    city: Gurugram
+    address: Shop No.D1-D13, Ground Floor, Qutub Plaza, Sector 26, DLF Phase-1, Gurugram, Haryana - 122002
+    postcode: '122002'
+    latitude: 28.471732
+    longitude: 77.101938
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/gurugram
+    retrieved: 2026-12-17
+  - id: barista-sikanderpur
+    name: Barista
+    brand: barista
+    area: Sikanderpur
+    city: Gurugram
+    address: Janta Indian Oil Petrol Pump, Mehrauli-Gurugram Rd, Sikanderpur, Sector 26, Gurugram, Haryana - 122002
+    postcode: '122002'
+    latitude: 28.4822
+    longitude: 77.1085
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/gurugram
+    retrieved: 2026-12-17
+  - id: bbr-coffee-sector-58
+    name: BBR Coffee by Before British Raj
+    brand: bbr-coffee
+    area: Sector 58
+    city: Gurugram
+    address: 10A, Magunum Towers, Golf Course Ext, Gurgaon
+    postcode: '122011'
+    latitude: 28.411246
+    longitude: 77.108058
+    url: https://beforebritishraj.com/
+    evidence: map
+    sources:
+      - osm:node/12563476412
+      - overture:b13ffd08-1a71-4632-a0f3-1404695b2434
+    retrieved: 2026-12-17
+  - id: bean-brew-and-beyond-m3m-65th-avenue-sector-65
+    name: Bean Brew & Beyond
+    area: M3M 65th Avenue, Sector 65
+    city: Gurugram
+    address: M3M 65th Avenue, G18 R8, Gurugram
+    latitude: 28.40556
+    longitude: 77.064743
+    url: http://beanbrewbeyond.com/
+    evidence: guide
+    sources:
+      - https://www.district.in/blog/specialty-coffee-destinations-gurugram
+      - overture:8c0b5e7a-2425-4650-b2ab-7f36d1fa6f5e
+    retrieved: 2026-12-17
+  - id: beanly-coffee-nirvana-courtyard
+    name: Beanly Coffee
+    area: Nirvana Courtyard
+    city: Gurugram
+    address: C42, Nirvana Courtyard, Gurugram
+    postcode: '122018'
+    latitude: 28.41431
+    longitude: 77.065365
+    url: https://beanlycoffee.com/
+    evidence: map
+    sources:
+      - osm:node/13691669992
+    retrieved: 2026-12-17
+  - id: bizibean-south-point-mall-golf-course-road
+    name: BiziBean
+    area: South Point Mall, Golf Course Road
+    city: Gurugram
+    address: LGK 01, Southpoint Mall, Golf Course Rd, Gurugram
+    postcode: '122011'
+    latitude: 28.44812
+    longitude: 77.09919
+    url: https://www.bizibean.com/
+    evidence: map
+    sources:
+      - overture:9d954e11-c736-416d-9dee-4d48bf2a46a9
+      - osm:node/13289717120
+    retrieved: 2026-12-17
+  - id: black-brown-coffee-ambience-mall
+    name: Black Brown Coffee
+    area: Ambience Mall
+    city: Gurugram
+    address: Ground floor, Ambience mall, NH-8, Gurugram
+    postcode: '122010'
+    latitude: 28.503735
+    longitude: 77.097271
+    evidence: map
+    sources:
+      - overture:0b0cf89b-e8ab-4e8e-a401-5b05a99d529d
+    retrieved: 2026-12-17
+  - id: blue-tokai-aipl-joy-central
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: AIPL Joy Central
+    city: Gurugram
+    address: Shop No 69 to 73, GF, AIPL Joy Central, Sector 65, Badshahpur, Gurugram, Haryana, 122102
+    postcode: '122102'
+    latitude: 28.405079
+    longitude: 77.060556
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-aipl-joy-central-coffee-shop-sector-65-badshahpur-gurugram-436782/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-aipl-joy-central-coffee-shop-sector-65-badshahpur-gurugram-436782/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-aipl-joy-street
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: AIPL Joy Street
+    city: Gurugram
+    address: Shop No 97 & 98, Ground Floor, Main Gujjar Rd, AIPL Joy Street, Sector 66, Gurugram, Haryana, 122018
+    postcode: '122018'
+    latitude: 28.392115
+    longitude: 77.059335
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-aipl-joy-street-coffee-shop-sector-66-gurugram-436753/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-aipl-joy-street-coffee-shop-sector-66-gurugram-436753/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-amb-selfie-street
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: AMB Selfie Street
+    city: Gurugram
+    address: AMB Selfie Street, Sector 92, Gurugram, Haryana, 122505
+    postcode: '122505'
+    latitude: 28.407251
+    longitude: 76.922194
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-amb-selfie-street-coffee-shop-sector-92-gurugram-537730/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-amb-selfie-street-coffee-shop-sector-92-gurugram-537730/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-ambience-mall
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Ambience Mall
+    city: Gurugram
+    address: Ground Floor, Ambience Mall, DLF Phase 3, Sector 24, Gurugram, Haryana, 122002
+    postcode: '122002'
+    latitude: 28.502561
+    longitude: 77.097309
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-ambience-mall-coffee-shop-sector-24-gurugram-436788/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-ambience-mall-coffee-shop-sector-24-gurugram-436788/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-cyber-hub
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Cyber Hub
+    city: Gurugram
+    address: No 21A, Ground Floor, DLF Cyber Hub, Gurugram, Haryana, 122022
+    postcode: '122022'
+    latitude: 28.49593
+    longitude: 77.088786
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-cyber-hub-coffee-shop-dlf-cyber-hub-gurugram-446572/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-cyber-hub-coffee-shop-dlf-cyber-hub-gurugram-446572/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-dlf-cyber-park
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: DLF Cyber Park
+    city: Gurugram
+    address: No GF/23, Ground Floor, DLF Cyber Park, Gurugram, Haryana, 122002
+    postcode: '122002'
+    latitude: 28.502722
+    longitude: 77.090639
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-dlf-cyber-park-coffee-shop-dlf-cyber-park-gurugram-562600/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-dlf-cyber-park-coffee-shop-dlf-cyber-park-gurugram-562600/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-dlf-galleria-1st-floor
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: DLF Galleria 1st Floor
+    city: Gurugram
+    address: No 02, 03 & 04 Galleria Shopping Complex, Galleria Market, DLF Phase 4, Sector 28, Gurugram, Haryana, 122009
+    postcode: '122009'
+    latitude: 28.467187
+    longitude: 77.082428
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-dlf-galleria-1st-floor-coffee-shop-sector-28-gurugram-436778/Home
+    status: temporarily-closed
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-dlf-galleria-1st-floor-coffee-shop-sector-28-gurugram-436778/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-elan-miracle
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Elan Miracle
+    city: Gurugram
+    address: Shop No 37 & 38, GF, Elan Miracle Mall, Sector 84, Gurugram, Haryana, 122004
+    postcode: '122004'
+    latitude: 28.415374
+    longitude: 76.963864
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-elan-miracle-coffee-shop-sector-84-gurugram-446557/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-elan-miracle-coffee-shop-sector-84-gurugram-446557/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-felix-plaza
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Felix Plaza
+    city: Gurugram
+    address: Unit No G/09, Ground Floor, Felix Plaza, Shikopur, Sector 82A, Gurugram, Haryana, 122001
+    postcode: '122001'
+    latitude: 28.382056
+    longitude: 76.966278
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-felix-plaza-coffee-shop-sector-82a-gurugram-546408/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-felix-plaza-coffee-shop-sector-82a-gurugram-546408/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-galleria-market
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Galleria Market
+    city: Gurugram
+    address: No R/1, 2nd Floor, Galleria Market, Phase 4, DLF, Gurugram, Haryana, 122002
+    postcode: '122002'
+    latitude: 28.467091
+    longitude: 77.082106
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-galleria-market-coffee-shop-dlf-gurugram-436747/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-galleria-market-coffee-shop-dlf-gurugram-436747/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-global-foyer
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Global Foyer
+    city: Gurugram
+    address: Sno GF5 Ground&First Floor, Global Foyer, Gurugram, Haryana, 122017
+    postcode: '122017'
+    latitude: 28.511583
+    longitude: 77.039694
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-global-foyer-global-foyer-coffee-shop-global-foyer-gurugram-532752/Home
+    status: temporarily-closed
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-global-foyer-global-foyer-coffee-shop-global-foyer-gurugram-532752/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-golf-course-road
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Golf Course Road
+    city: Gurugram
+    address: Shop No 20, Gr Floor, Palm Spring Plaza, Golf Course Road, DLF Phase 5, Sector 54, Gurugram, Haryana, 122022
+    postcode: '122022'
+    latitude: 28.44533
+    longitude: 77.101457
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-golf-course-road-coffee-shop-sector-54-gurugram-436776/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-golf-course-road-coffee-shop-sector-54-gurugram-436776/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-good-earth-sixty-9
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Good Earth Sixty 9
+    city: Gurugram
+    address: Unit No 3 & 30, Ground Floor, Good Earth, Sector 69, Gurugram, Haryana, 122018
+    postcode: '122018'
+    latitude: 28.391158
+    longitude: 77.031321
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-good-earth-sixty-9-coffee-shop-sector-69-gurugram-446574/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-good-earth-sixty-9-coffee-shop-sector-69-gurugram-446574/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-indiabulls-one-09
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Indiabulls One 09
+    city: Gurugram
+    address: No 29 & 30, Indiabulls Commercial One 09, Pawala Khasrupur, Sector 109, Gurugram, Haryana, 122017
+    postcode: '122017'
+    latitude: 28.505361
+    longitude: 77.010278
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-indiabulls-commercial-one-09-coffee-shop-sector-109-gurugram-540708/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-indiabulls-commercial-one-09-coffee-shop-sector-109-gurugram-540708/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-ireo-sector-58
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Ireo Sector 58
+    city: Gurugram
+    address: Unit No 11, No 6, 1st Floor, Grand View High St, IREO High St, Sec 58, Gurugram, Haryana, 122102
+    postcode: '122102'
+    latitude: 28.416481
+    longitude: 77.102004
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-ireo-sector-58-coffee-shop-sec-58-gurugram-446562/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-ireo-sector-58-coffee-shop-sec-58-gurugram-446562/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-m3m-paragon-57
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: M3M Paragon 57
+    city: Gurugram
+    address: GF R5 G 03/04, Sector 57 Sushant Lok 3, Gurugram, Haryana, 122003
+    postcode: '122003'
+    latitude: 28.418264
+    longitude: 77.081491
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-m3m-paragon-57-coffee-shop-sector-57-sushant-lok-3-gurugram-571553/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-m3m-paragon-57-coffee-shop-sector-57-sushant-lok-3-gurugram-571553/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-metro-world-mall
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Metro World Mall
+    city: Gurugram
+    address: Unit No G14 & G41, Metro World Mall, Huda Market Road, Block B, Sector 56, Gurugram, Haryana, 122011
+    postcode: '122011'
+    latitude: 28.428882
+    longitude: 77.099579
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-metro-world-mall-gurgaon-coffee-shop-sector-56-gurugram-446576/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-metro-world-mall-gurgaon-coffee-shop-sector-56-gurugram-446576/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-nirvana-courtyard
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Nirvana Courtyard
+    city: Gurugram
+    address: Shop No 36 & 37, GF, Nirvana Courtyard, Block C, Nirvana Central Road, Sector 50, Gurugram, Haryana, 122018
+    postcode: '122018'
+    latitude: 28.414547
+    longitude: 77.065662
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-nirvana-courtyard-coffee-shop-sector-50-gurugram-436793/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-nirvana-courtyard-coffee-shop-sector-50-gurugram-436793/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-rof-portico
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: ROF Portico
+    city: Gurugram
+    address: SN 7 & 8, Ground Floor, ROF PORTICO, Phase 1, Sushant Lok, Gurugram, Haryana, 122002
+    postcode: '122002'
+    latitude: 28.453005
+    longitude: 77.082282
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-rof-portico-coffee-shop-sushant-lok-gurugram-446559/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-rof-portico-coffee-shop-sushant-lok-gurugram-446559/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-sikanderpur
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Sikanderpur
+    city: Gurugram
+    address: Platina Tower, MG Road, A Block, DLF Phase 1, Sector 28, Gurugram, Haryana, 122004
+    postcode: '122004'
+    latitude: 28.480471
+    longitude: 77.092517
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-sikanderpur-coffee-shop-sector-28-gurugram-436796/Home
+    status: temporarily-closed
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-sikanderpur-coffee-shop-sector-28-gurugram-436796/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-spaze-boulevard
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Spaze Boulevard
+    city: Gurugram
+    address: GF, Spaze Boulevard, G9, G10 & G30, Badshahpur Sohna Hwy, Malibu Town, Sec 47, Gurugram, Haryana, 122001
+    postcode: '122001'
+    latitude: 28.418583
+    longitude: 77.040806
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-spaze-boulevard-coffee-shop-malibu-town-sec-47-gurugram-528803/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-spaze-boulevard-coffee-shop-malibu-town-sec-47-gurugram-528803/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-summit-plaza
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Summit Plaza
+    city: Gurugram
+    address: FB 8 & FB 7, 1st Floor, DLF Summit Plaza, Golf Course Road, Sector 54, Gurugram, Haryana, 122011
+    postcode: '122011'
+    latitude: 28.446444
+    longitude: 77.106056
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-summit-plaza-coffee-shop-sector-54-gurugram-562601/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-summit-plaza-coffee-shop-sector-54-gurugram-562601/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-vlpl-sector-83
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: VLPL Sector 83
+    city: Gurugram
+    address: Shop No G05 to 09, 83 Avenue, Sector 83, Gurugram, Haryana, 122016
+    postcode: '122016'
+    latitude: 28.397171
+    longitude: 76.963501
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-vlpl-sector-83-coffee-shop-sector-83-gurugram-482065/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-vlpl-sector-83-coffee-shop-sector-83-gurugram-482065/Home
+    retrieved: 2026-12-17
+  - id: brick-n-bean-cafe-kitchen-nirvana-courtyard
+    name: Brick n Bean Cafe Kitchen
+    area: Nirvana Courtyard
+    city: Gurugram
+    address: 34-35 Ground Floor, Nirvana Courtyard, Gurugram
+    postcode: '122018'
+    latitude: 28.413671
+    longitude: 77.065647
+    evidence: map
+    sources:
+      - overture:ac9e7df1-420a-4206-83be-160ad5b42a7e
+    retrieved: 2026-12-17
+  - id: brick-n-bean-cafe-kitchen-bar-south-point-mall-golf-course-road
+    name: Brick n Bean Cafe Kitchen Bar
+    area: South Point Mall, Golf Course Road
+    city: Gurugram
+    address: 110, First Floor, South Point Mall, Golf Course Rd, Gurugram
+    postcode: '122011'
+    latitude: 28.448015
+    longitude: 77.099018
+    evidence: map
+    sources:
+      - overture:f52be473-07e7-4414-a8ac-bcdda687c57d
+    retrieved: 2026-12-17
+  - id: brown-brew-sector-46
+    name: Brown Brew
+    area: Sector 46
+    city: Gurugram
+    address: Sector 46, Gurugram
+    evidence: guide
+    sources:
+      - https://www.stanzaliving.com/blog/cafes-in-gurgaon
+    retrieved: 2026-12-17
+  - id: buddys-espresso-sector-67
+    name: Café Buddy's Espresso
+    brand: buddys-espresso
+    area: Sector 67
+    city: Gurugram
+    latitude: 28.392137
+    longitude: 77.05931
+    evidence: map
+    sources:
+      - osm:node/12270870755
+    retrieved: 2026-12-17
+  - id: bunny-and-beans-cafe-sector-66
+    name: Bunny and Beans Cafe
+    area: Sector 66
+    city: Gurugram
+    address: Baketards, R2 006, M3M Cosmopolitan, Sector 66, Gurugram
+    postcode: '122018'
+    latitude: 28.477629
+    longitude: 77.069565
+    evidence: map
+    sources:
+      - overture:fe974e80-df07-47e4-8b91-463d0405b9d1
+    retrieved: 2026-12-17
+  - id: cafe-calido-sector-65
+    name: Cafe Calido
+    area: Sector 65
+    city: Gurugram
+    address: R8 G12, Ground Floor, Sector 65, Gurugram
+    postcode: '122102'
+    url: https://cafecalido.in/
+    evidence: map
+    sources:
+      - overture:af55e476-a89b-431c-bd6a-4e88b3818f09
+    retrieved: 2026-12-17
+  - id: cafe-coffee-day-sector-14
+    name: Café Coffee Day
+    brand: cafe-coffee-day
+    area: Sector 14
+    city: Gurugram
+    address: SCO Market, Opposite Vishal Mega Mart Sector 14, Gurugram 122001
+    postcode: '122001'
+    evidence: official
+    sources:
+      - https://www.cafecoffeeday.com/store-locator/haryana/gurugram/sector-14/sector-14
+    retrieved: 2026-12-17
+  - id: cafe-espresso-nook-sector-51
+    name: Cafe Espresso Nook
+    area: Sector 51
+    city: Gurugram
+    latitude: 28.425703
+    longitude: 77.057664
+    evidence: map
+    sources:
+      - osm:node/14112525873
+    retrieved: 2026-12-17
+  - id: caffe-tonino-one-horizon-center
+    name: Caffe Tonino
+    area: One Horizon Center
+    city: Gurugram
+    address: Dlf Golf Course Road, One Horizon Center, Dlf City V, Sector 43, Gurugram
+    postcode: '122002'
+    latitude: 28.451193
+    longitude: 77.097099
+    evidence: map
+    sources:
+      - overture:450b2d8d-b370-4461-b112-db091ee58313
+    retrieved: 2026-12-17
+  - id: cbs-speciality-coffee-sector-27
+    name: CBS Speciality Coffee
+    area: Sector 27
+    city: Gurugram
+    latitude: 28.461386
+    longitude: 77.086905
+    evidence: map
+    sources:
+      - osm:node/14486609970
+    retrieved: 2026-12-17
+  - id: chelvies-sector-53
+    name: Chelvies Coffee
+    brand: chelvies
+    area: Sector 53
+    city: Gurugram
+    latitude: 28.443112
+    longitude: 77.100944
+    evidence: map
+    sources:
+      - osm:node/14265712523
+    retrieved: 2026-12-17
+  - id: coffee-bean-tea-leaf-dlf-phase-1
+    name: The Coffee Bean & Tea Leaf
+    brand: coffee-bean-tea-leaf
+    area: DLF Phase 1
+    city: Gurugram
+    latitude: 28.480414
+    longitude: 77.092639
+    evidence: map
+    sources:
+      - osm:node/13243334785
+    retrieved: 2026-12-17
+  - id: coffee-bean-tea-leaf-sector-29
+    name: The Coffee Bean & Tea Leaf
+    brand: coffee-bean-tea-leaf
+    area: Sector 29
+    city: Gurugram
+    address: Sector 29 Market, Gurugram
+    postcode: '122017'
+    latitude: 28.468462
+    longitude: 77.062366
+    url: http://www.coffeebean.com
+    evidence: map
+    sources:
+      - overture:1803237b-156f-4e70-a8f5-a1bad2214fcb
+    retrieved: 2026-12-17
+  - id: coffee-island-hq27-the-headquarters
+    name: Coffee Island
+    area: HQ27 The Headquarters
+    city: Gurugram
+    address: HQ27 The Headquarters, Gurugram
+    latitude: 28.466097
+    longitude: 77.074287
+    evidence: guide
+    sources:
+      - https://www.district.in/blog/specialty-coffee-destinations-gurugram
+      - https://www.stanzaliving.com/blog/cafes-in-gurgaon
+      - osm:node/14135078061
+    retrieved: 2026-12-17
+  - id: coffee-ville-cafe-sector-48
+    name: Coffee Ville Cafe
+    area: Sector 48
+    city: Gurugram
+    address: B2, Ground floor, Tower B1, Spaze I-Tech Park, Gurugram
+    postcode: '122018'
+    latitude: 28.412567
+    longitude: 77.043571
+    evidence: map
+    sources:
+      - overture:c0d1ef1b-0fd9-407c-bf62-28072a5254cb
+    retrieved: 2026-12-17
+  - id: costa-coffee-aipl-joy-street-sector-66
+    name: Costa Coffee
+    brand: costa-coffee
+    area: AIPL Joy Street, Sector 66
+    city: Gurugram
+    address: GF 53 & 54B, AIPL JOYSTREET, Badshapur, Sector 66, Gurgaon, Haryana
+    latitude: 28.39217
+    longitude: 77.05914
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-ambience-mall
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Ambience Mall
+    city: Gurugram
+    address: 3RD FLOOR, AMBIENCE ISLAND, Gurgaon, Haryana-122002
+    postcode: '122002'
+    latitude: 28.47467
+    longitude: 77.10489
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-artemis-hospital
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Artemis Hospital
+    city: Gurugram
+    address: SEC-51, ARTEMIS HOSPITAL, Gurgaon, Haryana-122002
+    postcode: '122002'
+    latitude: 28.43171
+    longitude: 77.07237
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-cyber-city-building-9a
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Cyber City, Building 9A
+    city: Gurugram
+    address: Costa Coffee in Atrium DLF Cyber City Building No 9A Gurgaon Haryana-122002
+    postcode: '122002'
+    latitude: 28.49779
+    longitude: 77.08901
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-dlf-galleria
+    name: Costa Coffee
+    brand: costa-coffee
+    area: DLF Galleria
+    city: Gurugram
+    address: SG 103, Ground Floor, DLF Galleria Shopping Complex, DLF Phase IV, Sector 28, Gurugram, Haryana 122009
+    postcode: '122009'
+    latitude: 28.46714
+    longitude: 77.08174
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-dlf-square
+    name: Costa Coffee
+    brand: costa-coffee
+    area: DLF Square
+    city: Gurugram
+    address: Devyani International Limited, Atrium DLF Square DLF Phase 2, Gurgaon PIN 122002
+    postcode: '122002'
+    latitude: 28.4196
+    longitude: 77.00605
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-dt-city-centre
+    name: Costa Coffee
+    brand: costa-coffee
+    area: DT City Centre
+    city: Gurugram
+    address: Shop No 001, DT City Centre Mall, Mehrauli-Gurgaon Rd, DLF Phase 1, Gurugram, Haryana 122001
+    postcode: '122001'
+    latitude: 28.48269
+    longitude: 77.10824
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-elan-mercado
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Elan Mercado
+    city: Gurugram
+    address: Elan Mercado, Shop No 19, 20, 45 & 46 Main NH 8; Sec 80, Gurgaon, Haryana-122050
+    postcode: '122050'
+    latitude: 28.36461
+    longitude: 76.94194
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-elan-town-centre
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Elan Town Centre
+    city: Gurugram
+    address: GF Anchor 001, Elan Town Centre, Sec 67, Gurgaon, Haryana-122012
+    postcode: '122012'
+    latitude: 28.38437
+    longitude: 77.05366
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-eros-city-square
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Eros City Square
+    city: Gurugram
+    address: Costa Coffee Ground Floor, Eros City Square, Roosewood City Road, Gurugram, PIN 122018
+    postcode: '122018'
+    latitude: 28.41295
+    longitude: 77.05518
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-fortis-hospital-manesar
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Fortis Hospital, Manesar
+    city: Gurugram
+    address: Fortis Hospital Plot No.2 Sec-05 Opposite to IMT Manesar, Gurgaon, Haryana 122052
+    postcode: '122052'
+    latitude: 28.36675
+    longitude: 76.93309
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-fortis-hospital-sector-44
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Fortis Hospital, Sector 44
+    city: Gurugram
+    address: Fortis Hospital, Ground Floor SEC-44, Adjacent TO Huda Metro Station, Gurgaon, Haryana-122002
+    postcode: '122002'
+    latitude: 28.4592
+    longitude: 77.07248
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-global-foyer-golf-course-road
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Global Foyer, Golf Course Road
+    city: Gurugram
+    address: 15, Global Foyer, Global Foyer Mall, Golf Course Rd, Sector 43, Gurugram, Haryana 122002
+    postcode: '122002'
+    latitude: 28.45539
+    longitude: 77.09031
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-good-earth-business-bay-2-sector-58
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Good Earth Business Bay 2, Sector 58
+    city: Gurugram
+    address: Costa Coffee Unit No 5, Good Earth Business Bay 2 Sector 58, Gurugram, Haryana 122101
+    postcode: '122101'
+    latitude: 28.41269
+    longitude: 77.10845
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-good-earth-sector-69
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Good Earth, Sector 69
+    city: Gurugram
+    address: Good Earth Sixty 9, Sec 69 Gurugram, Haryana- 122101
+    postcode: '122101'
+    latitude: 28.39108
+    longitude: 77.03138
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-highway-king-bilaspur
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Highway King, Bilaspur
+    city: Gurugram
+    address: Nh-48, Bilaspur, near starex University
+    latitude: 28.28361
+    longitude: 76.85567
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-jmd-empire-square
+    name: Costa Coffee
+    brand: costa-coffee
+    area: JMD Empire Square
+    city: Gurugram
+    address: UGF-39, JMD Empire square, MG Road, Gurgaon, Haryana
+    latitude: 28.48051
+    longitude: 77.09067
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-jmd-megapolis
+    name: Costa Coffee
+    brand: costa-coffee
+    area: JMD Megapolis
+    city: Gurugram
+    address: Shop Nos. 62 & 63, Ground Floor, JMD Megapolis / IT Park, situated at Sohna Road, village Tikar, Tehsil and District, Gurgaon, Haryana
+    latitude: 28.41987
+    longitude: 77.039
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-m3m-ifc-sector-66
+    name: Costa Coffee
+    brand: costa-coffee
+    area: M3M IFC, Sector 66
+    city: Gurugram
+    address: M3M International Financial Center, Sector 66, Gurugram, Gurgaon, Haryana-122002
+    postcode: '122002'
+    latitude: 28.40213
+    longitude: 77.05788
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-manipal-hospital-palam-vihar
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Manipal Hospital, Palam Vihar
+    city: Gurugram
+    address: Costa Coffee In Atrium, Manipal Hospital Palam Vihar Gurugram Haryana 122017
+    postcode: '122017'
+    latitude: 28.50928
+    longitude: 77.0414
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-marengo-asia-hospital-sector-56
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Marengo Asia Hospital, Sector 56
+    city: Gurugram
+    address: Marengo Asia Hospital; Golf Course Ext Rd, Sushant Lok II, Sector 56, Gurugram, Ghata, Haryana 122011
+    postcode: '122011'
+    latitude: 28.41206
+    longitude: 77.07402
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-medanta-hospital-11th-floor
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Medanta Hospital, 11th floor
+    city: Gurugram
+    address: Food Court, Medanta Hospital Sector 38 Gurugram-122001
+    postcode: '122001'
+    latitude: 28.43469
+    longitude: 77.04304
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-medanta-hospital-3rd-floor
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Medanta Hospital, 3rd floor
+    city: Gurugram
+    address: 3rd Flr OPD Medanta Medicity Hospital Sector 38 Gurugram-122001
+    postcode: '122001'
+    latitude: 28.44467
+    longitude: 77.0425
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-medanta-hospital-food-court
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Medanta Hospital, food court
+    city: Gurugram
+    address: Food Court, Medanta Hospital Sector 38, Gurgaon, Haryana-122001
+    postcode: '122001'
+    latitude: 28.44083
+    longitude: 77.04087
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-medanta-hospital-inside
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Medanta Hospital, inside
+    city: Gurugram
+    address: Food Court, Medanta Hospital Sector 38 Gurugram-122001
+    postcode: '122001'
+    latitude: 28.43469
+    longitude: 77.04304
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-medanta-hospital-kiosk
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Medanta Hospital, kiosk
+    city: Gurugram
+    address: Food Court, Medanta Hospital Sector 38 Gurugram-122001
+    postcode: '122001'
+    latitude: 28.43469
+    longitude: 77.04304
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-medanta-opd-sector-27
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Medanta OPD, Sector 27
+    city: Gurugram
+    address: Medanta Plot No. 562P, Sector 27, Gurugram, Haryana 122009
+    postcode: '122009'
+    latitude: 28.46337
+    longitude: 77.09435
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-novus-tower
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Novus Tower
+    city: Gurugram
+    address: 18, Sub.Major Laxmi Chand Rd, Phase-4, Maruti Udyog, Sector 18, Gurugram, Haryana 122008
+    postcode: '122008'
+    latitude: 28.49191
+    longitude: 77.07758
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-vatika-one-on-one
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Vatika One on One
+    city: Gurugram
+    address: Pavillion A Vatika One On One Sector 16, Gurugram, Haryana 122007
+    postcode: '122007'
+    latitude: 28.46639
+    longitude: 77.04961
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: di-ghent-cafe-dlf-phase-4
+    name: Di Ghent Cafe
+    area: DLF Phase 4
+    city: Gurugram
+    address: Cross Point Mall, Gurugram
+    latitude: 28.468143
+    longitude: 77.082928
+    evidence: guide
+    sources:
+      - https://www.stanzaliving.com/blog/cafes-in-gurgaon
+      - overture:bb8f488d-fbab-47d3-8e5f-438ce77eca62
+    retrieved: 2026-12-17
+  - id: dohful-dlf-phase-1
+    name: Dohful
+    brand: dohful
+    area: DLF Phase 1
+    city: Gurugram
+    latitude: 28.480352
+    longitude: 77.092838
+    evidence: map
+    sources:
+      - osm:node/13243334787
+    retrieved: 2026-12-17
+  - id: enjis-speciality-coffee-bar-and-bakehous-magnum-global-park-sector-58
+    name: Enji's Speciality Coffee Bar & Bakehouse
+    area: Magnum Global Park, Sector 58
+    city: Gurugram
+    address: The Boulevard, Magnum Global Park, Sector 58, Gurugram
+    latitude: 28.413351
+    longitude: 77.112309
+    evidence: guide
+    sources:
+      - https://www.district.in/blog/specialty-coffee-destinations-gurugram
+      - overture:85833247-4b46-478d-88b8-9d0454600f29
+    retrieved: 2026-12-17
+  - id: espresso-drive-cafe-sector-16
+    name: Espresso Drive Cafe
+    area: Sector 16
+    city: Gurugram
+    address: 36 M G Road, Gurugram
+    postcode: '122001'
+    latitude: 28.472189
+    longitude: 77.051895
+    url: http://www.espressodrive.com/
+    evidence: map
+    sources:
+      - overture:b0a0c6ce-dfd0-4ec7-bda7-6cf0b02fc9c0
+    retrieved: 2026-12-17
+  - id: espresso-drive-coffee-shop-mgf-metropolis-mall
+    name: Espresso Drive Coffee Shop
+    area: MGF Metropolis Mall
+    city: Gurugram
+    address: Shop 63- LG, MGF Metropolis Mall, Gurugram
+    postcode: '122009'
+    latitude: 28.478731
+    longitude: 77.082115
+    evidence: map
+    sources:
+      - overture:1b76ba1f-f5d9-470f-b3c2-709a8480d2cb
+    retrieved: 2026-12-17
+  - id: espressos-anyday-dlf-phase-4
+    name: Espressos AnyDay
+    area: DLF Phase 4
+    city: Gurugram
+    address: 2nd floor, 447, Hamilton Ct Rd, opposite REGENCY PARK-2, Gurugram
+    latitude: 28.468155
+    longitude: 77.085762
+    evidence: guide
+    sources:
+      - https://www.district.in/blog/specialty-coffee-destinations-gurugram
+      - overture:a8face8a-ea76-47d3-b6c0-5122369e65aa
+    retrieved: 2026-12-17
+  - id: gram-street-coffee-dlf-phase-1
+    name: Gram Street Coffee
+    area: DLF Phase 1
+    city: Gurugram
+    address: DLF Phase 1, Gurugram
+    evidence: guide
+    sources:
+      - https://www.district.in/blog/specialty-coffee-destinations-gurugram
+    retrieved: 2026-12-17
+  - id: half-light-coffee-aipl-joy-gallery-sector-66
+    name: Half Light Coffee
+    brand: half-light-coffee
+    cafe: half-light-coffee/aipl-joy-gallery
+    area: AIPL Joy Gallery, Sector 66
+    city: Gurugram
+    address: Ground Floor, AIPL Joy Gallery, Badshahpur, Sector 66, Gurugram 122101
+    postcode: '122101'
+    url: https://halflightcoffee.com/pages/locations
+    evidence: official
+    sources:
+      - https://halflightcoffee.com/pages/locations
+    retrieved: 2026-11-15
+  - id: kafeido-roasters-baani-square-sector-50
+    name: Kafeido Roasters
+    area: Baani Square, Sector 50
+    city: Gurugram
+    address: 1st Floor, Block B, F-56, Gurugram
+    latitude: 28.425478
+    longitude: 77.057114
+    url: https://kafeido.com/
+    evidence: guide
+    sources:
+      - https://www.district.in/blog/specialty-coffee-destinations-gurugram
+      - overture:ea755558-9e93-411f-8735-ba56342c67a4
+    retrieved: 2026-12-17
+  - id: kaffee-stories-sector-51
+    name: Kaffee Stories
+    area: Sector 51
+    city: Gurugram
+    address: Lime Tree Hotel, 966P, Near Artemis Hospital, Sector 51, Gurgaon, Gurugram
+    postcode: '122018'
+    latitude: 28.431143
+    longitude: 77.062038
+    evidence: map
+    sources:
+      - osm:node/11627313794
+      - overture:3ef4975e-d6c0-4d7d-bab5-b7cd3d4dcd6e
+    retrieved: 2026-12-17
+  - id: kenagan-coffee-sector-53
+    name: Kenagan Coffee
+    area: Sector 53
+    city: Gurugram
+    latitude: 28.443234
+    longitude: 77.100608
+    evidence: map
+    sources:
+      - osm:node/14265712518
+    retrieved: 2026-12-17
+  - id: kenangan-coffee-ambience-mall
+    name: Kenangan Coffee
+    brand: kenangan-coffee
+    area: Ambience Mall
+    city: Gurugram
+    address: Third Floor, Ambience Mall, Gurugram
+    latitude: 28.504286
+    longitude: 77.097244
+    evidence: map
+    sources:
+      - overture:dd585c41-9c09-4a43-ad0a-e2194b737811
+    retrieved: 2026-12-17
+  - id: kenangan-coffee-sector-65
+    name: Kenangan Coffee
+    brand: kenangan-coffee
+    area: Sector 65
+    city: Gurugram
+    address: First Floor, Worldmark Tower 4, Sector 65, Gurugram, Haryana 122101
+    postcode: '122101'
+    latitude: 28.398056
+    longitude: 77.07214
+    evidence: map
+    sources:
+      - overture:d14b1d5b-bb0b-4453-8804-7a3cde40def9
+    retrieved: 2026-12-17
+  - id: kokoy-sector-23
+    name: KOKOY
+    brand: kokoy
+    area: Sector 23
+    city: Gurugram
+    address: Plot 703, opposite Ansal Plaza, Sector 23, Gurugram
+    latitude: 28.511728
+    longitude: 77.043449
+    url: http://kokoy.in/
+    evidence: guide
+    sources:
+      - https://www.realshepower.in/new-coffee-cafes-delhi-ncr-2026/
+      - overture:5a483594-12ab-4812-aee5-a271bd95a6dd
+    retrieved: 2026-12-17
+  - id: kolaba-specialty-coffee-and-pizzeria-sector-48
+    name: Kolaba - Specialty Coffee And Pizzeria
+    area: Sector 48
+    city: Gurugram
+    address: 2nd Floor, IRIS Tech Park, Badshahpur Sohna Rd, Gurugram
+    postcode: '122018'
+    latitude: 28.418016
+    longitude: 77.039337
+    evidence: map
+    sources:
+      - overture:2df7fce2-81b0-48f0-a355-fd626a88417e
+    retrieved: 2026-12-17
+  - id: libertario-dlf-summit-plaza-golf-course-road
+    name: Libertario
+    brand: libertario
+    area: DLF Summit Plaza, Golf Course Road
+    city: Gurugram
+    address: DLF Summit Plaza, Golf Course Road, Gurugram
+    evidence: guide
+    sources:
+      - https://www.timeout.com/delhi/news/libertario-opens-shop-in-gurugram-with-its-own-roastery-and-coffee-omakase-110226
+    retrieved: 2026-12-17
+  - id: maniac-specialty-coffee-sector-84
+    name: Maniac Specialty Coffee
+    area: Sector 84
+    city: Gurugram
+    address: G42- Elan Miracle Mall, Sector 84, Gurugram
+    postcode: '122004'
+    latitude: 28.414879
+    longitude: 76.963612
+    url: https://maniac.coffee/
+    evidence: map
+    sources:
+      - overture:7adb9014-32ba-42ef-9921-45baa5406d58
+    retrieved: 2026-12-17
+  - id: moglis-coffee-sector-28
+    name: Mogli's Coffee
+    area: Sector 28
+    city: Gurugram
+    address: 219, 2nd Floor, City Center Mall, Mehrauli-Gurgaon Road, Saraswati Vihar, Maruti Housing Colony, Sector 28, Gurugram
+    postcode: '122009'
+    latitude: 28.479124
+    longitude: 77.080441
+    evidence: map
+    sources:
+      - overture:22ffde79-c16c-4924-8416-8da0e0c0a62b
+    retrieved: 2026-12-17
+  - id: off-the-leash-sector-59
+    name: Off The Leash
+    area: Sector 59
+    city: Gurugram
+    address: Behrampur, Sector 59, Gurugram
+    postcode: '122102'
+    latitude: 28.404604
+    longitude: 77.113541
+    evidence: map
+    sources:
+      - overture:ff220e92-dca0-4e83-91b2-8b4b34803065
+    retrieved: 2026-12-17
+  - id: omo-cafe-sector-31
+    name: OMO Cafe
+    area: Sector 31
+    city: Gurugram
+    address: Sector 31, Gurugram
+    evidence: guide
+    sources:
+      - https://www.stanzaliving.com/blog/cafes-in-gurgaon
+    retrieved: 2026-12-17
+  - id: parsec-m3m-65th-avenue-sector-65
+    name: Parsec
+    area: M3M 65th Avenue, Sector 65
+    city: Gurugram
+    address: M3M 65th Avenue, Sector 65, Gurugram
+    evidence: guide
+    sources:
+      - https://www.district.in/blog/specialty-coffee-destinations-gurugram
+    retrieved: 2026-12-17
+  - id: paul-dlf-horizon-center-golf-course-road
+    name: PAUL
+    area: DLF Horizon Center, Golf Course Road
+    city: Gurugram
+    address: DLF Horizon Center, Golf Course Road, Gurugram
+    latitude: 28.450901
+    longitude: 77.097418
+    url: https://www.paul-bakeries.com/
+    evidence: guide
+    sources:
+      - https://www.district.in/blog/specialty-coffee-destinations-gurugram
+      - osm:node/14240974149
+    retrieved: 2026-12-17
+  - id: pour-and-palate-sushant-lok-1
+    name: Pour & Palate
+    area: Sushant Lok 1
+    city: Gurugram
+    address: B-65, 1st Floor, Sushant Lok 1, Gurugram
+    latitude: 28.495234
+    longitude: 77.088596
+    url: http://pourandpalate.com/
+    evidence: guide
+    sources:
+      - https://www.district.in/blog/specialty-coffee-destinations-gurugram
+      - overture:5509052d-149d-4bf0-ad75-dc449a9e0d18
+    retrieved: 2026-12-17
+  - id: savorworks-one-horizon-center-golf-course-road
+    name: Savorworks
+    brand: savorworks
+    area: One Horizon Center, Golf Course Road
+    city: Gurugram
+    address: DLF Horizon Center, Golf Course Road, Gurugram
+    evidence: guide
+    sources:
+      - https://www.district.in/blog/specialty-coffee-destinations-gurugram
+      - https://www.realshepower.in/new-coffee-cafes-delhi-ncr-2026/
+    retrieved: 2026-12-17
+  - id: shift-coffee-and-wine-magnum-global-park-sector-58
+    name: Shift - Coffee and Wine
+    area: Magnum Global Park, Sector 58
+    city: Gurugram
+    address: The Boulevard, Magnum Global Park, Sector 58, Gurugram
+    evidence: guide
+    sources:
+      - https://www.district.in/blog/specialty-coffee-destinations-gurugram
+    retrieved: 2026-12-17
+  - id: spillhouse-aipl-joy-central-sector-65
+    name: Spillhouse
+    area: AIPL Joy Central, Sector 65
+    city: Gurugram
+    address: AIPL Joy Central, Sector 65, Gurugram
+    evidence: guide
+    sources:
+      - https://www.district.in/blog/specialty-coffee-destinations-gurugram
+    retrieved: 2026-12-17
+  - id: square-the-coffee-shop-sector-25
+    name: Square The Coffee Shop
+    area: Sector 25
+    city: Gurugram
+    latitude: 28.480607
+    longitude: 77.080413
+    evidence: map
+    sources:
+      - osm:node/13890672599
+    retrieved: 2026-12-17
+  - id: starbucks-dlf-cyber-greens
+    name: Starbucks
+    brand: starbucks
+    area: DLF Cyber Greens
+    city: Gurugram
+    address: DLF Cyber Greens, Gurugram
+    postcode: '122002'
+    latitude: 28.493881
+    longitude: 77.092915
+    evidence: map
+    sources:
+      - overture:1cb84e0c-6c55-4c14-88a1-f0796d88449c
+      - osm:node/13246051183
+    retrieved: 2026-12-17
+  - id: starbucks-dlf-cyber-hub
+    name: Starbucks
+    brand: starbucks
+    area: DLF Cyber Hub
+    city: Gurugram
+    address: Ground Floor DLF Cyber Hub, Phase II, Gurugram
+    postcode: '122002'
+    latitude: 28.495537
+    longitude: 77.088932
+    url: http://www.starbucks.in
+    evidence: map
+    sources:
+      - overture:94ce7337-87a1-4818-bb35-77042d817f4e
+      - osm:node/13295285679
+    retrieved: 2026-12-17
+  - id: starbucks-dlf-downtown
+    name: Starbucks
+    brand: starbucks
+    area: DLF Downtown
+    city: Gurugram
+    address: Unit No 2, Ground, DLF DOWNTOWN, Gurugram
+    postcode: '122010'
+    latitude: 28.503481
+    longitude: 77.095226
+    url: https://www.starbucks.in
+    evidence: map
+    sources:
+      - overture:34643bec-fb57-4cb9-bde7-769c60db6b0e
+      - overture:6e9a4cae-f9d4-4884-b23e-0e6da76c6a83
+      - overture:e9b39e90-21d9-40d3-b0c5-d99fab0ece2a
+    retrieved: 2026-12-17
+  - id: starbucks-dlf-galleria
+    name: Starbucks
+    brand: starbucks
+    area: DLF Galleria
+    city: Gurugram
+    address: SG-004, DLF Galleria Road, Gurugram
+    postcode: '122009'
+    latitude: 28.467628
+    longitude: 77.082272
+    url: https://www.starbucks.in
+    evidence: map
+    sources:
+      - overture:fa49cec4-fc2d-4ab9-a979-5cb586083325
+      - osm:node/6952063402
+    retrieved: 2026-12-17
+  - id: starbucks-dlf-golf-links
+    name: Starbucks
+    brand: starbucks
+    area: DLF Golf Links
+    city: Gurugram
+    address: Golf Course Rd, Gurugram
+    postcode: '122009'
+    latitude: 28.451189
+    longitude: 77.098221
+    evidence: map
+    sources:
+      - overture:f00e68e0-ef0a-4088-ba56-b269a41a5641
+      - overture:4358024f-6404-4ef6-8f13-731ae5bee9ac
+      - osm:node/7052398154
+    retrieved: 2026-12-17
+  - id: starbucks-dlf-phase-5
+    name: Starbucks Reserve
+    brand: starbucks
+    area: DLF Phase 5
+    city: Gurugram
+    address: DLF Phase 5, Gurugram
+    latitude: 28.460207
+    longitude: 77.096619
+    evidence: guide
+    sources:
+      - https://www.district.in/blog/specialty-coffee-destinations-gurugram
+      - osm:node/14188555464
+    retrieved: 2026-12-17
+  - id: starbucks-m3m-golf-estate
+    name: Starbucks
+    brand: starbucks
+    area: M3M Golf Estate
+    city: Gurugram
+    latitude: 28.405302
+    longitude: 77.058995
+    evidence: map
+    sources:
+      - osm:node/12092232686
+    retrieved: 2026-12-17
+  - id: starbucks-sector-15
+    name: Starbucks
+    brand: starbucks
+    area: Sector 15
+    city: Gurugram
+    address: Sector 15, Gurugram
+    postcode: '122001'
+    latitude: 28.461893
+    longitude: 77.050301
+    evidence: map
+    sources:
+      - overture:c2059dc0-c60f-4c50-b8cf-b3f027878295
+    retrieved: 2026-12-17
+  - id: starbucks-sector-21
+    name: Starbucks
+    brand: starbucks
+    area: Sector 21
+    city: Gurugram
+    address: Sector 21 Gurgaon, Gurugram
+    postcode: '122016'
+    latitude: 28.510321
+    longitude: 77.071697
+    evidence: map
+    sources:
+      - overture:fe3183e3-23d8-411d-9891-190c969a8560
+    retrieved: 2026-12-17
+  - id: starbucks-sector-28
+    name: Starbucks
+    brand: starbucks
+    area: Sector 28
+    city: Gurugram
+    address: No 20 & 21, Ground Floor, Platina Tower, MG Road, Sector 28, Gurugram
+    postcode: '122002'
+    latitude: 28.480412
+    longitude: 77.092686
+    url: https://tsb-stores.starbucksindia.net/starbucks-platina-gurgaon-coffee-shop-sector-28-gurugram-283401/Home
+    evidence: map
+    sources:
+      - overture:34ca3f60-3fb8-4b5d-ba34-56a4eb3ff5b7
+      - overture:a7c0323c-d546-4012-862b-04c899ff9b35
+      - osm:node/6071161049
+    retrieved: 2026-12-17
+  - id: starbucks-sector-48
+    name: Starbucks
+    brand: starbucks
+    area: Sector 48
+    city: Gurugram
+    address: Ground Floor, Vatika Business Park, Block 3, Sohna Road, Gurugram
+    postcode: '122018'
+    latitude: 28.406149
+    longitude: 77.045143
+    url: https://tsb-stores.starbucksindia.net/starbucks-vatika-business-park-coffee-shop-sector-49-gurugram-325717/Home
+    evidence: map
+    sources:
+      - osm:node/6472488319
+      - overture:5d3fe104-21d2-46fc-832b-2744aa73d725
+    retrieved: 2026-12-17
+  - id: starbucks-sector-49
+    name: Starbucks
+    brand: starbucks
+    area: Sector 49
+    city: Gurugram
+    address: Sector 49, Gurugram
+    postcode: '122018'
+    latitude: 28.419861
+    longitude: 77.05019
+    evidence: map
+    sources:
+      - overture:2df84b57-0a99-4daf-ad72-29b2fd5b63fa
+    retrieved: 2026-12-17
+  - id: starbucks-sector-55
+    name: Starbucks
+    brand: starbucks
+    area: Sector 55
+    city: Gurugram
+    address: Shop No 6, 9 & 10, GF, Time Centre Bldg, Golf Course Rd, Gurugram
+    postcode: '122011'
+    latitude: 28.435093
+    longitude: 77.104702
+    url: https://www.starbucks.com/store-locator/store/1006243/dlf-cyber-hub-ground-floor-gurgaon-hr-122002-in
+    evidence: map
+    sources:
+      - overture:267dd8f6-7c74-4b09-b328-df75bdde6128
+    retrieved: 2026-12-17
+  - id: the-daily-brew-dlf-5
+    name: The Daily Brew
+    area: DLF 5
+    city: Gurugram
+    address: Lower Ground Kiosk 01, Gurugram
+    latitude: 28.447954
+    longitude: 77.099709
+    url: http://www.thedailybrew.in/
+    evidence: map
+    sources:
+      - overture:aeffbc3b-a8ea-479c-8998-02325de34562
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-aipl-business-club
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: AIPL Business Club
+    city: Gurugram
+    address: Unit No.UGF-1C, Upper Ground Floor, AIPL Business Club, Sector-62, Gurugram, Haryana - 122002
+    postcode: '122002'
+    latitude: 28.401636
+    longitude: 77.084866
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-aipl-business-club-gurugram
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-aipl-business-club-gurugram
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-airia-mall
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Airia Mall
+    city: Gurugram
+    address: Shop No.46, Ground Floor, Airia Mall, Sector-68, Gurugram, Haryana - 122101
+    postcode: '122101'
+    latitude: 28.382953
+    longitude: 77.052513
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-airia-mall-gurugram
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-airia-mall-gurugram
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-candor-tech-space-gurugram-sector-21
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Candor Tech Space Gurugram Sector 21
+    city: Gurugram
+    address: Store No.10A, Amenity Block-1, Unitech Info Space, Candor Tech Space, Sector-21, Gurugram, Haryana - 122016
+    postcode: '122016'
+    latitude: 28.509765
+    longitude: 77.071539
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-candor-techspace-sector-21-gurugram
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-candor-techspace-sector-21-gurugram
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-capital-cyberscape
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Capital CyberScape
+    city: Gurugram
+    address: Unit No.1, Upper Ground Floor, Capital Cyberscape, Ullashwas, Sector-59, Gurugram, Haryana - 122102
+    postcode: '122102'
+    latitude: 28.401004
+    longitude: 77.103394
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-capital-cyberscape-gurugram
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-capital-cyberscape-gurugram
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-dlf-atrium-place
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: DLF Atrium Place
+    city: Gurugram
+    address: Unit No.BL-3 RT-04, Ground Floor, Block C, Vanijya Nikunj, Phase V, Udyog Vihar, Sector-19, Gurugram, Haryana - 122016
+    postcode: '122016'
+    latitude: 28.499334
+    longitude: 77.088687
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-dlf-atrium-gurugram
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-dlf-atrium-gurugram
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-dlf-galleria-market
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: DLF Galleria Market
+    city: Gurugram
+    address: SF-53/54, First Floor, DLF Galleria Rd, Galleria Market, Sector-28, DLF Phase IV, Gurugram, Haryana - 122009
+    postcode: '122009'
+    latitude: 28.467106
+    longitude: 77.081753
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-galleria-market-gurugram
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-galleria-market-gurugram
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-dlf-saltstayz
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: DLF Saltstayz
+    city: Gurugram
+    address: Ground Floor, DLF Saltstayz, Arjun Marg, Plot No.14, DLF Phase- 1, Sector-26A, Gurugram, Haryana - 122002
+    postcode: '122002'
+    latitude: 28.470636
+    longitude: 77.092217
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-salt-stays-gurugram
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-salt-stays-gurugram
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-dlf-star-tower
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: DLF Star Tower
+    city: Gurugram
+    address: Shop No.STS-34&35, DLF Star Tower, Exit No.08, NH8, Silokhra Road, Block A, Sector-30, Gurugram, Haryana - 122001
+    postcode: '122001'
+    latitude: 28.460819
+    longitude: 77.051825
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-dlf-star-tower-gurugram
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-dlf-star-tower-gurugram
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-felix-plaza
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Felix Plaza
+    city: Gurugram
+    address: Shop No.FF-14, First Floor, Felix Plaza Mall, NH 48, Sector-82A, Gurugram, Haryana - 122012
+    postcode: '122012'
+    latitude: 28.383355
+    longitude: 76.965886
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-felix-plaza-gurugram
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-felix-plaza-gurugram
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-fortis-hospital
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Fortis Hospital
+    city: Gurugram
+    address: Ground Floor, Atrium, Near Fortis Hospital, Sector-44, Gurugram, Haryana - 122003
+    postcode: '122003'
+    latitude: 28.457466
+    longitude: 77.072661
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-fortis-hospital-gurugram
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-fortis-hospital-gurugram
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-golf-course-road
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Golf Course Road
+    city: Gurugram
+    address: G1, Ground Floor, Suncity Business Tower, Golf Course Road Suncity, Sector-54, Gurugram, Haryana - 122003
+    postcode: '122003'
+    latitude: 28.433686
+    longitude: 77.105153
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-golf-course-road-gurugram
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-golf-course-road-gurugram
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-indiabulls-one-09
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Indiabulls One 09
+    city: Gurugram
+    address: Shop No.34, Ground Floor, Block-1B, Indiabulls, Sector-109, Pawala Khasrupur, Gurugram, Haryana - 122017
+    postcode: '122017'
+    latitude: 28.505705
+    longitude: 77.009878
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-embassy-india-bulls-gurugram
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-embassy-india-bulls-gurugram
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-iris-broadway
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Iris Broadway
+    city: Gurugram
+    address: Unit No.120, 121&128, Upper Ground Floor, Block A, Iris Broadway, Sector-85, Gurugram, Haryana - 122004
+    postcode: '122004'
+    latitude: 28.403925
+    longitude: 76.947862
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-iris-broadway-gurugram
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-iris-broadway-gurugram
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-nirvana-courtyard
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Nirvana Courtyard
+    city: Gurugram
+    address: Unit No.B-25 & B-26, Ground Floor, Block-B, South City 2, Nirvana Country, Sector-50, Gurugram, Haryana - 122018
+    postcode: '122018'
+    latitude: 28.413942
+    longitude: 77.065853
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-nirvana-courtyard-gurugram
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-nirvana-courtyard-gurugram
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-platina-towers
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Platina Towers
+    city: Gurugram
+    address: Platina Tower, M.G. Road, A Block, DLF Phase 1 Opp. Bristol Hotel, Sector-28, Gurugram, Haryana - 122004
+    postcode: '122004'
+    latitude: 28.480525
+    longitude: 77.092803
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-platina-mall-gurugram
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-platina-mall-gurugram
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-sushant-lok
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Sushant Lok
+    city: Gurugram
+    address: Unit No.GF-22/23-ABC/24, Peach Tree, Sushant Lok Phase 1 Sector-43, Gurugram, Haryana - 122003
+    postcode: '122003'
+    latitude: 28.451153
+    longitude: 77.081763
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-sushant-lok-gurugram
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-sushant-lok-gurugram
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-vatika-business-park
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Vatika Business Park
+    city: Gurugram
+    address: Unit No.8, Ground Floor, Block-C, Vatika Business Park, Sohna Road, Gurugram, Haryana - 122018
+    postcode: '122018'
+    latitude: 28.406245
+    longitude: 77.045254
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-vatika-business-park-gurugram
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-vatika-business-park-gurugram
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-vensej-mall
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Vensej Mall
+    city: Gurugram
+    address: Shop No.2, Ground Floor, Vensej Mall, Block A, Sushant Lok III, Sector-57, Gurugram, Haryana - 122003
+    postcode: '122003'
+    latitude: 28.415236
+    longitude: 77.079342
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-vensej-mall-gurugram
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-vensej-mall-gurugram
+    retrieved: 2026-12-17
+  - id: tim-hortons-dlf-cyber-hub
+    name: Tim Hortons
+    brand: tim-hortons
+    area: DLF Cyber Hub
+    city: Gurugram
+    latitude: 28.494743
+    longitude: 77.087929
+    evidence: map
+    sources:
+      - osm:node/13293400504
+    retrieved: 2026-12-17
+  - id: united-coffee-house-dlf-cyber-hub
+    name: United Coffee House Rewind
+    brand: united-coffee-house
+    area: DLF Cyber Hub
+    city: Gurugram
+    address: Dlf Cyber Hub Shop Number 103, Dlf Cyber City, Dlf Phase 2, Sector 24, Gurgaon Rural
+    postcode: '122002'
+    latitude: 28.495033
+    longitude: 77.088181
+    url: http://unitedcoffeehouse.in/
+    evidence: map
+    sources:
+      - overture:8a324a7c-5e69-4d7e-badb-af502d0f3912
+      - overture:d7d5db58-0563-4be6-8b2f-2c3234cfed34
+    retrieved: 2026-12-17
+  - id: woodrose-caffe-carterpuri-village
+    name: Woodrose Caffe
+    area: Carterpuri Village
+    city: Gurugram
+    address: Woodrose cafe Surya palam central, Gurugram
+    postcode: '122017'
+    latitude: 28.511871
+    longitude: 77.039379
+    evidence: map
+    sources:
+      - overture:d0534210-e21e-4bca-8d3a-efb716579787
+    retrieved: 2026-12-17

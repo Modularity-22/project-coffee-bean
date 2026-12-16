@@ -1,0 +1,1136 @@
+district: Gautam Buddha Nagar
+state: Uttar Pradesh
+country: IN
+shops:
+  - id: alma-bakery-and-cafe-hajipur
+    name: Alma Bakery & Cafe
+    area: Hajipur
+    city: Noida
+    address: Second Floor, Commercial Tower, ATS ONE HAMLET, Noida
+    latitude: 28.53319
+    longitude: 77.376564
+    url: http://www.almafoods.in/
+    evidence: guide
+    sources:
+      - https://www.district.in/blog/specialty-coffee-noida
+      - overture:57395f27-ad42-4aeb-a1f1-27ea66bbe320
+    retrieved: 2026-12-17
+  - id: barista-ace-capitol-sector-132
+    name: Barista
+    brand: barista
+    area: Ace Capitol Sector 132
+    city: Noida
+    address: Ground Floor Lobby, Ace Capitol, 37 & 37A, Sector - 132, Noida, Uttar Pradesh - 201304
+    postcode: '201304'
+    latitude: 28.516452
+    longitude: 77.378896
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/noida
+    retrieved: 2026-12-17
+  - id: barista-diner-starling-mall
+    name: Barista
+    brand: barista
+    area: Diner - Starling Mall
+    city: Noida
+    address: Unit No.UG-02, Ground Floor, Lotus Boulevard, Hazipur, Sector 104, Noida, Uttar Pradesh - 201304
+    postcode: '201304'
+    latitude: 28.542125
+    longitude: 77.370286
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/noida
+    retrieved: 2026-12-17
+  - id: barista-gaur-city-mall
+    name: Barista
+    brand: barista
+    area: Gaur City Mall
+    city: Greater Noida
+    address: Kiosk No.K-34, Lower Ground Floor, Gaur City Mall, Sector-04, Gaur City 1 Near Indian Oil Petrol Pump, Greater Noida, Uttar Pradesh - 201308
+    postcode: '201308'
+    latitude: 28.606647
+    longitude: 77.429382
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/noida
+    retrieved: 2026-12-17
+  - id: barista-noida-sector-126
+    name: Barista
+    brand: barista
+    area: Noida Sector 126
+    city: Noida
+    address: Samsung R & D Institute, Plot No. 2A, Noida-Greater Noida Expy, Raipur Khadar, Sector 126, Noida, Uttar Pradesh - 201313
+    postcode: '201313'
+    latitude: 28.539456
+    longitude: 77.344583
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/noida
+    retrieved: 2026-12-17
+  - id: barista-noida-sector-73
+    name: Barista
+    brand: barista
+    area: Noida Sector 73
+    city: Noida
+    address: Ground Floor, Anthurium Office Space, Plot No. 3, Sector 73, Basi Bahuddin Nagar, Noida, Uttar Pradesh - 201316
+    postcode: '201316'
+    latitude: 28.593095
+    longitude: 77.384643
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/noida
+    retrieved: 2026-12-17
+  - id: barista-omaxe-connaught-place-mall
+    name: Barista
+    brand: barista
+    area: Omaxe Connaught Place Mall
+    city: Greater Noida
+    address: Shop No. 14&15, Ground Floor, Omaxe Connaught Place Mall, Sector, Beta 2 Rd, Block H, Gulistanpur, Greater Noida, Uttar Pradesh - 201310
+    postcode: '201310'
+    latitude: 28.489094
+    longitude: 77.51399
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/noida
+    retrieved: 2026-12-17
+  - id: barista-sector-136
+    name: Barista
+    brand: barista
+    area: Sector 136
+    city: Noida
+    address: Ground Floor, Plot No.95-B, Block A, Extramarks Education, Urmila Business Park, Sector 136, Noida, Uttar Pradesh - 201304
+    postcode: '201304'
+    latitude: 28.503146
+    longitude: 77.406682
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/noida
+    retrieved: 2026-12-17
+  - id: barista-sector-18
+    name: Barista
+    brand: barista
+    area: Sector 18
+    city: Noida
+    address: Shop No. K-4, Ground Floor, Ocean Heights, near Wave One, G Block, Pocket G, Sector 18, Noida, Uttar Pradesh - 201301
+    postcode: '201301'
+    latitude: 28.5696
+    longitude: 77.32398
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/noida
+    retrieved: 2026-12-17
+  - id: barista-spectrum-metro-mall
+    name: Barista
+    brand: barista
+    area: Spectrum Metro Mall
+    city: Noida
+    address: Unit No.EG-68, Ground Floor, Tower-E, Spectrum@Metro, Phase-2, Spectrum Mall, Sector 75, Noida, Uttar Pradesh - 201316
+    postcode: '201316'
+    latitude: 28.575125
+    longitude: 77.37937
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/noida
+    retrieved: 2026-12-17
+  - id: blue-tokai-greater-noida
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    city: Greater Noida
+    address: UN/401/402/440/441 Lower Ground F1, Gautam Buddha, Greater Noida, Uttar Pradesh, 201306
+    postcode: '201306'
+    latitude: 28.585155
+    longitude: 77.443333
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-coffee-shop-gautam-buddha-greater-noida-601271/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-coffee-shop-gautam-buddha-greater-noida-601271/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-advant
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Advant
+    city: Noida
+    address: Unit No 1/A, Ground Floor, Tower A, PN 7, Advant Navis Business Park, Sec 142, Noida, Uttar Pradesh, 201305
+    postcode: '201305'
+    latitude: 28.500866
+    longitude: 77.409726
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-advant-noida-coffee-shop-sec-142-noida-447130/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-advant-noida-coffee-shop-sec-142-noida-447130/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-bhutani-city-center-150
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Bhutani City Center 150
+    city: Noida
+    address: Unit No G41, Plot No SC/01/B, Gr Floor, Bhutani City Center 150, Sector 150, Noida, Uttar Pradesh, 201301
+    postcode: '201301'
+    latitude: 28.430444
+    longitude: 77.479861
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-bhutani-city-center-150-coffee-shop-sector-150-noida-537731/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-bhutani-city-center-150-coffee-shop-sector-150-noida-537731/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-central-ikon
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Central Ikon
+    city: Noida
+    address: Unit 8 ground floor central icon, sector 105 gautam budh nagar, Noida, Uttar Pradesh, 201301
+    postcode: '201301'
+    latitude: 28.53197
+    longitude: 77.363871
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-central-ikon-coffee-shop-sector-105-gautam-budh-nagar-noida-588720/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-central-ikon-coffee-shop-sector-105-gautam-budh-nagar-noida-588720/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-central-market-sector-120
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Central Market Sector 120
+    city: Noida
+    address: Unit No BG/04, PN C/01, Ground Floor, Block B, Central Market, Sector 120, Noida, Uttar Pradesh, 201301
+    postcode: '201301'
+    latitude: 28.586151
+    longitude: 77.39876
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-central-market-sector-120-coffee-shop-sector-120-noida-447129/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-central-market-sector-120-coffee-shop-sector-120-noida-447129/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-crossword
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Crossword
+    city: Noida
+    address: Unit No G/03, Lotus Isle Mall, D Block, Link Road, Sector 98, Noida, Uttar Pradesh, 201303
+    postcode: '201303'
+    latitude: 28.531837
+    longitude: 77.361645
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-noida-crossword-coffee-shop-sector-98-noida-447119/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-noida-crossword-coffee-shop-sector-98-noida-447119/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-golden-i
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Golden I
+    city: Greater Noida
+    address: Unit No A/8, A/9 & A/10, UGF, Golden 1, Plot No 1, Block A, Techzone 4, Greater Noida, Uttar Pradesh, 201318
+    postcode: '201318'
+    latitude: 28.590408
+    longitude: 77.432444
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-golden-i-coffee-shop-techzone-4-greater-noida-557227/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-golden-i-coffee-shop-techzone-4-greater-noida-557227/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-india-expo-plaza
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: India Expo Plaza
+    city: Greater Noida
+    address: Shop No DA/001, Gr Flr, India Expo Plaza, Knowledge Park 2, Greater Noida, Uttar Pradesh, 201310
+    postcode: '201310'
+    latitude: 28.458389
+    longitude: 77.499333
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-india-expo-plaza-coffee-shop-knowledge-park-2-greater-noida-479948/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-india-expo-plaza-coffee-shop-knowledge-park-2-greater-noida-479948/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-milestone-35-highway-masala-food-court
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Milestone 35, Highway Masala Food Court
+    city: Noida
+    address: 35 km Facility On Delhi to Agra Yamuna, Expressway, Village Achheja Dankaur, Gautam Buddha Nagar, Uttar Pradesh, 203201
+    postcode: '203201'
+    latitude: 28.148319
+    longitude: 77.572523
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-milestone-35-highway-masala-food-court-coffee-shop-village-achheja-dankaur-gautam-buddha-nagar-616599/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-milestone-35-highway-masala-food-court-coffee-shop-village-achheja-dankaur-gautam-buddha-nagar-616599/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-noida
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Noida
+    city: Noida
+    address: No B/126, The Shop, B Block, Udhyog Marg, Sector 5, Noida, Uttar Pradesh, 201301
+    postcode: '201301'
+    latitude: 28.590518
+    longitude: 77.31908
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-noida-coffee-shop-sector-5-noida-436770/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-noida-coffee-shop-sector-5-noida-436770/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-noida-sector-104
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Noida Sector 104
+    city: Noida
+    address: Unit No UG/01, Starling Mall, Sector 104, Hazipur, Noida, Uttar Pradesh, 201301
+    postcode: '201301'
+    latitude: 28.542067
+    longitude: 77.369939
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-noida-sector-104-coffee-shop-sector-104-hazipur-noida-446565/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-noida-sector-104-coffee-shop-sector-104-hazipur-noida-446565/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-pks-town-central
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: PKS Town Central
+    city: Noida
+    address: SCO 05, Gr & 1st Floor, Town Central, Plot No C/04, Block A, Sector 16B, Noida, Uttar Pradesh, 201301
+    postcode: '201301'
+    latitude: 28.604944
+    longitude: 77.448306
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-pks-town-central-coffee-shop-sector-16b-noida-540707/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-pks-town-central-coffee-shop-sector-16b-noida-540707/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-rcube-monad-mall
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: RCube Monad Mall
+    city: Noida
+    address: Unit No 6, Gr Floor, Rcube Monad Mall, Sector 43, Noida, Uttar Pradesh, 201303
+    postcode: '201303'
+    latitude: 28.560855
+    longitude: 77.356371
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-rcube-noida-coffee-shop-sector-43-noida-448111/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-rcube-noida-coffee-shop-sector-43-noida-448111/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-sector-18
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Sector 18
+    city: Noida
+    address: No P/9, Ground Floor, Sector 18, Noida, Uttar Pradesh, 201301
+    postcode: '201301'
+    latitude: 28.568445
+    longitude: 77.324989
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-sector-18-noida-coffee-shop-sector-18-noida-436743/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-sector-18-noida-coffee-shop-sector-18-noida-436743/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-sector-50
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Sector 50
+    city: Noida
+    address: No B1/49, Central Market, Sector 50, Noida, Uttar Pradesh, 201304
+    postcode: '201304'
+    latitude: 28.570232
+    longitude: 77.362271
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-sector-50-noida-coffee-shop-sector-50-noida-436774/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-sector-50-noida-coffee-shop-sector-50-noida-436774/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-sun-twilight
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Sun Twilight
+    city: Greater Noida
+    address: Sno FF/40&FF/41, Sun Twilight, Sector 27, Greater Noida, Uttar Pradesh, 201310
+    postcode: '201310'
+    latitude: 28.478031
+    longitude: 77.526444
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-sun-twilight-sun-twilight-coffee-shop-sector-27-greater-noida-534227/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-sun-twilight-sun-twilight-coffee-shop-sector-27-greater-noida-534227/Home
+    retrieved: 2026-12-17
+  - id: cafe-bean-and-basil-noida-city-centre
+    name: Cafe Bean and Basil
+    area: Noida City Centre
+    city: Noida
+    address: Unit 18, Marigold Court, 1st Floor, Noida
+    postcode: '201307'
+    latitude: 28.580023
+    longitude: 77.352947
+    evidence: map
+    sources:
+      - overture:941c20f9-1747-46ef-b121-25a4b7abc47d
+    retrieved: 2026-12-17
+  - id: cafe-coffee-day-dlf-mall-of-india
+    name: Café Coffee Day
+    brand: cafe-coffee-day
+    area: DLF Mall of India
+    city: Noida
+    address: DLF Mall Of India, Unit No. K 03 B Lower Ground Floor, Sector 18, Noida 201301
+    postcode: '201301'
+    latitude: 28.567535
+    longitude: 77.321451
+    evidence: official
+    sources:
+      - https://www.cafecoffeeday.com/store-locator/uttar-pradesh/noida/sector-18/dlf-mall-india-2
+    retrieved: 2026-12-17
+  - id: cafe-roastique-sector-104
+    name: Cafe Roastique
+    area: Sector 104
+    city: Noida
+    address: G3, Ozone Apartment Rd, Hazipur, Sector 104, Noida
+    latitude: 28.540194
+    longitude: 77.368168
+    evidence: guide
+    sources:
+      - https://www.district.in/blog/specialty-coffee-noida
+      - overture:79550f8a-7f91-481b-9ec9-b00ae9962fd8
+    retrieved: 2026-12-17
+  - id: caffeinated-coffee-bar-sector-104
+    name: Caffeinated Coffee Bar
+    area: Sector 104
+    city: Noida
+    address: Sector 104, Noida
+    latitude: 28.538818
+    longitude: 77.377087
+    evidence: map
+    sources:
+      - overture:e3148c88-0f52-486d-b681-5b299218d3ae
+    retrieved: 2026-12-17
+  - id: caffeination-gaur-city
+    name: Caffeination
+    area: Gaur City
+    city: Greater Noida
+    address: Gaur Chowk, Greater Noida
+    postcode: '201318'
+    latitude: 28.605911
+    longitude: 77.429375
+    evidence: map
+    sources:
+      - overture:c98cddbb-4350-4569-9294-6ea816b216c7
+    retrieved: 2026-12-17
+  - id: chelvies-opposite-pathways-school
+    name: Chelvies Coffee
+    brand: chelvies
+    area: Opposite Pathways School
+    city: Noida
+    address: Third Floor, Plot-SH 1, opposite Pathways School, above ICICI Bank, Noida
+    postcode: '201304'
+    latitude: 28.541376
+    longitude: 77.369019
+    url: http://chelviescoffee.com/
+    evidence: map
+    sources:
+      - overture:9c37010d-f3bb-475f-b82b-b03c8a4e1d6b
+    retrieved: 2026-12-17
+  - id: coffee-bazar-kendriya-vihar-ii
+    name: Coffee bazar
+    area: Kendriya Vihar-II
+    city: Noida
+    address: near HDFC Bank, Noida
+    postcode: '201304'
+    latitude: 28.53196
+    longitude: 77.385967
+    evidence: map
+    sources:
+      - overture:2147ae69-6bf1-4e55-9ca2-9dcc9269a8c1
+    retrieved: 2026-12-17
+  - id: coffee-bond-sector-29
+    name: Coffee Bond
+    brand: coffee-bond
+    area: Sector 29
+    city: Noida
+    address: Ganga shopping complex, Noida
+    latitude: 28.567257
+    longitude: 77.335327
+    evidence: guide
+    sources:
+      - https://www.timeout.com/delhi/restaurants/the-best-coffee-shops-in-delhi
+      - https://www.district.in/blog/specialty-coffee-noida
+      - overture:40f31347-7145-45c1-843b-d9a840d0071d
+    retrieved: 2026-12-17
+  - id: costa-coffee-advant-navis-business-park
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Advant Navis Business Park
+    city: Noida
+    address: Advant Navis Business Park, Noida-Greater Noida Expy, Sector 142, Noida, Uttar Pradesh 201305
+    postcode: '201305'
+    latitude: 28.50066
+    longitude: 77.4103
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-bptp-sector-94
+    name: Costa Coffee
+    brand: costa-coffee
+    area: BPTP, Sector 94
+    city: Noida
+    address: Costa Coffee GF, Atrium BPTP Plot 02, Sector 94, District Gautam Budh Nagar, Noida, 201301-Uttar Pradesh
+    postcode: '201301'
+    latitude: 28.552
+    longitude: 77.3248
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-dlf-mall-of-india-first-floor
+    name: Costa Coffee
+    brand: costa-coffee
+    area: DLF Mall of India, first floor
+    city: Noida
+    address: Costa Coffee Shop no E247/248A 1st Floor Mall Of India, Sector-18 (UP) -201301
+    postcode: '201301'
+    latitude: 28.56707
+    longitude: 77.32113
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-dlf-tech-park-sector-143a
+    name: Costa Coffee
+    brand: costa-coffee
+    area: DLF Tech Park, Sector 143A
+    city: Noida
+    address: Costa Coffee GF Shop No -05 Office Lobby Atrium DLF Tech Park Sec- 143A, Noida Gautam Buddha Nagar, Uttar Pradesh 201307
+    postcode: '201307'
+    latitude: 28.49638
+    longitude: 77.42901
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-film-city-sector-16a
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Film City, Sector 16A
+    city: Noida
+    address: FC-24 Film City Sector 16 A, Noida, Uttar Pradesh-201301
+    postcode: '201301'
+    latitude: 28.57039
+    longitude: 77.31639
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-fortis-hospital-sector-62
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Fortis Hospital, Sector 62
+    city: Noida
+    address: B-22, Gautam Buddh Nagar Landmark, Near J D Institute Sector 62, Noida, Uttarpradesh - 201301
+    postcode: '201301'
+    latitude: 28.62798
+    longitude: 77.36485
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-golden-i-mall
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Golden I Mall
+    city: Greater Noida
+    address: Golden I Mall, Costa Coffee, Plot Number 11, Sector Techzone-4, Greater Noida West, Noida Extension, Noida - 201308 UP
+    postcode: '201308'
+    latitude: 28.57933
+    longitude: 77.44427
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-grand-venice-mall
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Grand Venice Mall
+    city: Greater Noida
+    address: Shop No. 19, LGF, SH-03, Surajpur IV, Village Kasana, Pargana/ Tehsil Sadar, Nr Pari Chowk, District GB Nagar, Greater Noida, UP-201308
+    postcode: '201308'
+    latitude: 28.43585
+    longitude: 77.53641
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-gulshan-one29
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Gulshan One29
+    city: Noida
+    address: Ground floor, Shop No. GF-29A and GF-3O, Guls han One2g, Plot no- C3-E1, Sector-129, Noida- Greater Noida Express Way, Noida, Uttar Pradesh- 201301
+    postcode: '201301'
+    latitude: 28.5086
+    longitude: 77.38716
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-india-expo-plaza
+    name: Costa Coffee
+    brand: costa-coffee
+    area: India Expo Plaza
+    city: Greater Noida
+    address: India Expo Plaza Plot no C-03, 04, Sector Knowledge Park -02, Greater Noida, Gautam Buddha Nagar, Uttar Pradesh - 201306
+    postcode: '201306'
+    latitude: 28.45803
+    longitude: 77.49892
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-logix-city-center
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Logix City Center
+    city: Noida
+    address: Costa Coffee Ground Floor Main Entry, Sector- 32 Noida (UP) -201307
+    postcode: '201307'
+    latitude: 28.57411
+    longitude: 77.35382
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-max-square-sector-129
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Max Square, Sector 129
+    city: Noida
+    address: Costa Coffee GF Office Lobby Atrium Max Tower Plot No C-3 C, Noida – Greater Noida Express Way, Sector 129 Noida, UP 201304
+    postcode: '201304'
+    latitude: 28.57414
+    longitude: 77.3125
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-medanta-hospital-sector-50
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Medanta Hospital, Sector 50
+    city: Noida
+    address: Medanta Hospital, F Block, Sector 50, Noida, UP -201303
+    postcode: '201303'
+    latitude: 28.56968
+    longitude: 77.37713
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-stellar-okas-1425-sector-142
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Stellar Okas 1425, Sector 142
+    city: Noida
+    address: Costa Coffee GF Stellar Okas, 1425, Noida, Uttar Pradesh -201304
+    postcode: '201304'
+    latitude: 28.50304
+    longitude: 77.41384
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-world-trade-tower-sector-16
+    name: Costa Coffee
+    brand: costa-coffee
+    area: World Trade Tower, Sector 16
+    city: Noida
+    address: Costa Coffee in lobby at World Trade Tower, C-1, Captain Vijyant Thapar Marg, H Block, Sector 16, Noida, Uttar Pradesh 201301
+    postcode: '201301'
+    latitude: 28.57692
+    longitude: 77.31717
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: fiaba-sector-116
+    name: Fiàba
+    area: Sector 116
+    city: Noida
+    address: BLK - 02, Sector 116, Noida, Uttar Pradesh 201301
+    postcode: '201301'
+    latitude: 28.569998
+    longitude: 77.320004
+    evidence: guide
+    sources:
+      - https://www.realshepower.in/new-trending-cafes-noida-greater-noida/
+      - overture:a188f40e-1aaf-4607-a5f0-48912e1f9925
+    retrieved: 2026-12-17
+  - id: habidade-sector-104
+    name: Habidade
+    area: Sector 104
+    city: Noida
+    address: Ground Floor, Yadhuvanshi Tower, Market, Noida
+    latitude: 28.539
+    longitude: 77.365204
+    url: http://www.habidade.com/
+    evidence: guide
+    sources:
+      - https://www.district.in/blog/specialty-coffee-noida
+      - https://www.realshepower.in/new-trending-cafes-noida-greater-noida/
+      - overture:24a3d1e7-705c-4f30-bf04-85debd3f62cb
+    retrieved: 2026-12-17
+  - id: kokoy-sector-144
+    name: KOKOY
+    brand: kokoy
+    area: Sector 144
+    city: Noida
+    address: BL 01, Near Embassy Oxygen Business Park, Sector 144, Noida
+    latitude: 28.495651
+    longitude: 77.436897
+    url: http://kokoy.in/
+    evidence: guide
+    sources:
+      - https://www.district.in/blog/specialty-coffee-noida
+      - https://www.realshepower.in/new-trending-cafes-noida-greater-noida/
+      - overture:4031e88a-9aa3-4ef9-9205-c5a609c5777b
+    retrieved: 2026-12-17
+  - id: lakshmi-coffee-house-sector-18
+    name: Lakshmi Coffee House
+    area: Sector 18
+    city: Noida
+    address: R1, Captain Vijyant Thapar Marg, Noida
+    postcode: '201303'
+    latitude: 28.570065
+    longitude: 77.332661
+    evidence: map
+    sources:
+      - overture:24861269-b91d-45cc-bc67-b94361783b7b
+    retrieved: 2026-12-17
+  - id: london-coffee-logix-city-center
+    name: London Coffee
+    area: Logix City Center
+    city: Noida
+    address: Logix Mall, Wave City Centre, Lower Ground Floor, Noida
+    postcode: '201301'
+    latitude: 28.586294
+    longitude: 77.340961
+    url: https://www.londoncoffee.in/
+    evidence: map
+    sources:
+      - overture:e2f5da9b-d8d0-49d6-a9e2-d143c21be924
+    retrieved: 2026-12-17
+  - id: madras-coffee-house-noida
+    name: Madras Coffee House
+    brand: madras-coffee-house
+    city: Noida
+    address: 8, Noida
+    postcode: '201304'
+    latitude: 28.498774
+    longitude: 77.403767
+    evidence: map
+    sources:
+      - overture:34b7ddcb-58e8-4cfb-b9a3-87e089b598ca
+    retrieved: 2026-12-17
+  - id: mirchi-n-mocha-noida
+    name: Mirchi N Mocha
+    city: Noida
+    address: LG07, STREET 76, Noida
+    postcode: '201316'
+    latitude: 28.568176
+    longitude: 77.383072
+    evidence: map
+    sources:
+      - overture:8198a3c3-6454-4a9f-896a-eeb752c31123
+    retrieved: 2026-12-17
+  - id: readers-coffee-house-sector-18
+    name: Reader's Coffee House
+    area: Sector 18
+    city: Noida
+    latitude: 28.568847
+    longitude: 77.324435
+    evidence: map
+    sources:
+      - osm:node/13028340161
+    retrieved: 2026-12-17
+  - id: roastery-coffee-house-greater-noida-west
+    name: Roastery Coffee House
+    brand: roastery-coffee-house
+    area: Greater Noida West
+    city: Greater Noida
+    address: 16b, Greater Noida W Rd, Greater Noida
+    postcode: '201009'
+    latitude: 28.609409
+    longitude: 77.464947
+    url: https://roasterycoffee.co.in/
+    evidence: map
+    sources:
+      - overture:f3fdb420-e4a5-4a42-a522-c486c9c9bbdc
+      - osm:node/13514032301
+    retrieved: 2026-12-17
+  - id: roastery-coffee-house-sector-116
+    name: Roastery Coffee House
+    brand: roastery-coffee-house
+    area: Sector 116
+    city: Noida
+    address: Plot No. H-6, Community Center Road, Sector 116, Noida
+    postcode: '201301'
+    latitude: 28.587177
+    longitude: 77.347416
+    evidence: map
+    sources:
+      - overture:1a1e0643-e3fd-4d8c-a84b-c6e19a5a828b
+    retrieved: 2026-12-17
+  - id: roastery-coffee-house-sector-144
+    name: Roastery Coffee House
+    brand: roastery-coffee-house
+    area: Sector 144
+    city: Noida
+    address: Bl004, Roastery Street, near OXYGEN BUSINESS PARK, Noida
+    latitude: 28.495224
+    longitude: 77.436653
+    evidence: guide
+    sources:
+      - https://www.district.in/blog/specialty-coffee-noida
+      - overture:ba0efb39-335a-431e-b42f-2333fb55e59e
+    retrieved: 2026-12-17
+  - id: sparrows-at-home-cafe-sector-104
+    name: Sparrows At Home Cafe
+    area: Sector 104
+    city: Noida
+    address: First Floor, KM-01, Market, Noida
+    latitude: 28.540859
+    longitude: 77.368229
+    evidence: guide
+    sources:
+      - https://www.district.in/blog/specialty-coffee-noida
+      - overture:aee1103f-a167-4de4-9228-53ba3bb918f4
+    retrieved: 2026-12-17
+  - id: starbucks-hazipur
+    name: Starbucks
+    brand: starbucks
+    area: Hazipur
+    city: Noida
+    address: H/10 Bhatalpur Road, Noida
+    postcode: '201304'
+    latitude: 28.531252
+    longitude: 77.361973
+    evidence: map
+    sources:
+      - overture:c8f4034b-21ef-4d05-adb1-8fd2b8917d67
+    retrieved: 2026-12-17
+  - id: starbucks-sector-135
+    name: Starbucks
+    brand: starbucks
+    area: Sector 135
+    city: Noida
+    address: Candor Tech Space, Sector 135, Noida
+    postcode: '201304'
+    latitude: 28.498978
+    longitude: 77.403408
+    evidence: map
+    sources:
+      - overture:d40a8572-ed44-4e14-b921-55af8e8d06ab
+    retrieved: 2026-12-17
+  - id: starbucks-sector-142
+    name: Starbucks
+    brand: starbucks
+    area: Sector 142
+    city: Noida
+    address: 'Plot #7, Noida Greater Noida Expy Sector 142, Noida'
+    postcode: '201304'
+    latitude: 28.500704
+    longitude: 77.410011
+    evidence: map
+    sources:
+      - overture:04619284-693b-4b60-9ac1-271f80a82f94
+    retrieved: 2026-12-17
+  - id: starbucks-sector-16b
+    name: Starbucks
+    brand: starbucks
+    area: Sector 16B
+    city: Noida
+    address: Ground Floor, Berger Tower, Sector 16B, Noida
+    postcode: '201301'
+    latitude: 28.574631
+    longitude: 77.311977
+    url: https://tsb-stores.starbucksindia.net/starbucks-berger-tower-coffee-shop-sector-16b-noida-283486/Home
+    evidence: map
+    sources:
+      - overture:9aaa7ed7-cb96-47d2-b589-0f95c5708304
+      - osm:node/12411860689
+    retrieved: 2026-12-17
+  - id: starbucks-sector-18
+    name: Starbucks
+    brand: starbucks
+    area: Sector 18
+    city: Noida
+    address: No F 1, Noida
+    postcode: '201301'
+    latitude: 28.571443
+    longitude: 77.324124
+    url: https://tsb-stores.starbucksindia.net/starbucks-coffee-shop-sector-18-noida-324850/Home
+    evidence: map
+    sources:
+      - osm:node/13028342758
+      - overture:86347318-e13f-4853-b3ec-27e79c89374a
+    retrieved: 2026-12-17
+  - id: starbucks-sector-18-2
+    name: Starbucks
+    brand: starbucks
+    area: Sector 18
+    city: Noida
+    address: Plot No M 03, Sector 18 E442, Third Floor, Noida
+    postcode: '201301'
+    latitude: 28.567421
+    longitude: 77.321255
+    url: https://tsb-stores.starbucksindia.net/starbucks-gardens-galleria-coffee-shop-sector-38a-noida-308448/Home
+    evidence: map
+    sources:
+      - overture:f1457eea-f06d-4daf-a2b9-42c40e17a471
+      - overture:d615093f-6b8f-46fe-ae91-1a84f13c9edc
+      - osm:way/1525009874
+    retrieved: 2026-12-17
+  - id: starbucks-yamuna-expressway
+    name: Starbucks
+    brand: starbucks
+    area: Yamuna Expressway
+    city: Greater Noida
+    address: Unit No.90, Ground Floor, L.H.S, JollyGo Food Court, Yamuna Expy, Greater Noida
+    postcode: '203135'
+    latitude: 28.148121
+    longitude: 77.573078
+    evidence: map
+    sources:
+      - overture:af798841-109d-41bd-b8a5-d88619c704ad
+    retrieved: 2026-12-17
+  - id: tan-coffee-sector-104
+    name: Tan Coffee
+    brand: tan-coffee
+    area: Sector 104
+    city: Noida
+    address: Sector 104, Noida
+    latitude: 28.53944
+    longitude: 77.366051
+    evidence: guide
+    sources:
+      - https://www.district.in/blog/specialty-coffee-noida
+      - overture:e4653fe5-223c-496b-b5f3-82e4ce643d8a
+    retrieved: 2026-12-17
+  - id: the-haven-coffee-house-sector-72
+    name: The Haven Coffee House
+    area: Sector 72
+    city: Noida
+    address: Gt 40, Sector 117, Noida
+    latitude: 28.57415
+    longitude: 77.395817
+    url: https://www.thehaveninternational.com
+    evidence: guide
+    sources:
+      - https://www.district.in/blog/specialty-coffee-noida
+      - overture:f79e239d-9dad-4518-b2c7-41b05e2eabc3
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-advant-navis-business-park
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Advant Navis Business Park
+    city: Noida
+    address: Ground Floor, Tower C Lobby, Advant Navis Business Park, Noida Expressway Sector-142, Gautam Buddha Nagar, Noida, Uttar Pradesh - 201305
+    postcode: '201305'
+    latitude: 28.500967
+    longitude: 77.41004
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-advant-navis-business-park-noida
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-advant-navis-business-park-noida
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-bhutani-city-centre-32
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Bhutani City Centre 32
+    city: Noida
+    address: Ground Floor, Entrance Lobby, Tower 1, Plot No.58, Block BW, Sector-32, Bhutani City Center, Noida, Uttar Pradesh - 201301
+    postcode: '201301'
+    latitude: 28.574429
+    longitude: 77.354228
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-bhutani-city-center-noida
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-bhutani-city-center-noida
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-candor-techspace-noida-sector-135
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Candor TechSpace Noida Sector 135
+    city: Noida
+    address: Store No.12, Amenity Block-2, Plot No.20 &21, Candor Techspace, Sector-135, Noida, Uttar Pradesh - 201304
+    postcode: '201304'
+    latitude: 28.498625
+    longitude: 77.403101
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-candor-techspace-noida
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-candor-techspace-noida
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-central-ikon
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Central Ikon
+    city: Noida
+    address: Unit No.GF-09, Plot No.SDC-H-01, Sector-105, Noida, Uttar Pradesh - 201301
+    postcode: '201301'
+    latitude: 28.53069
+    longitude: 77.36278
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-central-ikon-noida
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-central-ikon-noida
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-grandthum
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Grandthum
+    city: Greater Noida
+    address: Unit No.408, 408A, 434, 434A On Lower Ground Floor, Plot No.7, Tech Zone IV, Sector Techzone 4, Patwari, Greater Noida, Uttar Pradesh - 201306
+    postcode: '201306'
+    latitude: 28.584352
+    longitude: 77.441618
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-grandthum
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-grandthum
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-india-expo-plaza
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: India Expo Plaza
+    city: Greater Noida
+    address: Shop No.DGA-003, India Expo Plaza, Knowledge Park II, Gautam Buddha Nagar, Greater Noida, Uttar Pradesh - 201310
+    postcode: '201310'
+    latitude: 28.458392
+    longitude: 77.499282
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-india-expo-plaza-greater-noida
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-india-expo-plaza-greater-noida
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-mall-of-india
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Mall of India
+    city: Noida
+    address: Plot No.3, Block M, Sector-18, Mall of India, Noida, Uttar Pradesh - 201301
+    postcode: '201301'
+    latitude: 28.567677
+    longitude: 77.321131
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-mall-of-india-noida
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-mall-of-india-noida
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-noida-sector-120
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Noida Sector 120
+    city: Noida
+    address: Unit No.AG-10, Ground Floor, Block-A, Plot No.C-01, Central Market Sector-120, Noida, Uttar Pradesh - 201301
+    postcode: '201301'
+    latitude: 28.58633
+    longitude: 77.398844
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-sector-120-central-market-mall-noida
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-sector-120-central-market-mall-noida
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-noida-sector-63
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Noida Sector 63
+    city: Noida
+    address: Unit No.5B, Route No.63, The Foodies Hub Near Metro Station, Noida Sector-63, Noida, Uttar Pradesh - 201307
+    postcode: '201307'
+    latitude: 28.628061
+    longitude: 77.374932
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-sector-63-noida-noida
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-sector-63-noida-noida
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-opus-noida-132
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Opus Noida 132
+    city: Noida
+    address: Opus Mall Noida, Crown Tower, GF, Plot No-38, Block - B, Sector-132, Noida, Uttar Pradesh - 201301
+    postcode: '201301'
+    latitude: 28.516682
+    longitude: 77.37825
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-opus-noida-132
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-opus-noida-132
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-rcube-monad-mall
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: RCube Monad Mall
+    city: Noida
+    address: Ground Floor, RCube Monard Mall, Block-A, Sector-43, Gautam Buddha Nagar, Noida, Uttar Pradesh - 201303
+    postcode: '201303'
+    latitude: 28.56059
+    longitude: 77.35621
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-r-cube-monard-mall-noida-noida
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-r-cube-monard-mall-noida-noida
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-skymarkone-sector-98
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: SkymarkOne Sector 98
+    city: Noida
+    address: Unit No.G03, Ground Floor, Crossword, Skymark 1, Plot No.H10A, D Block, Sector-98, Noida, Uttar Pradesh - 201304
+    postcode: '201304'
+    latitude: 28.5319
+    longitude: 77.3612
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-skymarkone-sector-98
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-skymarkone-sector-98
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-spectrum-mall
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Spectrum Mall
+    city: Noida
+    address: Unit No.9A, 9C & 9D, Ground Floor, Phase 1, Plot C&D, Spectrum Mall Gardenia Gateway, Sector-75, Noida, Uttar Pradesh - 201301
+    postcode: '201301'
+    latitude: 28.574018
+    longitude: 77.378953
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-spectrum-mall-noida
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-spectrum-mall-noida
+    retrieved: 2026-12-17
+  - id: united-coffee-house-dlf-mall-of-india-sector-18
+    name: United Coffee House Rewind
+    brand: united-coffee-house
+    area: DLF Mall of India, Sector 18
+    city: Noida
+    address: 3RD FLOOR, Mall of India, D-428, Noida
+    postcode: '201301'
+    latitude: 28.567556
+    longitude: 77.321243
+    url: http://unitedcoffeehouse.in/
+    evidence: map
+    sources:
+      - overture:d2566a0f-902c-4f51-8eeb-9de6d93a3cf4
+      - overture:9a0ac077-347f-4516-9089-8a58aadbb553
+    retrieved: 2026-12-17
+  - id: wab-coffee-delta-1
+    name: WAB Coffee Co.
+    brand: wab-coffee
+    area: Delta 1
+    city: Greater Noida
+    address: Near Delta 1 Metro Station, Greater Noida
+    evidence: guide
+    sources:
+      - https://www.realshepower.in/new-trending-cafes-noida-greater-noida/
+    retrieved: 2026-12-17

@@ -1,0 +1,76 @@
+district: Meerut
+state: Uttar Pradesh
+country: IN
+shops:
+  - id: cafe-coffee-day-garden-resort
+    name: Café Coffee Day
+    brand: cafe-coffee-day
+    area: Garden Resort
+    city: Meerut
+    address: Garden Resort, Rohtak Bypass Crossing Near Meerut Institute Of Technology, Meerut 250002
+    postcode: '250002'
+    evidence: official
+    sources:
+      - https://www.cafecoffeeday.com/store-locator/uttar-pradesh/meerut/meerut-bypass-road/inside-garden-resort
+    retrieved: 2026-12-17
+  - id: cafe-coffee-day-shopprix-mall
+    name: Café Coffee Day
+    brand: cafe-coffee-day
+    area: Shopprix Mall
+    city: Meerut
+    address: Atrium, Shopprix Mall, Delhi Meerut Highway, Major Dhyanchand Nagar Sports Good Complex, Major, Meerut 250002
+    postcode: '250002'
+    latitude: 28.947875
+    longitude: 77.675826
+    evidence: official
+    sources:
+      - https://www.cafecoffeeday.com/store-locator/uttar-pradesh/meerut/major-dhyanchand-nagar/shopprix-mall-meerut
+    retrieved: 2026-12-17
+  - id: london-brew-coffee-shop
+    name: London Brew Coffee Shop
+    city: Meerut
+    latitude: 28.998899
+    longitude: 77.700513
+    evidence: map
+    sources:
+      - osm:node/11792853569
+    retrieved: 2026-12-17
+  - id: starbucks-kaseru-buxar
+    name: Starbucks
+    brand: starbucks
+    area: Kaseru Buxar
+    city: Meerut
+    address: Khasra No 482 & 483, Mawana Road, Kaseru Buxar, Meerut
+    postcode: '250001'
+    latitude: 29.007656
+    longitude: 77.746075
+    url: https://tsb-stores.starbucksindia.net/starbucks-downtown-coffee-shop-kaseru-buxar-meerut-283427/Home
+    evidence: map
+    sources:
+      - overture:e06b0a4d-5e75-4155-a2c3-84a859adf8c2
+      - osm:node/11786770494
+    retrieved: 2026-12-17
+  - id: the-coffee-heart-partapur
+    name: The Coffee Heart
+    area: Partapur
+    city: Meerut
+    address: The Coffee Heart Subharati University IE Partapur Meerut, Meerut
+    postcode: '250002'
+    latitude: 28.954739
+    longitude: 77.697624
+    evidence: map
+    sources:
+      - overture:fc4d94de-e9d4-4501-9ab7-b746fd4415c2
+    retrieved: 2026-12-17
+  - id: the-kaffee-meerut-cantt
+    name: The Kaffee
+    area: Meerut Cantt
+    city: Meerut
+    address: 115, Chapel St, near St. John’s School, Meerut
+    postcode: '250001'
+    latitude: 29.00104
+    longitude: 77.70089
+    evidence: map
+    sources:
+      - overture:eaf08d61-4029-4c0a-a7c5-b9a89d4a6d71
+    retrieved: 2026-12-17

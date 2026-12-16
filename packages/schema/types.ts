@@ -79,6 +79,44 @@ export interface CompanyFile {
   menu?: MenuEntry[];
 }
 
+/** An entry in data/shops/brands.yaml. */
+export interface ShopBrand {
+  id: string;
+  name: string;
+  /** Company id, when the brand's beans are in data/companies. */
+  company?: string;
+  /** The brand's own list of outlets, when it was read. */
+  outlets_url?: string;
+}
+
+export interface ShopEntry {
+  id: string;
+  name: string;
+  brand?: string;
+  /** '<company>/<cafe>' when a company file already lists this place. */
+  cafe?: string;
+  area?: string;
+  city: string;
+  address?: string;
+  postcode?: string;
+  latitude?: number;
+  longitude?: number;
+  url?: string;
+  status?: 'open' | 'temporarily-closed' | 'closed';
+  evidence: 'official' | 'guide' | 'map';
+  /** Page URLs, osm:node/123 or overture:<id>. */
+  sources: string[];
+  retrieved: string;
+}
+
+/** data/shops/<country>/<district>.yaml. Kept in step with shops.schema.json. */
+export interface ShopFile {
+  district: string;
+  state: string;
+  country: string;
+  shops: ShopEntry[];
+}
+
 /** 1 low, 2 medium, 3 medium-high, 4 high; only as published. */
 export interface SensoryProfile {
   sweetness?: number;
@@ -113,4 +151,7 @@ export interface Taxonomy {
 export interface Dataset {
   taxonomy: Taxonomy;
   companies: Array<{ file: string; data: CompanyFile }>;
+  shopBrands: ShopBrand[];
+  /** `id` is the district id, '<country>/<district>', taken from the path. */
+  shopFiles: Array<{ id: string; file: string; data: ShopFile }>;
 }

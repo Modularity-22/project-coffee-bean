@@ -16,5 +16,17 @@ listed; each entry records its source. Company names, product names and
 trademarks belong to their respective owners and are used for identification
 only. Listing a company does not imply endorsement by or of that company.
 
+The coffee shop directory (data/shops/) also contains information from:
+
+  - OpenStreetMap, (c) OpenStreetMap contributors, available under the Open
+    Database License 1.0. https://www.openstreetmap.org/copyright
+  - Overture Maps Foundation, Places theme, release 2026-12-16.0, available
+    under the Community Data License Agreement - Permissive 2.0, with parts
+    under the Apache License 2.0 (Foursquare) and CC0 1.0 (AllThePlaces).
+    https://docs.overturemaps.org/attribution/
+    https://cdla.dev/permissive-2-0/
+
+Each shop lists the records it was taken from in its sources.
+
 The Project Coffee Bean name and logo (assets/brand/) are not covered by the
 licences above.

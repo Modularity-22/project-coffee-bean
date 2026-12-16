@@ -1,0 +1,4370 @@
+district: Delhi
+state: Delhi
+country: IN
+shops:
+  - id: 1mysa-cafe-kunafa-and-turkish-sand-coffe-shaheen-bagh
+    name: 1Mysa Cafe - Kunafa & Turkish sand coffee
+    area: Shaheen Bagh
+    city: Delhi
+    address: 40, Delhi
+    postcode: '110025'
+    latitude: 28.543203
+    longitude: 77.300884
+    evidence: map
+    sources:
+      - overture:9233e34e-461c-4db9-a8a2-fe3d34a37836
+    retrieved: 2026-12-17
+  - id: abcoffee-lodhi-colony
+    name: abCoffee
+    brand: abcoffee
+    area: Lodhi Colony
+    city: Delhi
+    latitude: 28.58489
+    longitude: 77.226333
+    evidence: map
+    sources:
+      - osm:node/14486152628
+    retrieved: 2026-12-17
+  - id: altogether-experimental-said-ul-ajaib
+    name: ate | altogether experimental | Greens
+    brand: altogether-experimental
+    area: Said-ul-Ajaib
+    city: Delhi
+    address: Khasra 264, Plot 2, 264, Westend Marg, Delhi
+    latitude: 28.518026
+    longitude: 77.198166
+    evidence: map
+    sources:
+      - overture:fdfd70d7-286c-4ad5-a737-f1dbefcae753
+    retrieved: 2026-12-17
+  - id: ama-cafe-majnu-ka-tilla
+    name: Ama Cafe
+    area: Majnu Ka Tilla
+    city: Delhi
+    address: Majnu Ka Tilla, Delhi
+    postcode: '702614'
+    latitude: 28.702612
+    longitude: 77.228218
+    evidence: map
+    sources:
+      - overture:8cd61a8a-53d1-4c51-a461-bd8d052f9869
+    retrieved: 2026-12-17
+  - id: ammys-coffee-greater-kailash-i
+    name: Ammy's Coffee
+    area: Greater Kailash I
+    city: Delhi
+    latitude: 28.550779
+    longitude: 77.23412
+    evidence: map
+    sources:
+      - osm:node/14495458852
+    retrieved: 2026-12-17
+  - id: araba-coffee-hudson-lane
+    name: Araba Coffee
+    area: Hudson Lane
+    city: Delhi
+    latitude: 28.692723
+    longitude: 77.205043
+    evidence: map
+    sources:
+      - osm:node/14107341408
+    retrieved: 2026-12-17
+  - id: avaya-green-park-extension
+    name: Avaya Cafe and Bakery
+    brand: avaya
+    area: Green Park Extension
+    city: Delhi
+    address: H3 A, Block H, Green Park Extension, New Delhi 110016
+    postcode: '110016'
+    latitude: 28.560123
+    longitude: 77.204861
+    evidence: guide
+    sources:
+      - https://www.timeout.com/delhi/restaurants/the-best-coffee-shops-in-delhi
+      - overture:afc4fad4-69ca-4121-abc5-f215de86afd2
+    retrieved: 2026-12-17
+  - id: avaya-sukhdev-vihar
+    name: Avaya Cafe and Bakery
+    brand: avaya
+    area: Sukhdev Vihar
+    city: Delhi
+    address: Sukhdev Vihar, New Delhi
+    evidence: guide
+    sources:
+      - https://www.timeout.com/delhi/restaurants/the-best-coffee-shops-in-delhi
+    retrieved: 2026-12-17
+  - id: azad-coffee-shop
+    name: Azad Coffee shop
+    city: Delhi
+    address: 25 Futa Rd, Delhi
+    postcode: '110090'
+    latitude: 28.714596
+    longitude: 77.274673
+    evidence: map
+    sources:
+      - overture:c5ced9b3-345f-4615-9abc-76bcae0c7b9e
+    retrieved: 2026-12-17
+  - id: babas-beans-coffee-bar-aerocity
+    name: Baba's Beans Coffee Bar
+    area: Aerocity
+    city: Delhi
+    address: Aloft Hotel, Aerocity, Delhi
+    latitude: 28.553118
+    longitude: 77.08493
+    url: http://www.babasbeanscoffee.com/
+    evidence: map
+    sources:
+      - overture:f1d0f5bc-a6f6-4bef-85dd-c0635375f759
+    retrieved: 2026-12-17
+  - id: baithak-cafe-rohini
+    name: Baithak Cafe
+    area: Rohini
+    city: Delhi
+    address: North Ex Mall, Rohini, Delhi
+    postcode: '110085'
+    latitude: 28.71459
+    longitude: 77.12949
+    evidence: map
+    sources:
+      - overture:b533cee8-d000-434c-bcc2-955c2ea10fa1
+    retrieved: 2026-12-17
+  - id: barista-connaught-place
+    name: Barista
+    brand: barista
+    area: Connaught Place
+    city: Delhi
+    address: Shop No 9, Ground Floor, Regal Building, Sansad Marg, Hanuman Road Area, Connaught Place, New Delhi, Delhi - 110001
+    postcode: '110001'
+    latitude: 28.62992
+    longitude: 77.21729
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/new-delhi
+    retrieved: 2026-12-17
+  - id: barista-defence-colony
+    name: Barista
+    brand: barista
+    area: Defence Colony
+    city: Delhi
+    address: Shop No. 15 Gyandeep Building, Arjun Marg, Main Market, Block A, Defence Colony, New Delhi, Delhi - 110024
+    postcode: '110024'
+    latitude: 28.57342
+    longitude: 77.23012
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/new-delhi
+    retrieved: 2026-12-17
+  - id: barista-gallery-on-mg
+    name: Barista
+    brand: barista
+    area: Gallery on MG
+    city: Delhi
+    address: Shop No.03, Plot/Khasra No.253/254, Village Sultanpur, Mehrauli, Gallery on MG Sultanpur, New Manglapuri, Chhatarpur, Mehroli, New Delhi, Delhi - 110030
+    postcode: '110030'
+    latitude: 28.50095
+    longitude: 77.16624
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/new-delhi
+    retrieved: 2026-12-17
+  - id: barista-karol-bagh
+    name: Barista
+    brand: barista
+    area: Karol Bagh
+    city: Delhi
+    address: Unit No.B-2/5, KW Blue Pearl, Plot No.02, Desh Bandhu Gupta Rd, near Faiz Chowk, Jhandewalan, Ashoka Pahari, Ashok Nagar, Karol Bagh, New Delhi, Delhi - 110055
+    postcode: '110055'
+    latitude: 28.648349
+    longitude: 77.200065
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/new-delhi
+    retrieved: 2026-12-17
+  - id: barista-lajpat-nagar
+    name: Barista
+    brand: barista
+    area: Lajpat Nagar
+    city: Delhi
+    address: C-52, Block C, Lajpat Nagar II, Lajpat Nagar, New Delhi, Delhi - 110024
+    postcode: '110024'
+    latitude: 28.571576
+    longitude: 77.238161
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/new-delhi
+    retrieved: 2026-12-17
+  - id: barista-manipal-hospital
+    name: Barista
+    brand: barista
+    area: Manipal Hospital
+    city: Delhi
+    address: Manipal Hospital, Sector 6 Dwarka, Dwarka, New Delhi, Delhi - 110075
+    postcode: '110075'
+    latitude: 28.595642
+    longitude: 77.069099
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/new-delhi
+    retrieved: 2026-12-17
+  - id: barista-model-town
+    name: Barista
+    brand: barista
+    area: Model Town
+    city: Delhi
+    address: Unit No.H-4/9, First Floor, Main Market, Near Stanmax, Model Town-II, New Delhi, Delhi - 110009
+    postcode: '110009'
+    latitude: 28.705178
+    longitude: 77.189572
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/new-delhi
+    retrieved: 2026-12-17
+  - id: barista-patel-nagar
+    name: Barista
+    brand: barista
+    area: Patel Nagar
+    city: Delhi
+    address: 18/36, Ground Floor, Main Market, East Patel Nagar, New Delhi, Delhi - 110008
+    postcode: '110008'
+    latitude: 28.64548
+    longitude: 77.17308
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/new-delhi
+    retrieved: 2026-12-17
+  - id: barista-primus-super-speciality-hospital
+    name: Barista
+    brand: barista
+    area: Primus Super Speciality Hospital
+    city: Delhi
+    address: Ground Floor, Plot No.2, Primus Hospital Campus, Chandragupta Marg, Chanakyapuri, New Delhi, Delhi- 110021
+    postcode: '110021'
+    latitude: 28.593131
+    longitude: 77.181147
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/new-delhi
+    retrieved: 2026-12-17
+  - id: barista-rajiv-chowk-metro-station
+    name: Barista
+    brand: barista
+    area: Rajiv Chowk Metro Station
+    city: Delhi
+    address: Shop No. RCK05, Rajiv Chowk Metro Station, Near Gate No.7&8, Dwarka Blue Line, Connaught Place, New Delhi, Delhi - 110001
+    postcode: '110001'
+    latitude: 28.632999
+    longitude: 77.219387
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/new-delhi
+    retrieved: 2026-12-17
+  - id: barista-sda-community-centre
+    name: Barista
+    brand: barista
+    area: SDA Community Centre
+    city: Delhi
+    address: Shop No.C-5&C-17, Ground Floor, SDA Community Centre, Main Gate, Opposite IIT Flyover, Safdarjung Development Area, Hauz Khas, New Delhi, Delhi - 110016
+    postcode: '110016'
+    latitude: 28.54626
+    longitude: 77.19674
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/new-delhi
+    retrieved: 2026-12-17
+  - id: barista-vasant-vihar
+    name: Barista
+    brand: barista
+    area: Vasant Vihar
+    city: Delhi
+    address: 55, Community Center, PVR Priya Complex, Basant Lok, Vasant Vihar, New Delhi, Delhi - 110057
+    postcode: '110057'
+    latitude: 28.55699
+    longitude: 77.16418
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/new-delhi
+    retrieved: 2026-12-17
+  - id: bbr-coffee-sadiq-nagar
+    name: BBR Coffee
+    brand: bbr-coffee
+    area: Sadiq Nagar
+    city: Delhi
+    address: 33, Siri Fort Rd, Delhi
+    postcode: '110049'
+    latitude: 28.555136
+    longitude: 77.223621
+    url: http://www.beforebritishraj.com/
+    evidence: map
+    sources:
+      - overture:b3b8fb6a-ad08-4663-8bfe-6cd4f6288200
+    retrieved: 2026-12-17
+  - id: bean-sahab-malcha
+    name: Bean Sahab
+    brand: bean-sahab
+    area: Malcha
+    city: Delhi
+    address: 297 Gali No 3, Delhi
+    postcode: '110092'
+    latitude: 28.603949
+    longitude: 77.188995
+    url: http://beansahabcoffee.co.in/
+    evidence: map
+    sources:
+      - overture:f7ad084b-6f34-4014-85c3-a5f56daca093
+    retrieved: 2026-12-17
+  - id: bean-sahab-said-ul-ajaib
+    name: Bean Sahab
+    brand: bean-sahab
+    area: Said-ul-Ajaib
+    city: Delhi
+    latitude: 28.517736
+    longitude: 77.199933
+    evidence: map
+    sources:
+      - osm:node/10574350309
+    retrieved: 2026-12-17
+  - id: bistro-57-new-chandrawal
+    name: Bistro 57
+    area: New Chandrawal
+    city: Delhi
+    latitude: 28.679348
+    longitude: 77.208108
+    evidence: map
+    sources:
+      - osm:node/11802205274
+    retrieved: 2026-12-17
+  - id: blue-tokai-aipl-legacy
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: AIPL Legacy
+    city: Delhi
+    address: No 42, Ground Floor, AIPL Legacy, Phase 3, Okhla Industrial Estate, New Delhi, Delhi, 110020
+    postcode: '110020'
+    latitude: 28.55228
+    longitude: 77.266959
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-aipl-legacy-coffee-shop-okhla-industrial-estate-new-delhi-446555/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-aipl-legacy-coffee-shop-okhla-industrial-estate-new-delhi-446555/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-aerocity
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Aerocity
+    city: Delhi
+    address: No SS/01, GMR Square, Hospitality Road, Aerocity, Cantonment, New Delhi, Delhi, 110037
+    postcode: '110037'
+    latitude: 28.551255
+    longitude: 77.122004
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-aerocity-coffee-shop-cantonment-new-delhi-436800/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-aerocity-coffee-shop-cantonment-new-delhi-436800/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-ambience-mall-vasant-kunj
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Ambience Mall Vasant Kunj
+    city: Delhi
+    address: No S222/A, SF, 2, Ambience Mall, Ambience Island, Vasant Kunj, New Delhi, Delhi, 110070
+    postcode: '110070'
+    latitude: 28.541403
+    longitude: 77.155136
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-ambience-mall-vasant-kunj-coffee-shop-vasant-kunj-new-delhi-448108/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-ambience-mall-vasant-kunj-coffee-shop-vasant-kunj-new-delhi-448108/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-apollo-jasola
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Apollo Jasola
+    city: Delhi
+    address: Ground Floor, Sarita Vihar, New Delhi, Delhi, 110076
+    postcode: '110076'
+    latitude: 28.541185
+    longitude: 77.283643
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-apollo-jasola-coffee-shop-sarita-vihar-new-delhi-446553/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-apollo-jasola-coffee-shop-sarita-vihar-new-delhi-446553/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-chhatarpur
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Chhatarpur
+    city: Delhi
+    address: No 388, Gr Floor, Dr Ambedkar Colony, Pocket D, Street No 24, Chhatarpur, New Delhi, Delhi, 110074
+    postcode: '110074'
+    latitude: 28.505515
+    longitude: 77.185216
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-chhatarpur-coffee-shop-chhatarpur-new-delhi-447093/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-chhatarpur-coffee-shop-chhatarpur-new-delhi-447093/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-connaught-place-h-block
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Connaught Place H Block
+    city: Delhi
+    address: Shop No 42, Ground Floor, H Block, Connaught Place, New Delhi, Delhi, 110001
+    postcode: '110001'
+    latitude: 28.634444
+    longitude: 77.217389
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-connaught-place-h-block-coffee-shop-connaught-place-new-delhi-515974/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-connaught-place-h-block-coffee-shop-connaught-place-new-delhi-515974/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-connaught-place-n-block
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Connaught Place, N Block
+    city: Delhi
+    address: Shop No 44, N Block, Connaught Circle, Connaught Place, New Delhi, Delhi, 110001
+    postcode: '110001'
+    latitude: 28.631042
+    longitude: 77.221973
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-connaught-place-n-block-coffee-shop-connaught-place-new-delhi-436799/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-connaught-place-n-block-coffee-shop-connaught-place-new-delhi-436799/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-dlf-midtown-plaza
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: DLF Midtown Plaza
+    city: Delhi
+    address: Shop No 38, Gr Floor, DLF Midtown Plaza, Motinagar, New Delhi, Delhi, 110015
+    postcode: '110015'
+    latitude: 28.662528
+    longitude: 77.153222
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-dlf-midtown-plaza-coffee-shop-motinagar-new-delhi-537406/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-dlf-midtown-plaza-coffee-shop-motinagar-new-delhi-537406/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-deer-park
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Deer Park
+    city: Delhi
+    address: No B6, Commercial Complex, Safdarjung Enclave, New Delhi, Delhi, 110029
+    postcode: '110029'
+    latitude: 28.559611
+    longitude: 77.196946
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-deer-park-coffee-shop-safdarjung-enclave-new-delhi-447094/Home
+    status: temporarily-closed
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-deer-park-coffee-shop-safdarjung-enclave-new-delhi-447094/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-defence-colony
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Defence Colony
+    city: Delhi
+    address: No A/57 to A/59, DDA Shopping Complex, Defence Colony, New Delhi, Delhi, 110024
+    postcode: '110024'
+    latitude: 28.566177
+    longitude: 77.233246
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-defence-colony-delhi-coffee-shop-defence-colony-new-delhi-436739/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-defence-colony-delhi-coffee-shop-defence-colony-new-delhi-436739/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-dwarka-sector-12
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Dwarka Sector 12
+    city: Delhi
+    address: Shop No 4/5/6, Sector 12, Dwarka, New Delhi, Delhi, 110075
+    postcode: '110075'
+    latitude: 28.594167
+    longitude: 77.047222
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-dwarka-sector-12-coffee-shop-sector-12-dwarka-new-delhi-436762/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-dwarka-sector-12-coffee-shop-sector-12-dwarka-new-delhi-436762/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-dwarka-sector-16b
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Dwarka Sector 16B
+    city: Delhi
+    address: Ground Floor, Arambh Library, Pocket 3, Sector 16B, Dwarka, New Delhi, Delhi, 110078
+    postcode: '110078'
+    latitude: 28.602828
+    longitude: 77.014868
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-dwarka-sector-16b-coffee-shop-sector-16b-dwarka-new-delhi-537416/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-dwarka-sector-16b-coffee-shop-sector-16b-dwarka-new-delhi-537416/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-east-of-kailash
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: East Of Kailash
+    city: Delhi
+    address: No E/261, Kalka Devi Marg, Block E, Amar Colony, East of Kailash, New Delhi, Delhi, 110024
+    postcode: '110024'
+    latitude: 28.559389
+    longitude: 77.241595
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-east-of-kailash-coffee-shop-east-of-kailash-new-delhi-436744/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-east-of-kailash-coffee-shop-east-of-kailash-new-delhi-436744/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-greater-kailash-1
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Greater Kailash 1
+    city: Delhi
+    address: No 53, Hansraj Gupta Road, Block R, Phase 1, Greater Kailash, New Delhi, Delhi, 110048
+    postcode: '110048'
+    latitude: 28.548351
+    longitude: 77.241706
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-gk-1-coffee-shop-greater-kailash-new-delhi-436777/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-gk-1-coffee-shop-greater-kailash-new-delhi-436777/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-greater-kailash-2
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Greater Kailash 2
+    city: Delhi
+    address: No M/71, Ground Floor, Main Market, Part 2, Greater Kailash, New Delhi, Delhi, 110048
+    postcode: '110048'
+    latitude: 28.532905
+    longitude: 77.243563
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-greater-kailash-2-coffee-shop-greater-kailash-new-delhi-436761/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-greater-kailash-2-coffee-shop-greater-kailash-new-delhi-436761/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-greater-kailash-2-m-block
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Greater Kailash 2, M Block
+    city: Delhi
+    address: No M/57, Ground Floor, M Block Market, Phase 2, Greater Kailash, New Delhi, Delhi, 110048
+    postcode: '110048'
+    latitude: 28.532973
+    longitude: 77.243524
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-gk2-m57-coffee-shop-greater-kailash-new-delhi-436752/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-gk2-m57-coffee-shop-greater-kailash-new-delhi-436752/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-hauz-khas
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Hauz Khas
+    city: Delhi
+    address: No 15A, Block A, Hauz Khas, New Delhi, Delhi, 110016
+    postcode: '110016'
+    latitude: 28.55305
+    longitude: 77.207824
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-hauz-khas-coffee-shop-hauz-khas-new-delhi-436757/Home
+    status: temporarily-closed
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-hauz-khas-coffee-shop-hauz-khas-new-delhi-436757/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-janakpuri
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Janakpuri
+    city: Delhi
+    address: C1/137 Shop 2, Ground Floor, Janakpuri, New Delhi, Delhi, 110058
+    postcode: '110058'
+    latitude: 28.621095
+    longitude: 77.082048
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-janakpuri-coffee-shop-janakpuri-new-delhi-447122/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-janakpuri-coffee-shop-janakpuri-new-delhi-447122/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-janpath
+    name: Blue Tokai Coffee Roasters Origins
+    brand: blue-tokai
+    area: Janpath
+    city: Delhi
+    address: No 48, Mezzanine & Ground Floor, Janpath, New Delhi, Delhi, 110001
+    postcode: '110001'
+    latitude: 28.626972
+    longitude: 77.219778
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-origins-janpath-connaught-place-coffee-shop-janpath-new-delhi-532287/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-origins-janpath-connaught-place-coffee-shop-janpath-new-delhi-532287/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-kalkaji
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Kalkaji
+    city: Delhi
+    address: No H1/B, Ground Floor, Block H, Kalkaji, New Delhi, Delhi, 110019
+    postcode: '110019'
+    latitude: 28.540802
+    longitude: 77.256708
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-kalkaji-coffee-shop-kalkaji-new-delhi-446568/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-kalkaji-coffee-shop-kalkaji-new-delhi-446568/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-khan-market
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Khan Market
+    city: Delhi
+    address: Shop No 6, 1st Floor, Khan Market, Rabindra Nagar, New Delhi, Delhi, 110003
+    postcode: '110003'
+    latitude: 28.599658
+    longitude: 77.226289
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-khan-market-coffee-shop-rabindra-nagar-new-delhi-436775/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-khan-market-coffee-shop-rabindra-nagar-new-delhi-436775/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-lajpat-nagar
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Lajpat Nagar
+    city: Delhi
+    address: No K/96A, Ground & 1st Floor, Block K, Jal Vihar, Lajpat Nagar 2, New Delhi, Delhi, 110024
+    postcode: '110024'
+    latitude: 28.567489
+    longitude: 77.246664
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-lajpat-nagar-coffee-shop-lajpat-nagar-2-new-delhi-446551/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-lajpat-nagar-coffee-shop-lajpat-nagar-2-new-delhi-446551/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-malviya-nagar
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Malviya Nagar
+    city: Delhi
+    address: T/540, Panchsheel Marg, Panchshila Park, Sadhna Enclave, Corner Market, Malviya Ngr, New Delhi, Delhi, 110017
+    postcode: '110017'
+    latitude: 28.539568
+    longitude: 77.213196
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-malviya-nagar-coffee-shop-malviya-ngr-new-delhi-436756/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-malviya-nagar-coffee-shop-malviya-ngr-new-delhi-436756/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-meharchand-market
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Meharchand Market
+    city: Delhi
+    address: Shop No 115, Mehar Chand Market, New Delhi, Delhi, 110003
+    postcode: '110003'
+    latitude: 28.583111
+    longitude: 77.226751
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-mehar-chand-market-coffee-shop-mehar-chand-market-new-delhi-540706/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-mehar-chand-market-coffee-shop-mehar-chand-market-new-delhi-540706/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-members-only
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Members Only
+    city: Delhi
+    address: No 2, Safdarjung Road, Tughlak Road Area, New Delhi, Delhi, 110011
+    postcode: '110011'
+    latitude: 28.598076
+    longitude: 77.205116
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-members-only-coffee-shop-tughlak-road-area-new-delhi-436784/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-members-only-coffee-shop-tughlak-road-area-new-delhi-436784/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-model-town
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Model Town
+    city: Delhi
+    address: Plot No 57A, Ground Floor, Block No F/14, Model Town 2, New Delhi, Delhi, 110009
+    postcode: '110009'
+    latitude: 28.708806
+    longitude: 77.191111
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-model-town-coffee-shop-model-town-2-new-delhi-516914/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-model-town-coffee-shop-model-town-2-new-delhi-516914/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-netaji-subhash-place
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Netaji Subhash Place
+    city: Delhi
+    address: Unit No 21, GF, Aggarwal Millenium Tower, Plot No E/1 to 3, Netaji Subhash Palace, New Delhi, Delhi, 110034
+    postcode: '110034'
+    latitude: 28.693678
+    longitude: 77.150003
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-netaji-subhash-place-coffee-shop-netaji-subhash-palace-new-delhi-436792/Home
+    status: temporarily-closed
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-netaji-subhash-place-coffee-shop-netaji-subhash-palace-new-delhi-436792/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-new-friends-colony-unit-2
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: New Friends Colony Unit 2
+    city: Delhi
+    address: Shop No 19, 20, 30 & 31, New Friends Colony, New Delhi, Delhi, 110025
+    postcode: '110025'
+    latitude: 28.561373
+    longitude: 77.268793
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-new-friends-colony-unit-2-coffee-shop-new-friends-colony-new-delhi-436790/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-new-friends-colony-unit-2-coffee-shop-new-friends-colony-new-delhi-436790/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-panchsheel-park
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Panchsheel Park
+    city: Delhi
+    address: Building No 12, Community Center, Panchsheel Park, New Delhi, Delhi, 110017
+    postcode: '110017'
+    latitude: 28.547944
+    longitude: 77.2115
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-panchsheel-park-coffee-shop-panchsheel-park-new-delhi-448110/Home
+    status: temporarily-closed
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-panchsheel-park-coffee-shop-panchsheel-park-new-delhi-448110/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-rajouri-garden
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Rajouri Garden
+    city: Delhi
+    address: No A/27, Vishal Enclave, New Delhi, Delhi, 110027
+    postcode: '110027'
+    latitude: 28.649244
+    longitude: 77.120976
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-rajouri-garden-coffee-shop-vishal-enclave-new-delhi-436766/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-rajouri-garden-coffee-shop-vishal-enclave-new-delhi-436766/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-rohini-sector-11
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Rohini Sector 11
+    city: Delhi
+    address: No 2/6, Ground Floor, Aarambh Library, Rithala Road, Pocket 1, Sector 11, Rohini, New Delhi, Delhi, 110085
+    postcode: '110085'
+    latitude: 28.733262
+    longitude: 77.111094
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-rohini-sector-11-coffee-shop-sector-11-rohini-new-delhi-537417/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-rohini-sector-11-coffee-shop-sector-11-rohini-new-delhi-537417/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-rohini-sector-14
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Rohini Sector 14
+    city: Delhi
+    address: PN 2, DDA Community Centre, Pawa Grand, Prashant Vihar, Sector 14, Rohini, New Delhi, Delhi, 110085
+    postcode: '110085'
+    latitude: 28.715895
+    longitude: 77.13516
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-rohini-sector-14-coffee-shop-sector-14-rohini-new-delhi-436785/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-rohini-sector-14-coffee-shop-sector-14-rohini-new-delhi-436785/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-saket
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Saket
+    city: Delhi
+    address: No R/1, Unit No 1 & 2, Rectangle 1 Bldg, Saket, New Delhi, Delhi, 110017
+    postcode: '110017'
+    latitude: 28.527391
+    longitude: 77.216634
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-saket-coffee-shop-saket-new-delhi-447124/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-saket-coffee-shop-saket-new-delhi-447124/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-saket-community-centre
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Saket Community Centre
+    city: Delhi
+    address: Plot No 8, Ground Flr, Community Centre, Malviya Nagar Extension, Saket, New Delhi, Delhi, 110017
+    postcode: '110017'
+    latitude: 28.522917
+    longitude: 77.207751
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-saket-community-centre-coffee-shop-saket-new-delhi-448118/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-saket-community-centre-coffee-shop-saket-new-delhi-448118/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-shalimar-bagh
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Shalimar Bagh
+    city: Delhi
+    address: Shop No 5, Ground Floor, Metro Station, Shalimar Bagh, New Delhi, Delhi, 110088
+    postcode: '110088'
+    latitude: 28.701934
+    longitude: 77.16603
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-shalimar-bagh-coffee-shop-shalimar-bagh-new-delhi-489111/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-shalimar-bagh-coffee-shop-shalimar-bagh-new-delhi-489111/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-sultanpur
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Sultanpur
+    city: Delhi
+    address: Unit No 9, Ground Floor, Khasra No 253 & 254, Sultanpur, New Delhi, Delhi, 110030
+    postcode: '110030'
+    latitude: 28.500905
+    longitude: 77.16679
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-sultanpur-coffee-shop-sultanpur-new-delhi-473590/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-sultanpur-coffee-shop-sultanpur-new-delhi-473590/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-terminal-1-igi-airport
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Terminal 1, IGI Airport
+    city: Delhi
+    address: Terminal 1, Indira Gandhi International Airport, New Delhi, Delhi, 110037
+    postcode: '110037'
+    latitude: 28.56538
+    longitude: 77.12128
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-terminal-1-igi-airport-coffee-shop-indira-gandhi-international-airport-new-delhi-447277/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-terminal-1-igi-airport-coffee-shop-indira-gandhi-international-airport-new-delhi-447277/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-the-crescent
+    name: Blue Tokai Coffee Roasters Origins
+    brand: blue-tokai
+    area: The Crescent
+    city: Delhi
+    address: Plot No 1 to 7, LSC, The Crescent, Lado Sarai, New Delhi, Delhi, 110030
+    postcode: '110030'
+    latitude: 28.524635
+    longitude: 77.190556
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-origins-the-crescent-coffee-shop-lado-sarai-new-delhi-562599/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-origins-the-crescent-coffee-shop-lado-sarai-new-delhi-562599/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-vasant-kunj
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Vasant Kunj
+    city: Delhi
+    address: No C/9, Pawa Presidential Business Park, Mehrauli Mahipalpur Road, Vasant Kunj, New Delhi, Delhi, 110070
+    postcode: '110070'
+    latitude: 28.538056
+    longitude: 77.1429
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-vasant-kunj-coffee-shop-vasant-kunj-new-delhi-436745/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-vasant-kunj-coffee-shop-vasant-kunj-new-delhi-436745/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-vasant-kunj-sector-b
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Vasant Kunj Sector B
+    city: Delhi
+    address: Plot No 10, LSC, Ground Floor, Pocket 1, Vasant Kunj, Sector B, New Delhi, Delhi, 110070
+    postcode: '110070'
+    latitude: 28.524639
+    longitude: 77.159194
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-vasant-kunj-sector-b-coffee-shop-sector-b-new-delhi-532288/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-vasant-kunj-sector-b-coffee-shop-sector-b-new-delhi-532288/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-vasant-vihar
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Vasant Vihar
+    city: Delhi
+    address: No 59, PVR Priya Complex, Basant Lok, Vasant Vihar, New Delhi, Delhi, 110057
+    postcode: '110057'
+    latitude: 28.557199
+    longitude: 77.163967
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-vasant-vihar-coffee-shop-vasant-vihar-new-delhi-436754/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-vasant-vihar-coffee-shop-vasant-vihar-new-delhi-436754/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-worldmark-aerocity
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Worldmark, Aerocity
+    city: Delhi
+    address: No M/17A, Asset Area LP/1B/03, Gr Floor, Worldmark 6, Aerocity, New Delhi, Delhi, 110037
+    postcode: '110037'
+    latitude: 28.552361
+    longitude: 77.123917
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-world-mark-aerocity-coffee-shop-aerocity-new-delhi-562852/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-world-mark-aerocity-coffee-shop-aerocity-new-delhi-562852/Home
+    retrieved: 2026-12-17
+  - id: books-and-beans-cafe-ifs-apartments
+    name: Books and Beans Cafe
+    area: IFS Apartments
+    city: Delhi
+    address: G-8/9, pankaj tower, LSC -6, opposite Ahlcon public school, Delhi
+    postcode: '110091'
+    latitude: 28.607014
+    longitude: 77.290916
+    evidence: map
+    sources:
+      - overture:b871454d-8327-48ed-9c34-2eaf662988d4
+      - osm:way/1486441320
+    retrieved: 2026-12-17
+  - id: brew-and-ice-by-brown-kalkaji
+    name: Brew & Ice By Brown
+    area: Kalkaji
+    city: Delhi
+    address: Second floor, paras cinema, Delhi
+    postcode: '110019'
+    latitude: 28.547066
+    longitude: 77.251682
+    evidence: map
+    sources:
+      - overture:87b89eb1-b7cc-448b-a9a7-7ac87e2a5cbd
+    retrieved: 2026-12-17
+  - id: brewbakes-india-acharya-niketan
+    name: Brewbakes India
+    area: Acharya Niketan
+    city: Delhi
+    address: 3rd & 4th floor, Wynn Plaza, C-2, Acharya Niketan, Mayur Vihar, Delhi
+    postcode: '110091'
+    latitude: 28.605331
+    longitude: 77.296555
+    url: https://www.brewbakes.co/
+    evidence: map
+    sources:
+      - overture:9066878d-bed9-48ff-83d4-f71a9832150c
+    retrieved: 2026-12-17
+  - id: brewclan-coffee-dwarka-sector-6
+    name: Brewclan Coffee
+    area: Dwarka Sector 6
+    city: Delhi
+    address: UNIT NO. 4, LSC Market, Delhi
+    postcode: '110075'
+    latitude: 28.589918
+    longitude: 77.062904
+    url: http://brewclancoffee.com/
+    evidence: map
+    sources:
+      - overture:73a5ca51-1a28-4b67-9fca-2a902e5408a8
+    retrieved: 2026-12-17
+  - id: brimsmoderncoffee-kailash-colony
+    name: Brimsmoderncoffee
+    area: Kailash Colony
+    city: Delhi
+    address: HS-7, 2nd floor, Kailash colony Market, Delhi
+    postcode: '110048'
+    latitude: 28.552485
+    longitude: 77.24184
+    evidence: map
+    sources:
+      - overture:96872096-63f2-4ad3-a532-38f30ff65054
+    retrieved: 2026-12-17
+  - id: brownie-cafe-arya-nagar
+    name: Brownie Cafe
+    area: Arya Nagar
+    city: Delhi
+    address: Arakashan Rd, Delhi
+    postcode: '110055'
+    latitude: 28.64587
+    longitude: 77.215393
+    evidence: map
+    sources:
+      - overture:9f2ca483-00bd-480b-b481-fbd3de7f0851
+      - osm:node/11633581269
+    retrieved: 2026-12-17
+  - id: buddys-espresso-rajouri-garden
+    name: Café Buddy's Espresso
+    brand: buddys-espresso
+    area: Rajouri Garden
+    city: Delhi
+    address: E-12, Delhi
+    postcode: '110027'
+    latitude: 28.641188
+    longitude: 77.126022
+    evidence: map
+    sources:
+      - overture:bb17eccf-4160-454c-bf99-1bce57a9bb88
+    retrieved: 2026-12-17
+  - id: bulls-and-beans-cafe-keshavpuram
+    name: Bulls And Beans Cafe
+    area: Keshavpuram
+    city: Delhi
+    latitude: 28.693277
+    longitude: 77.151785
+    evidence: map
+    sources:
+      - osm:node/14420016005
+    retrieved: 2026-12-17
+  - id: butter-hands-saket
+    name: Butter Hands
+    area: Saket
+    city: Delhi
+    address: Saket, New Delhi
+    evidence: guide
+    sources:
+      - https://www.realshepower.in/new-coffee-cafes-delhi-ncr-2026/
+    retrieved: 2026-12-17
+  - id: caarabi-coffee-saket
+    name: Caarabi Coffee Roasters
+    brand: caarabi-coffee
+    area: Saket
+    city: Delhi
+    address: Khasra 264, Plot, 02, Westend Marg, Delhi
+    latitude: 28.518007
+    longitude: 77.198071
+    url: http://www.caarabicoffee.com/
+    evidence: guide
+    sources:
+      - https://www.outlooktraveller.com/ot-pours/7-unique-coffee-experiences-in-delhi-you-need-to-try
+      - overture:f5097e4d-af92-40e5-bc37-7593209e9b09
+    retrieved: 2026-12-17
+  - id: cafe-coffee-bar-dwarka-sector-12
+    name: Cafe Coffee Bar
+    area: Dwarka Sector 12
+    city: Delhi
+    address: 1st floor, Cafe Coffee Bar, City Centre Mall, Delhi
+    postcode: '110078'
+    latitude: 28.592484
+    longitude: 77.040745
+    evidence: map
+    sources:
+      - overture:51e6e6fe-1de3-46f3-92e1-fb2348882563
+      - osm:node/12647146207
+    retrieved: 2026-12-17
+  - id: cafe-coffee-day-awwa-complex-chanakyapuri
+    name: Café Coffee Day
+    brand: cafe-coffee-day
+    area: AWWA Complex, Chanakyapuri
+    city: Delhi
+    address: Pallavi Awwa Complex Opposite Taj Palace Hotel Chanakyapuri, New Delhi 110001
+    postcode: '110001'
+    latitude: 28.595247
+    longitude: 77.171954
+    evidence: official
+    sources:
+      - https://www.cafecoffeeday.com/store-locator/delhi/new-delhi/chanakya-puri/awwa-complex
+    retrieved: 2026-12-17
+  - id: cafe-coffee-day-akshardham-metro-station
+    name: Café Coffee Day
+    brand: cafe-coffee-day
+    area: Akshardham Metro Station
+    city: Delhi
+    address: Shop No G 08 & G 09 Parsvanath Mall, Akshardham Metro Station, Delhi 110092
+    postcode: '110092'
+    latitude: 28.617869
+    longitude: 77.279468
+    evidence: official
+    sources:
+      - https://www.cafecoffeeday.com/store-locator/delhi/delhi/akshardham/akshardham
+    retrieved: 2026-12-17
+  - id: cafe-coffee-day-ashirwad-chowk-dwarka
+    name: Café Coffee Day
+    brand: cafe-coffee-day
+    area: Ashirwad Chowk, Dwarka
+    city: Delhi
+    address: Shop No. 11, Sector 5 Road Ashirwad Chowk, Dwarka, Delhi 110075
+    postcode: '110075'
+    evidence: official
+    sources:
+      - https://www.cafecoffeeday.com/store-locator/delhi/delhi/dwarka/ashirwad-chowk-2
+    retrieved: 2026-12-17
+  - id: cafe-coffee-day-connaught-place
+    name: The Square - Connaught Place
+    brand: cafe-coffee-day
+    area: Connaught Place
+    city: Delhi
+    address: Atma Ram House C 14, First Floor, C Block, Connaught Place, Delhi 110001
+    postcode: '110001'
+    latitude: 28.634225
+    longitude: 77.224981
+    evidence: official
+    sources:
+      - https://www.cafecoffeeday.com/store-locator/delhi/delhi/connaught-place/connaught-place-4
+    retrieved: 2026-12-17
+  - id: cafe-coffee-day-connaught-place-b-block
+    name: Café Coffee Day
+    brand: cafe-coffee-day
+    area: Connaught Place, B Block
+    city: Delhi
+    address: B-28, Upper Ground Floor Inner Circle, B Block, Connaught Place, Delhi 110001
+    postcode: '110001'
+    evidence: official
+    sources:
+      - https://www.cafecoffeeday.com/store-locator/delhi/delhi/connaught-place/b-block-cp
+    retrieved: 2026-12-17
+  - id: cafe-coffee-day-cross-river-mall
+    name: Café Coffee Day
+    brand: cafe-coffee-day
+    area: Cross River Mall
+    city: Delhi
+    address: Central Business Cross River Mall, Plot No. 9b & 9c, Delhi 110032
+    postcode: '110032'
+    evidence: official
+    sources:
+      - https://www.cafecoffeeday.com/store-locator/delhi/delhi/shahdara/inside-cross-river-mall
+    retrieved: 2026-12-17
+  - id: cafe-coffee-day-crown-plaza-rohini-sector-10
+    name: Café Coffee Day
+    brand: cafe-coffee-day
+    area: Crown Plaza, Rohini Sector 10
+    city: Delhi
+    address: FFF Crown Plaza, Plot Number 3B1 Bhagawan Mahavir Marg, Sector 10, Rohini, New Delhi 110085
+    postcode: '110085'
+    evidence: official
+    sources:
+      - https://www.cafecoffeeday.com/store-locator/delhi/new-delhi/shopper-stop-rohini
+    retrieved: 2026-12-17
+  - id: cafe-coffee-day-dwarka
+    name: Café Coffee Day
+    brand: cafe-coffee-day
+    area: Dwarka
+    city: Delhi
+    address: Aggarwal Shopping Centre Golak Dham Market Sector 10 Dwarka, Dwarka, Delhi 110075
+    postcode: '110075'
+    evidence: official
+    sources:
+      - https://www.cafecoffeeday.com/store-locator/delhi/delhi/dwarka/dwarka
+    retrieved: 2026-12-17
+  - id: cafe-coffee-day-fortis-hospital
+    name: Café Coffee Day
+    brand: cafe-coffee-day
+    area: Fortis Hospital
+    city: Delhi
+    address: Ground Floor, Fortis Hospital, Shalimar Bagh near Khela Godown, Delhi 110088
+    postcode: '110088'
+    latitude: 28.71011
+    longitude: 77.169839
+    evidence: official
+    sources:
+      - https://www.cafecoffeeday.com/store-locator/delhi/delhi/shalimar-bagh/fortis-hospital
+    retrieved: 2026-12-17
+  - id: cafe-coffee-day-gopinath-bazaar
+    name: Café Coffee Day
+    brand: cafe-coffee-day
+    area: Gopinath Bazaar
+    city: Delhi
+    address: 1B, Ground Floor, Gopinath Bazaar Shastri Bazaar, Delhi Cantt, Delhi 110010
+    postcode: '110010'
+    latitude: 28.597999
+    longitude: 77.132589
+    evidence: official
+    sources:
+      - https://www.cafecoffeeday.com/store-locator/delhi/delhi/delhi-cantonment/gopinath-bazaar
+    retrieved: 2026-12-17
+  - id: cafe-coffee-day-green-park-main
+    name: Café Coffee Day
+    brand: cafe-coffee-day
+    area: Green Park Main
+    city: Delhi
+    address: S-34, Green Park Main Market, Delhi 110016
+    postcode: '110016'
+    latitude: 28.5562
+    longitude: 77.202183
+    evidence: official
+    sources:
+      - https://www.cafecoffeeday.com/store-locator/delhi/delhi/green-park/green-park-main
+      - overture:9e00941c-f004-4d73-87d1-b32fb2c17734
+    retrieved: 2026-12-17
+  - id: cafe-coffee-day-hotel-chorus-connaught-place
+    name: Café Coffee Day
+    brand: cafe-coffee-day
+    area: Hotel Chorus, Connaught Place
+    city: Delhi
+    address: Hotel Chorus, First Floor, B Block, Inner Circle, Connaught Place, Delhi 110011
+    postcode: '110011'
+    latitude: 28.633839
+    longitude: 77.218884
+    evidence: official
+    sources:
+      - https://www.cafecoffeeday.com/store-locator/delhi/delhi/connaught-place/hotel-chorus-new-delhi
+    retrieved: 2026-12-17
+  - id: cafe-coffee-day-hotel-le-cadre
+    name: Café Coffee Day
+    brand: cafe-coffee-day
+    area: Hotel Le Cadre
+    city: Delhi
+    address: E23, Ground Floor, Hotel Le Cadre Block E, East Of Kailash, Delhi 110065
+    postcode: '110065'
+    latitude: 28.555118
+    longitude: 77.242419
+    evidence: official
+    sources:
+      - https://www.cafecoffeeday.com/store-locator/delhi/delhi/east-kailash/hotel-le-cadre
+    retrieved: 2026-12-17
+  - id: cafe-coffee-day-iit
+    name: Café Coffee Day
+    brand: cafe-coffee-day
+    area: IIT
+    city: Delhi
+    address: Exhibition Hall IIT Delhi, Delhi 110016
+    postcode: '110016'
+    evidence: official
+    sources:
+      - https://www.cafecoffeeday.com/store-locator/delhi/delhi/indian-institute-technology/inside-iit-1
+    retrieved: 2026-12-17
+  - id: cafe-coffee-day-janakpuri
+    name: Café Coffee Day
+    brand: cafe-coffee-day
+    area: Janakpuri
+    city: Delhi
+    address: Block B 2B/14, Janakpuri, Delhi 110058
+    postcode: '110058'
+    latitude: 28.633032
+    longitude: 77.090443
+    evidence: official
+    sources:
+      - https://www.cafecoffeeday.com/store-locator/delhi/delhi-2
+      - overture:d1ae47d0-6664-449d-98f4-96f1644dbd42
+    retrieved: 2026-12-17
+  - id: cafe-coffee-day-janakpuri-2
+    name: Café Coffee Day
+    brand: cafe-coffee-day
+    area: Janakpuri
+    city: Delhi
+    address: C3-78, Major P Srikumar Marg Block C3A, Block C3, Janakpuri, Delhi 110058
+    postcode: '110058'
+    latitude: 28.615732
+    longitude: 77.087963
+    evidence: official
+    sources:
+      - https://www.cafecoffeeday.com/store-locator/delhi/delhi/janakpuri/janakpuri-0
+      - overture:025361d2-24fd-4722-8f80-c805f1b0a767
+    retrieved: 2026-12-17
+  - id: cafe-coffee-day-janpath
+    name: The Square - Janpath
+    brand: cafe-coffee-day
+    area: Janpath
+    city: Delhi
+    address: 44, Ground Floor, Tolstoy Road Janpath, Connaught Place, Delhi 110001
+    postcode: '110001'
+    latitude: 28.626719
+    longitude: 77.219643
+    evidence: official
+    sources:
+      - https://www.cafecoffeeday.com/store-locator/delhi/delhi/janpath/janpath-2
+    retrieved: 2026-12-17
+  - id: cafe-coffee-day-kamla-nagar
+    name: Café Coffee Day
+    brand: cafe-coffee-day
+    area: Kamla Nagar
+    city: Delhi
+    address: Building No 26B/1 & 27 A/1 Jawahar Nagar, Kamla Nagar, Delhi 110010
+    postcode: '110010'
+    latitude: 28.520256
+    longitude: 77.25642
+    evidence: official
+    sources:
+      - https://www.cafecoffeeday.com/store-locator/delhi/delhi/kamlanagar
+      - overture:5a558fba-762f-4806-93b1-8e5a8380447f
+    retrieved: 2026-12-17
+  - id: cafe-coffee-day-lajpat-nagar
+    name: Café Coffee Day
+    brand: cafe-coffee-day
+    area: Lajpat Nagar
+    city: Delhi
+    address: A-10, Lajpath Nagar Part-2, Delhi 110024
+    postcode: '110024'
+    latitude: 28.569843
+    longitude: 77.238611
+    evidence: official
+    sources:
+      - https://www.cafecoffeeday.com/store-locator/delhi/delhi-1
+    retrieved: 2026-12-17
+  - id: cafe-coffee-day-mandi-house
+    name: Café Coffee Day
+    brand: cafe-coffee-day
+    area: Mandi House
+    city: Delhi
+    address: Shop No 49, Plot 7, Block 205 C, Tansen Marg Next to Annakoot, Mandi House, New Delhi 110001
+    postcode: '110001'
+    latitude: 28.629492
+    longitude: 77.232787
+    evidence: official
+    sources:
+      - https://www.cafecoffeeday.com/store-locator/delhi/new-delhi-0
+    retrieved: 2026-12-17
+  - id: cafe-coffee-day-mansarovar-garden
+    name: Café Coffee Day
+    brand: cafe-coffee-day
+    area: Mansarovar Garden
+    city: Delhi
+    address: B -158, Mansarovar Garden Kirti Nagar, Delhi 110015
+    postcode: '110015'
+    latitude: 28.641724
+    longitude: 77.135882
+    evidence: official
+    sources:
+      - https://www.cafecoffeeday.com/store-locator/delhi/delhi/kirti-nagar/mansarovar-garden
+    retrieved: 2026-12-17
+  - id: cafe-coffee-day-new-friends-colony
+    name: Café Coffee Day
+    brand: cafe-coffee-day
+    area: New Friends Colony
+    city: Delhi
+    address: 14, Community Center, Ground Floor New Friends Colony, Delhi 110065
+    postcode: '110065'
+    latitude: 28.562661
+    longitude: 77.268968
+    evidence: official
+    sources:
+      - https://www.cafecoffeeday.com/store-locator/delhi/delhi-0
+    retrieved: 2026-12-17
+  - id: cafe-coffee-day-old-rajendra-nagar
+    name: Café Coffee Day
+    brand: cafe-coffee-day
+    area: Old Rajendra Nagar
+    city: Delhi
+    address: 5/54, Ground Floor, Old Rajendra Nagar Shankar Road, Delhi 110060
+    postcode: '110060'
+    evidence: official
+    sources:
+      - https://www.cafecoffeeday.com/store-locator/delhi/delhi/old-rajendra-nagar/old-rajendra-nagar
+    retrieved: 2026-12-17
+  - id: cafe-coffee-day-psri-hospital
+    name: Café Coffee Day
+    brand: cafe-coffee-day
+    area: PSRI Hospital
+    city: Delhi
+    address: PSRI Hospital, Ground Floor Sheikh Sarai, Delhi 110017
+    postcode: '110017'
+    evidence: official
+    sources:
+      - https://www.cafecoffeeday.com/store-locator/delhi/delhi/sheikh-sarai/sheikh-sarai
+    retrieved: 2026-12-17
+  - id: cafe-coffee-day-paschim-vihar
+    name: Café Coffee Day
+    brand: cafe-coffee-day
+    area: Paschim Vihar
+    city: Delhi
+    address: A3/320, Jwala Heri Market, Paschim Vihar, Delhi 110063
+    postcode: '110063'
+    evidence: official
+    sources:
+      - https://www.cafecoffeeday.com/store-locator/delhi/delhi/paschim-vihar/paschim-vihar
+    retrieved: 2026-12-17
+  - id: cafe-coffee-day-prashant-vihar
+    name: Café Coffee Day
+    brand: cafe-coffee-day
+    area: Prashant Vihar
+    city: Delhi
+    address: 36 & 37, Opposite CRPF Public School, Sector 14 Prashant Vihar, Delhi 110085
+    postcode: '110085'
+    evidence: official
+    sources:
+      - https://www.cafecoffeeday.com/store-locator/delhi/delhi/rohini/prashanth-vihar
+    retrieved: 2026-12-17
+  - id: cafe-coffee-day-rajiv-chowk-metro-station
+    name: Café Coffee Day
+    brand: cafe-coffee-day
+    area: Rajiv Chowk Metro Station
+    city: Delhi
+    address: RCK 02 Rajiv Chowk Metro Station, Delhi 110001
+    postcode: '110001'
+    latitude: 28.632949
+    longitude: 77.21916
+    evidence: official
+    sources:
+      - https://www.cafecoffeeday.com/store-locator/delhi/delhi/rajiv-chowk/rajiv-chowk-metro-station-1
+    retrieved: 2026-12-17
+  - id: cafe-coffee-day-rajouri-garden
+    name: Café Coffee Day
+    brand: cafe-coffee-day
+    area: Rajouri Garden
+    city: Delhi
+    address: Building No 13/57, J Block Rajouri Garden, Delhi 110027
+    postcode: '110027'
+    latitude: 28.639749
+    longitude: 77.118165
+    evidence: official
+    sources:
+      - https://www.cafecoffeeday.com/store-locator/delhi/delhi-4
+    retrieved: 2026-12-17
+  - id: cafe-coffee-day-regal-building
+    name: Café Coffee Day
+    brand: cafe-coffee-day
+    area: Regal Building
+    city: Delhi
+    address: Ground Floor, Regal Building Connaught Place, Delhi 110001
+    postcode: '110001'
+    latitude: 28.631751
+    longitude: 77.216819
+    evidence: official
+    sources:
+      - https://www.cafecoffeeday.com/store-locator/delhi/delhi/connaught-place/regal-building
+    retrieved: 2026-12-17
+  - id: cafe-coffee-day-rohini-city-centre
+    name: Café Coffee Day
+    brand: cafe-coffee-day
+    area: Rohini City Centre
+    city: Delhi
+    address: Plot No-1B3, Twin District Center Sector 10, Rohini, Delhi 110085
+    postcode: '110085'
+    latitude: 28.71696
+    longitude: 77.114614
+    evidence: official
+    sources:
+      - https://www.cafecoffeeday.com/store-locator/delhi/delhi/rohini/rohini-city-center
+    retrieved: 2026-12-17
+  - id: cafe-coffee-day-sarita-vihar
+    name: Café Coffee Day
+    brand: cafe-coffee-day
+    area: Sarita Vihar
+    city: Delhi
+    address: Cross Shop no 14, DDA Market Sarita Vihar, New Delhi 110076
+    postcode: '110076'
+    evidence: official
+    sources:
+      - https://www.cafecoffeeday.com/store-locator/delhi/new-delhi/sarita-vihar/sarita-vihar-1
+    retrieved: 2026-12-17
+  - id: cafe-coffee-day-shanti-niketan
+    name: Café Coffee Day
+    brand: cafe-coffee-day
+    area: Shanti Niketan
+    city: Delhi
+    address: Ground Floor, DDA Market Shanti Niketan, Delhi 110044
+    postcode: '110044'
+    latitude: 28.577274
+    longitude: 77.168524
+    evidence: official
+    sources:
+      - https://www.cafecoffeeday.com/store-locator/delhi/delhi/moti-bagh/dda-market
+    retrieved: 2026-12-17
+  - id: cafe-coffee-day-star-city-mall
+    name: Café Coffee Day
+    brand: cafe-coffee-day
+    area: Star City Mall
+    city: Delhi
+    address: 33 Ground Floor, Star City Mall Mayur Place, Mayur Vihar I, New Delhi 110091
+    postcode: '110091'
+    latitude: 28.592657
+    longitude: 77.296436
+    evidence: official
+    sources:
+      - https://www.cafecoffeeday.com/store-locator/delhi/new-delhi/mayur-vihar/star-city-mall
+    retrieved: 2026-12-17
+  - id: cafe-coffee-day-vasant-square-mall
+    name: Café Coffee Day - Vasant Square Mall
+    brand: cafe-coffee-day
+    area: Vasant Square Mall
+    city: Delhi
+    address: Vasant square Mall Plot No A Community Center Sector-B, Vasant Kunj, Delhi 110070
+    postcode: '110070'
+    latitude: 28.52564
+    longitude: 77.156792
+    evidence: official
+    sources:
+      - https://www.cafecoffeeday.com/store-locator/delhi/delhi/vasant-kunj/vasant-square-mall
+    retrieved: 2026-12-17
+  - id: cafe-coffee-day-vishal-enclave
+    name: Café Coffee Day
+    brand: cafe-coffee-day
+    area: Vishal Enclave
+    city: Delhi
+    address: 24 Block A, Vishal Enclave, Rajouri Garden, Delhi 110027
+    postcode: '110027'
+    latitude: 28.648984
+    longitude: 77.12184
+    evidence: official
+    sources:
+      - https://www.cafecoffeeday.com/store-locator/delhi/delhi-3
+    retrieved: 2026-12-17
+  - id: cafe-crew-brew-keshavpuram
+    name: Cafe Crew Brew
+    brand: cafe-crew-brew
+    area: Keshavpuram
+    city: Delhi
+    latitude: 28.693342
+    longitude: 77.151214
+    evidence: map
+    sources:
+      - osm:node/13410744483
+    retrieved: 2026-12-17
+  - id: cafe-crew-brew-outram-lane-kingsway-camp
+    name: Cafe Crew Brew
+    brand: cafe-crew-brew
+    area: Outram Lane, Kingsway Camp
+    city: Delhi
+    latitude: 28.6996
+    longitude: 77.20803
+    evidence: map
+    sources:
+      - osm:node/11242951119
+    retrieved: 2026-12-17
+  - id: cafe-di-milano-dwarka-sector-13
+    name: Cafe Di Milano
+    area: Dwarka Sector 13
+    city: Delhi
+    address: 97 A, Delhi
+    postcode: '110078'
+    latitude: 28.59787
+    longitude: 77.034988
+    evidence: map
+    sources:
+      - overture:7c2d4633-cc3a-4162-96e0-80b30b9baa9d
+    retrieved: 2026-12-17
+  - id: cafe-dosti-said-ul-ajaib
+    name: Cafe Dosti
+    area: Said-ul-Ajaib
+    city: Delhi
+    address: Khasra 258, Lane Number 3, New Delhi
+    postcode: '110068'
+    latitude: 28.517282
+    longitude: 77.200063
+    evidence: map
+    sources:
+      - osm:node/4869113617
+    retrieved: 2026-12-17
+  - id: cafe-espresso-igi-airport-terminal-2
+    name: Cafe Espresso
+    area: IGI Airport Terminal 2
+    city: Delhi
+    address: Terminal 2 Departure Rd, Delhi
+    postcode: '110037'
+    latitude: 28.558704
+    longitude: 77.086422
+    evidence: map
+    sources:
+      - overture:16568fbb-b145-4348-b0bb-d751cb2850c4
+    retrieved: 2026-12-17
+  - id: cafe-festa-paharganj
+    name: Cafe Festa
+    area: Paharganj
+    city: Delhi
+    address: 1832 Laxmi Narain Street, Chuna Mandi, Paharganj, Delhi
+    postcode: '110055'
+    latitude: 28.641058
+    longitude: 77.210289
+    url: http://www.Cafefesta.com/
+    evidence: map
+    sources:
+      - overture:dc086e94-2f38-48ad-b25b-f8c07e436d2d
+    retrieved: 2026-12-17
+  - id: cafe-maka-mehrauli
+    name: Cafe Maka
+    area: Mehrauli
+    city: Delhi
+    address: Ambawatta One, Mehrauli, Delhi
+    postcode: '110030'
+    latitude: 28.526987
+    longitude: 77.184772
+    evidence: map
+    sources:
+      - overture:3c684e01-5f7f-4dc5-ad91-bb2247533c10
+    retrieved: 2026-12-17
+  - id: cafe-walias-karkarduma
+    name: Café Walias
+    area: Karkarduma
+    city: Delhi
+    address: 120, Delhi
+    postcode: '110092'
+    latitude: 28.646679
+    longitude: 77.301216
+    evidence: map
+    sources:
+      - overture:fd31863b-0d8a-4a95-a48a-489a99702c6e
+    retrieved: 2026-12-17
+  - id: cafesaka-ai-safdarjung-enclave
+    name: CafeSāka.ai
+    area: Safdarjung Enclave
+    city: Delhi
+    address: Safdarjung Enclave House No227, 4, Delhi
+    postcode: '110029'
+    latitude: 28.561949
+    longitude: 77.196552
+    evidence: map
+    sources:
+      - overture:35d9ce47-3eca-4105-a4f9-49908f575e96
+    retrieved: 2026-12-17
+  - id: caffena-coffee-sant-nagar
+    name: Caffena Coffee
+    area: Sant Nagar
+    city: Delhi
+    address: 202, 2nd Floor, Chandi Plaza, 234-A, Delhi
+    postcode: '110065'
+    latitude: 28.555628
+    longitude: 77.24794
+    url: https://caffenacoffee.com/
+    evidence: map
+    sources:
+      - overture:ad865e82-b16d-481b-b01a-5606d8a98cc5
+    retrieved: 2026-12-17
+  - id: canabeans-coffee-dlf-avenue-saket
+    name: Canabeans Coffee
+    area: DLF Avenue, Saket
+    city: Delhi
+    address: DLF AVENUE, Delhi
+    postcode: '110017'
+    evidence: map
+    sources:
+      - overture:2df8a28e-8719-4a37-87e5-818b9efc5080
+    retrieved: 2026-12-17
+  - id: capital-coffee-dwarka-sector-7
+    name: Capital Coffee
+    area: Dwarka Sector 7
+    city: Delhi
+    latitude: 28.585271
+    longitude: 77.067227
+    evidence: map
+    sources:
+      - osm:node/12620240426
+    retrieved: 2026-12-17
+  - id: cascara-coffee-keshavpuram
+    name: Cascara Coffee
+    brand: cascara-coffee
+    area: Keshavpuram
+    city: Delhi
+    latitude: 28.693571
+    longitude: 77.150666
+    evidence: map
+    sources:
+      - osm:node/14420016014
+    retrieved: 2026-12-17
+  - id: cascara-coffee-subhash-nagar
+    name: Cascara Coffee
+    brand: cascara-coffee
+    area: Subhash Nagar
+    city: Delhi
+    address: 2/10, Subhash Nagar, Near by BANK OF BARODA, Delhi
+    postcode: '110027'
+    latitude: 28.639183
+    longitude: 77.1078
+    evidence: map
+    sources:
+      - overture:d7ce3b9f-9fe1-4d77-8985-3a4dfae83b63
+    retrieved: 2026-12-17
+  - id: chai-coffee-chronicles-vasundhara-enclave
+    name: Chai Coffee Chronicles
+    area: Vasundhara Enclave
+    city: Delhi
+    latitude: 28.601162
+    longitude: 77.32247
+    evidence: map
+    sources:
+      - osm:node/12771627767
+    retrieved: 2026-12-17
+  - id: chelvies-connaught-place
+    name: Chelvies Coffee
+    brand: chelvies
+    area: Connaught Place
+    city: Delhi
+    address: 6, Connaught Place
+    postcode: '110001'
+    latitude: 28.631694
+    longitude: 77.222189
+    evidence: map
+    sources:
+      - osm:node/5647754302
+    retrieved: 2026-12-17
+  - id: chiagos-coffee-and-co-subhash-nagar
+    name: Chiagos Coffee and Co.
+    area: Subhash Nagar
+    city: Delhi
+    address: Shop No 5, DDA-LIG Market, Delhi
+    postcode: '110027'
+    latitude: 28.639305
+    longitude: 77.115185
+    evidence: map
+    sources:
+      - overture:f308aea6-feee-4d82-8d1d-a52f29067115
+    retrieved: 2026-12-17
+  - id: chords-and-coffee-gulmohar-enclave
+    name: Chords and Coffee
+    area: Gulmohar Enclave
+    city: Delhi
+    address: Gulmohar Commercial Complex, G-4/17 C, Delhi
+    postcode: '110049'
+    latitude: 28.557886
+    longitude: 77.208248
+    evidence: map
+    sources:
+      - overture:fd40b4bf-f823-4b67-a9d4-dbac97fae24f
+    retrieved: 2026-12-17
+  - id: cofe-paschim-vihar
+    name: COFE कला
+    area: Paschim Vihar
+    city: Delhi
+    address: B-1, DDA Market, Paschim Vihar, Delhi
+    postcode: '110063'
+    latitude: 28.670103
+    longitude: 77.108681
+    url: http://cofekala.com/
+    evidence: map
+    sources:
+      - overture:e1c517c9-2cac-45b7-9818-7139b90cf81f
+    retrieved: 2026-12-17
+  - id: coffee-bean-tea-leaf-igi-airport-terminal-3
+    name: The Coffee Bean & Tea Leaf
+    brand: coffee-bean-tea-leaf
+    area: IGI Airport Terminal 3
+    city: Delhi
+    address: Indira Gandhi Int'l Airport, New Udaan Bhawan, Terminal 3, OTP ATC Complex, International Terminal, Delhi
+    postcode: '110037'
+    latitude: 28.555307
+    longitude: 77.083565
+    url: http://www.coffeebean.com
+    evidence: map
+    sources:
+      - overture:91f2ad39-bd58-4796-bd1a-46ec4093048f
+      - osm:node/10869895051
+    retrieved: 2026-12-17
+  - id: coffee-bean-tea-leaf-malcha-marg
+    name: The Coffee Bean & Tea Leaf
+    brand: coffee-bean-tea-leaf
+    area: Malcha Marg
+    city: Delhi
+    address: 19/48, Malcha Marg, New Delhi
+    postcode: '110021'
+    latitude: 28.601542
+    longitude: 77.186909
+    evidence: map
+    sources:
+      - overture:1c2a4046-532d-4113-b930-5f8c99530d2a
+    retrieved: 2026-12-17
+  - id: coffee-bean-tea-leaf-select-citywalk-saket
+    name: The Coffee Bean & Tea Leaf
+    brand: coffee-bean-tea-leaf
+    area: Select Citywalk, Saket
+    city: Delhi
+    address: Select Citywalk Mall, Delhi
+    postcode: '110017'
+    latitude: 28.528625
+    longitude: 77.219402
+    url: http://www.coffeebean.com
+    evidence: map
+    sources:
+      - overture:19dbafe7-c59b-4b52-bf04-65f7cf5e8e2c
+    retrieved: 2026-12-17
+  - id: coffee-bean-tea-leaf-tagore-garden
+    name: The Coffee Bean & Tea Leaf
+    brand: coffee-bean-tea-leaf
+    area: Tagore Garden
+    city: Delhi
+    address: Shop No. 8 .And 9, Tagore Garden, Delhi
+    postcode: '110018'
+    latitude: 28.64258
+    longitude: 77.106316
+    url: http://coffeebean.com
+    evidence: map
+    sources:
+      - overture:0db4c0a3-415d-41da-b8b9-052fa87b8cc1
+    retrieved: 2026-12-17
+  - id: coffee-bond-greater-kailash-i
+    name: Coffee Bond
+    brand: coffee-bond
+    area: Greater Kailash I
+    city: Delhi
+    address: Greater Kailash I, New Delhi
+    evidence: guide
+    sources:
+      - https://www.timeout.com/delhi/restaurants/the-best-coffee-shops-in-delhi
+    retrieved: 2026-12-17
+  - id: coffee-bond-uday-park
+    name: Coffee Bond
+    brand: coffee-bond
+    area: Uday Park
+    city: Delhi
+    address: Shop No. 4 Local Shopping Complex, Delhi
+    latitude: 28.560356
+    longitude: 77.218121
+    evidence: guide
+    sources:
+      - https://www.timeout.com/delhi/restaurants/the-best-coffee-shops-in-delhi
+      - overture:e743d302-7ec7-470e-af0b-c7ce6cb950da
+    retrieved: 2026-12-17
+  - id: coffee-break-jaipur-estate
+    name: Coffee Break
+    area: Jaipur Estate
+    city: Delhi
+    latitude: 28.59086
+    longitude: 77.25638
+    evidence: map
+    sources:
+      - osm:node/11771960426
+    retrieved: 2026-12-17
+  - id: coffee-cafe-9-khirki
+    name: Coffee Cafe 9
+    area: Khirki
+    city: Delhi
+    address: 143, Delhi
+    postcode: '110017'
+    latitude: 28.531712
+    longitude: 77.218708
+    evidence: map
+    sources:
+      - overture:5852839a-d818-446e-b335-95915e172c83
+      - osm:node/5960820194
+    retrieved: 2026-12-17
+  - id: coffee-dates-subhash-nagar
+    name: Coffee Dates
+    area: Subhash Nagar
+    city: Delhi
+    address: Major Sudesh Kumar Marg, Delhi
+    postcode: '110027'
+    latitude: 28.639488
+    longitude: 77.117077
+    evidence: map
+    sources:
+      - overture:f9fe62b7-8cd6-4273-afd9-eecc18e6bd03
+    retrieved: 2026-12-17
+  - id: coffee-home-connaught-place
+    name: Coffee-Home
+    area: Connaught Place
+    city: Delhi
+    address: 262 BK, Baba Kharak Singh Rd, New Delhi
+    postcode: '110001'
+    latitude: 28.631062
+    longitude: 77.21476
+    evidence: map
+    sources:
+      - overture:4c235b2b-6e4a-487e-ac29-b0cb88aea072
+      - osm:node/5792048841
+    retrieved: 2026-12-17
+  - id: coffee-house-bindapur-uttam-nagar
+    name: Coffee House Bindapur
+    area: Uttam Nagar
+    city: Delhi
+    address: E-506, Street Number 78, Uttam Vihar, Block D, Uttam Nagar, Bindapur, New Delhi
+    postcode: '110059'
+    latitude: 28.607872
+    longitude: 77.066418
+    evidence: map
+    sources:
+      - osm:way/952523127
+      - overture:ce96cea2-b60d-4ae1-812f-f88b1ea068b2
+    retrieved: 2026-12-17
+  - id: coffee-n-muchos-amar-colony
+    name: COFFEE n MUCHOS
+    area: Amar Colony
+    city: Delhi
+    address: E-139, opposite TAGORE PUBLIC SCHOOL, Delhi
+    postcode: '110024'
+    latitude: 28.559687
+    longitude: 77.242786
+    evidence: map
+    sources:
+      - overture:9f215ffc-1c30-41cd-a1b0-a1ddbc544606
+    retrieved: 2026-12-17
+  - id: coffee-up-hudson-lane
+    name: Coffee Up
+    area: Hudson Lane
+    city: Delhi
+    address: Ground floor, F-15, opp. NDPL office, Delhi
+    latitude: 28.693438
+    longitude: 77.204674
+    evidence: guide
+    sources:
+      - https://www.timeout.com/delhi/restaurants/the-best-coffee-shops-in-delhi
+      - overture:f2f0f4c4-44fc-44a5-ae00-6265205c43e2
+    retrieved: 2026-12-17
+  - id: coffees-and-cookies-vinobapuri
+    name: Coffees And Cookies
+    area: Vinobapuri
+    city: Delhi
+    latitude: 28.568842
+    longitude: 77.247843
+    evidence: map
+    sources:
+      - osm:node/12208686739
+    retrieved: 2026-12-17
+  - id: coffeeshop-company-sudarshan-park
+    name: Coffeeshop Company
+    area: Sudarshan Park
+    city: Delhi
+    address: 19/C Chaudhary Balbir Singh Marg, Delhi
+    postcode: '110026'
+    latitude: 28.663921
+    longitude: 77.125175
+    url: https://coffeeshopcompany.co.in/
+    evidence: map
+    sources:
+      - overture:854b5918-e88b-4a5f-af92-240252f95067
+      - overture:80ea37c6-a6e0-4f7a-bb6f-155f2c3b40ea
+    retrieved: 2026-12-17
+  - id: coffeewala-roasters-khanpur
+    name: Coffeewala Roasters
+    area: Khanpur
+    city: Delhi
+    address: D 38-39, Devli Rd, Delhi
+    postcode: '110080'
+    latitude: 28.508224
+    longitude: 77.233013
+    evidence: map
+    sources:
+      - overture:1d90e0b8-3e96-4292-94fb-eac86b00668d
+    retrieved: 2026-12-17
+  - id: common-time-khan-market
+    name: Common Time
+    brand: common-time
+    area: Khan Market
+    city: Delhi
+    address: Second Floor, 34, Khan Market, New Delhi 110003
+    postcode: '110003'
+    evidence: guide
+    sources:
+      - https://www.timeout.com/delhi/restaurants/the-best-coffee-shops-in-delhi
+    retrieved: 2026-12-17
+  - id: common-time-lodi-colony
+    name: Common Time
+    brand: common-time
+    area: Lodi Colony
+    city: Delhi
+    address: Shop no, 2 & 3, Meherchand Market, Lodi Colony, New Delhi, Delhi 110003, Delhi
+    postcode: '110003'
+    latitude: 28.585835
+    longitude: 77.226414
+    url: http://commontime.in/
+    evidence: guide
+    sources:
+      - https://www.timeout.com/delhi/restaurants/the-best-coffee-shops-in-delhi
+      - overture:ddc8a863-ac42-43f7-b62b-8d98f101fee8
+    retrieved: 2026-12-17
+  - id: common-time-vasant-vihar
+    name: Common Time
+    brand: common-time
+    area: Vasant Vihar
+    city: Delhi
+    address: 5 Community Centre, New Delhi
+    latitude: 28.557785
+    longitude: 77.164497
+    evidence: guide
+    sources:
+      - https://www.timeout.com/delhi/restaurants/the-best-coffee-shops-in-delhi
+      - overture:ef127dcd-0d35-42b5-b582-5590311f305f
+    retrieved: 2026-12-17
+  - id: conscious-coffee-cravings-hauz-khas
+    name: Conscious Coffee Cravings
+    area: Hauz Khas
+    city: Delhi
+    address: 27A FF, Hauz Khas Village Road, New Delhi
+    postcode: '110016'
+    latitude: 28.553812
+    longitude: 77.194684
+    evidence: map
+    sources:
+      - osm:node/13377823628
+    retrieved: 2026-12-17
+  - id: cortasso-1aq-mehrauli
+    name: Cortasso
+    brand: cortasso
+    area: 1AQ, Mehrauli
+    city: Delhi
+    address: 1 AQ, near Qutab Minar, Delhi
+    latitude: 28.526239
+    longitude: 77.188213
+    url: https://www.cortasso.com/
+    evidence: guide
+    sources:
+      - https://www.timeout.com/delhi/restaurants/the-best-coffee-shops-in-delhi
+      - overture:c9b9929c-735f-4eea-88c7-b5684e00b81e
+    retrieved: 2026-12-17
+  - id: cortasso-sunder-nursery
+    name: Cortasso
+    brand: cortasso
+    area: Sunder Nursery
+    city: Delhi
+    address: Cortasso Coffee & Bake House Site Musem, World Heritage, Sunder Nursery, Nizamuddin, Humayun's Tomb New Delhi, Delhi
+    latitude: 28.592113
+    longitude: 77.2416
+    evidence: guide
+    sources:
+      - https://www.timeout.com/delhi/restaurants/the-best-coffee-shops-in-delhi
+      - overture:0a4edaf4-a245-4f6a-9f18-cef982851f59
+    retrieved: 2026-12-17
+  - id: costa-coffee-aerocity-metro-station
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Aerocity Metro Station
+    city: Delhi
+    address: Aero city Metro station, Mahipalpur, IGI road, New Delhi, 110037
+    postcode: '110037'
+    latitude: 28.5484
+    longitude: 77.12066
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-apollo-hospital-pusa-road
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Apollo Hospital, Pusa Road
+    city: Delhi
+    address: Costa Coffee Metro Pillar No. 77, Block No. 34, Plot No. 3, Pusa Rd, opposite Bal Bharati Public School, Block 18 A, WEA, Karol Bagh, New Delhi, Delhi, 110005
+    postcode: '110005'
+    latitude: 28.6453
+    longitude: 77.19545
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-dlf-promenade-vasant-kunj
+    name: Costa Coffee
+    brand: costa-coffee
+    area: DLF Promenade, Vasant Kunj
+    city: Delhi
+    address: Costa Coffee GFK 17/ 18, DLF Promenade Mall, Vasant Kunj Delhi-110070
+    postcode: '110070'
+    latitude: 28.54271
+    longitude: 77.15552
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-igi-airport-terminal-1-arrivals
+    name: Costa Coffee
+    brand: costa-coffee
+    area: IGI Airport Terminal 1, arrivals
+    city: Delhi
+    address: IGI T1 Arrivals, New Delhi-110037
+    postcode: '110037'
+    latitude: 28.5653
+    longitude: 77.12238
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-igi-airport-terminal-3-dp10
+    name: Costa Coffee
+    brand: costa-coffee
+    area: IGI Airport Terminal 3 (DP10)
+    city: Delhi
+    address: T3, IGI International Airport New Delhi 110037
+    postcode: '110037'
+    latitude: 28.55508
+    longitude: 77.0844
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-igi-airport-terminal-3-ip07
+    name: Costa Coffee
+    brand: costa-coffee
+    area: IGI Airport Terminal 3 (IP07)
+    city: Delhi
+    address: T3, IGI International Airport New Delhi 110037
+    postcode: '110037'
+    latitude: 28.55508
+    longitude: 77.0844
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-igi-airport-terminal-3-la13
+    name: Costa Coffee
+    brand: costa-coffee
+    area: IGI Airport Terminal 3 (LA13)
+    city: Delhi
+    address: T3, IGI International Airport New Delhi 110037
+    postcode: '110037'
+    latitude: 28.55508
+    longitude: 77.0844
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-igi-airport-terminal-3-la24
+    name: Costa Coffee
+    brand: costa-coffee
+    area: IGI Airport Terminal 3 (LA24)
+    city: Delhi
+    address: T3, IGI International Airport New Delhi 110037
+    postcode: '110037'
+    latitude: 28.55508
+    longitude: 77.0844
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-igi-airport-terminal-3-ld02
+    name: Costa Coffee
+    brand: costa-coffee
+    area: IGI Airport Terminal 3 (LD02)
+    city: Delhi
+    address: T3, IGI International Airport New Delhi 110037
+    postcode: '110037'
+    latitude: 28.55508
+    longitude: 77.0844
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-igi-airport-terminal-3-metro-station
+    name: Costa Coffee
+    brand: costa-coffee
+    area: IGI Airport Terminal 3 metro station
+    city: Delhi
+    address: T3, IGI International Airport New Delhi 110037
+    postcode: '110037'
+    latitude: 28.55508
+    longitude: 77.0844
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-igi-airport-terminal-3-domestic-arrivals
+    name: Costa Coffee
+    brand: costa-coffee
+    area: IGI Airport Terminal 3, domestic arrivals
+    city: Delhi
+    address: T3 Airport New Delhi, 110037
+    postcode: '110037'
+    latitude: 28.55508
+    longitude: 77.0844
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-igi-airport-terminal-3-international-arrivals
+    name: Costa Coffee
+    brand: costa-coffee
+    area: IGI Airport Terminal 3, international arrivals
+    city: Delhi
+    address: T3, IGI International Airport New Delhi 110037
+    postcode: '110037'
+    latitude: 28.55508
+    longitude: 77.0844
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-igi-airport-terminal-3-international-pier-ip10
+    name: Costa Coffee
+    brand: costa-coffee
+    area: IGI Airport Terminal 3, international pier (IP10)
+    city: Delhi
+    address: T3, IGI International Airport New Delhi 110037
+    postcode: '110037'
+    latitude: 28.55508
+    longitude: 77.0844
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-ilbs-hospital-vasant-kunj
+    name: Costa Coffee
+    brand: costa-coffee
+    area: ILBS Hospital, Vasant Kunj
+    city: Delhi
+    address: Ground Floor, Clinical Block, Phase2, ILBS Hospital, Vasant Kunj, 110070
+    postcode: '110070'
+    latitude: 28.50642
+    longitude: 77.16497
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-janakpuri-c1
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Janakpuri C1
+    city: Delhi
+    address: Costa Coffee Janakpuri C1/113, Nr Zudio; New Delhi 110058
+    postcode: '110058'
+    latitude: 28.6194
+    longitude: 77.07935
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-omaxe-chowk-chandni-chowk
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Omaxe Chowk, Chandni Chowk
+    city: Delhi
+    address: Chandni Chowk Mall, HC Sen Marg, Chhippy Wada, Old Delhi, New Delhi, Delhi 110006
+    postcode: '110006'
+    latitude: 28.65631
+    longitude: 77.23224
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-pacific-mall-dwarka
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Pacific Mall Dwarka
+    city: Delhi
+    address: Pacific Mall Dwarka Sector 21, Metro Station, Dwarka, New Delhi-110077
+    postcode: '110077'
+    latitude: 28.5522
+    longitude: 77.0583
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-pacific-mall-jasola
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Pacific Mall, Jasola
+    city: Delhi
+    address: Pacific Mall Jasola, Near Jasola Metro Station, Gate no -2, New Delhi-110025
+    postcode: '110025'
+    latitude: 28.53721
+    longitude: 77.28309
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-pacific-mall-netaji-subhash-place
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Pacific Mall, Netaji Subhash Place
+    city: Delhi
+    address: Costa Coffee EK/GF/09 Pacific Mall, Netaji Subhash Place, Pink line, Metro Station, MRTS Station, DMRS Phase -3 Corridor, New Delhi- 110034
+    postcode: '110034'
+    latitude: 28.6946
+    longitude: 77.15424
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-prius-platinum-saket
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Prius Platinum, Saket
+    city: Delhi
+    address: Costa Coffee D3, P3B, Saket District Centre, District Centre, Sector 6, Saket, New Delhi, Delhi 110017
+    postcode: '110017'
+    latitude: 28.52733
+    longitude: 77.2178
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-vishal-cinema
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Vishal Cinema
+    city: Delhi
+    address: G 02, Vishal Cinema, Rajouri Garden, New Delhi-110027
+    postcode: '110027'
+    latitude: 28.65137
+    longitude: 77.11958
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-worldmark-3-aerocity
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Worldmark 3, Aerocity
+    city: Delhi
+    address: Wordmark-3 Aerocity, IGI, New Delhi 110037
+    postcode: '110037'
+    latitude: 28.55159
+    longitude: 77.12178
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: creme-coffee-khirki
+    name: Creme Coffee
+    area: Khirki
+    city: Delhi
+    latitude: 28.529439
+    longitude: 77.219316
+    evidence: map
+    sources:
+      - osm:node/13654074079
+    retrieved: 2026-12-17
+  - id: daily-drama-greater-kailash-ii
+    name: Daily Drama
+    area: Greater Kailash II
+    city: Delhi
+    address: Greater Kailash II, New Delhi
+    evidence: guide
+    sources:
+      - https://www.outlooktraveller.com/ot-pours/7-unique-coffee-experiences-in-delhi-you-need-to-try
+    retrieved: 2026-12-17
+  - id: delish-coffee-and-shake-rajendra-nagar
+    name: DELISH - coffee & shake
+    area: Rajendra Nagar
+    city: Delhi
+    address: 18/2, Delhi
+    postcode: '110060'
+    latitude: 28.639313
+    longitude: 77.183712
+    evidence: map
+    sources:
+      - overture:b6e4d86e-4786-4558-ba65-94f2740e9beb
+    retrieved: 2026-12-17
+  - id: depauls-janpath
+    name: Depaul's
+    area: Janpath
+    city: Delhi
+    address: 22, Janpath Bhawan, Janpath, New Delhi 110001
+    postcode: '110001'
+    latitude: 28.62891
+    longitude: 77.218349
+    evidence: guide
+    sources:
+      - https://www.timeout.com/delhi/restaurants/the-best-coffee-shops-in-delhi
+      - overture:97a5f727-ce22-4d6d-bb54-537c110a2329
+    retrieved: 2026-12-17
+  - id: depauls-coffee-saket
+    name: Depaul's Coffee
+    area: Saket
+    city: Delhi
+    latitude: 28.523618
+    longitude: 77.207056
+    evidence: map
+    sources:
+      - osm:node/6739451800
+    retrieved: 2026-12-17
+  - id: devans-khanna-market-lodi-colony
+    name: Devan's
+    brand: devans
+    area: Khanna Market, Lodi Colony
+    city: Delhi
+    address: 131, Khanna Market Road, Block D, Lodi Colony, New Delhi 110003
+    postcode: '110003'
+    latitude: 28.580212
+    longitude: 77.221958
+    url: https://www.devans.in/
+    evidence: guide
+    sources:
+      - https://www.timeout.com/delhi/restaurants/the-best-coffee-shops-in-delhi
+      - overture:c212adb8-9346-459d-a13b-b1b84093195c
+    retrieved: 2026-12-17
+  - id: diana-cold-coffee-vijay-nagar
+    name: Diana Cold Coffee
+    area: Vijay Nagar
+    city: Delhi
+    latitude: 28.689827
+    longitude: 77.201669
+    evidence: map
+    sources:
+      - osm:node/14093702374
+    retrieved: 2026-12-17
+  - id: diane-coffee-hudson-lane
+    name: Diane Coffee
+    area: Hudson Lane
+    city: Delhi
+    latitude: 28.693729
+    longitude: 77.204459
+    evidence: map
+    sources:
+      - osm:node/14105308788
+    retrieved: 2026-12-17
+  - id: dohful-kalu-sarai
+    name: Dohful Cookies & Coffee
+    brand: dohful
+    area: Kalu Sarai
+    city: Delhi
+    latitude: 28.543372
+    longitude: 77.203973
+    url: https://dohful.com/
+    evidence: map
+    sources:
+      - osm:node/12492376144
+    retrieved: 2026-12-17
+  - id: dosa-coffee-connaught-place
+    name: Dosa Coffee
+    brand: dosa-coffee
+    area: Connaught Place
+    city: Delhi
+    address: 20/90, Connaught Place, New Delhi
+    postcode: '110001'
+    latitude: 28.632759
+    longitude: 77.216097
+    evidence: map
+    sources:
+      - osm:node/13563801148
+    retrieved: 2026-12-17
+  - id: dosa-coffee-model-town
+    name: Dosa Coffee
+    brand: dosa-coffee
+    area: Model Town
+    city: Delhi
+    address: 15, Model Town Phase 2
+    postcode: '110009'
+    latitude: 28.706001
+    longitude: 77.19003
+    url: https://dosacoffee.com/
+    evidence: map
+    sources:
+      - osm:way/1476569823
+    retrieved: 2026-12-17
+  - id: dosa-coffee-shalimar-bagh
+    name: Dosa Coffee
+    brand: dosa-coffee
+    area: Shalimar Bagh
+    city: Delhi
+    latitude: 28.701511
+    longitude: 77.165541
+    evidence: map
+    sources:
+      - osm:node/13683331392
+    retrieved: 2026-12-17
+  - id: echoes-rohini-sector-14
+    name: Echoes
+    area: Rohini Sector 14
+    city: Delhi
+    latitude: 28.71396
+    longitude: 77.138341
+    evidence: map
+    sources:
+      - osm:node/13955748387
+    retrieved: 2026-12-17
+  - id: first-coffee-south-extension
+    name: First Coffee
+    area: South Extension
+    city: Delhi
+    latitude: 28.568134
+    longitude: 77.221177
+    evidence: map
+    sources:
+      - osm:node/14100919731
+    retrieved: 2026-12-17
+  - id: gatsby-coffee-company-civil-lines
+    name: Gatsby Coffee Company
+    area: Civil Lines
+    city: Delhi
+    address: 24 Raj Pur Road, Delhi
+    postcode: '110054'
+    latitude: 28.678068
+    longitude: 77.217808
+    evidence: map
+    sources:
+      - overture:e04287bf-8bd3-41d8-a95a-99bc130df43a
+    retrieved: 2026-12-17
+  - id: genre-defence-colony-market
+    name: Genre
+    area: Defence Colony Market
+    city: Delhi
+    address: Shop No -7, G/F, Defence Colony Market, Delhi
+    latitude: 28.573812
+    longitude: 77.230099
+    evidence: guide
+    sources:
+      - https://www.outlooktraveller.com/ot-pours/7-unique-coffee-experiences-in-delhi-you-need-to-try
+      - overture:6924fd83-7e99-4847-9f31-1cacba0c48cb
+    retrieved: 2026-12-17
+  - id: goodhood-speciality-roasters-panchsheel-park
+    name: GoodHood Speciality Roasters
+    area: Panchsheel Park
+    city: Delhi
+    address: Shop No. 34, Panchsheel Park Local Shopping Complex, Delhi
+    postcode: '110017'
+    latitude: 28.548029
+    longitude: 77.211266
+    evidence: map
+    sources:
+      - overture:9ebd235c-4a01-418e-9205-0c25697d7790
+    retrieved: 2026-12-17
+  - id: himalayan-coffee-house-majnu-ka-tilla
+    name: Himalayan Coffee House
+    area: Majnu Ka Tilla
+    city: Delhi
+    latitude: 28.700735
+    longitude: 77.227753
+    evidence: map
+    sources:
+      - osm:node/14349219856
+    retrieved: 2026-12-17
+  - id: honey-and-dough-bakery-coffee-house-karkarduma
+    name: Honey and Dough Bakery Coffee House
+    area: Karkarduma
+    city: Delhi
+    address: 115, Hargovind Enclave Maharishi Road, 133, Maharshi Valmiki Marg Division, Delhi
+    postcode: '110092'
+    latitude: 28.64806
+    longitude: 77.301895
+    url: https://honeyanddough.in/
+    evidence: map
+    sources:
+      - overture:be148b3d-393b-4442-b00b-ee5bf5172086
+    retrieved: 2026-12-17
+  - id: house-of-espresso-moti-nagar
+    name: House Of Espresso
+    area: Moti Nagar
+    city: Delhi
+    address: 6 Shivaji Marg, Delhi
+    postcode: '110015'
+    latitude: 28.660318
+    longitude: 77.146648
+    evidence: map
+    sources:
+      - overture:823c0f99-55f9-4db3-b307-85d6be560c62
+    retrieved: 2026-12-17
+  - id: india-coffee-house-jnu
+    name: India Coffee House
+    area: JNU
+    city: Delhi
+    address: Trail Path to JNU Stadium, Delhi
+    postcode: '110067'
+    latitude: 28.545734
+    longitude: 77.16926
+    evidence: map
+    sources:
+      - osm:node/13620213101
+      - overture:c4ae140e-b7e2-416a-8e05-77f50b4ab8d0
+    retrieved: 2026-12-17
+  - id: indian-coffee-house-connaught-place
+    name: Indian Coffee House
+    area: Connaught Place
+    city: Delhi
+    address: Babakharak Singh Marg Mohansingh Place 2nt floor, Baba Kharak Singh Rd, near P V R rivoli, New Delhi, Delhi 110001
+    postcode: '110001'
+    latitude: 28.630903
+    longitude: 77.215893
+    url: http://www.indiancoffeehouse.com/
+    evidence: map
+    sources:
+      - overture:7e853e2c-c1a7-456e-853f-6b871b3b4fdb
+      - osm:node/2591114289
+    retrieved: 2026-12-17
+  - id: jain-coffee-house-ballimaran
+    name: Jain Coffee House
+    area: Ballimaran
+    city: Delhi
+    address: 4013, Ballimaran Rd, near PNB ATM, Raghu Ganj, Dai Wara, Delhi
+    postcode: '110006'
+    latitude: 28.650421
+    longitude: 77.229439
+    evidence: map
+    sources:
+      - overture:f5adf884-c5f9-4014-831b-d9a8bcf1543a
+      - osm:node/6021411485
+    retrieved: 2026-12-17
+  - id: jays-coffee-india-chhattarpur
+    name: Jay’s Coffee India
+    area: Chhattarpur
+    city: Delhi
+    address: D-23/425, 100 Feet Rd, Delhi
+    postcode: '110074'
+    latitude: 28.506382
+    longitude: 77.184948
+    evidence: map
+    sources:
+      - overture:50642e43-375e-4f62-9cd0-ba98e264b909
+    retrieved: 2026-12-17
+  - id: josies-coffee-house-rajendra-nagar
+    name: Josie's Coffee House
+    area: Rajendra Nagar
+    city: Delhi
+    address: Shop No. 3, Ground Floor, Central, beside La Pino's Pizza, Delhi
+    postcode: '110060'
+    latitude: 28.641539
+    longitude: 77.185581
+    evidence: map
+    sources:
+      - overture:6731b71a-06f0-449e-accc-178ebee4e13b
+    retrieved: 2026-12-17
+  - id: juice-and-coffee-corner-majnu-ka-tilla
+    name: Juice & Coffee Corner
+    area: Majnu Ka Tilla
+    city: Delhi
+    latitude: 28.703302
+    longitude: 77.228405
+    evidence: map
+    sources:
+      - osm:node/2300031668
+    retrieved: 2026-12-17
+  - id: kaffa-cerrado-connaught-place
+    name: Kaffa Cerrado
+    brand: kaffa-cerrado
+    area: Connaught Place
+    city: Delhi
+    address: 15, The Hans New Delhi, Barakhamba Road, New Delhi
+    postcode: '110001'
+    latitude: 28.628662
+    longitude: 77.225658
+    evidence: map
+    sources:
+      - overture:7b16f8a8-059e-40fb-85e3-9da7bcbd2c04
+    retrieved: 2026-12-17
+  - id: kaffa-cerrado-okhla-phase-ii
+    name: Kaffa Cerrado
+    brand: kaffa-cerrado
+    area: Okhla Phase II
+    city: Delhi
+    address: A 77, Okhla Phase II, Delhi
+    postcode: '110020'
+    latitude: 28.539061
+    longitude: 77.270081
+    evidence: map
+    sources:
+      - overture:38da9577-ff42-48b5-b6d0-6449bd3f3da9
+      - osm:node/7041538586
+    retrieved: 2026-12-17
+  - id: kaphi-connaught-place
+    name: Kaphi
+    area: Connaught Place
+    city: Delhi
+    address: M53 Connaught Circle, New Delhi
+    postcode: '110001'
+    latitude: 28.633709
+    longitude: 77.222477
+    url: http://www.kaphiandculture.com/
+    evidence: map
+    sources:
+      - overture:eb3b9d6c-1702-4f70-b60f-4a813c3520bb
+    retrieved: 2026-12-17
+  - id: kefico-cafe-janakpuri
+    name: Kefico Cafe
+    area: Janakpuri
+    city: Delhi
+    address: Janakpuri, New Delhi
+    evidence: guide
+    sources:
+      - https://www.realshepower.in/new-coffee-cafes-delhi-ncr-2026/
+    retrieved: 2026-12-17
+  - id: kenangan-coffee-connaught-place
+    name: Kenangan Coffee
+    brand: kenangan-coffee
+    area: Connaught Place
+    city: Delhi
+    address: 1014 Connaught Place, New Delhi
+    latitude: 28.629734
+    longitude: 77.217346
+    evidence: map
+    sources:
+      - overture:1e7f3059-981b-445a-b70d-a6437cde15a3
+    retrieved: 2026-12-17
+  - id: kenangan-coffee-greater-kailash-ii
+    name: Kenangan Coffee
+    brand: kenangan-coffee
+    area: Greater Kailash II
+    city: Delhi
+    address: M -22 Block, New Delhi
+    latitude: 28.533594
+    longitude: 77.242092
+    evidence: map
+    sources:
+      - overture:6bf186fd-ed66-45b0-b656-72c88e5656f5
+    retrieved: 2026-12-17
+  - id: kenangan-coffee-pacific-mall-subhash-nagar
+    name: Kenangan Coffee
+    brand: kenangan-coffee
+    area: Pacific Mall, Subhash Nagar
+    city: Delhi
+    address: Najafgarh Road, New Delhi
+    latitude: 28.641636
+    longitude: 77.10688
+    evidence: guide
+    sources:
+      - https://www.timeout.com/delhi/restaurants/the-best-coffee-shops-in-delhi
+      - overture:bc370bdc-a304-4d3c-a72b-a08bde4da717
+    retrieved: 2026-12-17
+  - id: kenangan-coffee-sda-market-hauz-khas
+    name: Kenangan Coffee
+    brand: kenangan-coffee
+    area: SDA Market, Hauz Khas
+    city: Delhi
+    address: C-16, SDA Market, Hauz Khas, New Delhi
+    latitude: 28.546295
+    longitude: 77.196763
+    evidence: guide
+    sources:
+      - https://www.timeout.com/delhi/restaurants/the-best-coffee-shops-in-delhi
+      - osm:node/12908263920
+    retrieved: 2026-12-17
+  - id: kevs-cafe-satya-niketan
+    name: Kev's Cafe
+    area: Satya Niketan
+    city: Delhi
+    address: 296 Benito Juarez Marg, Satya Niketan, South Moti, Delhi
+    postcode: '110021'
+    latitude: 28.588741
+    longitude: 77.169285
+    evidence: map
+    sources:
+      - overture:82a3b266-02fc-439f-beaa-8085b40e673f
+    retrieved: 2026-12-17
+  - id: kham-coffee-house-majnu-ka-tilla
+    name: Kham Coffee House
+    area: Majnu Ka Tilla
+    city: Delhi
+    postcode: '110054'
+    latitude: 28.701567
+    longitude: 77.228264
+    evidence: map
+    sources:
+      - overture:76f3dd3b-785c-4d82-91fc-f41c215a48cd
+    retrieved: 2026-12-17
+  - id: kobys-coffee-geetanjali-enclave
+    name: Koby's Coffee
+    area: Geetanjali Enclave
+    city: Delhi
+    address: K3 Pramod Mahajan Marg, Delhi
+    postcode: '110017'
+    latitude: 28.524923
+    longitude: 77.206196
+    url: http://www.kobyscoffee.com/
+    evidence: map
+    sources:
+      - overture:625c8700-cb00-4323-ba44-c4220fffddf5
+    retrieved: 2026-12-17
+  - id: lets-coffee-new-chandrawal
+    name: Let's Coffee
+    area: New Chandrawal
+    city: Delhi
+    address: Ground floor, Plot No. 35UB, Delhi
+    postcode: '110007'
+    latitude: 28.68076
+    longitude: 77.20752
+    evidence: map
+    sources:
+      - osm:node/13645264749
+      - overture:6ac29716-ee96-4359-9725-ec3de3e2d55f
+    retrieved: 2026-12-17
+  - id: libertario-greater-kailash-ii
+    name: Libertario
+    brand: libertario
+    area: Greater Kailash II
+    city: Delhi
+    address: M-52, Part 2, Main Market, Block M, Greater Kailash II, New Delhi 110048
+    postcode: '110048'
+    evidence: guide
+    sources:
+      - https://www.timeout.com/delhi/restaurants/the-best-coffee-shops-in-delhi
+    retrieved: 2026-12-17
+  - id: m-and-s-coffee-cafe-mahipalpur
+    name: M&S Coffee Cafe
+    area: Mahipalpur
+    city: Delhi
+    address: Manoj Building, 104 Old Rangpuri Road, Delhi
+    postcode: '110037'
+    latitude: 28.544083
+    longitude: 77.126549
+    evidence: map
+    sources:
+      - overture:24dea366-66c3-4c50-92b9-6067c64b24f0
+    retrieved: 2026-12-17
+  - id: madras-coffee-house-connaught-place
+    name: Madras Coffee House
+    brand: madras-coffee-house
+    area: Connaught Place
+    city: Delhi
+    address: P-5/90, Connaught Cir, New Delhi
+    postcode: '110001'
+    latitude: 28.631813
+    longitude: 77.216465
+    url: http://www.madrascoffeehouse.com
+    evidence: map
+    sources:
+      - overture:9b70f066-e075-4476-8fd5-a03e9bf76a01
+      - osm:node/3242109751
+    retrieved: 2026-12-17
+  - id: madras-coffee-house-lajpat-nagar-iii
+    name: Madras Coffee House
+    brand: madras-coffee-house
+    area: Lajpat Nagar III
+    city: Delhi
+    latitude: 28.569179
+    longitude: 77.238931
+    evidence: map
+    sources:
+      - osm:node/11854057492
+    retrieved: 2026-12-17
+  - id: mocha-connaught-place
+    name: Mocha
+    brand: mocha
+    area: Connaught Place
+    city: Delhi
+    latitude: 28.631864
+    longitude: 77.222533
+    evidence: map
+    sources:
+      - osm:node/13447585295
+    retrieved: 2026-12-17
+  - id: mocha-defence-colony
+    name: Mocha
+    brand: mocha
+    area: Defence Colony
+    city: Delhi
+    address: 28 A, Defence Colony Market, Delhi
+    postcode: '110024'
+    latitude: 28.572952
+    longitude: 77.230244
+    url: http://www.mocha.co.in
+    evidence: map
+    sources:
+      - overture:d20f91ac-640f-4d5f-9ccf-c995d737ff21
+    retrieved: 2026-12-17
+  - id: morbium-cafe-babarpur
+    name: Morbium Cafe
+    area: Babarpur
+    city: Delhi
+    address: C-10/40D 100 Feet Road, Delhi
+    postcode: '110094'
+    latitude: 28.689856
+    longitude: 77.28326
+    url: https://morbium.in/
+    evidence: map
+    sources:
+      - overture:7f002a00-d753-4656-af74-240f29beccad
+    retrieved: 2026-12-17
+  - id: morning-in-paris-rohini
+    name: Morning in Paris
+    area: Rohini
+    city: Delhi
+    latitude: 28.708138
+    longitude: 77.12418
+    evidence: map
+    sources:
+      - osm:node/12828298922
+    retrieved: 2026-12-17
+  - id: moustache-coffee-patparganj
+    name: Moustache Coffee
+    area: Patparganj
+    city: Delhi
+    address: Manish chamber, Pocket B, G-8, Patparganj Rd, Delhi
+    postcode: '110091'
+    latitude: 28.619825
+    longitude: 77.301666
+    url: http://moustchecoffee.in/
+    evidence: map
+    sources:
+      - overture:58bd9b7a-387c-4f1e-8fb5-4336baf5e37a
+    retrieved: 2026-12-17
+  - id: movida-cafe-connaught-place
+    name: Movida Cafe
+    area: Connaught Place
+    city: Delhi
+    address: M38, Outer Circle, New Delhi
+    postcode: '110001'
+    latitude: 28.632929
+    longitude: 77.222736
+    evidence: map
+    sources:
+      - overture:694cdcb4-c4a6-49a6-aaa3-5a88ddad3eb1
+    retrieved: 2026-12-17
+  - id: new-sky-coffee-khirki
+    name: New Sky Coffee
+    area: Khirki
+    city: Delhi
+    address: D2, Unit No. 7, Southern Park Building, Behind Select City Mall, Saket, Delhi
+    postcode: '110017'
+    latitude: 28.53009
+    longitude: 77.219845
+    evidence: map
+    sources:
+      - overture:e1140e5b-f103-4702-a88f-952d4753abd8
+    retrieved: 2026-12-17
+  - id: nine-watt-gopinath-bazar
+    name: Nine Watt
+    area: Gopinath Bazar
+    city: Delhi
+    latitude: 28.596899
+    longitude: 77.13292
+    evidence: map
+    sources:
+      - osm:node/11989736432
+    retrieved: 2026-12-17
+  - id: nothing-before-coffee-chittaranjan-park
+    name: Nothing Before Coffee
+    brand: nothing-before-coffee
+    area: Chittaranjan Park
+    city: Delhi
+    latitude: 28.542227
+    longitude: 77.253737
+    evidence: map
+    sources:
+      - osm:node/11304153795
+    retrieved: 2026-12-17
+  - id: nothing-before-coffee-connaught-place
+    name: Nothing Before Coffee
+    brand: nothing-before-coffee
+    area: Connaught Place
+    city: Delhi
+    latitude: 28.634018
+    longitude: 77.21805
+    evidence: map
+    sources:
+      - osm:node/13322043001
+    retrieved: 2026-12-17
+  - id: nothing-before-coffee-dwarka-sector-7
+    name: Nothing Before Coffee
+    brand: nothing-before-coffee
+    area: Dwarka Sector 7
+    city: Delhi
+    address: Shop No. 3 to 5, E-1053, Ramphal Chowk Rd, Delhi
+    postcode: '110077'
+    latitude: 28.585554
+    longitude: 77.071426
+    evidence: map
+    sources:
+      - overture:6b800495-c1a4-4313-b6f8-377b5f5b95e8
+      - osm:node/12421805598
+    retrieved: 2026-12-17
+  - id: nothing-before-coffee-hudson-lane
+    name: Nothing Before Coffee
+    brand: nothing-before-coffee
+    area: Hudson Lane
+    city: Delhi
+    address: 2524 Ground Floor, Hudson Lane, GTB Nagar, Delhi
+    postcode: '110009'
+    latitude: 28.694967
+    longitude: 77.204281
+    url: http://www.nothingbeforecoffee.com/
+    evidence: map
+    sources:
+      - overture:2bd4072f-2c7b-4973-af66-bc2039d5158b
+      - osm:node/3476217629
+    retrieved: 2026-12-17
+  - id: nun-kun-meherchand-market-lodi-colony
+    name: Nun Kun
+    area: Meherchand Market, Lodi Colony
+    city: Delhi
+    address: Shop 65, Meherchand Market, Lodi Colony, New Delhi
+    evidence: guide
+    sources:
+      - https://www.timeout.com/delhi/restaurants/the-best-coffee-shops-in-delhi
+    retrieved: 2026-12-17
+  - id: onkar-cafe-badli-industrial-area-phase-2
+    name: Onkar Cafe
+    area: Badli Industrial Area Phase 2
+    city: Delhi
+    address: A-10/23, opposite Petrol Pump, Delhi
+    postcode: '110089'
+    latitude: 28.73896
+    longitude: 77.135342
+    evidence: map
+    sources:
+      - overture:d7b2cefd-3063-4736-ad69-94590a50e798
+    retrieved: 2026-12-17
+  - id: oval-bean-cafe-hauz-khas
+    name: Oval Bean Café
+    area: Hauz Khas
+    city: Delhi
+    latitude: 28.554301
+    longitude: 77.194582
+    evidence: map
+    sources:
+      - osm:node/10578840742
+    retrieved: 2026-12-17
+  - id: pal-ananda-coffee-majnu-ka-tilla
+    name: Pal Ananda Coffee
+    area: Majnu Ka Tilla
+    city: Delhi
+    latitude: 28.702888
+    longitude: 77.228801
+    evidence: map
+    sources:
+      - osm:node/14447523712
+    retrieved: 2026-12-17
+  - id: perch-wine-and-coffee-bar-khan-market
+    name: Perch Wine and Coffee Bar
+    area: Khan Market
+    city: Delhi
+    address: 71, Khan Market, Delhi
+    postcode: '110003'
+    latitude: 28.599989
+    longitude: 77.226322
+    evidence: map
+    sources:
+      - overture:84b603d9-6aee-47ae-ab7a-4b13dd39c7ca
+      - osm:node/4857802525
+    retrieved: 2026-12-17
+  - id: plum-coffee-and-cocktails-connaught-place
+    name: Plum Coffee and Cocktails
+    area: Connaught Place
+    city: Delhi
+    address: 105B Outer Circle, New Delhi
+    postcode: '110001'
+    latitude: 28.630112
+    longitude: 77.219723
+    url: https://plumcoffeeandcocktails.com/
+    evidence: map
+    sources:
+      - overture:7945ae83-422e-461b-a5b7-d3a4d034f0c9
+    retrieved: 2026-12-17
+  - id: pour-over-coffee-roasters-khan-market
+    name: Pour Over Coffee Roasters
+    brand: pour-over-coffee-roasters
+    area: Khan Market
+    city: Delhi
+    address: 1, 11B, Khan Market, New Delhi
+    evidence: guide
+    sources:
+      - https://www.timeout.com/delhi/restaurants/the-best-coffee-shops-in-delhi
+    retrieved: 2026-12-17
+  - id: pour-over-coffee-roasters-santushti-complex-chanakyapuri
+    name: Pour Over Coffee Roasters
+    brand: pour-over-coffee-roasters
+    area: Santushti Complex, Chanakyapuri
+    city: Delhi
+    address: Santushti Complex, Chanakyapuri, New Delhi
+    evidence: guide
+    sources:
+      - https://www.timeout.com/delhi/restaurants/the-best-coffee-shops-in-delhi
+      - https://www.realshepower.in/new-coffee-cafes-delhi-ncr-2026/
+    retrieved: 2026-12-17
+  - id: quick-brown-fox-hauz-khas-market
+    name: Quick Brown Fox Coffee Roasters
+    brand: quick-brown-fox
+    area: Hauz Khas Market
+    city: Delhi
+    address: E-17, Third Floor, Hauz Khas Market, New Delhi 110016
+    postcode: '110016'
+    latitude: 28.551302
+    longitude: 77.208405
+    url: http://www.qbfcoffee.com/
+    evidence: guide
+    sources:
+      - https://www.timeout.com/delhi/restaurants/the-best-coffee-shops-in-delhi
+      - overture:c7870117-ba8a-4f56-be95-5f033c84a52c
+    retrieved: 2026-12-17
+  - id: quick-brown-fox-the-dhan-mill-chhatarpur
+    name: Quick Brown Fox Coffee Roasters
+    brand: quick-brown-fox
+    area: The Dhan Mill, Chhatarpur
+    city: Delhi
+    address: 23A, Dhan Mill Compound, 100 Feet Road, New Delhi
+    postcode: '110030'
+    latitude: 28.503342
+    longitude: 77.185399
+    evidence: map
+    sources:
+      - osm:node/7041540685
+      - overture:2324d04f-c0ce-40ae-8957-1dfa288d67b1
+    retrieved: 2026-12-17
+  - id: rangam-cafe-pandav-nagar
+    name: Rangam cafe
+    area: Pandav Nagar
+    city: Delhi
+    address: 162A, NH9, Block F Pandav Nagar Rd, Delhi
+    postcode: '110091'
+    latitude: 28.615889
+    longitude: 77.286243
+    evidence: map
+    sources:
+      - overture:5f6f2fb3-7476-4353-b5d4-d87a70b2352e
+    retrieved: 2026-12-17
+  - id: roadies-koffee-houz-satya-niketan
+    name: Roadies Koffee Houz
+    area: Satya Niketan
+    city: Delhi
+    latitude: 28.588575
+    longitude: 77.168936
+    evidence: map
+    sources:
+      - osm:node/11813611033
+    retrieved: 2026-12-17
+  - id: roasters-coffee-company-book-cafe-saket
+    name: Roasters Coffee Company Book Cafe
+    area: Saket
+    city: Delhi
+    latitude: 28.52706
+    longitude: 77.216766
+    evidence: map
+    sources:
+      - osm:node/7041600585
+    retrieved: 2026-12-17
+  - id: roastery-coffee-house-dwarka-sector-17
+    name: Roastery Coffee House
+    brand: roastery-coffee-house
+    area: Dwarka Sector 17
+    city: Delhi
+    address: Plot number 3, opposite Delhi International School, Delhi
+    postcode: '110078'
+    latitude: 28.590309
+    longitude: 77.032108
+    evidence: map
+    sources:
+      - overture:c1e7f66b-ccc0-4cd0-8d9a-8dd7489f9636
+    retrieved: 2026-12-17
+  - id: roastery-coffee-house-lodhi-colony
+    name: Roastery Coffee House
+    brand: roastery-coffee-house
+    area: Lodhi Colony
+    city: Delhi
+    address: Shop Number 46, 47, Delhi
+    postcode: '110003'
+    latitude: 28.585375
+    longitude: 77.226559
+    evidence: map
+    sources:
+      - overture:5aef2165-564f-4840-9a46-b5718585dc07
+      - overture:fc1d4891-7d52-40f8-b8de-5720934e1217
+    retrieved: 2026-12-17
+  - id: roastery-coffee-house-sarvodaya-enclave
+    name: Roastery Coffee House
+    brand: roastery-coffee-house
+    area: Sarvodaya Enclave
+    city: Delhi
+    address: B-74/A, Delhi
+    postcode: '110017'
+    latitude: 28.537331
+    longitude: 77.200268
+    evidence: map
+    sources:
+      - overture:7e31a7b3-4ee8-4d87-8c53-3f8d595d4c4c
+    retrieved: 2026-12-17
+  - id: roohbrew-cafe-shivalik
+    name: Roohbrew Cafe
+    area: Shivalik
+    city: Delhi
+    address: A Block, A-2, Delhi
+    postcode: '110017'
+    latitude: 28.533321
+    longitude: 77.206505
+    evidence: map
+    sources:
+      - overture:830da19f-3c1d-4759-82be-f37209038ee6
+    retrieved: 2026-12-17
+  - id: roslyn-coffee-keshavpuram
+    name: Roslyn Coffee
+    brand: roslyn-coffee
+    area: Keshavpuram
+    city: Delhi
+    latitude: 28.695579
+    longitude: 77.152804
+    evidence: map
+    sources:
+      - osm:node/13901330025
+    retrieved: 2026-12-17
+  - id: roslyn-coffee-rohini
+    name: Roslyn Coffee
+    brand: roslyn-coffee
+    area: Rohini
+    city: Delhi
+    address: Unity One Mall, Sector 10, Near Rohini West Metro, Rohini, Delhi
+    postcode: '110085'
+    latitude: 28.714617
+    longitude: 77.116135
+    evidence: map
+    sources:
+      - overture:16ba5d97-4694-47e8-86ee-d083c9e2b0c9
+      - osm:node/12022913234
+    retrieved: 2026-12-17
+  - id: rossette-coffee-lab-ajay-enclave-extension
+    name: Rossette Coffee Lab
+    brand: rossette-coffee-lab
+    area: Ajay Enclave Extension
+    city: Delhi
+    address: 2nd Floor, C1 & C2, Delhi
+    postcode: '110064'
+    latitude: 28.637331
+    longitude: 77.107639
+    url: https://rossettecoffee.com/
+    evidence: map
+    sources:
+      - overture:0f06f2c1-5be6-4c1d-9c7d-4067f9581c1b
+    retrieved: 2026-12-17
+  - id: sardar-ji-bakhsh-hudson-lane
+    name: Sardar Ji Bakhsh Coffee
+    brand: sardar-ji-bakhsh
+    area: Hudson Lane
+    city: Delhi
+    latitude: 28.693094
+    longitude: 77.204825
+    evidence: map
+    sources:
+      - osm:node/6419518541
+    retrieved: 2026-12-17
+  - id: sardar-ji-bakhsh-janakpuri
+    name: Sardar Ji Bakhsh Coffee
+    brand: sardar-ji-bakhsh
+    area: Janakpuri
+    city: Delhi
+    address: A5B-a5C/81A, Janakpuri, Delhi
+    postcode: '110058'
+    latitude: 28.621964
+    longitude: 77.084354
+    evidence: map
+    sources:
+      - overture:74f387ae-6a02-4c3d-a474-844a347a91c3
+    retrieved: 2026-12-17
+  - id: sardar-ji-bakhsh-new-chandrawal
+    name: Sardar Ji Bakhsh Coffee
+    brand: sardar-ji-bakhsh
+    area: New Chandrawal
+    city: Delhi
+    latitude: 28.67945
+    longitude: 77.208123
+    evidence: map
+    sources:
+      - osm:node/11802205271
+    retrieved: 2026-12-17
+  - id: sardar-ji-bakhsh-rohini
+    name: Sardar Ji Bakhsh Coffee
+    brand: sardar-ji-bakhsh
+    area: Rohini
+    city: Delhi
+    address: B65 Shri Shiv Mandir Marg, Delhi
+    postcode: '110085'
+    latitude: 28.711067
+    longitude: 77.132614
+    evidence: map
+    sources:
+      - overture:6802dd36-6574-407f-9252-656006903301
+    retrieved: 2026-12-17
+  - id: savorworks-chhattarpur
+    name: Savorworks
+    brand: savorworks
+    area: Chhattarpur
+    city: Delhi
+    address: D/86 Sant Shree Baba Nagpalji Marg, Delhi
+    postcode: '110074'
+    latitude: 28.50037
+    longitude: 77.183411
+    url: https://savorworksroasters.com
+    evidence: map
+    sources:
+      - overture:b8f74c14-f315-43d0-a805-654a6a710232
+    retrieved: 2026-12-17
+  - id: savorworks-masjid-moth-greater-kailash-iii
+    name: Savorworks
+    brand: savorworks
+    area: Masjid Moth, Greater Kailash III
+    city: Delhi
+    address: 9, Commercial Complex, Masjid Moth, Greater Kailash III, New Delhi
+    latitude: 28.537661
+    longitude: 77.23859
+    evidence: guide
+    sources:
+      - https://www.timeout.com/delhi/restaurants/the-best-coffee-shops-in-delhi
+      - https://www.outlooktraveller.com/ot-pours/7-unique-coffee-experiences-in-delhi-you-need-to-try
+      - overture:90f8b723-3e09-47c7-83cd-b4b7b5c86ee8
+    retrieved: 2026-12-17
+  - id: seven-seeds-coffee-arjun-nagar-green-park
+    name: Seven Seeds Coffee
+    area: Arjun Nagar, Green Park
+    city: Delhi
+    address: W-5, Arjun Nagar, Green Park, New Delhi 110016
+    postcode: '110016'
+    latitude: 28.559263
+    longitude: 77.200726
+    evidence: guide
+    sources:
+      - https://www.timeout.com/delhi/restaurants/the-best-coffee-shops-in-delhi
+      - overture:9a0f5829-28c2-4130-a96d-61cdf5fa653a
+    retrieved: 2026-12-17
+  - id: shack-coffee-co-shahpur-jat
+    name: Shack Coffee Co
+    area: Shahpur Jat
+    city: Delhi
+    address: 143 A, Ground Floor, Shahpur Jat, Siri Fort, New Delhi 110049
+    postcode: '110049'
+    latitude: 28.547686
+    longitude: 77.216511
+    url: http://Shackcoffee.co/
+    evidence: guide
+    sources:
+      - https://www.timeout.com/delhi/restaurants/the-best-coffee-shops-in-delhi
+      - overture:ffc6acd4-e1af-4253-9051-4bcde86d90ba
+    retrieved: 2026-12-17
+  - id: spring-coffee-shop-dwarka-sector-13
+    name: Spring Coffee Shop
+    area: Dwarka Sector 13
+    city: Delhi
+    latitude: 28.596133
+    longitude: 77.035897
+    evidence: map
+    sources:
+      - osm:node/12074868093
+    retrieved: 2026-12-17
+  - id: starbucks-cavalry-line
+    name: Starbucks
+    brand: starbucks
+    area: Cavalry Line
+    city: Delhi
+    address: No 21/31K, Ground Floor, Mall Road, New Delhi
+    postcode: '110054'
+    latitude: 28.694707
+    longitude: 77.216565
+    url: https://tsb-stores.starbucksindia.net/starbucks-coffee-shop-civil-lines-new-delhi-343847/Home
+    evidence: map
+    sources:
+      - osm:node/13575098661
+      - overture:74b23645-3235-4408-8385-11f8036f3cc1
+    retrieved: 2026-12-17
+  - id: starbucks-central-market-lajpat-nagar
+    name: Starbucks
+    brand: starbucks
+    area: Central Market, Lajpat Nagar
+    city: Delhi
+    address: Central Market, Lajpat, Delhi
+    postcode: '100023'
+    latitude: 28.569199
+    longitude: 77.243649
+    url: http://www.starbucks.in
+    evidence: map
+    sources:
+      - overture:f46b0cbd-ab98-4af2-acb9-ca83e30a991e
+    retrieved: 2026-12-17
+  - id: starbucks-connaught-place
+    name: Starbucks
+    brand: starbucks
+    area: Connaught Place
+    city: Delhi
+    address: N 16, N Block Outer Circle, Connaught Place, New Delhi
+    postcode: '110001'
+    latitude: 28.632193
+    longitude: 77.217838
+    url: http://www.starbucks.in
+    evidence: map
+    sources:
+      - overture:b5e3d28c-90b3-46b1-8673-45d9095781ee
+      - overture:2ec882f7-2e0c-4603-993f-02abcd0e0391
+      - osm:node/2410180166
+    retrieved: 2026-12-17
+  - id: starbucks-dlf-promenade-vasant-kunj
+    name: Starbucks
+    brand: starbucks
+    area: DLF Promenade, Vasant Kunj
+    city: Delhi
+    address: First Floor, Dlf Promenade Vasant Kunj, Delhi
+    postcode: '110070'
+    latitude: 28.542419
+    longitude: 77.155857
+    url: http://www.starbucks.in
+    evidence: map
+    sources:
+      - overture:6b90202d-89f4-484d-88d5-ce53053db589
+      - osm:node/14046155168
+    retrieved: 2026-12-17
+  - id: starbucks-defence-colony
+    name: Starbucks
+    brand: starbucks
+    area: Defence Colony
+    city: Delhi
+    address: No D 27, Ground Floor, Defence Colony, New Delhi
+    postcode: '110024'
+    latitude: 28.572838
+    longitude: 77.237064
+    url: https://tsb-stores.starbucksindia.net/starbucks-defence-colony-delhi-coffee-shop-defence-colony-new-delhi-283386/Home
+    evidence: map
+    sources:
+      - overture:e2d1831e-ac33-4ebb-84a8-7baf0b15e9c9
+      - osm:node/13206705691
+    retrieved: 2026-12-17
+  - id: starbucks-dwarka-sector-14
+    name: Starbucks
+    brand: starbucks
+    area: Dwarka Sector 14
+    city: Delhi
+    address: Pocket 1, Sector 14 Unit G009A, G009B, G10, Vegas Mall, Delhi
+    postcode: '110078'
+    latitude: 28.600609
+    longitude: 77.029449
+    evidence: map
+    sources:
+      - overture:e4d4c7b7-9f44-472f-bf4b-0e72c29eb36d
+    retrieved: 2026-12-17
+  - id: starbucks-greater-kailash-1
+    name: Starbucks
+    brand: starbucks
+    area: Greater Kailash 1
+    city: Delhi
+    address: M Block Market Greater Kailash 1, Delhi
+    postcode: '110048'
+    latitude: 28.549597
+    longitude: 77.236534
+    url: http://www.starbucks.in/
+    evidence: map
+    sources:
+      - overture:726de52f-ec03-4cb2-819b-bee3519b8378
+      - osm:node/2593805943
+    retrieved: 2026-12-17
+  - id: starbucks-greater-kailash-2
+    name: Starbucks
+    brand: starbucks
+    area: Greater Kailash 2
+    city: Delhi
+    address: Ground Floor, M 11 M-Block, Main Mrkt, Greater Kailash Pt2, Delhi
+    postcode: '110048'
+    latitude: 28.534233
+    longitude: 77.242985
+    url: http://www.starbucks.in/
+    evidence: map
+    sources:
+      - overture:b8809fea-ac57-4de4-81fa-b7ab8d07f0c1
+      - overture:cfc0ca63-ed12-4b03-bba1-6f1aa6d38da0
+      - osm:node/3394398838
+    retrieved: 2026-12-17
+  - id: starbucks-green-park
+    name: Starbucks
+    brand: starbucks
+    area: Green Park
+    city: Delhi
+    address: No, C36A, Main Market, Delhi
+    postcode: '110016'
+    latitude: 28.55582
+    longitude: 77.202137
+    url: http://starbucks.in/
+    evidence: map
+    sources:
+      - overture:f82f7a3c-3447-438c-9f1b-9866310475ba
+    retrieved: 2026-12-17
+  - id: starbucks-igi-airport-terminal-1
+    name: Starbucks
+    brand: starbucks
+    area: IGI Airport Terminal 1
+    city: Delhi
+    address: Indira Gandhi International Airport, Unit No. 2, Reclaim Area, 5th Floor, Terminal 1 Departure, Terminal 1D Departure Rd, Delhi
+    postcode: '110037'
+    latitude: 28.562696
+    longitude: 77.120243
+    evidence: map
+    sources:
+      - overture:86d5537f-2c1a-4e2d-9a25-e78429a09d70
+    retrieved: 2026-12-17
+  - id: starbucks-igi-airport-terminal-3
+    name: Starbucks
+    brand: starbucks
+    area: IGI Airport Terminal 3
+    city: Delhi
+    address: Domestic Departure Near Gate 27, Terminal 3, Delhi
+    postcode: '110037'
+    latitude: 28.557714
+    longitude: 77.097511
+    url: http://www.starbucks.in/
+    evidence: map
+    sources:
+      - overture:03b3e1d4-6b04-4daa-8ff9-2e68f96132b0
+    retrieved: 2026-12-17
+  - id: starbucks-igi-airport-terminal-3-2
+    name: Starbucks
+    brand: starbucks
+    area: IGI Airport Terminal 3
+    city: Delhi
+    address: International Departure Near Gate 15, Terminal 3, Delhi
+    postcode: '110037'
+    latitude: 28.556322
+    longitude: 77.102505
+    url: http://www.starbucks.in/
+    evidence: map
+    sources:
+      - overture:77a63e6d-ed64-4ed2-ba80-85f533b66643
+    retrieved: 2026-12-17
+  - id: starbucks-jhandewalan
+    name: Starbucks
+    brand: starbucks
+    area: Jhandewalan
+    city: Delhi
+    latitude: 28.64521
+    longitude: 77.195481
+    evidence: map
+    sources:
+      - osm:node/11449264969
+    retrieved: 2026-12-17
+  - id: starbucks-kamla-nagar
+    name: Starbucks
+    brand: starbucks
+    area: Kamla Nagar
+    city: Delhi
+    address: No Ua/25, Ground Floor, Jawahar Nagar, Kamla Nagar, New Delhi
+    postcode: '110007'
+    latitude: 28.679289
+    longitude: 77.208076
+    url: https://tsb-stores.starbucksindia.net/starbucks-civil-lines-kamla-nagar-coffee-shop-kamla-nagar-new-delhi-308061/Home
+    evidence: map
+    sources:
+      - overture:1fdaa012-9faf-42c4-98a6-08be14134e48
+      - osm:node/11802205278
+    retrieved: 2026-12-17
+  - id: starbucks-khan-market
+    name: Starbucks
+    brand: starbucks
+    area: Khan Market
+    city: Delhi
+    address: No A45, 1st & 2nd Floor Barsati, New Delhi
+    postcode: '110003'
+    latitude: 28.600863
+    longitude: 77.227058
+    url: http://www.starbucks.in/
+    evidence: map
+    sources:
+      - overture:15b18d3e-8068-4ff5-b68c-4b72930c165c
+      - osm:node/8943974605
+    retrieved: 2026-12-17
+  - id: starbucks-malcha-marg
+    name: Starbucks
+    brand: starbucks
+    area: Malcha Marg
+    city: Delhi
+    address: Malcha Marg, New Delhi
+    postcode: '110021'
+    latitude: 28.602234
+    longitude: 77.18613
+    url: https://www.starbucks.in
+    evidence: map
+    sources:
+      - osm:node/6957678134
+      - overture:c87d081b-85c2-47a8-b287-9a4025bfe2dc
+    retrieved: 2026-12-17
+  - id: starbucks-model-town
+    name: Starbucks
+    brand: starbucks
+    area: Model Town
+    city: Delhi
+    address: Shop No 2, No B/3, Main Market, Model Town, New Delhi
+    postcode: '110009'
+    latitude: 28.705416
+    longitude: 77.190178
+    url: https://tsb-stores.starbucksindia.net/starbucks-model-town-coffee-shop-model-town-new-delhi-312847/Home
+    evidence: map
+    sources:
+      - overture:05c71eda-c3d1-469b-b994-75f2197e08a4
+      - osm:node/13457483767
+    retrieved: 2026-12-17
+  - id: starbucks-nehru-place-metro-station
+    name: Starbucks
+    brand: starbucks
+    area: Nehru Place Metro Station
+    city: Delhi
+    address: Lower Ground Floor Nehru Place Metro Station, Delhi
+    postcode: '110019'
+    latitude: 28.550983
+    longitude: 77.251675
+    url: http://starbucks.in
+    evidence: map
+    sources:
+      - overture:8bf5b92d-39e2-48b9-bb15-fbb9fd49ec5e
+      - osm:node/6799103995
+    retrieved: 2026-12-17
+  - id: starbucks-netaji-subhash-place
+    name: Starbucks
+    brand: starbucks
+    area: Netaji Subhash Place
+    city: Delhi
+    address: Flat No G10 & G11, Gr Flr, HB Twin Tower, Netaji Subhash Place, Pitampura, New Delhi
+    postcode: '110034'
+    latitude: 28.693151
+    longitude: 77.151852
+    url: https://tsb-stores.starbucksindia.net/starbucks-netaji-subhash-place-coffee-shop-pitampura-new-delhi-283264/Home
+    evidence: map
+    sources:
+      - overture:f1d91598-c1ec-4a5b-ade0-5918854c49f9
+      - osm:node/13901330024
+      - osm:node/14420015971
+    retrieved: 2026-12-17
+  - id: starbucks-paschim-vihar
+    name: Starbucks
+    brand: starbucks
+    area: Paschim Vihar
+    city: Delhi
+    address: Service Road, Delhi
+    postcode: '110063'
+    latitude: 28.666199
+    longitude: 77.092793
+    evidence: map
+    sources:
+      - overture:e4a9154f-be9d-4cf9-983c-2eb3059a9d04
+    retrieved: 2026-12-17
+  - id: starbucks-rk-puram-sector-4
+    name: Starbucks
+    brand: starbucks
+    area: RK Puram Sector 4
+    city: Delhi
+    latitude: 28.628736
+    longitude: 77.211433
+    evidence: map
+    sources:
+      - overture:043afbc2-c08d-4cf5-b68b-7fab6c7be01b
+    retrieved: 2026-12-17
+  - id: starbucks-rohini-sector-7
+    name: Starbucks
+    brand: starbucks
+    area: Rohini Sector 7
+    city: Delhi
+    address: E, Pocket, Block, Property No 8, Ground Floor, 1, Delhi
+    postcode: '110085'
+    latitude: 28.702038
+    longitude: 77.117115
+    evidence: map
+    sources:
+      - overture:3efc056d-c291-438b-92dc-ca173720d68e
+      - osm:node/12000552873
+    retrieved: 2026-12-17
+  - id: starbucks-select-citywalk-saket
+    name: Starbucks
+    brand: starbucks
+    area: Select Citywalk, Saket
+    city: Delhi
+    address: No G42, 45 & 46, Select City Walk Mall, District Centre, Saket, New Delhi
+    postcode: '110017'
+    latitude: 28.528301
+    longitude: 77.219296
+    url: https://tsb-stores.starbucksindia.net/starbucks-select-city-mall-coffee-shop-saket-new-delhi-283414/Home
+    evidence: map
+    sources:
+      - overture:7f740ff2-1de3-4421-8904-24ca19e3f4a6
+      - osm:node/10226187520
+    retrieved: 2026-12-17
+  - id: starbucks-south-extension-ii
+    name: Starbucks
+    brand: starbucks
+    area: South Extension II
+    city: Delhi
+    address: 1st Floor Part 2, Plot No E21, Delhi
+    postcode: '110049'
+    latitude: 28.568018
+    longitude: 77.219627
+    url: http://www.starbucks.in
+    evidence: map
+    sources:
+      - overture:c768b2c4-c2f4-4589-a2bd-6f04f091b4c5
+      - osm:node/14080141455
+    retrieved: 2026-12-17
+  - id: starbucks-worldmark-aerocity
+    name: Starbucks
+    brand: starbucks
+    area: Worldmark, Aerocity
+    city: Delhi
+    address: World Mark, Delhi
+    postcode: '110037'
+    latitude: 28.551245
+    longitude: 77.12262
+    evidence: map
+    sources:
+      - overture:87fd489f-b70b-43bb-8379-82380aeb837e
+      - osm:node/9765973817
+    retrieved: 2026-12-17
+  - id: steve-and-dodo-karol-bagh
+    name: Steve and Dodo
+    area: Karol Bagh
+    city: Delhi
+    address: Saraswati Marg
+    latitude: 28.647364
+    longitude: 77.188289
+    evidence: map
+    sources:
+      - osm:node/13739518601
+    retrieved: 2026-12-17
+  - id: subko-new-khanna-market-lodi-colony
+    name: LoCol by Subko
+    brand: subko
+    cafe: subko/lodhi-colony
+    area: New Khanna Market, Lodi Colony
+    city: Delhi
+    address: Shop 6, New Khanna Market, Lodi Colony, New Delhi 110003
+    postcode: '110003'
+    latitude: 28.579971
+    longitude: 77.221985
+    url: http://www.subko.coffee/
+    evidence: guide
+    sources:
+      - https://www.timeout.com/delhi/restaurants/the-best-coffee-shops-in-delhi
+      - overture:2a0d13c9-79e9-4cd5-a872-5dd95432f35e
+    retrieved: 2026-12-17
+  - id: sukoon-cafe-dwarka-sector-7
+    name: Sukoon Cafe
+    area: Dwarka Sector 7
+    city: Delhi
+    address: BASEMENT E, LOWER GROUND FLOOR, 521 Ramphal Chowk Rd, Sector 7, Delhi
+    postcode: '110075'
+    latitude: 28.590609
+    longitude: 77.071724
+    url: https://carococoroasters.com/cafe-near-me/
+    evidence: map
+    sources:
+      - overture:8382063c-4d70-4c30-ba7c-1ce0e0dda922
+    retrieved: 2026-12-17
+  - id: suto-cafe-indira-vikas-colony
+    name: Suto Cafe
+    brand: suto-cafe
+    area: Indira Vikas Colony
+    city: Delhi
+    address: Signature view Appartments, 536, Delhi
+    postcode: '110009'
+    latitude: 28.710371
+    longitude: 77.208134
+    evidence: map
+    sources:
+      - overture:68cb1067-901b-4fca-9022-c566fda18bba
+    retrieved: 2026-12-17
+  - id: tan-coffee-bharti-artist-colony
+    name: Tan Coffee
+    brand: tan-coffee
+    area: Bharti Artist Colony
+    city: Delhi
+    address: No. 29, Community Centre, Delhi
+    latitude: 28.639334
+    longitude: 77.294933
+    url: http://tancoffeeindia.com
+    evidence: map
+    sources:
+      - overture:b7b9c66f-49c8-4b63-ae66-08156e55860a
+    retrieved: 2026-12-17
+  - id: tan-coffee-connaught-place
+    name: Tan Coffee
+    brand: tan-coffee
+    area: Connaught Place
+    city: Delhi
+    address: 35/5;35/6;35/7
+    latitude: 28.634646
+    longitude: 77.218215
+    evidence: map
+    sources:
+      - osm:way/1510743786
+    retrieved: 2026-12-17
+  - id: tan-coffee-greater-kailash-i
+    name: Tan Coffee
+    brand: tan-coffee
+    area: Greater Kailash I
+    city: Delhi
+    address: 69 M Block Market, New Delhi
+    latitude: 28.550901
+    longitude: 77.234272
+    evidence: map
+    sources:
+      - overture:701e1371-8808-44c5-b64f-8ebc0e00a902
+    retrieved: 2026-12-17
+  - id: tan-coffee-hauz-khas-enclave
+    name: Tan Coffee
+    brand: tan-coffee
+    area: Hauz Khas Enclave
+    city: Delhi
+    address: Shop No 8 & 9, Surya Mansion, 1, Chaudhary Dilip Singh Marg, Kaushalya Park, New Delhi
+    latitude: 28.550499
+    longitude: 77.204578
+    evidence: map
+    sources:
+      - overture:f4af559d-c90f-4829-9da0-cb703016b611
+    retrieved: 2026-12-17
+  - id: the-black-coffee-cafe-preet-vihar
+    name: The Black Coffee Cafe
+    area: Preet Vihar
+    city: Delhi
+    address: G 7, Near Preet Vihar Metro Station, New Rajdhani Enclave, Delhi
+    postcode: '110092'
+    latitude: 28.642942
+    longitude: 77.296505
+    url: http://www.theblackcoffeecafe.com/
+    evidence: map
+    sources:
+      - overture:e6cb761c-7dbd-43ec-bf6d-290841642fe9
+    retrieved: 2026-12-17
+  - id: the-drop-hauz-khas-market
+    name: The Drop
+    area: Hauz Khas Market
+    city: Delhi
+    address: Ground Floor, G-8, Hauz Khas Market, New Delhi 110016
+    postcode: '110016'
+    latitude: 28.553572
+    longitude: 77.205723
+    url: http://www.passcodehospitality.com/
+    evidence: guide
+    sources:
+      - https://www.timeout.com/delhi/restaurants/the-best-coffee-shops-in-delhi
+      - https://www.outlooktraveller.com/ot-pours/7-unique-coffee-experiences-in-delhi-you-need-to-try
+      - overture:5c88f6f2-b87e-4466-8fda-e37ec5204622
+    retrieved: 2026-12-17
+  - id: the-sardar-saab-cafe-hauz-khas-enclave
+    name: The Sardar Saab Cafe
+    area: Hauz Khas Enclave
+    city: Delhi
+    address: Surya Mansion, 1, Chaudhary Dilip Singh Marg, Delhi
+    postcode: '110016'
+    latitude: 28.550522
+    longitude: 77.204483
+    evidence: map
+    sources:
+      - overture:68fffa13-d5ea-4016-b0a9-99539938bb34
+    retrieved: 2026-12-17
+  - id: the-silent-burr-hudson-lane
+    name: The Silent Burr
+    area: Hudson Lane
+    city: Delhi
+    latitude: 28.693448
+    longitude: 77.20462
+    evidence: map
+    sources:
+      - osm:node/14107341426
+    retrieved: 2026-12-17
+  - id: the-usual-kaffee-ajay-enclave-extension
+    name: The Usual Kaffèe
+    area: Ajay Enclave Extension
+    city: Delhi
+    address: 1/216, Delhi
+    postcode: '110027'
+    latitude: 28.637783
+    longitude: 77.109566
+    evidence: map
+    sources:
+      - overture:70fad6e1-0bf3-4a2a-983c-ab7e0e9272a2
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-ambience-mall
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Ambience Mall
+    city: Delhi
+    address: Ambience Mall, Nelsan Mandela Marg Vasant Kunj, New Delhi, Delhi - 110070
+    postcode: '110070'
+    latitude: 28.5413
+    longitude: 77.155206
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-ambience-mall-new-delhi
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-ambience-mall-new-delhi
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-basant-lok
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Basant Lok
+    city: Delhi
+    address: 1st Floor, Building No.6, Basant Lok, Vasant Vihar, New Delhi, Delhi - 110057
+    postcode: '110057'
+    latitude: 28.557813
+    longitude: 77.164465
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-pvr-priya-basant-lok-new-delhi
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-pvr-priya-basant-lok-new-delhi
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-connaught-place-c-block
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Connaught Place C Block
+    city: Delhi
+    address: C-11, Mezzanine Floor, Block-C, Inner Circle, Connaught Place, New Delhi, Delhi - 110001
+    postcode: '110001'
+    latitude: 28.634085
+    longitude: 77.220071
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-c-block-connaught-place-new-delhi
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-c-block-connaught-place-new-delhi
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-connaught-place-e-block
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Connaught Place E Block
+    city: Delhi
+    address: Shop No.11, E Block Mezzanine Floor, Connaught Place, New Delhi, Delhi - 110086
+    postcode: '110086'
+    latitude: 28.632598
+    longitude: 77.221494
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-e-block-connaught-place-new-delhi
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-e-block-connaught-place-new-delhi
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-dlf-avenue-mall-saket
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: DLF Avenue Mall Saket
+    city: Delhi
+    address: Unit No.253 & 253S, First Floor, DLF Avenue, Press Enclave Road, Saket, New Delhi, Delhi - 110017
+    postcode: '110017'
+    latitude: 28.5284
+    longitude: 77.215905
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-dlf-avenue-saket-new-delhi
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-dlf-avenue-saket-new-delhi
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-dlf-midtown
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: DLF Midtown
+    city: Delhi
+    address: Unit No.SH-39, Ground Floor, DLF Midtown Plaza, Shivaji Marg, Najafgarh Road, Karampura Industrial Area, Moti Nagar, New Delhi, Delhi - 110015
+    postcode: '110015'
+    latitude: 28.663217
+    longitude: 77.153614
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-dlf-midtown-plaza-new-delhi
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-dlf-midtown-plaza-new-delhi
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-defence-colony
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Defence Colony
+    city: Delhi
+    address: D-19 Ground Floor, Shiniwas Puri, Block D Defence Colony, Next to Modern Bazaar, New Delhi, Delhi - 110024
+    postcode: '110024'
+    latitude: 28.574089
+    longitude: 77.237695
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-defence-colony-new-delhi
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-defence-colony-new-delhi
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-dwarka-city-centre-2
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Dwarka City Centre 2
+    city: Delhi
+    address: Unit No.G-02, City Centre-II, Plot No.05, Pocket 8, Block B, Sector-12 Dwarka, Dwarka, New Delhi, Delhi - 110078
+    postcode: '110078'
+    latitude: 28.592728
+    longitude: 77.040854
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-dwarka-city-centre-new-delhi
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-dwarka-city-centre-new-delhi
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-greater-kailash-1
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Greater Kailash 1
+    city: Delhi
+    address: 1st Floor, Main Market, M Block, Greater Kailash I, Greater Kailash, New Delhi, Delhi - 110048
+    postcode: '110048'
+    latitude: 28.549748
+    longitude: 77.236432
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-m-block-greater-kailash-1-new-delhi
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-m-block-greater-kailash-1-new-delhi
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-greater-kailash-2
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Greater Kailash 2
+    city: Delhi
+    address: M-44, Block M, Greater Kailash II, Greater Kailash, New Delhi, Delhi - 110048
+    postcode: '110048'
+    latitude: 28.533265
+    longitude: 77.243641
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-greater-kailash-2-new-delhi
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-greater-kailash-2-new-delhi
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-green-park
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Green Park
+    city: Delhi
+    address: Shop No.S-23B, Main Market, Green Park, South Delhi, New Delhi, Delhi - 110017
+    postcode: '110017'
+    latitude: 28.556862
+    longitude: 77.202499
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-green-park-new-delhi
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-green-park-new-delhi
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-hauz-khas
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Hauz Khas
+    city: Delhi
+    address: Ground Floor, Block E2, Main Hauz Khas Market Hauz Khas, New Delhi, Delhi - 110016
+    postcode: '110016'
+    latitude: 28.552019
+    longitude: 77.207916
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-hauz-khas-new-delhi
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-hauz-khas-new-delhi
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-janakpuri-c-block
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Janakpuri C Block
+    city: Delhi
+    address: A3/27, Block-A, Janakpuri, New Delhi, Delhi - 110058
+    postcode: '110058'
+    latitude: 28.6207
+    longitude: 77.080252
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-janakpuri-new-delhi
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-janakpuri-new-delhi
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-janpath
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Janpath
+    city: Delhi
+    address: Unit No.50, Ground Floor, Janpath, Connaught Place, New Delhi, Delhi - 110001
+    postcode: '110001'
+    latitude: 28.627181
+    longitude: 77.21964
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-janpath
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-janpath
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-kailash-colony
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Kailash Colony
+    city: Delhi
+    address: Shop No.E-4, Block E, Lala Lajpat Rai Road, East Kailash, Kailash Colony, New Delhi, Delhi - 110065
+    postcode: '110065'
+    latitude: 28.557376
+    longitude: 77.240314
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-kailash-colony-new-delhi
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-kailash-colony-new-delhi
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-kalkaji
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Kalkaji
+    city: Delhi
+    address: E‐4 Upper Ground Floor, Kalkaji, New Delhi, Delhi - 110019
+    postcode: '110019'
+    latitude: 28.542194
+    longitude: 77.25376
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-kalkaji-new-delhi
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-kalkaji-new-delhi
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-khan-market
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Khan Market
+    city: Delhi
+    address: Flat No.46, First Floor, Khan Market, New Delhi, Delhi - 110003
+    postcode: '110003'
+    latitude: 28.600842
+    longitude: 77.22711
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-khan-market-new-delhi
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-khan-market-new-delhi
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-lajpat-nagar
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Lajpat Nagar
+    city: Delhi
+    address: Shop No.0-11/B, Ground Floor, O Block, Lajpat Nagar-II, New Delhi, Delhi - 110024
+    postcode: '110024'
+    latitude: 28.566869
+    longitude: 77.246813
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-lajpat-nagar-new-delhi
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-lajpat-nagar-new-delhi
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-malviya-nagar
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Malviya Nagar
+    city: Delhi
+    address: Building No.D-87, First Floor, Front Side Malviya Nagar, Saket, South Delhi, New Delhi, Delhi - 110017
+    postcode: '110017'
+    latitude: 28.53545
+    longitude: 77.210743
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-malviya-nagar-new-delhi
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-malviya-nagar-new-delhi
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-pvr-anupam-saket
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: PVR Anupam Saket
+    city: Delhi
+    address: Unit No.12, First Floor, PVR Anupam Saket, Community Center, Saket, New Delhi, Delhi - 110017
+    postcode: '110017'
+    latitude: 28.5236
+    longitude: 77.2074
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-pvr-anupam-saket
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-pvr-anupam-saket
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-pacific-mall-tagore-garden
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Pacific Mall Tagore Garden
+    city: Delhi
+    address: Unit No.33 & 34, Lower Ground Floor, Pacific Mall, Najafgarh Rod, Tagore Garden, Tilak Nagar, New Delhi, Delhi - 110018
+    postcode: '110018'
+    latitude: 28.642641
+    longitude: 77.10668
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-pacific-mall-tagore-garden-new-delhi
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-pacific-mall-tagore-garden-new-delhi
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-paschim-vihar
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Paschim Vihar
+    city: Delhi
+    address: J-11, Upper Ground Floor, Block J, RBI Enclave, Paschim Vihar, New Delhi, Delhi - 110063
+    postcode: '110063'
+    latitude: 28.665268
+    longitude: 77.092629
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-paschim-vihar-new-delhi
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-paschim-vihar-new-delhi
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-pitampura
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Pitampura
+    city: Delhi
+    address: HB TWIN TOWERS No.G-14 & G-15, Ground, Netaji Subhash Place, Pitampura, New Delhi, Delhi - 110034
+    postcode: '110034'
+    latitude: 28.693174
+    longitude: 77.151859
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-nsp-pitampura-new-delhi
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-nsp-pitampura-new-delhi
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-punjabi-bagh
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Punjabi Bagh
+    city: Delhi
+    address: Building No-5, Entire Ground Floor, North west Avenue, Club Road, Punjabi Bagh, New Delhi, Delhi - 110026
+    postcode: '110026'
+    latitude: 28.666716
+    longitude: 77.123122
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-punjabi-bagh-new-delhi
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-punjabi-bagh-new-delhi
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-rajouri-garden
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Rajouri Garden
+    city: Delhi
+    address: Ground Floor, Property No.J13/37, Patel Market, Block J, Rajouri Garden Extension, Rajouri Garden, New Delhi, Delhi - 110027
+    postcode: '110027'
+    latitude: 28.640295
+    longitude: 77.120185
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-rajouri-garden-new-delhi
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-rajouri-garden-new-delhi
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-rohini-sector-14
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Rohini Sector 14
+    city: Delhi
+    address: G-9, Pawa Grand, DDA Community Centre, Rohini Sector-14, New Delhi, Delhi - 110085
+    postcode: '110085'
+    latitude: 28.715826
+    longitude: 77.135085
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-rohini-sector-14-new-delhi
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-rohini-sector-14-new-delhi
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-saket
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Saket
+    city: Delhi
+    address: Shop No.11, 12, 13, 14, Ground Floor, Salcon Tower, Rasvilas, Saket, New Delhi, Delhi - 110017
+    postcode: '110017'
+    latitude: 28.528289
+    longitude: 77.219997
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-saket-new-delhi
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-saket-new-delhi
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-shalimar-bagh-metro
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Shalimar Bagh Metro
+    city: Delhi
+    address: Shop No.03&6A, Ground Floor, Shalimar Bagh Metro Station, Wazirpur Industrial Area, North Delhi, New Delhi, Delhi - 110052
+    postcode: '110052'
+    latitude: 28.701974
+    longitude: 77.165906
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-shalimar-bagh-new-delhi
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-shalimar-bagh-new-delhi
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-shivaji-stadium-metro-station
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Shivaji Stadium Metro Station
+    city: Delhi
+    address: Unit No.R-04, Mezzanine Level, Shivaji Stadium Metro Station, Baba Kharak Singh Rd, Connaught Place, New Delhi, Delhi - 110001
+    postcode: '110001'
+    latitude: 28.62872
+    longitude: 77.211311
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-shivaji-stadium-new-delhi
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-shivaji-stadium-new-delhi
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-terminal-1-igi-airport
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Terminal 1 IGI Airport
+    city: Delhi
+    address: Bus Gate Level, Terminal 1, Indira Gandhi International Airport, New Delhi, Delhi - 110037
+    postcode: '110037'
+    latitude: 28.564477
+    longitude: 77.119395
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-terminal-1-igi-airport-new-delhi
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-terminal-1-igi-airport-new-delhi
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-terminal-3-igi-airport
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Terminal 3 IGI Airport
+    city: Delhi
+    address: Terminal 3, Indira Gandhi International Airport, New Delhi, Delhi - 110037
+    postcode: '110037'
+    latitude: 28.556304
+    longitude: 77.084606
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-terminal-3-igi-airport-new-delhi
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-terminal-3-igi-airport-new-delhi
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-vasant-kunj
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Vasant Kunj
+    city: Delhi
+    address: C9, Upper Ground Floor-II, PawaPresidential Business Park, Commercial Complex, Vasant Kunj, New Delhi, Delhi - 110070
+    postcode: '110070'
+    latitude: 28.538111
+    longitude: 77.142888
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-vasant-kunj-new-delhi
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-vasant-kunj-new-delhi
+    retrieved: 2026-12-17
+  - id: tim-hortons-green-park
+    name: Tim Hortons
+    brand: tim-hortons
+    area: Green Park
+    city: Delhi
+    address: S - 32, Ground floor, Market, Delhi
+    postcode: '110016'
+    latitude: 28.556362
+    longitude: 77.202175
+    url: https://timhortonsindia.com/
+    evidence: map
+    sources:
+      - overture:6f6e75a6-36fc-4686-955a-4d517555c443
+    retrieved: 2026-12-17
+  - id: tim-hortons-keshavpuram
+    name: Tim Hortons
+    brand: tim-hortons
+    area: Keshavpuram
+    city: Delhi
+    latitude: 28.693409
+    longitude: 77.151107
+    evidence: map
+    sources:
+      - osm:node/13410765125
+    retrieved: 2026-12-17
+  - id: tim-hortons-select-citywalk-saket
+    name: Tim Hortons
+    brand: tim-hortons
+    area: Select Citywalk, Saket
+    city: Delhi
+    address: G-18 B, Ground floor, Select Citywalk A-3, Saket District Centre, New Delhi
+    postcode: '110017'
+    latitude: 28.528401
+    longitude: 77.219322
+    evidence: map
+    sources:
+      - osm:way/1524881667
+      - overture:4264a141-2c4e-46f2-95e6-f6ed633c9cbb
+    retrieved: 2026-12-17
+  - id: union-artisan-coffee-dwarka
+    name: UNION Artisan Coffee
+    area: Dwarka
+    city: Delhi
+    latitude: 28.596199
+    longitude: 77.049153
+    evidence: map
+    sources:
+      - osm:node/13227590090
+    retrieved: 2026-12-17
+  - id: united-coffee-house-connaught-place
+    name: United Coffee House
+    brand: united-coffee-house
+    area: Connaught Place
+    city: Delhi
+    address: Inner Cir, New Delhi
+    latitude: 28.632467
+    longitude: 77.221321
+    url: http://unitedcoffeehouse.in/contact-us/
+    evidence: guide
+    sources:
+      - https://www.outlooktraveller.com/ot-pours/7-unique-coffee-experiences-in-delhi-you-need-to-try
+      - overture:5df529a5-3df0-471b-bc2e-e393ea2da1a2
+    retrieved: 2026-12-17
+  - id: united-coffee-house-greater-kailash
+    name: United Coffee House Rewind
+    brand: united-coffee-house
+    area: Greater Kailash
+    city: Delhi
+    address: Greater Kailash 2, Delhi
+    postcode: '551376'
+    latitude: 28.551512
+    longitude: 77.251434
+    url: http://unitedcoffeehouse.in
+    evidence: map
+    sources:
+      - overture:a39465eb-ef7b-4194-9dbc-9b5b40666971
+      - osm:node/6403528199
+    retrieved: 2026-12-17
+  - id: usha-coffee-munirka
+    name: Usha Coffee
+    area: Munirka
+    city: Delhi
+    address: 2 Rama Market Munirka, Delhi
+    postcode: '110067'
+    latitude: 28.55862
+    longitude: 77.171204
+    evidence: map
+    sources:
+      - overture:7783b98a-12c0-45e6-9b68-ae341c598005
+    retrieved: 2026-12-17
+  - id: viral-coffee-janakpuri
+    name: Viral Coffee
+    area: Janakpuri
+    city: Delhi
+    address: C2B/89A, Delhi
+    postcode: '110058'
+    latitude: 28.621422
+    longitude: 77.088528
+    evidence: map
+    sources:
+      - overture:7cabc22b-bafd-4d90-9045-92b3c18a982d
+    retrieved: 2026-12-17
+  - id: wab-coffee-greater-kailash-i
+    name: WAB Coffee Co.
+    brand: wab-coffee
+    area: Greater Kailash I
+    city: Delhi
+    latitude: 28.550659
+    longitude: 77.233984
+    evidence: map
+    sources:
+      - osm:node/14495458860
+    retrieved: 2026-12-17

@@ -1,0 +1,17 @@
+district: Jind
+state: Haryana
+country: IN
+shops:
+  - id: coffee-bond-narwana
+    name: Coffee Bond
+    brand: coffee-bond
+    area: Narwana
+    city: Jind
+    address: Behind Sarva Haryana Gramin Bank, Narwana
+    postcode: '126116'
+    latitude: 29.588972
+    longitude: 76.130222
+    evidence: map
+    sources:
+      - overture:14bba237-de1a-415c-921f-d72b26fcde27
+    retrieved: 2026-12-17
