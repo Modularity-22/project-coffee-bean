@@ -4,12 +4,11 @@ country: IN
 city: New Delhi
 website: https://kaffacerrado.com
 description: Roaster stocking coffees from across the world.
-has_cafes: false
 verified: true
 sources:
   - url: https://kaffacerrado.com
     retrieved: 2026-11-15
-    note: Address in Okhla. No cafes of its own are mentioned on the pages read.
+    note: Address in Okhla. No cafes of its own are mentioned on the pages read. Open maps list a coffee shop under this name, not confirmed yet, so has_cafes is left out.
   - url: https://kaffacerrado.com/collections/all
     retrieved: 2026-11-15
 beans:

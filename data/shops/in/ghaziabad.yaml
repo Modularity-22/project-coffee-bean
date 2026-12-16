@@ -1,0 +1,200 @@
+district: Ghaziabad
+state: Uttar Pradesh
+country: IN
+shops:
+  - id: barista-pacific-mall
+    name: Barista
+    brand: barista
+    area: Pacific Mall
+    city: Ghaziabad
+    address: Pacific Mall, Plot Alpha, Sahibabad Industrial Area Site 4, Sahibabad, Ghaziabad, Uttar Pradesh - 201010
+    postcode: '201010'
+    latitude: 28.64656
+    longitude: 77.32006
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/ghaziabad
+    retrieved: 2026-12-17
+  - id: barista-shipra-mall
+    name: Barista
+    brand: barista
+    area: Shipra Mall
+    city: Ghaziabad
+    address: Unit No.09, 2nd Floor, North India Mall (Shipra Mall), Gulmohar Road, Vaibhav Khand, Indirapuram, Ghaziabad, Uttar Pradesh - 201014
+    postcode: '201014'
+    latitude: 28.6456
+    longitude: 77.35282
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/ghaziabad
+    retrieved: 2026-12-17
+  - id: barista-signature-global-mall
+    name: Barista
+    brand: barista
+    area: Signature Global Mall
+    city: Ghaziabad
+    address: Shop No.1 &2, GF, Signature Global Mall, Sector 03, Vaishali, Ghaziabad, Uttar Pradesh - 201012
+    postcode: '201012'
+    latitude: 28.645899
+    longitude: 77.33553
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/ghaziabad
+    retrieved: 2026-12-17
+  - id: barista-yashoda-hospital
+    name: Barista
+    brand: barista
+    area: Yashoda Hospital
+    city: Ghaziabad
+    address: Unit No. H-1, Yashoda Super Speciality Hospital, Kaushambi, Ghaziabad, Uttar Pradesh - 201010
+    postcode: '201010'
+    latitude: 28.613018
+    longitude: 77.388186
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/ghaziabad
+    retrieved: 2026-12-17
+  - id: blue-tokai-boulevard-walk
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: Boulevard Walk
+    city: Ghaziabad
+    address: Unit No Caf 1, Plot No C/02, Greater Noida, Sector 4, Ghaziabad, Uttar Pradesh, 201009
+    postcode: '201009'
+    latitude: 28.607333
+    longitude: 77.43325
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-boulevard-walk-coffee-shop-sector-4-ghaziabad-569521/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-boulevard-walk-coffee-shop-sector-4-ghaziabad-569521/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-ihc-indirapuram
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: IHC Indirapuram
+    city: Ghaziabad
+    address: SN 81A to 84A, 143 & 144, Habitat Center, PN 16, Blk A, C, Ahinsa Khand, Indirapuram, Ghaziabad, Uttar Pradesh, 201014
+    postcode: '201014'
+    latitude: 28.640191
+    longitude: 77.368841
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-ihc-indirapuram-coffee-shop-indirapuram-ghaziabad-446581/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-ihc-indirapuram-coffee-shop-indirapuram-ghaziabad-446581/Home
+    retrieved: 2026-12-17
+  - id: blue-tokai-rdc-ghaziabad
+    name: Blue Tokai Coffee Roasters
+    brand: blue-tokai
+    area: RDC Ghaziabad
+    city: Ghaziabad
+    address: No R/1/78, Ground Floor, Sector 1, Raj Nagar Extension, Ghaziabad, Uttar Pradesh, 201002
+    postcode: '201002'
+    latitude: 28.677556
+    longitude: 77.442389
+    url: https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-rdc-ghaziabad-coffee-shop-sector-1-raj-nagar-extension-ghaziabad-473550/Home
+    evidence: official
+    sources:
+      - https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-rdc-ghaziabad-coffee-shop-sector-1-raj-nagar-extension-ghaziabad-473550/Home
+    retrieved: 2026-12-17
+  - id: brewnsips-indirapuram
+    name: BrewnSips
+    area: Indirapuram
+    city: Ghaziabad
+    address: GF-03 Parasvanath Majestic Arcade, Vaibhav khand, Indirapuram, Ghaziabad
+    postcode: '201014'
+    latitude: 28.63645
+    longitude: 77.368877
+    evidence: map
+    sources:
+      - overture:d5c3a991-eb1b-4f10-99f7-70eff5d1afde
+    retrieved: 2026-12-17
+  - id: caffyn-indirapuram
+    name: Caffyn
+    area: Indirapuram
+    city: Ghaziabad
+    address: 23, Shakti Khand 2, Ghaziabad
+    postcode: '201014'
+    latitude: 28.646487
+    longitude: 77.366356
+    evidence: map
+    sources:
+      - osm:node/13528305299
+    retrieved: 2026-12-17
+  - id: cobrew-cafe-vasundhara
+    name: Cobrew Cafe
+    area: Vasundhara
+    city: Ghaziabad
+    address: 1194 Sector 5, Vasundhara, Ghaziabad
+    postcode: '201012'
+    latitude: 28.663321
+    longitude: 77.37566
+    url: http://www.cobrewcafe.com/
+    evidence: map
+    sources:
+      - overture:a1982146-216d-4aeb-99e8-f0c19b6e5060
+    retrieved: 2026-12-17
+  - id: costa-coffee-edm-mall-kaushambi
+    name: Costa Coffee
+    brand: costa-coffee
+    area: EDM Mall, Kaushambi
+    city: Ghaziabad
+    address: Ground Floor, Shop No G -18, Kaushambi, Gaziabad Pargana Loni, Tehsil & Distt Gaziabad
+    latitude: 28.64425
+    longitude: 77.32795
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-eastern-peripheral-expressway
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Eastern Peripheral Expressway
+    city: Ghaziabad
+    address: Restaurant-1, Food Court, Path Recharge, CH-39-500LHS, WSA-EPE, Milak, Chakarpur, Ghaziabad UP-201206
+    postcode: '201206'
+    latitude: 28.77179
+    longitude: 77.44998
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-yashoda-medicity-indirapuram
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Yashoda Medicity, Indirapuram
+    city: Ghaziabad
+    address: YASHODA MEDICITY, Shakti Khand-2, Indirapuram, Ghaziabad, 201014
+    postcode: '201014'
+    latitude: 28.64604
+    longitude: 77.37837
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: scafe-crossings-republik
+    name: SCafe
+    area: Crossings Republik
+    city: Ghaziabad
+    address: Kiosk 7, Ghaziabad
+    postcode: '201016'
+    latitude: 28.629681
+    longitude: 77.434753
+    url: http://www.scafe.co.in/
+    evidence: map
+    sources:
+      - overture:705cabaa-7208-4572-aebb-f3032af0f324
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-indirapuram
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Indirapuram
+    city: Ghaziabad
+    address: Unit No-12, Ground Floor, Plot No.917, Niti Khand-1, Indirapuram, Ghaziabad, Uttar Pradesh - 201014
+    postcode: '201014'
+    latitude: 28.641272
+    longitude: 77.361902
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-indirapuram-ghaziabad
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-indirapuram-ghaziabad
+    retrieved: 2026-12-17

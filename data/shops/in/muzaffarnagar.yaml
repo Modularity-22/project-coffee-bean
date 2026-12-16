@@ -1,0 +1,51 @@
+district: Muzaffarnagar
+state: Uttar Pradesh
+country: IN
+shops:
+  - id: barista-muzaffarnagar
+    name: Barista
+    brand: barista
+    area: Muzaffarnagar
+    city: Muzaffarnagar
+    address: Ground Floor, Devrana, Delhi - Haridwar Rd, Mansurpur, Munawwarpur Khurd, Muzaffarnagar, Uttar Pradesh - 251203
+    postcode: '251203'
+    latitude: 29.331763
+    longitude: 77.7214
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/muzaffarnagar
+    retrieved: 2026-12-17
+  - id: costa-coffee-khatauli
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Khatauli
+    city: Muzaffarnagar
+    address: Devyani international ltd, M/S Ram Entertainment, Village, Bhainsi pargana, Khatauli
+    latitude: 29.30998
+    longitude: 77.72183
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: single-dot-coffee
+    name: Single Dot Coffee
+    city: Muzaffarnagar
+    latitude: 29.544876
+    longitude: 77.74318
+    evidence: map
+    sources:
+      - osm:node/13505796705
+    retrieved: 2026-12-17
+  - id: starbucks-mansurpur
+    name: Starbucks
+    brand: starbucks
+    area: Mansurpur
+    city: Muzaffarnagar
+    address: Nh 58, Delhi Haridwar Highway Ground Floor, Namaste Midway Mansurpur, Khatauli
+    postcode: '251203'
+    latitude: 29.344782
+    longitude: 77.715385
+    evidence: map
+    sources:
+      - overture:7cd00af2-6ade-45e4-9ad6-f4999474ad4e
+    retrieved: 2026-12-17

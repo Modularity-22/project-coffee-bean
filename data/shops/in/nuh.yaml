@@ -1,0 +1,75 @@
+district: Nuh
+state: Haryana
+country: IN
+shops:
+  - id: barista-nuh
+    name: Barista
+    brand: barista
+    area: Nuh
+    city: Nuh
+    address: Delhi-Mumbai Expressway, NE No. 4, Village Firozpur Jhirka, Nuh, Haryana - 122104
+    postcode: '122104'
+    latitude: 28.035661
+    longitude: 77.119683
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/firozpur-jhirka
+    retrieved: 2026-12-17
+  - id: starbucks-delhi-mumbai-expressway
+    name: Starbucks
+    brand: starbucks
+    area: Delhi Mumbai Expressway
+    city: Nuh
+    address: Unit 3A, No 69/990 RHS, Delhi Mumbai Expressway, Gurugram
+    postcode: '122104'
+    latitude: 27.737852
+    longitude: 76.98339
+    url: https://tsb-stores.starbucksindia.net/starbucks-coffee-shop-maholi-gurugram-325728/Home
+    evidence: map
+    sources:
+      - osm:node/13906053633
+      - overture:550838c3-2fab-476c-bf30-4c0ee3a393f7
+    retrieved: 2026-12-17
+  - id: starbucks-delhi-mumbai-expressway-2
+    name: Starbucks
+    brand: starbucks
+    area: Delhi Mumbai Expressway
+    city: Nuh
+    address: Unit No 3A, Delhi Mumbai Expressway, Gurugram
+    postcode: '122104'
+    latitude: 27.792992
+    longitude: 77.011701
+    url: https://tsb-stores.starbucksindia.net/starbucks-delhi-mumbai-expressway-dme-63-coffee-shop-baghola-gurugram-474354/Home
+    evidence: map
+    sources:
+      - osm:node/13906053634
+      - overture:a8b1178f-fb81-42b2-8b10-295816af9044
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-delhi-mumbai-expressway-firozepur
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Delhi Mumbai Expressway Firozepur
+    city: Nuh
+    address: Wayside Amenities, LHS, Delhi Mumbai Expressway, NH-63, Firojpur Jhirka, Bharat Mala Pariyojna, Bhagole, Haryana - 122104
+    postcode: '122104'
+    latitude: 27.793841
+    longitude: 77.012349
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-nh-63-delhi-mumbai-expressway-firojpur-jhirka
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-nh-63-delhi-mumbai-expressway-firojpur-jhirka
+    retrieved: 2026-12-17
+  - id: third-wave-coffee-delhi-mumbai-expressway-jhirka
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Delhi Mumbai Expressway Jhirka
+    city: Nuh
+    address: Wayside Amenities, RHS, Delhi Mumbai Expressway, NH- 69, North East Line-4, Firojpur Jhirka, Maholi, Regarh, Haryana - 122104
+    postcode: '122104'
+    latitude: 27.736535
+    longitude: 76.983153
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-nh-69-delhi-mumbai-expressway-firojpur-jhirka
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-nh-69-delhi-mumbai-expressway-firojpur-jhirka
+    retrieved: 2026-12-17

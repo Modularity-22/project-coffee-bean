@@ -1,0 +1,42 @@
+district: Rohtak
+state: Haryana
+country: IN
+shops:
+  - id: brew-berry-tilak-nagar
+    name: Brewberrys The Coffee Bar
+    brand: brew-berry
+    area: Tilak Nagar
+    city: Rohtak
+    address: Near SBI Bank & Apsara Hotel, D-Park, Model Town, Rohtak
+    postcode: '124001'
+    latitude: 28.893204
+    longitude: 76.616528
+    url: http://brewberrys.com/
+    evidence: map
+    sources:
+      - overture:c01e222d-140f-462a-98e6-1cc5e7aa1b67
+    retrieved: 2026-12-17
+  - id: fusion-beans-cafe-indira-market
+    name: Fusion beans cafe
+    area: Indira Market
+    city: Rohtak
+    address: Shop no, 41, Indira Market, near radhe radhe park, Rohtak
+    postcode: '124001'
+    latitude: 28.898626
+    longitude: 76.576622
+    evidence: map
+    sources:
+      - overture:0597c92a-2d62-4021-990d-b95a0950ecd3
+    retrieved: 2026-12-17
+  - id: the-coffee-beat-tilak-nagar
+    name: The Coffee Beat
+    area: Tilak Nagar
+    city: Rohtak
+    address: '#245, Vidya Niketan road, Medical More, Rohtak'
+    postcode: '124001'
+    latitude: 28.888418
+    longitude: 76.60918
+    evidence: map
+    sources:
+      - overture:5a9ace20-8ae5-4fd0-9b2c-02b5e767dff7
+    retrieved: 2026-12-17

@@ -8,6 +8,16 @@ All notable changes to this project are recorded here. The format follows
 
 ### Added
 
+- Coffee shop directory: 657 shops in Delhi NCR (`data/shops/`), each with its sources and how sure we
+  are of it. 386 are confirmed by the business or a published guide; 271 come from open maps only and
+  say so. New tables `district`, `shop_brand`, `coffee_shop` and `coffee_shop_source`, and new graph
+  nodes `CoffeeShop`, `ShopBrand` and `District`.
+- App: a Shops tab with search and filters by city and confirmed shops. A chain is listed once and
+  opens a page with all its locations. Each shop has a page with its address, sources and nearby
+  shops, and shops also appear on roaster pages, in search and on Discover.
+- Caarabi and Roastery Coffee House are now recorded as running cafes. Kaffa Cerrado and Rossette
+  Coffee Lab went from "no cafes" to "not known".
+- Issue form for adding, confirming or correcting a coffee shop.
 - Relational schema for companies, beans, origins, varieties, flavour notes, cafes and menu items.
 - Data validator, including the rule that keeps instant coffee out.
 - Builders for PostgreSQL, SQLite and the knowledge graph (Cypher, CSV, Turtle, JSON-LD).

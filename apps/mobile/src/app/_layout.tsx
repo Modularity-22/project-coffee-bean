@@ -48,6 +48,8 @@ export default function RootLayout() {
           >
             <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
             <Stack.Screen name="company" options={{ title: 'Roaster' }} />
+            <Stack.Screen name="chain" options={{ title: 'Locations' }} />
+            <Stack.Screen name="shop" options={{ title: 'Coffee shop' }} />
             <Stack.Screen name="bean" options={{ title: 'Bean' }} />
             <Stack.Screen name="flavour" options={{ title: 'Flavour family' }} />
             <Stack.Screen name="note" options={{ title: 'Flavour' }} />

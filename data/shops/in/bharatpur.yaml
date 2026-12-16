@@ -1,0 +1,16 @@
+district: Bharatpur
+state: Rajasthan
+country: IN
+shops:
+  - id: moon-mount-coffee-cafe-vijay-nagar-colony
+    name: Moon Mount Coffee Cafe
+    area: Vijay Nagar Colony
+    city: Bharatpur
+    address: Near hotel Raj palace, NH21, Saras Circle, Bharatpur
+    postcode: '321001'
+    latitude: 27.205702
+    longitude: 77.510155
+    evidence: map
+    sources:
+      - overture:22ca93c6-b963-4fec-b592-f5fceec16cfe
+    retrieved: 2026-12-17

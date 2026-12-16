@@ -34,6 +34,22 @@ Each roaster is one file: `data/companies/<id>.yaml`. Copy an existing file such
 
 The full field reference is in [docs/data-model.md](docs/data-model.md).
 
+### Coffee shops
+
+Places to drink coffee are in `data/shops/<country>/<district>.yaml`, one file per district. They do
+not need to sell beans. The rules above about sources, guessing and permanent ids apply here too, and:
+
+1. **Coffee has to be the point of the place.** Leave out general restaurants, tea shops and kiosks
+   that the public cannot enter.
+2. **Say how sure we are.** Set `evidence` to `official` (the shop's own site or outlet list), `guide`
+   (a published guide) or `map` (open maps only).
+3. **No phone numbers or email addresses.**
+4. **Do not copy from Google Maps, Zomato or similar services.** Their terms do not allow it.
+5. When a shop closes for good, set `status: closed` instead of deleting it.
+
+Confirming a shop marked `evidence: map` is one of the quickest ways to help. Details:
+[docs/coffee-shops.md](docs/coffee-shops.md).
+
 ### Check your change
 
 ```bash
@@ -49,7 +65,7 @@ anyway and read the result there.
 
 ### No Git? No problem
 
-Open an **Add a roaster** or **Data correction** issue and fill in the form. A maintainer will turn it into a file.
+Open an **Add a roaster**, **Coffee shop** or **Data correction** issue and fill in the form. A maintainer will turn it into a file.
 
 ## 2. Code: tools, schema and the app
 

@@ -10,7 +10,8 @@
 
 ## Data checklist (skip for code-only changes)
 
-- [ ] The company sells roasted whole-bean or ground coffee, and nothing I added is instant coffee
+- [ ] Roasters: the company sells roasted whole-bean or ground coffee, and nothing I added is instant coffee
+- [ ] Coffee shops: no phone numbers or emails, and `evidence` matches the sources
 - [ ] Every fact comes from a source listed in the file, with the date I read it
 - [ ] I left out anything the source does not state, rather than guessing
 - [ ] `npm run validate` passes

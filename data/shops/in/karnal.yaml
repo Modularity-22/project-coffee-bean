@@ -1,0 +1,103 @@
+district: Karnal
+state: Haryana
+country: IN
+shops:
+  - id: barista-karnal
+    name: Barista
+    brand: barista
+    area: Karnal
+    city: Karnal
+    address: Shop O, Near Audi Car Showroom, GT Road, Karnal, Haryana - 132001
+    postcode: '132001'
+    latitude: 29.601792
+    longitude: 76.980562
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/karnal
+    retrieved: 2026-12-17
+  - id: barista-neelkanth-star
+    name: Barista
+    brand: barista
+    area: Neelkanth Star
+    city: Karnal
+    address: Ground Floor, Neelkanth Star, Grand Trunk Rd, NH-1, Ansal Town, Sector 39, Karnal, Haryana - 132037
+    postcode: '132037'
+    latitude: 29.64923
+    longitude: 76.98525
+    evidence: official
+    sources:
+      - https://stores.barista.co.in/location/karnal
+    retrieved: 2026-12-17
+  - id: bean-and-bites-by-zhilmil-uchana
+    name: Bean and Bites by zhilmil
+    area: Uchana
+    city: Karnal
+    address: Nh 44, Grand Trunk Rd, opposite karna lake, near Zhilmil dhaba, Karnal
+    postcode: '132116'
+    latitude: 29.738167
+    longitude: 76.974018
+    evidence: map
+    sources:
+      - overture:d736097d-2286-4fbd-9f75-94ab3d661d68
+    retrieved: 2026-12-17
+  - id: coffee-bond
+    name: Coffee Bond
+    brand: coffee-bond
+    city: Karnal
+    latitude: 29.701029
+    longitude: 76.925533
+    evidence: map
+    sources:
+      - overture:e706399e-bdb6-43f7-b592-db9f8fa4ce72
+    retrieved: 2026-12-17
+  - id: costa-coffee-ambala-expressway-km-50-left-side
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Ambala Expressway, km 50 (left side)
+    city: Karnal
+    address: NH 152 D KM 50+650 LHS, Vil. Rihara, Tehsil Assand, District Karnal, PIN 132039
+    postcode: '132039'
+    latitude: 29.51171
+    longitude: 76.52109
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-ambala-expressway-km-50-right-side
+    name: Costa Coffee
+    brand: costa-coffee
+    area: Ambala Expressway, km 50 (right side)
+    city: Karnal
+    address: NH 152D, KM 50+650 RHS, Rihara, Assand, Karnal, Haryana - 132039
+    postcode: '132039'
+    latitude: 29.51171
+    longitude: 76.52109
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: costa-coffee-gt-road-karnal
+    name: Costa Coffee
+    brand: costa-coffee
+    area: GT Road, Karnal
+    city: Karnal
+    address: Costa Coffee Karnal, Savoy Green 131 Milestone GT Road Karnal Highway, Opp Jhilmil Dhaba-132001
+    postcode: '132001'
+    latitude: 29.73759
+    longitude: 76.97581
+    evidence: official
+    sources:
+      - https://www.costacoffee.in/store-locator
+    retrieved: 2026-12-17
+  - id: the-coffee-hq-club-market
+    name: The Coffee HQ
+    area: Club Market
+    city: Karnal
+    address: Shop No 26, Club market, Karnal
+    postcode: '132001'
+    latitude: 29.693829
+    longitude: 76.987125
+    evidence: map
+    sources:
+      - overture:9f171ee2-c2c5-4a43-b50d-78968f013364
+    retrieved: 2026-12-17

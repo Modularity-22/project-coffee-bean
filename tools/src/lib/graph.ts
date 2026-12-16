@@ -113,6 +113,20 @@ export function buildGraph(t: Tables): Graph {
       position: r.position ?? null,
     });
   }
+  for (const r of t.district) {
+    node('District', r.id ?? null, clean(r, ['country_code']));
+    edge('LOCATED_IN', 'District', r.id ?? null, 'Country', r.country_code ?? null);
+  }
+  for (const r of t.shop_brand) {
+    node('ShopBrand', r.id ?? null, clean(r, ['company_id']));
+    edge('OWNS_BRAND', 'Company', r.company_id ?? null, 'ShopBrand', r.id ?? null);
+  }
+  for (const r of t.coffee_shop) {
+    node('CoffeeShop', r.id ?? null, clean(r, ['district_id', 'brand_id', 'cafe_id']));
+    edge('LOCATED_IN', 'CoffeeShop', r.id ?? null, 'District', r.district_id ?? null);
+    edge('HAS_OUTLET', 'ShopBrand', r.brand_id ?? null, 'CoffeeShop', r.id ?? null);
+    edge('SAME_PLACE_AS', 'CoffeeShop', r.id ?? null, 'Cafe', r.cafe_id ?? null);
+  }
   return { nodes, edges };
 }
 

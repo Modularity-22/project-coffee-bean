@@ -1,7 +1,13 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { Ajv } from 'ajv';
-import type { CompanyFile, Dataset, Taxonomy, WheelNode } from '../../../packages/schema/types.ts';
+import type {
+  CompanyFile,
+  Dataset,
+  ShopFile,
+  Taxonomy,
+  WheelNode,
+} from '../../../packages/schema/types.ts';
 import { FlavourVocabulary } from './flavour.ts';
 import { ROOT } from './load.ts';
 
@@ -122,6 +128,83 @@ export function validateDataset(dataset: Dataset): string[] {
         if (!beanIds.has(b)) err(`${where}: bean "${b}" is not listed in this file`);
       }
     }
+  }
+  errors.push(...validateShops(dataset));
+  return errors;
+}
+
+/** Furthest a shop may be from the middle of its district file's shops, in km. */
+const MAX_DISTRICT_SPREAD_KM = 100;
+
+const median = (values: number[]): number =>
+  [...values].sort((a, b) => a - b)[Math.floor(values.length / 2)] ?? 0;
+
+/** Checks data/shops: the brand list and every district file. */
+export function validateShops({ companies, shopBrands, shopFiles }: Dataset): string[] {
+  const errors: string[] = [];
+  const schema = JSON.parse(readFileSync(join(ROOT, 'packages/schema/shops.schema.json'), 'utf8'));
+  const validate = new Ajv({ allErrors: true }).compile<ShopFile>(schema);
+  const companyIds = new Set(companies.map((c) => c.data.id));
+  const cafeIds = new Set(
+    companies.flatMap((c) => (c.data.cafes ?? []).map((f) => `${c.data.id}/${f.id}`)),
+  );
+
+  const brands = new Map<string, (typeof shopBrands)[number]>();
+  for (const b of shopBrands) {
+    const extra = Object.keys(b).filter(
+      (k) => !['id', 'name', 'company', 'outlets_url'].includes(k),
+    );
+    const err = (msg: string) => errors.push(`shops/brands.yaml: "${b.id}" ${msg}`);
+    if (extra.length) err(`has unexpected key(s) ${extra.join(', ')}`);
+    if (!b.id || !b.name) err('needs an id and a name');
+    if (brands.has(b.id)) err('is listed twice');
+    if (b.company && !companyIds.has(b.company)) err(`names an unknown company "${b.company}"`);
+    brands.set(b.id, b);
+  }
+
+  const usedBrands = new Set<string>();
+  for (const { file, data } of shopFiles) {
+    const err = (msg: string) => errors.push(`shops/${file}: ${msg}`);
+    if (!validate(data)) {
+      for (const e of validate.errors ?? []) err(`${e.instancePath || '/'} ${e.message}`);
+      continue;
+    }
+    if (!countryName(data.country)) err(`unknown country code "${data.country}"`);
+    if (file.split('/')[0] !== data.country.toLowerCase()) {
+      err(`country "${data.country}" must match the folder name`);
+    }
+
+    const located = data.shops.filter((s) => s.latitude !== undefined);
+    const midLat = median(located.map((s) => s.latitude!));
+    const midLon = median(located.map((s) => s.longitude!));
+
+    const seen = new Set<string>();
+    for (const s of data.shops) {
+      const where = `shop "${s.id}"`;
+      if (seen.has(s.id)) err(`${where}: duplicate shop id`);
+      seen.add(s.id);
+      if (s.brand) usedBrands.add(s.brand);
+      if (s.brand && !brands.has(s.brand)) err(`${where}: unknown brand "${s.brand}"`);
+      if (s.cafe && !cafeIds.has(s.cafe)) err(`${where}: unknown cafe "${s.cafe}"`);
+      if (s.evidence !== 'map' && !s.sources.some((x) => x.startsWith('http'))) {
+        err(`${where}: evidence "${s.evidence}" needs the page it was read on in sources`);
+      }
+      // Map listings of small shops often carry the owner's mobile number.
+      if (/(\+\d{1,3}[ -]?)?\b\d{5}[ -]?\d{5}\b/.test(`${s.name} ${s.address ?? ''}`)) {
+        err(`${where}: looks like it contains a phone number; leave contact details out`);
+      }
+      if (s.latitude !== undefined && s.longitude !== undefined) {
+        const dLat = (s.latitude - midLat) * 111;
+        const dLon = (s.longitude - midLon) * 111 * Math.cos((midLat * Math.PI) / 180);
+        const km = Math.round(Math.hypot(dLat, dLon));
+        if (km > MAX_DISTRICT_SPREAD_KM) {
+          err(`${where}: is ${km} km from the other shops in this file; check its coordinates`);
+        }
+      }
+    }
+  }
+  for (const id of brands.keys()) {
+    if (!usedBrands.has(id)) errors.push(`shops/brands.yaml: "${id}" is not used by any shop`);
   }
   return errors;
 }

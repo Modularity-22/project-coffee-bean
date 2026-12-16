@@ -2,10 +2,10 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { PGlite } from '@electric-sql/pglite';
 import initSqlJs from 'sql.js';
-import type { CompanyFile, Dataset } from '../../packages/schema/types.ts';
+import type { CompanyFile, Dataset, ShopFile } from '../../packages/schema/types.ts';
 import { buildGraph, toCypher, toJsonLd, toTurtle } from '../src/lib/graph.ts';
 import { loadDataset, loadTaxonomy } from '../src/lib/load.ts';
-import { TABLE_ORDER, buildTables, slugify } from '../src/lib/rows.ts';
+import { TABLE_ORDER, buildTables, parseShopSource, slugify } from '../src/lib/rows.ts';
 import { readMigrations, seedSql, sqlLiteral } from '../src/lib/sql.ts';
 import { validateDataset, validateTaxonomy } from '../src/lib/validate.ts';
 
@@ -50,6 +50,45 @@ const sample = (): CompanyFile => ({
 const datasetOf = (...companies: CompanyFile[]): Dataset => ({
   taxonomy: loadTaxonomy(),
   companies: companies.map((data) => ({ file: `${data.id}.yaml`, data })),
+  shopBrands: [],
+  shopFiles: [],
+});
+
+const sampleShops = (): ShopFile => ({
+  district: 'Testpur',
+  state: 'Haryana',
+  country: 'IN',
+  shops: [
+    {
+      id: 'test-roasters-main-street',
+      name: 'Test Roasters',
+      brand: 'test-roasters',
+      cafe: 'test-roasters/main',
+      area: 'Main Street',
+      city: 'Testpur',
+      latitude: 28.46,
+      longitude: 77.08,
+      evidence: 'official',
+      sources: ['https://example.com/outlets', 'osm:node/1'],
+      retrieved: '2026-12-17',
+    },
+    {
+      id: 'corner-coffee',
+      name: 'Corner Coffee',
+      city: 'Testpur',
+      latitude: 28.47,
+      longitude: 77.09,
+      evidence: 'map',
+      sources: ['overture:5fd1d1d2-50e9-4e7f-9286-be7fa547dd23'],
+      retrieved: '2026-12-17',
+    },
+  ],
+});
+
+const withShops = (shops: ShopFile): Dataset => ({
+  ...datasetOf(sample()),
+  shopBrands: [{ id: 'test-roasters', name: 'Test Roasters', company: 'test-roasters' }],
+  shopFiles: [{ id: 'in/testpur', file: 'in/testpur.yaml', data: shops }],
 });
 
 test('the repository data is valid', () => {
@@ -215,4 +254,68 @@ test('taxonomy typos are caught', () => {
     'served hot.': null,
   } as never);
   assert.ok(validateTaxonomy(taxonomy).some((e) => e.includes('unexpected key')));
+});
+
+test('coffee shops become rows and graph nodes linked to their brand, company and cafe', () => {
+  const dataset = withShops(sampleShops());
+  assert.deepEqual(validateDataset(dataset), []);
+  const t = buildTables(dataset);
+  assert.equal(t.district[0]!.id, 'in/testpur');
+  assert.equal(t.coffee_shop[0]!.id, 'in/testpur/test-roasters-main-street');
+  assert.equal(t.coffee_shop[1]!.status, 'open');
+  assert.equal(t.coffee_shop[1]!.brand_id, null);
+  assert.equal(t.coffee_shop_source.length, 3);
+  assert.deepEqual(parseShopSource('osm:node/1'), { kind: 'osm', ref: 'node/1' });
+  assert.deepEqual(parseShopSource('https://a.b/c'), { kind: 'web', ref: 'https://a.b/c' });
+
+  const graph = buildGraph(t);
+  const keys = new Set(graph.nodes.map((n) => `${n.label}:${n.id}`));
+  for (const e of graph.edges) {
+    assert.ok(keys.has(`${e.from.label}:${e.from.id}`), `missing ${e.from.label}:${e.from.id}`);
+    assert.ok(keys.has(`${e.to.label}:${e.to.id}`), `missing ${e.to.label}:${e.to.id}`);
+  }
+  const types = graph.edges.map((e) => e.type);
+  assert.equal(types.filter((x) => x === 'HAS_OUTLET').length, 1);
+  assert.equal(types.filter((x) => x === 'OWNS_BRAND').length, 1);
+  assert.equal(types.filter((x) => x === 'SAME_PLACE_AS').length, 1);
+});
+
+test('coffee shop mistakes are caught', () => {
+  const check = (change: (f: ShopFile) => void): string => {
+    const file = sampleShops();
+    change(file);
+    return validateDataset(withShops(file)).join('\n');
+  };
+  assert.match(
+    check((f) => (f.shops[0]!.sources = ['osm:node/1'])),
+    /evidence "official" needs the page/,
+  );
+  assert.match(
+    check((f) => (f.shops[1]!.address = 'Shop 4, call 98765 43210')),
+    /phone number/,
+  );
+  assert.match(
+    check((f) => (f.shops[1]!.latitude = 26.9)),
+    /km from the other shops/,
+  );
+  assert.match(
+    check((f) => (f.shops[1]!.id = f.shops[0]!.id)),
+    /duplicate shop id/,
+  );
+  assert.match(
+    check((f) => (f.shops[1]!.brand = 'nobody')),
+    /unknown brand "nobody"/,
+  );
+  assert.match(
+    check((f) => (f.shops[0]!.cafe = 'test-roasters/nowhere')),
+    /unknown cafe/,
+  );
+  assert.match(
+    check((f) => delete f.shops[1]!.longitude),
+    /longitude/,
+  );
+  assert.match(
+    check((f) => (f.country = 'AE')),
+    /must match the folder name/,
+  );
 });

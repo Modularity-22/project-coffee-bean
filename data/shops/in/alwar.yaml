@@ -1,0 +1,52 @@
+district: Alwar
+state: Rajasthan
+country: IN
+shops:
+  - id: oak-and-bean-cafe-jayanti-mall
+    name: Oak & Bean Cafe
+    area: Jayanti Mall
+    city: Alwar
+    address: 2nd Floor, Jayanti Mall, Nagli Cir, Alwar
+    postcode: '301001'
+    latitude: 27.559767
+    longitude: 76.612984
+    evidence: map
+    sources:
+      - overture:afc116a6-eda8-4691-9114-6a3f9b0026de
+    retrieved: 2026-12-17
+  - id: roastro-coffee-house-shri-ram-market
+    name: Roastro Coffee House
+    area: Shri Ram Market
+    city: Alwar
+    address: 1st floor, Shri Ram Market, 11, near wonder mall, Alwar
+    postcode: '301001'
+    latitude: 27.563648
+    longitude: 76.609955
+    evidence: map
+    sources:
+      - overture:65669aee-2e91-4cc6-b307-6745ff9e5344
+    retrieved: 2026-12-17
+  - id: the-aravalli-coffee-house-lajpat-nagar
+    name: The Aravalli Coffee House
+    area: Lajpat Nagar
+    city: Alwar
+    address: 156 Lindo Lugar, Lajpat Nagar, Scheme 2, Alwar
+    postcode: '301001'
+    latitude: 27.569159
+    longitude: 76.613163
+    evidence: map
+    sources:
+      - overture:85f76c74-9ccd-4a74-bfbc-8b1cf572f571
+    retrieved: 2026-12-17
+  - id: the-cove-speciality-coffee-chetan-enclave
+    name: The Cove - Speciality Coffee
+    area: Chetan Enclave
+    city: Alwar
+    address: 5 Chetan Enclave, Near Gardenia Nursery, Alwar
+    postcode: '301001'
+    latitude: 27.564613
+    longitude: 76.608997
+    evidence: map
+    sources:
+      - overture:344e9ec5-4cbc-451f-a972-52e31110894b
+    retrieved: 2026-12-17

@@ -11,4 +11,7 @@ if (errors.length > 0) {
 }
 
 const beans = dataset.companies.reduce((n, c) => n + c.data.beans.length, 0);
-console.log(`✓ ${dataset.companies.length} companies and ${beans} beans are valid.`);
+const shops = dataset.shopFiles.reduce((n, f) => n + f.data.shops.length, 0);
+console.log(
+  `✓ ${dataset.companies.length} companies, ${beans} beans and ${shops} coffee shops are valid.`,
+);

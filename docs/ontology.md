@@ -12,28 +12,32 @@
 ## Node types
 
 `Company`, `Bean`, `Origin`, `Country`, `Variety`, `Process`, `RoastLevel`, `FlavorNote`, `Cafe`,
-`DrinkType`, `MenuItem`. Every node has an `id` (the same slug as in the relational database) and
+`DrinkType`, `MenuItem`, `CoffeeShop`, `ShopBrand`, `District`. Every node has an `id` (the same slug as in the relational database) and
 usually a `name`. Bean and MenuItem nodes carry `sweetness`, `acidity`, `body` and
 `bitterness` (1–4) when published. FlavorNote nodes are the flavour-wheel terms, with a `tier`.
 
 ## Relationships
 
-| Relationship   | From → To                       | Properties                                    |
-| -------------- | ------------------------------- | --------------------------------------------- |
-| `ROASTS`       | Company → Bean                  |                                               |
-| `SOURCED_FROM` | Bean → Origin                   | `percent` (blends, when published)            |
-| `LOCATED_IN`   | Company, Origin, Cafe → Country |                                               |
-| `HAS_VARIETY`  | Bean → Variety                  |                                               |
-| `PROCESSED_BY` | Bean → Process                  |                                               |
-| `ROASTED_TO`   | Bean → RoastLevel               |                                               |
-| `HAS_NOTE`     | Bean → FlavorNote               | `position` (order the roaster lists it)       |
-| `SUBNOTE_OF`   | FlavorNote → FlavorNote         | term to its broader term on the flavour wheel |
-| `OPERATES`     | Company → Cafe                  |                                               |
-| `SERVES`       | Company or Cafe → MenuItem      |                                               |
-| `IS_A`         | MenuItem → DrinkType            |                                               |
-| `USES_BEAN`    | MenuItem → Bean                 | only when the company publishes it            |
-| `BREWED_AS`    | Bean → DrinkType                | brew methods the roaster recommends           |
-| `HAS_NOTE`     | MenuItem → FlavorNote           | `position`                                    |
+| Relationship    | From → To                       | Properties                                    |
+| --------------- | ------------------------------- | --------------------------------------------- |
+| `ROASTS`        | Company → Bean                  |                                               |
+| `SOURCED_FROM`  | Bean → Origin                   | `percent` (blends, when published)            |
+| `LOCATED_IN`    | Company, Origin, Cafe → Country |                                               |
+| `HAS_VARIETY`   | Bean → Variety                  |                                               |
+| `PROCESSED_BY`  | Bean → Process                  |                                               |
+| `ROASTED_TO`    | Bean → RoastLevel               |                                               |
+| `HAS_NOTE`      | Bean → FlavorNote               | `position` (order the roaster lists it)       |
+| `SUBNOTE_OF`    | FlavorNote → FlavorNote         | term to its broader term on the flavour wheel |
+| `OPERATES`      | Company → Cafe                  |                                               |
+| `SERVES`        | Company or Cafe → MenuItem      |                                               |
+| `IS_A`          | MenuItem → DrinkType            |                                               |
+| `USES_BEAN`     | MenuItem → Bean                 | only when the company publishes it            |
+| `BREWED_AS`     | Bean → DrinkType                | brew methods the roaster recommends           |
+| `HAS_NOTE`      | MenuItem → FlavorNote           | `position`                                    |
+| `LOCATED_IN`    | CoffeeShop → District → Country |                                               |
+| `HAS_OUTLET`    | ShopBrand → CoffeeShop          |                                               |
+| `OWNS_BRAND`    | Company → ShopBrand             |                                               |
+| `SAME_PLACE_AS` | CoffeeShop → Cafe               | the shop is also listed in a company file     |
 
 ## Example Cypher
 
@@ -52,6 +56,14 @@ Roasters with cafes in a country, and what they roast:
 MATCH (c:Company)-[:OPERATES]->(:Cafe)-[:LOCATED_IN]->(:Country {id: 'AE'})
 MATCH (c)-[:ROASTS]->(b:Bean)
 RETURN DISTINCT c.name, collect(DISTINCT b.name);
+```
+
+Coffee shops in a district that belong to a roaster in the database, and what it roasts:
+
+```cypher
+MATCH (c:Company)-[:OWNS_BRAND]->(:ShopBrand)-[:HAS_OUTLET]->(s:CoffeeShop)-[:LOCATED_IN]->(:District {id: 'in/gurugram'})
+MATCH (c)-[:ROASTS]->(b:Bean)
+RETURN c.name, collect(DISTINCT s.area) AS areas, collect(DISTINCT b.name) AS beans;
 ```
 
 ## RDF

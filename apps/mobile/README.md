@@ -21,7 +21,7 @@ Scan the QR code with Expo Go on Android or iOS, or press `w` for the web previe
 
 | Path | What |
 | --- | --- |
-| `src/app/` | Screens (file-based routes). `(tabs)/` holds the four tabs: Discover, Roasters, Beans, Taste |
+| `src/app/` | Screens (file-based routes). `(tabs)/` holds the five tabs: Discover, Shops, Roasters, Beans, Taste |
 | `src/components/ui.tsx` | Shared building blocks |
 | `src/db.ts` | Database asset, query hook and shared SQL |
 | `src/theme.ts` | Colours and type, taken from the logo |

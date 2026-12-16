@@ -40,6 +40,10 @@ export default function TabsLayout() {
         options={{ title: 'Discover', tabBarIcon: icon('compass-outline', 'compass') }}
       />
       <Tabs.Screen
+        name="shops"
+        options={{ title: 'Shops', tabBarIcon: icon('map-marker-outline', 'map-marker') }}
+      />
+      <Tabs.Screen
         name="roasters"
         options={{ title: 'Roasters', tabBarIcon: icon('storefront-outline', 'storefront') }}
       />
@@ -64,8 +68,8 @@ const styles = StyleSheet.create({
     paddingTop: 6,
     paddingBottom: Platform.select({ ios: 30, default: 12 }),
   },
-  item: { paddingVertical: 2 },
-  label: { fontSize: 12, fontWeight: '500', marginTop: space.xs },
+  item: { paddingVertical: 0 }, // leaves the label its full line height
+  label: { fontSize: 12, lineHeight: 16, fontWeight: '500', marginTop: space.xs },
   pill: {
     width: 56,
     height: 32,

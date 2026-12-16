@@ -2,11 +2,15 @@ id: roastery-coffee-house
 name: Roastery Coffee House
 country: IN
 website: https://roasterycoffee.co.in
+has_cafes: true
 verified: false
 sources:
   - url: https://roasterycoffee.co.in
     retrieved: 2026-11-19
     note: "Collected automatically from the shop's WooCommerce product feed; not yet checked by a person. The site has a page that may list cafes: https://roasterycoffee.co.in/cafe-locations/"
+  - url: https://www.district.in/blog/specialty-coffee-noida
+    retrieved: 2026-12-17
+    note: Names the cafe in Sector 144, Noida.
 beans:
   - id: raxidi-lobo-estate
     name: RAXIDI LOBO ESTATE

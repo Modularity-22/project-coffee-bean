@@ -3,12 +3,11 @@ name: Rossette Coffee Lab
 country: IN
 city: New Delhi
 website: https://rossettecoffee.com
-has_cafes: false
 verified: true
 sources:
   - url: https://rossettecoffee.com
     retrieved: 2026-11-15
-    note: Roastery and experience centre in Delhi. No cafes are mentioned.
+    note: Roastery and experience centre in Delhi. No cafes are mentioned. Open maps list a coffee shop under this name, not confirmed yet, so has_cafes is left out.
   - url: https://rossettecoffee.com/collections/all
     retrieved: 2026-11-15
 beans:

@@ -1,0 +1,109 @@
+# Names that trade at more than one coffee shop, or that belong to a company in data/companies.
+# outlets_url is the brand's own list of outlets. When it is set, only shops on that list are
+# recorded, because open maps keep many outlets that have closed.
+- id: abcoffee
+  name: abCoffee
+- id: altogether-experimental
+  name: ate | Altogether Experimental
+- id: avaya
+  name: Avaya Cafe and Bakery
+- id: barista
+  name: Barista
+  outlets_url: https://stores.barista.co.in/
+- id: bbr-coffee
+  name: BBR Coffee
+- id: bean-sahab
+  name: Bean Sahab
+- id: blue-tokai
+  name: Blue Tokai Coffee Roasters
+  company: blue-tokai
+  outlets_url: https://stores.bluetokaicoffee.com/
+- id: brew-berry
+  name: Brew-Berry
+- id: buddys-espresso
+  name: Café Buddy's Espresso
+- id: caarabi-coffee
+  name: Caarabi Coffee Roasters
+  company: caarabi-coffee
+- id: cafe-coffee-day
+  name: Café Coffee Day
+  outlets_url: https://www.cafecoffeeday.com/store-locator
+- id: cafe-crew-brew
+  name: Cafe Crew Brew
+- id: cascara-coffee
+  name: Cascara Coffee
+- id: chelvies
+  name: Chelvies Coffee
+- id: coffee-bean-tea-leaf
+  name: The Coffee Bean & Tea Leaf
+- id: coffee-bond
+  name: Coffee Bond
+- id: common-time
+  name: Common Time
+- id: cortasso
+  name: Cortasso
+- id: costa-coffee
+  name: Costa Coffee
+  outlets_url: https://www.costacoffee.in/store-locator
+- id: devans
+  name: Devan's
+  company: devans
+- id: dohful
+  name: Dohful
+- id: dosa-coffee
+  name: Dosa Coffee
+- id: half-light-coffee
+  name: Half Light Coffee
+  company: half-light-coffee
+  outlets_url: https://halflightcoffee.com/pages/locations
+- id: kaffa-cerrado
+  name: Kaffa Cerrado
+  company: kaffa-cerrado
+- id: kenangan-coffee
+  name: Kenangan Coffee
+- id: kokoy
+  name: KOKOY
+- id: libertario
+  name: Libertario
+- id: madras-coffee-house
+  name: Madras Coffee House
+- id: mocha
+  name: Mocha
+- id: nothing-before-coffee
+  name: Nothing Before Coffee
+- id: pour-over-coffee-roasters
+  name: Pour Over Coffee Roasters
+- id: quick-brown-fox
+  name: Quick Brown Fox Coffee Roasters
+- id: roastery-coffee-house
+  name: Roastery Coffee House
+  company: roastery-coffee-house
+- id: roslyn-coffee
+  name: Roslyn Coffee
+- id: rossette-coffee-lab
+  name: Rossette Coffee Lab
+  company: rossette-coffee-lab
+- id: sardar-ji-bakhsh
+  name: Sardar Ji Bakhsh Coffee
+- id: savorworks
+  name: Savorworks
+  company: savorworks
+- id: starbucks
+  name: Starbucks
+- id: subko
+  name: Subko
+  company: subko
+- id: suto-cafe
+  name: Suto Cafe
+- id: tan-coffee
+  name: Tan Coffee
+- id: third-wave-coffee
+  name: Third Wave Coffee
+  company: third-wave-coffee
+  outlets_url: https://stores.thirdwavecoffeeroasters.com/
+- id: tim-hortons
+  name: Tim Hortons
+- id: united-coffee-house
+  name: United Coffee House
+- id: wab-coffee
+  name: WAB Coffee Co.

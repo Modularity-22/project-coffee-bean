@@ -35,9 +35,31 @@ and `menu_item`. `flavor_note` has `tier` (1 category, 2 group, 3 descriptor), `
 The views `bean_flavor_family` and `menu_item_flavor_family` give, for each bean or drink, the
 number of its notes in each flavour-wheel family: the data behind the app's flavour profile.
 
+## Coffee shop file reference
+
+`data/shops/<country>/<district>.yaml` holds the coffee shops of one district. How the entries are
+collected is described in [coffee-shops.md](coffee-shops.md).
+
+| Field                                        | Required | Meaning                                                                                                              |
+| -------------------------------------------- | -------- | -------------------------------------------------------------------------------------------------------------------- |
+| `district`, `state`, `country`               | yes      | The district this file covers. `country` matches the folder name                                                     |
+| `shops[].id`                                 | yes      | Permanent slug, unique in the file                                                                                   |
+| `shops[].name`, `city`                       | yes      | Name on the shop, and the city people would say it is in                                                             |
+| `shops[].brand`                              | no       | Id from `data/shops/brands.yaml`, for chains and for roasters in this database                                       |
+| `shops[].cafe`                               | no       | `<company>/<cafe>` when a company file already lists this place                                                      |
+| `shops[].area`, `address`, `postcode`, `url` | no       | Market, mall, sector or neighbourhood; street address; the shop's own page                                           |
+| `shops[].latitude`, `longitude`              | no       | Both or neither                                                                                                      |
+| `shops[].status`                             | no       | `open` (default), `temporarily-closed`, `closed`                                                                     |
+| `shops[].evidence`                           | yes      | `official` (own site or outlet list), `guide` (published guide) or `map` (open maps only, not confirmed)             |
+| `shops[].sources[]`                          | yes      | Page URLs, `osm:node/123` (OpenStreetMap) or `overture:<id>` (Overture Maps). `official` and `guide` need a page URL |
+| `shops[].retrieved`                          | yes      | Date the sources were read                                                                                           |
+
+`data/shops/brands.yaml` lists brands: `id`, `name`, optional `company` (when its beans are in
+`data/companies/`) and `outlets_url` (its own outlet list, when that was used).
+
 ## Relational schema
 
-Defined in [`db/migrations/0001_init.sql`](../db/migrations/0001_init.sql). The same SQL runs on
+Defined in [`db/migrations/`](../db/migrations), applied in file-name order. The same SQL runs on
 PostgreSQL and SQLite. Primary keys are text slugs (`blue-tokai`, `blue-tokai/kolli-berri-estate`)
 so that ids stay the same across rebuilds.
 
@@ -53,6 +75,11 @@ country ◀── company ──▶ source
                └──▶ menu_item ──▶ drink_type
                         ├──▶ menu_item_bean ──▶ bean
                         └──▶ menu_item_flavor_note ──▶ flavor_note
+
+coffee_shop ──▶ district ──▶ country
+     ├──▶ shop_brand ──▶ company (when the brand's beans are listed)
+     ├──▶ cafe (when a company file lists the same place)
+     └──▶ coffee_shop_source
 ```
 
 ### Example queries
@@ -77,6 +104,18 @@ SELECT c.name AS company, m.name AS drink, b.name AS bean
   JOIN company c ON c.id = m.company_id
   LEFT JOIN menu_item_bean mb ON mb.menu_item_id = m.id
   LEFT JOIN bean b ON b.id = mb.bean_id;
+```
+
+Confirmed coffee shops in Gurugram, and how many beans the brand sells in this database:
+
+```sql
+SELECT s.name, s.area, s.evidence, count(b.id) AS beans
+  FROM coffee_shop s
+  LEFT JOIN shop_brand sb ON sb.id = s.brand_id
+  LEFT JOIN bean b ON b.company_id = sb.company_id
+ WHERE s.city = 'Gurugram' AND s.evidence <> 'map' AND s.status = 'open'
+ GROUP BY s.id, s.name, s.area, s.evidence
+ ORDER BY s.area, s.name;
 ```
 
 ## Knowledge graph

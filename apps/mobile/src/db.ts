@@ -95,6 +95,122 @@ export const BEAN_LIST_SQL = `
     LEFT JOIN roast_level r ON r.id = b.roast_level_id
     LEFT JOIN process p ON p.id = b.process_id`;
 
+/** How sure we are that a coffee shop exists, from the best source found for it. */
+export const EVIDENCE = {
+  official: {
+    label: 'Listed by the business',
+    detail: 'Listed by the business itself, on its website or outlet finder.',
+  },
+  guide: { label: 'Named in a guide', detail: 'Named in a published guide to coffee shops.' },
+  map: {
+    label: 'Not confirmed yet',
+    detail:
+      'Found on open maps only, which often keep places that have closed. Check before you go.',
+  },
+} as const;
+
+export interface ShopRow {
+  id: string;
+  name: string;
+  area: string | null;
+  city: string;
+  address: string | null;
+  postcode: string | null;
+  latitude: number | null;
+  longitude: number | null;
+  url: string | null;
+  status: 'open' | 'temporarily-closed' | 'closed';
+  evidence: keyof typeof EVIDENCE;
+  retrieved_on: string;
+  district: string;
+  state: string;
+  brand_id: string | null;
+  brand: string | null;
+  /** Set when the shop's brand is a roaster in this database. */
+  company_id: string | null;
+  company: string | null;
+}
+
+export const SHOP_LIST_SQL = `
+  SELECT s.id, s.name, s.area, s.city, s.address, s.postcode, s.latitude, s.longitude, s.url,
+         s.status, s.evidence, s.retrieved_on, d.name AS district, d.state,
+         s.brand_id, b.name AS brand, b.company_id, c.name AS company
+    FROM coffee_shop s
+    JOIN district d ON d.id = s.district_id
+    LEFT JOIN shop_brand b ON b.id = s.brand_id
+    LEFT JOIN company c ON c.id = b.company_id`;
+
+// Everyday names that differ from the ones in the data.
+const SHOP_ALIASES: Record<string, string> = {
+  gurgaon: 'gurugram',
+  ggn: 'gurugram',
+  ccd: 'cafe coffee day',
+  cp: 'connaught place',
+  gk: 'greater kailash',
+  gk1: 'greater kailash 1',
+  gk2: 'greater kailash 2',
+  nsp: 'netaji subhash place',
+  nfc: 'new friends colony',
+};
+
+/**
+ * One condition per word, so "blue tokai saket" finds that outlet. The id is
+ * searched too: it is the name without accents or apostrophes, so "cafe coffee
+ * day" finds "Café Coffee Day".
+ */
+export function shopSearch(query: string): [sql: string, params: SQLiteBindValue[]][] {
+  return searchWords(query).map((w) => [
+    `(s.id || ' ' || s.name || ' ' || coalesce(s.area, '') || ' ' || s.city || ' '
+      || coalesce(s.address, '')) LIKE ?`,
+    [`%${w}%`],
+  ]);
+}
+
+function searchWords(query: string): string[] {
+  return query
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f'’%_]/g, '')
+    .toLowerCase()
+    .split(/[\s,]+/)
+    .filter(Boolean)
+    .flatMap((w) => (SHOP_ALIASES[w] ?? w).split(' '));
+}
+
+/** What is left of a search once the chain's own name is taken out: "ccd saket" → "saket". */
+export function searchWithin(query: string, chain: string): string {
+  const own = searchWords(chain);
+  return searchWords(query)
+    .filter((w) => !own.some((o) => o.startsWith(w)))
+    .join(' ');
+}
+
+/** Shops that trade under one name, or a single shop. */
+export interface ShopGroup {
+  key: string;
+  name: string;
+  shops: ShopRow[];
+}
+
+/** Puts each name in the list once: chains first, largest first, then single shops by name. */
+export function groupShops(shops: ShopRow[]): ShopGroup[] {
+  const groups = new Map<string, ShopGroup>();
+  for (const s of shops) {
+    const key = s.brand_id ?? s.id;
+    const group = groups.get(key);
+    if (group) {
+      group.shops.push(s);
+      group.name = s.brand ?? group.name;
+    } else {
+      groups.set(key, { key, name: s.name, shops: [s] });
+    }
+  }
+  return [...groups.values()].sort(
+    (a, b) =>
+      b.shops.length - a.shops.length ||
+      a.name.localeCompare(b.name, 'en', { sensitivity: 'base' }),
+  );
+}
+
 /** Builds "WHERE a AND b" from the conditions that are switched on. */
 export function where(
   conditions: ([sql: string, params: SQLiteBindValue[]] | false | '' | null | undefined)[],

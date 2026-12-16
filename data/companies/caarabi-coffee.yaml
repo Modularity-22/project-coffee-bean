@@ -2,7 +2,7 @@ id: caarabi-coffee
 name: Caarabi Coffee Roasters
 country: IN
 website: https://caarabicoffee.com
-has_cafes: false
+has_cafes: true
 verified: true
 sources:
   - url: https://caarabicoffee.com/pages/aboutus
@@ -10,6 +10,9 @@ sources:
     note: Neither a city nor cafes are stated.
   - url: https://caarabicoffee.com/collections/all
     retrieved: 2026-11-15
+  - url: https://www.outlooktraveller.com/ot-pours/7-unique-coffee-experiences-in-delhi-you-need-to-try
+    retrieved: 2026-12-17
+    note: Names the cafe in Saket, Delhi.
 beans:
   - id: juicy-gossip
     name: Juicy Gossip | Speciality Blend | Medium Light Roast

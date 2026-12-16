@@ -1,0 +1,53 @@
+district: Rewari
+state: Haryana
+country: IN
+shops:
+  - id: bean-brothers-cafe-gandhi-chowk
+    name: Bean Brothers Cafe
+    area: Gandhi Chowk
+    city: Rewari
+    address: Shop No. 1, Gandhi Chowk, above Delhi Electronics, Rewari
+    postcode: '123401'
+    latitude: 28.188683
+    longitude: 76.618538
+    evidence: map
+    sources:
+      - overture:aaba46d4-a052-4bee-8e79-2ea549a11e0b
+    retrieved: 2026-12-17
+  - id: coffee-and-burger
+    name: Coffee and Burger
+    city: Rewari
+    address: Old Ct Rd, Rewari
+    postcode: '123401'
+    latitude: 28.188704
+    longitude: 76.618484
+    evidence: map
+    sources:
+      - overture:eec30740-80d2-4460-8fee-0ad8267570af
+    retrieved: 2026-12-17
+  - id: dream-bean-cafe-sector-4
+    name: Dream Bean Cafe
+    area: Sector 4
+    city: Rewari
+    address: shopping complex sector 4, Rewari
+    postcode: '123401'
+    latitude: 28.186668
+    longitude: 76.639015
+    evidence: map
+    sources:
+      - overture:d6c89ebc-d15b-41b0-8afa-8c331d563fe7
+    retrieved: 2026-12-17
+  - id: suto-cafe-sector-4
+    name: Suto Cafe
+    brand: suto-cafe
+    area: Sector 4
+    city: Rewari
+    address: 7, Rewari
+    postcode: '123401'
+    latitude: 28.187809
+    longitude: 76.632404
+    url: http://www.sutocafe.com/
+    evidence: map
+    sources:
+      - overture:a7100ce4-2639-40ee-b832-f2dec576165b
+    retrieved: 2026-12-17
