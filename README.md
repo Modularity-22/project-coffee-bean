@@ -8,8 +8,8 @@
 <h3 align="center">Know what is in your cup, and who roasted it.</h3>
 
 <p align="center">
-  An open, sourced database of coffee roasters and their beans, with one flavour profile for every
-  coffee. Published as SQL, as a knowledge graph, and as a mobile app for Android and iOS.
+  An open, sourced database of coffee roasters, their beans and the places to drink them, with one
+  flavour profile for every coffee. Published as SQL, as a knowledge graph, and as a mobile app for Android and iOS.
 </p>
 
 <p align="center">
@@ -32,7 +32,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/images/screens.png" alt="The app: the Discover screen, a bean's flavour profile, roasters in India, and the Learn to taste tab" width="100%">
+  <img src="docs/images/screens.png" alt="The app: the Discover screen, a bean's flavour profile, coffee shops in Gurugram, and the Learn to taste tab" width="100%">
 </p>
 
 ## Why this project exists
@@ -45,6 +45,7 @@ questions such as:
 - What does this bean taste like next to that one?
 - Which beans go into the flat white at this cafe?
 - Who roasts coffee from this estate?
+- Where can I drink good coffee near me?
 
 Project Coffee Bean collects what roasters publish into one open database. It puts every tasting note
 on the same standard flavour wheel so coffees can be compared. It records where each fact came from,
@@ -56,6 +57,7 @@ and it gives everything away under open licences.
 - Their beans: origin, variety, process and roast level. Also tasting notes, plus sweetness, acidity,
   body and bitterness when the roaster publishes them.
 - Their cafes, the drinks those cafes serve, and which beans go into each drink.
+- Coffee shops, city by city, whether or not they sell their own beans.
 
 **Out of scope:** instant coffee. A brand that sells only instant coffee is not listed, and the
 validator rejects instant products.
@@ -74,17 +76,20 @@ validator rejects instant products.
 - **225 beans**, with every tasting note on the same flavour wheel.
 - **39 roasters checked by hand** against their own websites. 13 more are scraped drafts that are
   waiting for a person to check them.
+- **657 coffee shops** in Delhi, Gurugram, Noida and the rest of Delhi NCR. 386 are confirmed by the
+  shop itself or a published guide. The other 271 come only from open maps and are marked as not
+  confirmed yet ([how the list is made](docs/coffee-shops.md)).
 - **10 cafe drinks**. Which drink uses which bean is the thinnest part of the data so far, because
   few roasters publish it.
 
-| Part                                             | What it does                                                                                                                                                             |
-| ------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [Data files](data/companies)                     | One YAML file per roaster. Changes come in as pull requests and are checked by CI.                                                                                       |
-| [Relational database](docs/data-model.md)        | A PostgreSQL schema and seed, and a SQLite snapshot with the same tables.                                                                                                |
-| [Knowledge graph](docs/ontology.md)              | Neo4j Cypher and CSV, and RDF in Turtle and JSON-LD with schema.org terms.                                                                                               |
-| [Mobile app](apps/mobile)                        | Android and iOS (Expo, React Native), and [on the web](https://modularity-22.github.io/project-coffee-bean/). Works offline. Browse by roaster, bean, origin or flavour. |
-| [Flavour vocabulary](docs/flavour-vocabulary.md) | A strict set of terms based on the SCA and WCR Coffee Taster's Flavor Wheel.                                                                                             |
-| [Scraper](docs/scraper.md)                       | Drafts roaster files from Shopify and WooCommerce shops. Makes one request a second and obeys robots.txt.                                                                |
+| Part                                             | What it does                                                                                                                                                                          |
+| ------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Data files](data/companies)                     | One YAML file per roaster, and one per district for [coffee shops](data/shops). Changes come in as pull requests and are checked by CI.                                               |
+| [Relational database](docs/data-model.md)        | A PostgreSQL schema and seed, and a SQLite snapshot with the same tables.                                                                                                             |
+| [Knowledge graph](docs/ontology.md)              | Neo4j Cypher and CSV, and RDF in Turtle and JSON-LD with schema.org terms.                                                                                                            |
+| [Mobile app](apps/mobile)                        | Android and iOS (Expo, React Native), and [on the web](https://modularity-22.github.io/project-coffee-bean/). Works offline. Browse by coffee shop, roaster, bean, origin or flavour. |
+| [Flavour vocabulary](docs/flavour-vocabulary.md) | A strict set of terms based on the SCA and WCR Coffee Taster's Flavor Wheel.                                                                                                          |
+| [Scraper](docs/scraper.md)                       | Drafts roaster files from Shopify and WooCommerce shops. Makes one request a second and obeys robots.txt.                                                                             |
 
 ## How it works
 
@@ -92,6 +97,7 @@ validator rejects instant products.
 flowchart LR
   S["Scraper<br/>drafts from shops"] -.-> A
   A["data/companies/*.yaml<br/>one file per roaster"] --> V{"Validate<br/>schema and rules"}
+  H["data/shops/<br/>one file per district"] --> V
   T["data/taxonomy/<br/>flavour wheel, drinks,<br/>processes, roasts"] --> V
   V --> P[("PostgreSQL<br/>schema and seed")]
   V --> Q[("SQLite<br/>snapshot")]
@@ -132,6 +138,7 @@ The full rules are in [docs/flavour-vocabulary.md](docs/flavour-vocabulary.md).
 - Check the 13 scraped drafts by hand and mark them verified.
 - Finish India, then run the same drive for more countries. There is nothing yet from Latin America,
   Africa, the Middle East, East or South-East Asia, or the UK.
+- Confirm the Delhi NCR coffee shops that were found only on open maps, then cover more cities.
 - Record more cafe menus and the beans each drink uses.
 - Tag the first dataset release, and build the app for the stores with EAS.
 - Add a link checker that marks beans as discontinued when their pages disappear.
@@ -153,6 +160,7 @@ Most of the work is data, and you do not need to write code for it.
 | know a roaster that is missing | Open an [Add a roaster](https://github.com/Modularity-22/project-coffee-bean/issues/new?template=add-company.yml) issue with its website.                                                                 |
 | spot something wrong           | Open a [Data correction](https://github.com/Modularity-22/project-coffee-bean/issues/new?template=data-correction.yml) issue. Companies asking about their own entry are handled first.                   |
 | have 15 minutes                | Check a scraped draft (`verified: false` in [`data/companies/`](data/companies)) against the roaster's site and send a pull request.                                                                      |
+| live in or near Delhi          | Confirm a coffee shop marked "Not confirmed yet", or add a missing one, with a [Coffee shop](https://github.com/Modularity-22/project-coffee-bean/issues/new?template=coffee-shop.yml) issue.             |
 | work at or visit a cafe        | Add its drinks and the beans they use, with a source.                                                                                                                                                     |
 | live outside India             | Start a roaster list for your country in [`tools/scraper/companies/`](tools/scraper/companies).                                                                                                           |
 | write code                     | Pick an issue labelled [good first issue](https://github.com/Modularity-22/project-coffee-bean/labels/good%20first%20issue). Shop adapters beyond Shopify and WooCommerce, and the tasting log, are open. |
@@ -212,6 +220,7 @@ tables and example queries are in [docs/data-model.md](docs/data-model.md).
 | Path                                | What it is                                                                       |
 | ----------------------------------- | -------------------------------------------------------------------------------- |
 | [`data/companies/`](data/companies) | One YAML file per roaster. **This is the source of truth and what people edit.** |
+| [`data/shops/`](data/shops)         | Coffee shops, one YAML file per district ([method](docs/coffee-shops.md))        |
 | [`data/taxonomy/`](data/taxonomy)   | Flavour wheel, aliases, drink types, processes, roast levels, varieties          |
 | [`db/migrations/`](db/migrations)   | Relational schema for PostgreSQL and SQLite                                      |
 | [`tools/`](tools)                   | Validator, scraper, and the PostgreSQL, SQLite and graph builders                |
@@ -231,6 +240,9 @@ tables and example queries are in [docs/data-model.md](docs/data-model.md).
   contributors" and keep databases you derive from it open under the same licence.
 - **Flavour vocabulary:** from the Coffee Taster's Flavor Wheel by the Specialty Coffee Association
   and World Coffee Research (2016). The wheel artwork is not reproduced. See [NOTICE](NOTICE).
+- **Coffee shop locations:** partly from [OpenStreetMap](https://www.openstreetmap.org/copyright)
+  (© OpenStreetMap contributors, ODbL) and [Overture Maps](https://docs.overturemaps.org/attribution/)
+  (CDLA Permissive 2.0). See [NOTICE](NOTICE).
 - **Interface review:** the app's polish pass followed [unslop](https://github.com/heydamir/unslop)
   by Damir Sokolovsky (CC BY 4.0).
 - Company and product names belong to their owners and are used only to identify them. A listing

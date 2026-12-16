@@ -3,6 +3,7 @@ import { Link, type Href } from 'expo-router';
 import type { ComponentProps, ReactNode } from 'react';
 import {
   ActivityIndicator,
+  Linking,
   Pressable,
   ScrollView,
   StyleSheet,
@@ -10,7 +11,7 @@ import {
   TextInput,
   View,
 } from 'react-native';
-import { parseNotes, type BeanRow, type CompanyRow, type Note } from '@/db';
+import { EVIDENCE, parseNotes, type BeanRow, type CompanyRow, type Note, type ShopRow } from '@/db';
 import { colors, familyColor, fonts, radius, space } from '@/theme';
 
 /** The app uses one icon set, Material Community Icons. */
@@ -183,6 +184,42 @@ export function CompanyCard({ company }: { company: CompanyRow }) {
         {company.verified ? null : <Badge label="Unverified" tone="warn" />}
       </View>
     </Card>
+  );
+}
+
+export function ShopCard({ shop, distance }: { shop: ShopRow; distance?: string | null }) {
+  const place = [shop.area, shop.city].filter(Boolean).join(', ');
+  const closed = shop.status !== 'open';
+  return (
+    <Card
+      href={{ pathname: '/shop', params: { id: shop.id } }}
+      title={shop.name}
+      subtitle={[place, distance].filter(Boolean).join(' · ')}
+    >
+      {closed || shop.evidence === 'map' ? (
+        <View style={[styles.chipRow, styles.cardDetail]}>
+          {closed ? (
+            <Badge label={shop.status === 'closed' ? 'Closed' : 'Temporarily closed'} tone="warn" />
+          ) : null}
+          {shop.evidence === 'map' ? <Badge label={EVIDENCE.map.label} tone="warn" /> : null}
+        </View>
+      ) : null}
+    </Card>
+  );
+}
+
+/** Credit the open map licences ask for; shown wherever their places are. */
+export function MapCredit() {
+  return (
+    <Pressable
+      accessibilityRole="link"
+      hitSlop={6}
+      onPress={() => Linking.openURL('https://www.openstreetmap.org/copyright')}
+    >
+      <Text style={fonts.muted}>
+        Map data © OpenStreetMap contributors and Overture Maps Foundation
+      </Text>
+    </Pressable>
   );
 }
 

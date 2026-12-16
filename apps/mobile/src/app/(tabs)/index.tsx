@@ -12,17 +12,22 @@ import {
   Screen,
   SearchBox,
   Section,
+  ShopCard,
   TextLink,
   Icon,
 } from '@/components/ui';
 import {
   BEAN_LIST_SQL,
   COMPANY_LIST_SQL,
+  SHOP_LIST_SQL,
   parseNotes,
+  shopSearch,
   useQuery,
+  where,
   type BeanRow,
   type CompanyRow,
   type Note,
+  type ShopRow,
 } from '@/db';
 import { FAMILIES, colors, fonts, radius, space } from '@/theme';
 
@@ -47,9 +52,16 @@ function SearchResults({ query }: { query: string }) {
       WHERE tier > 1 AND name LIKE ? ORDER BY tier, name LIMIT 8`,
     [like],
   );
-  if (!roasters || !beans || !notes) return <Loading />;
-  if (roasters.length + beans.length + notes.length === 0) {
-    return <Empty text={`Nothing matches “${query}”. Try a roaster, a bean or a flavour.`} />;
+  const shopFilter = where([["s.status <> 'closed'", []], ...shopSearch(query)]);
+  const shops = useQuery<ShopRow>(
+    `${SHOP_LIST_SQL} ${shopFilter.sql} ORDER BY s.evidence = 'map', s.name, s.area LIMIT 6`,
+    shopFilter.params,
+  );
+  if (!roasters || !beans || !notes || !shops) return <Loading />;
+  if (roasters.length + beans.length + notes.length + shops.length === 0) {
+    return (
+      <Empty text={`Nothing matches “${query}”. Try a roaster, a bean, a flavour or a place.`} />
+    );
   }
   return (
     <>
@@ -66,6 +78,13 @@ function SearchResults({ query }: { query: string }) {
         <Section title="Roasters">
           {roasters.map((c) => (
             <CompanyCard key={c.id} company={c} />
+          ))}
+        </Section>
+      ) : null}
+      {shops.length > 0 ? (
+        <Section title="Coffee shops" action={<TextLink label="All shops" href="/shops" />}>
+          {shops.map((s) => (
+            <ShopCard key={s.id} shop={s} />
           ))}
         </Section>
       ) : null}
@@ -133,9 +152,9 @@ function BeanOfTheDay() {
 }
 
 function Browse() {
-  const stats = useQuery<{ companies: number; beans: number; countries: number }>(
+  const stats = useQuery<{ companies: number; beans: number; shops: number }>(
     `SELECT (SELECT count(*) FROM company) AS companies, (SELECT count(*) FROM bean) AS beans,
-            (SELECT count(DISTINCT country_code) FROM company) AS countries`,
+            (SELECT count(*) FROM coffee_shop WHERE status <> 'closed') AS shops`,
   );
   const families = useQuery<{ id: string; n: number }>(
     `SELECT n.family_id AS id, count(DISTINCT bfn.bean_id) AS n FROM bean_flavor_note bfn
@@ -150,7 +169,11 @@ function Browse() {
        JOIN origin o ON o.id = bo.origin_id JOIN country co ON co.code = o.country_code
       GROUP BY co.code, co.name ORDER BY n DESC, co.name LIMIT 12`,
   );
-  if (!stats || !families || !countries || !origins) return <Loading />;
+  const cities = useQuery<Count>(
+    `SELECT city AS id, city AS name, count(*) AS n FROM coffee_shop WHERE status <> 'closed'
+      GROUP BY city ORDER BY n DESC, city LIMIT 6`,
+  );
+  if (!stats || !families || !countries || !origins || !cities) return <Loading />;
   const s = stats[0];
   const familyCount = new Map(families.map((f) => [f.id, f.n]));
 
@@ -194,6 +217,24 @@ function Browse() {
         </View>
       </Section>
 
+      <Section
+        title="Coffee shops in Delhi NCR"
+        action={<TextLink label="See all" href="/shops" />}
+      >
+        <ChipRow>
+          {cities.map((c) => (
+            <Link key={c.id} href={{ pathname: '/shops', params: { city: c.id } }} asChild>
+              <Pressable accessibilityRole="link">
+                <View style={styles.pill}>
+                  <Text style={styles.pillText}>{c.name}</Text>
+                  <Text style={styles.pillCount}>{c.n}</Text>
+                </View>
+              </Pressable>
+            </Link>
+          ))}
+        </ChipRow>
+      </Section>
+
       <Section title="Roasters by country" action={<TextLink label="See all" href="/roasters" />}>
         <ChipRow>
           {countries.map((c) => (
@@ -228,10 +269,10 @@ function Browse() {
         <View style={styles.footer}>
           <Mark size={40} />
           <Text style={styles.footerStats}>
-            {s.companies} roasters · {s.beans} beans · {s.countries} countries
+            {s.companies} roasters · {s.beans} beans · {s.shops} coffee shops
           </Text>
           <Text style={[fonts.muted, styles.footerNote]}>
-            An open database, built by coffee people. Anyone can add a roaster.
+            An open database, built by coffee people. Anyone can add a roaster or a shop.
           </Text>
         </View>
       ) : null}
@@ -248,7 +289,7 @@ export default function DiscoverScreen() {
         <SearchBox
           value={search}
           onChangeText={setSearch}
-          placeholder="Search roasters, beans, flavours"
+          placeholder="Search roasters, shops, beans, flavours"
         />
         {query.length >= 2 ? <SearchResults query={query} /> : <Browse />}
       </Screen>
