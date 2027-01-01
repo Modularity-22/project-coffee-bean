@@ -1,0 +1,44 @@
+id: nicko-coffee
+name: Nicko Coffee
+country: IN
+website: https://nickocoffee.com
+verified: false
+sources:
+  - url: https://nickocoffee.com
+    retrieved: 2027-01-01
+    note: Read from the roaster's own product pages; not yet checked by a person.
+beans:
+  - id: 80-20-blend
+    name: 80:20 Blend
+    forms:
+      - whole_bean
+      - ground
+    url: https://nickocoffee.com/product/8020-blend/
+    retrieved: 2027-01-01
+    blend: true
+    serve: milk
+    brew_methods:
+      - espresso
+  - id: robusta-roast
+    name: 100% Robusta Roast
+    forms:
+      - whole_bean
+      - ground
+    url: https://nickocoffee.com/product/robusta-roast/
+    retrieved: 2027-01-01
+    varieties:
+      - robusta
+    flavor_notes:
+      - musty-earthy
+      - nutty
+    roaster_notes: Deep earthy and nutty notes
+  - id: arabica-roast
+    name: 100% Arabica Roast
+    forms:
+      - whole_bean
+      - ground
+    url: https://nickocoffee.com/product/arabica-roast/
+    retrieved: 2027-01-01
+    flavor_notes:
+      - overall-sweet
+    roaster_notes: Mild sweetness, subtle fruitiness, and a clean finish

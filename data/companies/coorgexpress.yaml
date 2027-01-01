@@ -1,0 +1,142 @@
+id: coorgexpress
+name: CoorgExpress Coffee Roastery
+country: IN
+website: https://shop.coorgexpress.com
+verified: false
+sources:
+  - url: https://shop.coorgexpress.com/index.php?route=product/category&path=62
+    retrieved: 2027-01-01
+    note: Read from the roaster's own product pages; not yet checked by a person.
+beans:
+  - id: brahmagiri-robusta-naturals
+    name: Brahmagiri - Robusta Naturals
+    forms:
+      - whole_bean
+      - ground
+    url: https://shop.coorgexpress.com/index.php?route=product/product&product_id=62
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    process: natural
+    origins:
+      - country: IN
+        region: Birunani, South Coorg
+    varieties:
+      - robusta
+    altitude_m:
+      min: 900
+      max: 1000
+    flavor_notes:
+      - dark-chocolate
+      - nutty
+      - cocoa
+      - spices
+    roaster_notes: Dark chocolate, roasted nuts, cocoa, mild spice
+  - id: pushpagiri-washed-arabica
+    name: Pushpagiri - Washed Arabica
+    forms:
+      - whole_bean
+      - ground
+    url: https://shop.coorgexpress.com/index.php?route=product/product&product_id=67
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: washed
+    origins:
+      - country: IN
+        region: Pushpagiri, North Coorg
+    altitude_m:
+      min: 1100
+      max: 1300
+    flavor_notes:
+      - citrus-fruit
+      - floral
+      - caramelized
+      - chocolate
+    roaster_notes: Citrus brightness, floral aroma, caramel sweetness, light chocolate finish
+  - id: misty-mercara
+    name: Misty Mercara - Arabica Naturals
+    forms:
+      - whole_bean
+      - ground
+    url: https://shop.coorgexpress.com/index.php?route=product/product&product_id=49
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: natural
+    origins:
+      - country: IN
+        region: Madikeri, Coorg
+    flavor_notes:
+      - cocoa
+      - caramelized
+      - nutty
+      - fruity
+    roaster_notes: Cocoa, caramel, toasted nuts, mild fruit notes
+    brew_methods:
+      - pour-over
+      - french-press
+      - espresso
+      - aeropress
+      - south-indian-filter
+  - id: vibrant-virajpet
+    name: Vibrant Virajpet - Strong Filter Blend
+    forms:
+      - whole_bean
+      - ground
+    url: https://shop.coorgexpress.com/index.php?route=product/product&product_id=61
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: mixed
+    blend: true
+    origins:
+      - country: IN
+        region: Virajpet, Coorg
+    flavor_notes:
+      - dark-chocolate
+      - nutty
+      - caramelized
+      - cocoa
+      - spices
+    roaster_notes: Dark chocolate, roasted nuts, caramel sweetness, cocoa, mild spice
+    brew_methods:
+      - espresso
+      - south-indian-filter
+      - moka-pot
+  - id: espresso-kodagu
+    name: Espresso Kodagu – Espresso Blend
+    forms:
+      - whole_bean
+      - ground
+    url: https://shop.coorgexpress.com/index.php?route=product/product&product_id=79
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    process: mixed
+    blend: true
+    origins:
+      - country: IN
+        region: Coorg
+    flavor_notes:
+      - dark-chocolate
+      - cocoa
+      - nutty
+      - caramelized
+    roaster_notes: Dark chocolate, cocoa, roasted nuts, caramel sweetness
+    brew_methods:
+      - espresso
+      - south-indian-filter
+  - id: coorg-filter-coffee
+    name: Coorg Filter Coffee
+    forms:
+      - ground
+    url: https://shop.coorgexpress.com/index.php?route=product/product&product_id=77
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: mixed
+    blend: true
+    origins:
+      - country: IN
+        region: Coorg
+    flavor_notes:
+      - chocolate
+    roaster_notes: Mild chocolate notes
+    brew_methods:
+      - south-indian-filter
+      - moka-pot

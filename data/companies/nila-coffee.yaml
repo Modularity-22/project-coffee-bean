@@ -1,0 +1,74 @@
+id: nila-coffee
+name: Nila Coffee
+country: IN
+website: https://nila.shop
+verified: false
+sources:
+  - url: https://nila.shop
+    retrieved: 2027-01-01
+    note: Read from the roaster's own product pages; not yet checked by a person.
+beans:
+  - id: honey-sun-dried
+    name: Honey Sun Dried Coffee — Single Estate Chikmagalur
+    forms:
+      - whole_bean
+      - ground
+    url: https://nila.shop/products/honey-process-coffee-single-estate-chikmagalur
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: honey
+    origins:
+      - country: IN
+        region: Chikmagalur
+    flavor_notes:
+      - chocolate
+      - woody
+      - whiskey
+    roaster_notes: Soft chocolate notes upfront, a woody warmth in the middle, and a clean whiskey-tinged finish
+  - id: monsoon-malabar
+    name: Monsoon Malabar Coffee — Single Estate Chikmagalur
+    forms:
+      - whole_bean
+      - ground
+    url: https://nila.shop/products/monsoon-malabar-coffee-single-estate-chikmagalur
+    retrieved: 2027-01-01
+    process: monsooned
+    origins:
+      - country: IN
+        region: Chikmagalur
+    flavor_notes:
+      - musty-earthy
+      - woody
+    roaster_notes: Earthy, woody notes
+  - id: whiskey-barrel-aged
+    name: Whiskey Barrel Aged Coffee — Single Estate Chikmagalur
+    forms:
+      - whole_bean
+      - ground
+    url: https://nila.shop/products/whiskey-barrel-aged-coffee
+    retrieved: 2027-01-01
+    process: experimental
+    origins:
+      - country: IN
+        region: Chikmagalur
+  - id: single-estate-filter-coffee
+    name: Single Estate Filter Coffee - Chikmagalur
+    forms:
+      - ground
+    url: https://nila.shop/products/single-estate-filter-coffee
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+        region: Chikmagalur
+    brew_methods:
+      - south-indian-filter
+  - id: single-estate-arabica
+    name: 100% Single Estate Arabica Coffee
+    forms:
+      - whole_bean
+      - ground
+    url: https://nila.shop/products/100-single-estate-arabica-coffee
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+        region: Chikmagalur

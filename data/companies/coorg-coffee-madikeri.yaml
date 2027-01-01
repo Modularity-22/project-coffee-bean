@@ -1,0 +1,143 @@
+id: coorg-coffee-madikeri
+name: Coorg Coffee (Madikeri)
+country: IN
+website: https://coorgcoffees.in
+verified: false
+sources:
+  - url: https://coorgcoffees.in
+    retrieved: 2027-01-01
+    note: Read from the roaster's own product pages; not yet checked by a person.
+beans:
+  - id: aa-grade-arabica-beans
+    name: AA Grade Arabica Beans
+    forms:
+      - whole_bean
+      - ground
+    url: https://coorgcoffees.in/product/aa-grade-arabica-coffee-beans
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+        region: Coorg
+    flavor_notes:
+      - caramelized
+      - chocolate
+    roaster_notes: Caramel notes, and gentle chocolate
+  - id: aa-grade-robusta-beans
+    name: AA Grade Robusta Beans
+    forms:
+      - whole_bean
+    url: https://coorgcoffees.in/product/aa-grade-robusta-coffee-beans
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+        region: Coorg
+    varieties:
+      - robusta
+  - id: blend-roasted-beans
+    name: Blend Roasted Beans
+    forms:
+      - whole_bean
+    url: https://coorgcoffees.in/product/blend-roasted-coffee-beans
+    retrieved: 2027-01-01
+    blend: true
+    origins:
+      - country: IN
+        region: Coorg
+  - id: arabica-coffee-powder
+    name: 100% Arabica Coffee Powder
+    forms:
+      - ground
+    url: https://coorgcoffees.in/product/arabica-coffee-powder
+    retrieved: 2027-01-01
+    roast_level: medium
+    origins:
+      - country: IN
+        region: Coorg
+    flavor_notes:
+      - honey
+      - brown-sugar
+      - almond
+    roaster_notes: Dark honey, brown sugar, and toasted almonds
+  - id: robusta-coffee-powder
+    name: 100% Robusta Coffee Powder
+    forms:
+      - ground
+    url: https://coorgcoffees.in/product/robusta-coffee-powder
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    origins:
+      - country: IN
+        region: Coorg
+    varieties:
+      - robusta
+    flavor_notes:
+      - cocoa
+    roaster_notes: Dark cocoa finish
+  - id: arabica-filter-coffee
+    name: Arabica Filter Coffee (80:20)
+    forms:
+      - ground
+    url: https://coorgcoffees.in/product/arabica-filter-coffee
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    blend: true
+    origins:
+      - country: IN
+        region: Coorg
+    flavor_notes:
+      - caramelized
+    roaster_notes: Smooth, rich, and fragrant with a caramel crown
+    brew_methods:
+      - south-indian-filter
+  - id: robusta-filter-coffee
+    name: Robusta Filter Coffee (80:20)
+    forms:
+      - ground
+    url: https://coorgcoffees.in/product/robusta-filter-coffee
+    retrieved: 2027-01-01
+    roast_level: dark
+    blend: true
+    origins:
+      - country: IN
+        region: Coorg
+    varieties:
+      - robusta
+    brew_methods:
+      - south-indian-filter
+  - id: coorg-mist-blend
+    name: Coorg Mist Blend Filter Coffee (40:40:20)
+    forms:
+      - ground
+    url: https://coorgcoffees.in/product/coorg-mist-blend-filter-coffee
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    blend: true
+    origins:
+      - country: IN
+        region: Coorg
+    brew_methods:
+      - south-indian-filter
+  - id: espresso-coffee-powder
+    name: Espresso Coffee Powder
+    forms:
+      - ground
+    url: https://coorgcoffees.in/product/espresso-coffee-powder
+    retrieved: 2027-01-01
+    roast_level: dark
+    origins:
+      - country: IN
+        region: Coorg
+    brew_methods:
+      - espresso
+  - id: moka-pot-coffee-powder
+    name: Moka Pot Coffee Powder
+    forms:
+      - ground
+    url: https://coorgcoffees.in/product/moka-pot-coffee-powder
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    origins:
+      - country: IN
+        region: Coorg
+    brew_methods:
+      - moka-pot

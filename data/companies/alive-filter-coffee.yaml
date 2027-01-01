@@ -1,0 +1,55 @@
+id: alive-filter-coffee
+name: Alive Filter Coffee
+country: IN
+city: Chennai
+website: https://alivefiltercoffee.com
+verified: false
+sources:
+  - url: https://alivefiltercoffee.com
+    retrieved: 2027-01-01
+    note: Read from the roaster's own product pages; not yet checked by a person.
+beans:
+  - id: filter-coffee-85-15
+    name: 85% Coffee – 15% Chicory Coffee Powder
+    forms:
+      - ground
+    url: https://alivefiltercoffee.com/product/85-coffee-15-chicory-coffee-powder-freshly-grinded-and-brewed500-gms/
+    retrieved: 2027-01-01
+    blend: true
+    brew_methods:
+      - south-indian-filter
+  - id: filter-coffee-80-20
+    name: 80% Coffee – 20% Chicory Coffee Powder
+    forms:
+      - ground
+    url: https://alivefiltercoffee.com/product/80-20-coffee-powder/
+    retrieved: 2027-01-01
+    blend: true
+    brew_methods:
+      - south-indian-filter
+  - id: filter-coffee-70-30
+    name: 70% Coffee – 30% Chicory Coffee Powder
+    forms:
+      - ground
+    url: https://alivefiltercoffee.com/product/70-30-coffee-powder-500gms/
+    retrieved: 2027-01-01
+    blend: true
+    brew_methods:
+      - south-indian-filter
+  - id: filter-coffee-53-47
+    name: 53% Coffee – 47% Chicory Coffee Powder
+    forms:
+      - ground
+    url: https://alivefiltercoffee.com/product/53-47-coffee-powder/
+    retrieved: 2027-01-01
+    blend: true
+    brew_methods:
+      - south-indian-filter
+  - id: filter-coffee-100
+    name: 100% Coffee Powder
+    forms:
+      - ground
+    url: https://alivefiltercoffee.com/product/100-coffee-0-chicory-coffee-powder-freshly-grinded-and-brewed/
+    retrieved: 2027-01-01
+    brew_methods:
+      - south-indian-filter

@@ -1,0 +1,71 @@
+id: 11a-roastery
+name: 11A Roastery
+country: IN
+website: https://www.11aroastery.com
+verified: false
+sources:
+  - url: https://www.11aroastery.com
+    retrieved: 2027-01-01
+    note: Read from the roaster's own product pages; not yet checked by a person.
+beans:
+  - id: assam-heritage
+    name: Assam Heritage
+    forms:
+      - whole_bean
+    url: https://www.11aroastery.com/shop/assam-heritage
+    retrieved: 2027-01-01
+    roast_level: dark
+    origins:
+      - country: IN
+        region: Assam
+    flavor_notes:
+      - cocoa
+    roaster_notes: Bold cocoa notes
+  - id: mizo-blend
+    name: Mizo Blend
+    forms:
+      - whole_bean
+    url: https://www.11aroastery.com/shop/mizo-blend
+    retrieved: 2027-01-01
+    blend: true
+    origins:
+      - country: IN
+        region: Mizoram
+  - id: naga-hill-reserve
+    name: Naga Hill Reserve
+    forms:
+      - whole_bean
+    url: https://www.11aroastery.com/shop/naga-hill-reserve
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+        region: Nagaland
+  - id: malabar-coffee
+    name: Malabar Coffee
+    forms:
+      - whole_bean
+    url: https://www.11aroastery.com/shop/malabar-coffee
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+        region: Malabar
+    flavor_notes:
+      - spices
+    roaster_notes: Creamy heavy body and aromatic spice notes
+  - id: 100-arabica
+    name: 100% Arabica
+    forms:
+      - whole_bean
+    url: https://www.11aroastery.com/shop/100-arabica
+    retrieved: 2027-01-01
+    flavor_notes:
+      - caramelized
+      - floral
+    roaster_notes: Caramel sweetness and bright aromatic floral notes
+  - id: 50-50-blend
+    name: 50:50 Blend
+    forms:
+      - whole_bean
+    url: https://www.11aroastery.com/shop/50-50-blend
+    retrieved: 2027-01-01
+    blend: true

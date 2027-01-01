@@ -1,0 +1,178 @@
+id: capulus-beans
+name: Capulus Beans Coffee Roasters
+country: IN
+website: https://capulusbeans.com
+verified: false
+sources:
+  - url: https://capulusbeans.com
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: organic-naturals
+    name: ORGANIC NATURALS
+    forms:
+      - whole_bean
+      - ground
+    url: https://capulusbeans.com/products/organic-naturals
+    retrieved: 2027-01-01
+    process: natural
+    flavor_notes:
+      - floral
+      - black-tea
+      - jasmine
+      - peach
+      - grapefruit
+      - honey
+    roaster_notes: Floral Black Tea • Jasmine • Peach • Grapefruit • Honey
+    brew_methods:
+      - espresso
+      - aeropress
+  - id: capuluss-winter-soul-limited-edition-copy-1
+    name: Capulus's Winter Soul || Limited Edition
+    forms:
+      - whole_bean
+      - ground
+    url: https://capulusbeans.com/products/capuluss-winter-soul-limited-edition-copy-1
+    retrieved: 2027-01-01
+    flavor_notes:
+      - malt
+      - pepper
+      - cinnamon
+      - dark-chocolate
+      - cherry
+    roaster_notes: Malt | Black Pepper | Cinnamon | Dark Chocolate | Red Cherry Finish
+  - id: yc-culture-naturals-arabica-ratnagiri-estate
+    name: YC Culture Naturals Arabica || Ratnagiri Estate
+    forms:
+      - whole_bean
+      - ground
+    url: https://capulusbeans.com/products/yc-culture-naturals-arabica-ratnagiri-estate
+    retrieved: 2027-01-01
+    process: natural
+    altitude_m:
+      min: 1356
+      max: 1356
+    flavor_notes:
+      - jasmine
+      - orange
+      - other-fruit
+    roaster_notes: Jasmine | Orange | Peppermint | Banana
+  - id: yb-culture-naturals-arabica-ratnagiri-estate
+    name: YB Culture Naturals Arabica || Ratnagiri Estate
+    forms:
+      - whole_bean
+      - ground
+    url: https://capulusbeans.com/products/yb-culture-naturals-arabica-ratnagiri-estate
+    retrieved: 2027-01-01
+    process: natural
+    altitude_m:
+      min: 1356
+      max: 1356
+    flavor_notes:
+      - orange
+      - rose
+      - caramelized
+      - brown-sugar
+    roaster_notes: Blood Orange | Rose | Caramel | Jaggery | Silky and Syrupy Mouthfeel
+  - id: anaerobic-fruit-fermentation-salawara-estate
+    name: Anaerobic Fruit Fermentation || Salawara Estate
+    forms:
+      - whole_bean
+      - ground
+    url: https://capulusbeans.com/products/anaerobic-fruit-fermentation-salawara-estate
+    retrieved: 2027-01-01
+    process: experimental
+    altitude_m:
+      min: 1052
+      max: 1052
+    flavor_notes:
+      - dried-fruit
+      - molasses
+      - raisin
+    roaster_notes: Ripe Fig | Mild Molasses | Dry Raisin | Dried Fruits
+  - id: liberica-fermented-naturals-salawara-estate
+    name: Liberica Fermented Naturals || Salawara Estate
+    forms:
+      - whole_bean
+      - ground
+    url: https://capulusbeans.com/products/liberica-fermented-naturals-salawara-estate
+    retrieved: 2027-01-01
+    process: natural
+    varieties:
+      - liberica
+    flavor_notes:
+      - cherry
+      - caramelized
+      - spices
+      - brown-sugar
+    roaster_notes: Red Cherry | Caramel | Subtle Spices | Juicy Mouthfeel | Brown Sugar Finish
+  - id: bio-reactor-arabica-natural-salawara-estate
+    name: Bio Reactor Arabica Natural || Salawara Estate
+    forms:
+      - whole_bean
+      - ground
+    url: https://capulusbeans.com/products/bio-reactor-arabica-natural-salawara-estate
+    retrieved: 2027-01-01
+    process: experimental
+    flavor_notes:
+      - raspberry
+      - lemon
+      - overall-sweet
+      - winey
+    roaster_notes: Raspberry | Lemon Zest | Mild Earthiness | Sweet & Wine-Like Finish
+  - id: mosto-fermented-arabica-washed-salawara-estate
+    name: Mosto fermented Arabica washed || Salawara Estate
+    forms:
+      - whole_bean
+      - ground
+    url: https://capulusbeans.com/products/mosto-fermented-arabica-washed-salawara-estate
+    retrieved: 2027-01-01
+    process: washed
+    altitude_m:
+      min: 975
+      max: 975
+    flavor_notes:
+      - apple
+      - overall-sweet
+      - citrus-fruit
+      - strawberry
+    roaster_notes: Green apple | Dry tomato | Sweet & Citrus| Mild Strawberry finish
+  - id: red-honey-ratnagiri-estate
+    name: RED HONEY
+    forms:
+      - whole_bean
+      - ground
+    url: https://capulusbeans.com/products/red-honey-ratnagiri-estate
+    retrieved: 2027-01-01
+    process: honey
+    altitude_m:
+      min: 1356
+      max: 1356
+    flavor_notes:
+      - floral
+      - overall-sweet
+      - peach
+      - nutty
+    roaster_notes: Floral • Cotton Candy • Peach • Walnut
+    brew_methods:
+      - aeropress
+  - id: monsoon-malabar-aa
+    name: MONSOON MALABAR | AA ||Hoysala Estate
+    forms:
+      - whole_bean
+    url: https://capulusbeans.com/products/monsoon-malabar-aa
+    retrieved: 2027-01-01
+    process: monsooned
+    altitude_m:
+      min: 1052
+      max: 1158
+    flavor_notes:
+      - chocolate
+      - musty-earthy
+    roaster_notes: rich notes of milky chocolate layered with a mellow, earthy depth
+    profile:
+      acidity: 1
+    brew_methods:
+      - espresso
+      - moka-pot
+      - french-press

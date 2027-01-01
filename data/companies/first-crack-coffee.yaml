@@ -1,0 +1,71 @@
+id: first-crack-coffee
+name: First Crack Coffee Roasters
+country: IN
+website: https://firstcrackcoffeeroasters.com
+verified: false
+sources:
+  - url: https://firstcrackcoffeeroasters.com
+    retrieved: 2027-01-01
+    note: Read from the roaster's own product pages; not yet checked by a person.
+beans:
+  - id: nectar
+    name: Nectar
+    forms:
+      - whole_bean
+      - ground
+    url: https://firstcrackcoffeeroasters.com/products/nectar
+    retrieved: 2027-01-01
+    process: honey
+    flavor_notes:
+      - cherry
+      - orange
+      - honey
+    roaster_notes: Cherry, blood orange, and golden honey
+  - id: cold-brew-summers
+    name: Cold Brew Summers
+    forms:
+      - whole_bean
+      - ground
+    url: https://firstcrackcoffeeroasters.com/products/cold-brew-summers
+    retrieved: 2027-01-01
+    process: mixed
+    blend: true
+    origins:
+      - country: IN
+        region: Chikmagalur
+    flavor_notes:
+      - citrus-fruit
+      - dried-fruit
+      - chocolate
+    roaster_notes: High citrus notes, dried fruits and chocolate
+  - id: all-season
+    name: All Season
+    forms:
+      - whole_bean
+      - ground
+    url: https://firstcrackcoffeeroasters.com/products/all-season
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: washed
+    blend: true
+    flavor_notes:
+      - clove
+      - dark-chocolate
+      - nutty
+    roaster_notes: Cloves, dark chocolate, and toasted nuts
+  - id: jodhpur-blend
+    name: Jodhpur Blend
+    forms:
+      - whole_bean
+      - ground
+    url: https://firstcrackcoffeeroasters.com/products/jodhpur-blend
+    retrieved: 2027-01-01
+    process: mixed
+    blend: true
+    flavor_notes:
+      - chocolate
+      - caramelized
+      - clove
+      - spices
+    roaster_notes: Chocolate and caramel, with aromatics of clove and dry spice
+    serve: milk

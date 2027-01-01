@@ -1,0 +1,193 @@
+id: jayanthi-coffee
+name: Jayanthi Coffee
+country: IN
+website: https://jayanthicoffee1952.com
+verified: false
+sources:
+  - url: https://jayanthicoffee1952.com
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's WooCommerce product feed; not yet checked by a person.
+beans:
+  - id: mysore-nuggets-extra-bold-roasted-beans
+    name: Mysore Nuggets Extra Bold Roasted Beans
+    forms:
+      - whole_bean
+    url: https://jayanthicoffee1952.com/product/mysore-nuggets-extra-bold-roasted-beans/
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: washed
+    origins:
+      - country: IN
+        region: Chikmagalur, Karnataka
+    flavor_notes:
+      - floral
+      - citrus-fruit
+      - nutty
+      - chocolate
+    roaster_notes: floral, citrus, roasted Nuts and milk chocolate
+    brew_methods:
+      - south-indian-filter
+      - moka-pot
+  - id: robusta-royal-roasted-beans
+    name: Robusta Royal Roasted Beans
+    forms:
+      - whole_bean
+    url: https://jayanthicoffee1952.com/product/robusta-royal-roasted-beans/
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: washed
+    origins:
+      - country: IN
+        region: Chikmagalur, Karnataka
+    varieties:
+      - robusta
+    flavor_notes:
+      - dark-chocolate
+      - nutty
+      - honey
+    roaster_notes: dark chocolate, nuts, Honey and more caffeine
+    brew_methods:
+      - south-indian-filter
+      - moka-pot
+  - id: janatha-blend
+    name: Janatha Blend
+    forms:
+      - ground
+    url: https://jayanthicoffee1952.com/product/janatha-blend/
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: washed
+    blend: true
+    origins:
+      - country: IN
+        region: Chikmagalur, Karnataka
+    flavor_notes:
+      - caramelized
+      - nutty
+    roaster_notes: coffee with a rich, thick, intense flavour of Caramel and nutty nodes in it
+    brew_methods:
+      - south-indian-filter
+      - moka-pot
+  - id: monsoon-malabar-roasted-beans
+    name: Monsoon Malabar Roasted Beans
+    forms:
+      - whole_bean
+    url: https://jayanthicoffee1952.com/product/monsoon-malabar-roasted-beans/
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: monsooned
+    origins:
+      - country: IN
+        region: Chikmagalur, Karnataka
+    profile:
+      acidity: 1
+    brew_methods:
+      - south-indian-filter
+      - moka-pot
+      - espresso
+    roaster_notes: Caramel and fresh earth notes with low acidity
+    flavor_notes:
+      - caramelized
+      - musty-earthy
+  - id: monsoon-malabar-coffee
+    name: Monsoon Malabar Coffee POWDER
+    forms:
+      - whole_bean
+      - ground
+    url: https://jayanthicoffee1952.com/product/monsoon-malabar-coffee/
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: monsooned
+    origins:
+      - country: IN
+        region: Chikmagalur, Karnataka
+    profile:
+      acidity: 1
+    brew_methods:
+      - espresso
+      - french-press
+      - aeropress
+    roaster_notes: Caramel and fresh earth notes with low acidity
+    flavor_notes:
+      - caramelized
+      - musty-earthy
+  - id: premium-blend-roasted-beans
+    name: Premium Blend Roasted Beans
+    forms:
+      - whole_bean
+    url: https://jayanthicoffee1952.com/product/premium-blend-roasted-beans/
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: washed
+    blend: true
+    origins:
+      - country: IN
+        region: Chikmagalur, Karnataka
+    brew_methods:
+      - south-indian-filter
+      - moka-pot
+  - id: mysore-nuggets-extra-bold-coffee
+    name: Mysore Nuggets Extra Bold Coffee POWDER
+    forms:
+      - whole_bean
+      - ground
+    url: https://jayanthicoffee1952.com/product/mysore-nuggets-extra-bold-coffee/
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: washed
+    origins:
+      - country: IN
+        region: Chikmagalur, Karnataka
+    brew_methods:
+      - french-press
+      - aeropress
+      - pour-over
+  - id: robusta-kaapi-royale-coffee
+    name: Robusta Kaapi Royale Coffee POWDER
+    forms:
+      - whole_bean
+      - ground
+    url: https://jayanthicoffee1952.com/product/robusta-kaapi-royale-coffee/
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: washed
+    origins:
+      - country: IN
+        region: Chikmagalur, Karnataka
+    varieties:
+      - robusta
+    brew_methods:
+      - espresso
+      - french-press
+  - id: premium-blend-coffee
+    name: Premium Blend Coffee POWDER
+    forms:
+      - whole_bean
+      - ground
+    url: https://jayanthicoffee1952.com/product/premium-blend-coffee/
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: washed
+    blend: true
+    origins:
+      - country: IN
+        region: Chikmagalur, Karnataka
+    brew_methods:
+      - espresso
+      - french-press
+      - aeropress
+  - id: super-blend
+    name: Super Blend
+    forms:
+      - ground
+    url: https://jayanthicoffee1952.com/product/super-blend/
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: washed
+    blend: true
+    origins:
+      - country: IN
+        region: Chikmagalur, Karnataka
+    brew_methods:
+      - south-indian-filter
+      - moka-pot

@@ -1,0 +1,82 @@
+id: brewed-awakening
+name: Brewed Awakening
+country: IN
+website: https://brewedawaken.in
+verified: false
+sources:
+  - url: https://brewedawaken.in
+    retrieved: 2027-01-01
+    note: Read from the roaster's own product pages; not yet checked by a person.
+beans:
+  - id: moka-blend
+    name: Moka Blend – Rich & Balanced
+    forms:
+      - whole_bean
+      - ground
+    url: https://brewedawaken.in/moka-brew-blend-organic-and-versatile
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: mixed
+    blend: true
+    origins:
+      - country: IN
+        region: Nagaland
+      - country: IN
+        region: Arunachal Pradesh
+    flavor_notes:
+      - nutty
+      - chocolate
+      - caramelized
+      - fruity
+    roaster_notes: Roasted nut, chocolate, caramel, gentle fruit lift
+    brew_methods:
+      - moka-pot
+  - id: espresso-blend
+    name: Espresso Blend
+    forms:
+      - whole_bean
+      - ground
+    url: https://brewedawaken.in/espresso-blend-smooth-espresso-strong-character
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: mixed
+    blend: true
+    origins:
+      - country: IN
+        region: Nagaland
+        percent: 80
+      - country: IN
+        region: Arunachal Pradesh
+        percent: 20
+    flavor_notes:
+      - dark-chocolate
+      - caramelized
+      - nutty
+      - citrus-fruit
+    roaster_notes: Dark chocolate, caramel, roasted nut, subtle citrus lift
+    brew_methods:
+      - espresso
+      - moka-pot
+  - id: dark-side-of-the-moon
+    name: Dark Side of the Moon – Organic Filter Blend
+    forms:
+      - ground
+    url: https://brewedawaken.in/dark-side-of-the-moon-organic-filter-blend
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    process: mixed
+    blend: true
+    origins:
+      - country: IN
+        region: Nagaland
+      - country: IN
+        region: Arunachal Pradesh
+    flavor_notes:
+      - dark-chocolate
+      - brown-sugar
+      - almond
+      - cocoa
+    roaster_notes: Dark chocolate, jaggery, roasted almond, cocoa finish
+    serve: milk
+    brew_methods:
+      - south-indian-filter

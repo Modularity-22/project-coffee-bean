@@ -1,0 +1,43 @@
+id: anecdote-roasters
+name: Anecdote Roasters
+country: IN
+website: https://www.anecdoteroasters.com
+verified: false
+sources:
+  - url: https://www.anecdoteroasters.com
+    retrieved: 2027-01-01
+    note: Read from the roaster's own product pages; not yet checked by a person.
+beans:
+  - id: golden-hour-at-pkc
+    name: Golden Hour at PKC | The Nanolot Series
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.anecdoteroasters.com/product-page/golden-hour-at-pkc-the-nanolot-series
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    process: washed
+    origins:
+      - country: IN
+        region: Yercaud, Shevaroy Hills, Tamil Nadu
+        producer: Kudiraipanjan Estate
+    varieties:
+      - sln-9
+      - sln-795
+    altitude_m:
+      min: 1402
+      max: 1402
+    serve: black
+  - id: after-hours-cold-brew
+    name: After Hours Cold Brew
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.anecdoteroasters.com/product-page/after-hours-cold-brew
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: mixed
+    blend: true
+    altitude_m:
+      min: 1400
+      max: 1400

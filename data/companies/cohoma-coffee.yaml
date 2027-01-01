@@ -1,0 +1,59 @@
+id: cohoma-coffee
+name: Cohoma Coffee
+country: IN
+website: https://cohomacoffee.com
+verified: false
+sources:
+  - url: https://cohomacoffee.com
+    retrieved: 2027-01-01
+    note: Read from the roaster's own product pages; not yet checked by a person.
+beans:
+  - id: original-custom-roast
+    name: Original Custom Roast
+    forms:
+      - whole_bean
+      - ground
+    url: https://cohomacoffee.com/product/original-custom-roast/
+    retrieved: 2027-01-01
+    flavor_notes:
+      - dark-chocolate
+      - cereal
+    roaster_notes: Balanced cup, dark chocolate, biscuity finish
+  - id: original-bold
+    name: Original Bold
+    forms:
+      - whole_bean
+      - ground
+    url: https://cohomacoffee.com/product/original-bold/
+    retrieved: 2027-01-01
+    flavor_notes:
+      - dark-chocolate
+      - nutty
+      - caramelized
+    roaster_notes: Dark chocolate, nuts and hints of caramel
+  - id: original-intense
+    name: Original Intense
+    forms:
+      - whole_bean
+      - ground
+    url: https://cohomacoffee.com/product/original-intense/
+    retrieved: 2027-01-01
+    roast_level: dark
+    flavor_notes:
+      - dark-chocolate
+      - nutty
+      - spices
+    roaster_notes: Baker's chocolate with nutty and spiced undertones
+  - id: original-bright-vibrant
+    name: Original Bright & Vibrant
+    forms:
+      - whole_bean
+      - ground
+    url: https://cohomacoffee.com/product/original-bright-vibrant/
+    retrieved: 2027-01-01
+    process: natural
+    flavor_notes:
+      - lime
+      - citrus-fruit
+      - vanilla
+    roaster_notes: Lime, citrus, and vanilla bean

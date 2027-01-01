@@ -1,0 +1,94 @@
+id: vithai-coffee
+name: Vithai Coffee
+country: IN
+city: Chennai
+website: https://vithaicoffee.in
+verified: false
+sources:
+  - url: https://vithaicoffee.in
+    retrieved: 2027-01-01
+    note: Read from the roaster's own product pages; not yet checked by a person.
+beans:
+  - id: tn-coffee-powder
+    name: TN / Coffee Powder
+    forms:
+      - ground
+    url: https://vithaicoffee.in/shop/6e0b1fca-3e17-4171-8a7a-fdc1d67c9f11
+    retrieved: 2027-01-01
+    roast_level: dark
+    process: mixed
+    origins:
+      - country: IN
+        region: Palani Hills, Tamil Nadu
+    flavor_notes:
+      - apple
+      - cocoa
+      - honey
+    roaster_notes: Apple, cocoa, honey
+    brew_methods:
+      - south-indian-filter
+      - french-press
+      - moka-pot
+  - id: 014-hydro-honey
+    name: 014 - Hydro Honey
+    forms:
+      - whole_bean
+      - ground
+    url: https://vithaicoffee.in/shop/77ffa120-361a-44ac-9b4a-9896b308f7eb
+    retrieved: 2027-01-01
+    roast_level: light
+    process: honey
+    origins:
+      - country: IN
+        region: Korankombu, Palani Hills, Tamil Nadu
+        producer: Sithara Trust
+    varieties:
+      - sln-9
+    altitude_m:
+      min: 1300
+      max: 1300
+    flavor_notes:
+      - other-fruit
+      - winey
+    roaster_notes: Gulabi, lychee, wine
+  - id: 011-palamalai
+    name: 011 - Palamalai
+    forms:
+      - whole_bean
+      - ground
+    url: https://vithaicoffee.in/shop/6365fe8b-7dbe-4fa2-a268-2b5b78e6b452
+    retrieved: 2027-01-01
+    roast_level: light
+    process: washed
+    origins:
+      - country: IN
+        region: Palamalai, Adukkam, Tamil Nadu
+    varieties:
+      - catuai
+    altitude_m:
+      min: 1250
+      max: 1250
+    flavor_notes:
+      - floral
+      - brown-spice
+    roaster_notes: Greengage, honeysuckle, cardamom
+  - id: 015-kilakkuchettipatti
+    name: 015 - Kilakkuchettipatti / Four Farmers
+    forms:
+      - whole_bean
+      - ground
+    url: https://vithaicoffee.in/shop/3c3a4174-6123-4b41-b087-0bbc6b97ec30
+    retrieved: 2027-01-01
+    roast_level: light
+    process: honey
+    origins:
+      - country: IN
+        region: Kilakkuchettipatti, Palani Hills, Tamil Nadu
+    altitude_m:
+      min: 1200
+      max: 1200
+    flavor_notes:
+      - herb-like
+      - alcohol-fermented
+      - honey
+    roaster_notes: Lemongrass, rum, honey

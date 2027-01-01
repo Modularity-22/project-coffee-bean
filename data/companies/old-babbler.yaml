@@ -1,0 +1,19 @@
+id: old-babbler
+name: Old Babbler
+country: IN
+website: https://oldbabbler.com
+verified: false
+sources:
+  - url: https://oldbabbler.com
+    retrieved: 2027-01-01
+    note: Read from the roaster's own product pages; not yet checked by a person.
+beans:
+  - id: roasted-coffee-grounds
+    name: Roasted Coffee Grounds
+    forms:
+      - ground
+    url: https://oldbabbler.com/product/roasted-coffee-grounds/
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+        region: Wayanad

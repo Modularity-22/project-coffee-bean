@@ -1,0 +1,64 @@
+id: narasus-coffee
+name: Narasu's Coffee
+country: IN
+founded: 1926
+website: https://narasuscoffee.in
+verified: false
+sources:
+  - url: https://narasuscoffee.in
+    retrieved: 2027-01-01
+    note: Read from the roaster's own product pages; not yet checked by a person.
+beans:
+  - id: premium-blend-powder
+    name: Premium Blend Pure Filter Coffee
+    forms:
+      - ground
+    url: https://narasuscoffee.in/products/coffee-products/filter-coffee-pure/premium-blendpu
+    retrieved: 2027-01-01
+    blend: true
+    serve: milk
+    brew_methods:
+      - south-indian-filter
+  - id: premium-blend-seeds
+    name: Premium Blend Coffee Seeds
+    forms:
+      - whole_bean
+    url: https://narasuscoffee.in/products/coffee-products/filter-coffee-pure/premium-blend-coffee-seeds
+    retrieved: 2027-01-01
+    blend: true
+    serve: milk
+    brew_methods:
+      - south-indian-filter
+  - id: n-special
+    name: N.Special Filter Coffee
+    forms:
+      - ground
+    url: https://narasuscoffee.in/products/coffee-products/filter-coffee-pure/n-special-coffee
+    retrieved: 2027-01-01
+    brew_methods:
+      - south-indian-filter
+  - id: royal-extra-bold
+    name: Royal Extra Bold
+    forms:
+      - ground
+    url: https://narasuscoffee.in/products/coffee-products/filter-coffee-pure/royal-extra-bold-coffee
+    retrieved: 2027-01-01
+    brew_methods:
+      - south-indian-filter
+  - id: revive
+    name: Revive Filter Coffee
+    forms:
+      - ground
+    url: https://narasuscoffee.in/products/coffee-products/filter-coffee-pure/revive-coffee
+    retrieved: 2027-01-01
+    brew_methods:
+      - south-indian-filter
+  - id: udhayam
+    name: Udhayam Filter Coffee
+    forms:
+      - ground
+    url: https://narasuscoffee.in/products/coffee-products/filter-coffee-pure/udhayam-coffee
+    retrieved: 2027-01-01
+    blend: true
+    brew_methods:
+      - south-indian-filter

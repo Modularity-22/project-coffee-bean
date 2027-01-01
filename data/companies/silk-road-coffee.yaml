@@ -1,0 +1,65 @@
+id: silk-road-coffee
+name: Silk Road Coffee Company
+country: IN
+website: https://silkroad.coffee
+verified: false
+sources:
+  - url: https://silkroad.coffee
+    retrieved: 2027-01-01
+    note: Read from the roaster's own product pages; not yet checked by a person.
+  - url: https://silkroad.coffee/pages/roasting
+    retrieved: 2027-01-01
+    note: Read from the roaster's own product pages; not yet checked by a person.
+beans:
+  - id: friendship-blend
+    name: Friendship Blend
+    forms:
+      - whole_bean
+      - ground
+    url: https://silkroad.coffee/products/friendship-blend
+    retrieved: 2027-01-01
+    blend: true
+    origins:
+      - country: IN
+        region: Shevaroy Hills, Tamil Nadu
+        producer: Kudiraipanjan Estate
+    flavor_notes:
+      - other-fruit
+      - almond
+      - spices
+    roaster_notes: Tropical fruits with the nuttiness of roasted almonds and a pinch of spiciness
+  - id: adventure-blend
+    name: Adventure Blend
+    forms:
+      - whole_bean
+      - ground
+    url: https://silkroad.coffee/products/adventure-blend-espresso-roast
+    retrieved: 2027-01-01
+    blend: true
+    origins:
+      - country: IN
+        region: Shevaroy Hills, Tamil Nadu
+        producer: Kudiraipanjan Estate
+    flavor_notes:
+      - chocolate
+      - spices
+      - nutty
+      - dark-chocolate
+      - other-fruit
+    roaster_notes: Chocolate and spice, caramelised cashew nuts, dark chocolate, a hint of tropical fruits
+  - id: koppathur-estate
+    name: Koppathur Estate - Anaerobic Natural
+    forms:
+      - whole_bean
+      - ground
+    url: https://silkroad.coffee/products/koppathur-estate-coffee-anaerobic-natural
+    retrieved: 2027-01-01
+    process: anaerobic-natural
+    origins:
+      - country: IN
+        producer: Koppathur Estate
+    flavor_notes:
+      - other-fruit
+      - cocoa
+      - orange
+    roaster_notes: Tropical fruits, hints of cocoa with an orange note

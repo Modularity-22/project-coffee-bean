@@ -1,0 +1,33 @@
+id: eastern-brew
+name: Eastern Brew
+country: IN
+website: https://www.easternbrew.co.in
+verified: false
+sources:
+  - url: https://www.easternbrew.co.in
+    retrieved: 2027-01-01
+    note: Read from the roaster's own product pages; not yet checked by a person.
+beans:
+  - id: manipur-arabica-beans
+    name: Manipur Speciality Arabica Coffee Bean
+    forms:
+      - whole_bean
+    url: https://www.easternbrew.co.in/product-page/manipur-speciality-arabica-coffee-bean-400g
+    retrieved: 2027-01-01
+    process: natural
+    origins:
+      - country: IN
+        region: Manipur
+    flavor_notes:
+      - musty-earthy
+      - overall-sweet
+    roaster_notes: Smooth, earthy taste with mild sweetness
+  - id: eastern-brew-ground
+    name: Eastern Brew Coffee (ground)
+    forms:
+      - ground
+    url: https://www.easternbrew.co.in/product-page/copy-of-eastern-brew-coffee-1
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+        region: Manipur

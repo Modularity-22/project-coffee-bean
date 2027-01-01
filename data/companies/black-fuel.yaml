@@ -1,0 +1,61 @@
+id: black-fuel
+name: Black Fuel
+country: IN
+city: Hyderabad
+website: https://blackfuel.coffee
+verified: false
+sources:
+  - url: https://blackfuel.coffee
+    retrieved: 2027-01-01
+    note: Read from the roaster's own product pages; not yet checked by a person.
+beans:
+  - id: pour-limited-edition
+    name: Pour Limited Edition (micro-lot)
+    forms:
+      - whole_bean
+    url: https://blackfuel.coffee/products/pour-limited-edition-micro-lot
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+        region: Araku Valley
+    brew_methods:
+      - pour-over
+  - id: valley-sunrise-pour-02
+    name: Valley Sunrise Pour 02
+    forms:
+      - whole_bean
+      - ground
+    url: https://blackfuel.coffee/products/valley-sunrise
+    retrieved: 2027-01-01
+    process: washed
+    origins:
+      - country: IN
+        region: Araku Valley
+    brew_methods:
+      - pour-over
+  - id: araku-dawn-pour-01
+    name: Araku Dawn Pour 01
+    forms:
+      - whole_bean
+      - ground
+    url: https://blackfuel.coffee/products/araku-dawn
+    retrieved: 2027-01-01
+    process: honey
+    origins:
+      - country: IN
+        region: Araku Valley
+    brew_methods:
+      - pour-over
+  - id: valley-red-honey-extract-02
+    name: Valley Red Honey Extract 02
+    forms:
+      - whole_bean
+      - ground
+    url: https://blackfuel.coffee/products/valley-red-honey
+    retrieved: 2027-01-01
+    process: honey
+    origins:
+      - country: IN
+        region: Araku Valley
+    brew_methods:
+      - espresso

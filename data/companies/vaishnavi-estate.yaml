@@ -1,0 +1,237 @@
+id: vaishnavi-estate
+name: Vaishnavi Estate
+country: IN
+website: https://vaishnaviestate.com
+verified: false
+sources:
+  - url: https://vaishnaviestate.com
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: filter-coffee-light-roast
+    name: Filter Coffee | Light Roast · Single Origin Coorg Robusta
+    forms:
+      - ground
+    url: https://vaishnaviestate.com/products/filter-coffee-light-roast
+    retrieved: 2027-01-01
+    roast_level: light
+    process: natural
+    origins:
+      - country: IN
+        producer: Vaishnavi Estate
+    varieties:
+      - robusta
+    altitude_m:
+      min: 900
+      max: 1100
+    flavor_notes:
+      - floral
+      - honey
+      - citrus-fruit
+      - caramelized
+      - other-fruit
+    roaster_notes: Floral honey, citrus zest, light caramel, subtle stone fruit
+    profile:
+      body: 1
+    serve: either
+    brew_methods:
+      - south-indian-filter
+  - id: espresso-coffee-medium-roast
+    name: Espresso Coffee | Medium Roast · Single Origin Coorg Robusta
+    forms:
+      - ground
+    url: https://vaishnaviestate.com/products/espresso-coffee-medium-roast
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: natural
+    origins:
+      - country: IN
+        producer: Vaishnavi Estate
+    varieties:
+      - robusta
+    altitude_m:
+      min: 900
+      max: 1100
+    flavor_notes:
+      - caramelized
+      - nutty
+      - chocolate
+      - cocoa
+    roaster_notes: Caramel, toasted nuts, milk chocolate, soft cocoa
+    profile:
+      body: 2
+    brew_methods:
+      - espresso
+  - id: espresso-coffee-light-roast
+    name: Espresso Coffee | Light Roast · Single Origin Coorg Robusta
+    forms:
+      - ground
+    url: https://vaishnaviestate.com/products/espresso-coffee-light-roast
+    retrieved: 2027-01-01
+    roast_level: light
+    process: natural
+    origins:
+      - country: IN
+        producer: Vaishnavi Estate
+    varieties:
+      - robusta
+    altitude_m:
+      min: 900
+      max: 1100
+    flavor_notes:
+      - floral
+      - honey
+      - citrus-fruit
+      - caramelized
+      - other-fruit
+    roaster_notes: Floral honey, citrus zest, light caramel, subtle stone fruit
+    profile:
+      body: 2
+    brew_methods:
+      - espresso
+  - id: whole-beans-coffee-dark-roast
+    name: Whole Beans Coffee | Dark Roast · Single Origin Coorg Robusta
+    forms:
+      - whole_bean
+    url: https://vaishnaviestate.com/products/whole-beans-coffee-dark-roast
+    retrieved: 2027-01-01
+    roast_level: dark
+    process: natural
+    origins:
+      - country: IN
+        producer: Vaishnavi Estate
+    varieties:
+      - robusta
+    altitude_m:
+      min: 900
+      max: 1100
+    flavor_notes:
+      - dark-chocolate
+      - almond
+      - caramelized
+      - smoky
+    roaster_notes: Dark chocolate, roasted almonds, caramelized sugar, subtle smoky undertones
+    profile:
+      body: 4
+      acidity: 1
+  - id: whole-beans-coffee-light-roast
+    name: Whole Beans Coffee | Light Roast · Single Origin Coorg Robusta
+    forms:
+      - whole_bean
+    url: https://vaishnaviestate.com/products/whole-beans-coffee-light-roast
+    retrieved: 2027-01-01
+    roast_level: light
+    process: natural
+    origins:
+      - country: IN
+        producer: Vaishnavi Estate
+    varieties:
+      - robusta
+    altitude_m:
+      min: 900
+      max: 1100
+    flavor_notes:
+      - floral
+      - honey
+      - citrus-fruit
+      - caramelized
+      - other-fruit
+    roaster_notes: Floral honey, citrus zest, light caramel, subtle stone fruit notes
+    profile:
+      body: 2
+  - id: vegan-coffee
+    name: Vegan Certified Dark Roast
+    forms:
+      - whole_bean
+      - ground
+    url: https://vaishnaviestate.com/products/vegan-coffee
+    retrieved: 2027-01-01
+    roast_level: dark
+    flavor_notes:
+      - dark-chocolate
+      - almond
+    roaster_notes: Dark chocolate · Roasted almond
+    profile:
+      acidity: 1
+      body: 4
+    serve: black
+  - id: filter-coffee-dark-roast
+    name: Filter Coffee | Dark Roast · Single Origin Coorg Robusta
+    forms:
+      - ground
+    url: https://vaishnaviestate.com/products/filter-coffee-dark-roast
+    retrieved: 2027-01-01
+    roast_level: dark
+    origins:
+      - country: IN
+    varieties:
+      - robusta
+    roaster_notes: Dark chocolate, smoky, roasted nuts, bold cocoa
+    brew_methods:
+      - south-indian-filter
+    flavor_notes:
+      - dark-chocolate
+      - smoky
+      - nutty
+      - cocoa
+  - id: filter-coffee-medium-roast
+    name: Filter Coffee | Medium Roast · Single Origin Coorg Robusta
+    forms:
+      - ground
+    url: https://vaishnaviestate.com/products/filter-coffee-medium-roast
+    retrieved: 2027-01-01
+    roast_level: medium
+    origins:
+      - country: IN
+    varieties:
+      - robusta
+    altitude_m:
+      min: 872
+      max: 872
+    roaster_notes: Caramel, toasted nuts, milk chocolate
+    brew_methods:
+      - south-indian-filter
+    flavor_notes:
+      - caramelized
+      - nutty
+      - chocolate
+  - id: espresso-coffee-dark-roast
+    name: Espresso Coffee | Dark Roast · Single Origin Coorg Robusta
+    forms:
+      - ground
+    url: https://vaishnaviestate.com/products/espresso-coffee-dark-roast
+    retrieved: 2027-01-01
+    roast_level: dark
+    origins:
+      - country: IN
+    varieties:
+      - robusta
+    roaster_notes: Dark chocolate, smoky espresso, bold cocoa, roasted nuts
+    brew_methods:
+      - espresso
+      - moka-pot
+    flavor_notes:
+      - dark-chocolate
+      - smoky
+      - cocoa
+      - nutty
+  - id: whole-beans-coffee-medium-roast
+    name: Whole Beans Coffee | Medium Roast · Single Origin Coorg Robusta
+    forms:
+      - whole_bean
+    url: https://vaishnaviestate.com/products/whole-beans-coffee-medium-roast
+    retrieved: 2027-01-01
+    roast_level: medium
+    origins:
+      - country: IN
+    varieties:
+      - robusta
+    altitude_m:
+      min: 850
+      max: 850
+    roaster_notes: Caramel, toasted nuts, milk chocolate, smooth cocoa
+    flavor_notes:
+      - caramelized
+      - nutty
+      - chocolate
+      - cocoa

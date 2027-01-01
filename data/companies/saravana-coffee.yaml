@@ -1,0 +1,27 @@
+id: saravana-coffee
+name: Saravana Coffee
+country: IN
+city: Chennai
+website: https://saravanacoffee.com
+verified: false
+sources:
+  - url: https://saravanacoffee.com
+    retrieved: 2027-01-01
+    note: Read from the roaster's own product pages; not yet checked by a person.
+beans:
+  - id: filter-coffee-powder
+    name: Filter Coffee Powder — Chikmagaluru Classic Blend
+    forms:
+      - ground
+    url: https://saravanacoffee.com/product/filter-coffee-powder
+    retrieved: 2027-01-01
+    blend: true
+    origins:
+      - country: IN
+        region: Chikmagalur
+      - country: IN
+        region: Kushalnagar
+      - country: IN
+        region: Hassan
+    brew_methods:
+      - south-indian-filter

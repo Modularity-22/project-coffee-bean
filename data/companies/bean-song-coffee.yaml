@@ -1,0 +1,53 @@
+id: bean-song-coffee
+name: Bean Song Coffee
+country: IN
+website: https://beansongcoffee.in
+verified: false
+sources:
+  - url: https://beansongcoffee.in
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: mulled-naturals
+    name: Mulled Naturals
+    forms:
+      - whole_bean
+    url: https://beansongcoffee.in/products/mulled-naturals
+    retrieved: 2027-01-01
+    process: natural
+    flavor_notes:
+      - spices
+      - almond
+    roaster_notes: mild spices, of candied sugar with roasted almond like finish
+    brew_methods:
+      - pour-over
+  - id: espresso-coffee-powder-bean-song-coffee
+    name: Espresso Coffee - Powder(250g)
+    forms:
+      - ground
+    url: https://beansongcoffee.in/products/espresso-coffee-powder-bean-song-coffee
+    retrieved: 2027-01-01
+    flavor_notes:
+      - citrus-fruit
+      - orange
+      - chocolate
+    roaster_notes: Citrus, sparkling sweet orange notes with hints of milk chocolate
+  - id: espresso-250-g-bean-song-coffee
+    name: Black Coffee - Powder(250g)
+    forms:
+      - ground
+    url: https://beansongcoffee.in/products/espresso-250-g-bean-song-coffee
+    retrieved: 2027-01-01
+    flavor_notes:
+      - berry
+      - lemon
+    roaster_notes: Mild berries with hints of lemon
+  - id: red-honey-coffee-powder
+    name: Red Honey Coffee - Powder(250g)
+    forms:
+      - ground
+    url: https://beansongcoffee.in/products/red-honey-coffee-powder
+    retrieved: 2027-01-01
+    process: honey
+    brew_methods:
+      - pour-over

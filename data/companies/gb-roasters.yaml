@@ -1,0 +1,179 @@
+id: gb-roasters
+name: GB Roasters
+country: IN
+city: Bengaluru
+website: https://www.gbroastery.com
+verified: false
+sources:
+  - url: https://www.gbroastery.com
+    retrieved: 2027-01-01
+    note: Read from the roaster's own product pages; not yet checked by a person.
+beans:
+  - id: koraput-an-naturals
+    name: Koraput - An. Naturals
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.gbroastery.com/product-page/koraput-an-naturals
+    retrieved: 2027-01-01
+    process: anaerobic-natural
+    origins:
+      - country: IN
+        region: Koraput, Odisha
+        producer: Punjsil Smallholder Farmers
+    varieties:
+      - sln-9
+    altitude_m:
+      min: 900
+      max: 900
+    flavor_notes:
+      - other-fruit
+      - dark-chocolate
+      - raisin
+      - floral
+      - cherry
+    roaster_notes: Stone fruits / Dark chocolate / Dried raisins / Red florals / Red cherries
+  - id: monsooned-malabar
+    name: Monsooned Malabar
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.gbroastery.com/product-page/monsoon-malabar
+    retrieved: 2027-01-01
+    process: monsooned
+    origins:
+      - country: IN
+    varieties:
+      - sln-795
+    altitude_m:
+      min: 950
+      max: 1000
+    flavor_notes:
+      - cereal
+      - chocolate
+      - nutty
+      - woody
+      - musty-earthy
+    roaster_notes: Butter biscuit / Milk chocolate / Nutty / Woody / Slightly earthy
+  - id: naga-washed
+    name: Naga Washed
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.gbroastery.com/product-page/naga-washed
+    retrieved: 2027-01-01
+    roast_level: light
+    process: washed
+    origins:
+      - country: IN
+        region: Nagaland
+    varieties:
+      - sln-9
+    altitude_m:
+      min: 1240
+      max: 1280
+    flavor_notes:
+      - floral
+      - black-tea
+      - honey
+      - chocolate
+      - caramelized
+    roaster_notes: Floral / Black tea like / Honey / Milk chocolate / Caramel like
+  - id: ekata-an-naturals
+    name: Ekata - An. Naturals
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.gbroastery.com/product-page/ekata-an-naturals
+    retrieved: 2027-01-01
+    process: anaerobic-natural
+    origins:
+      - country: IN
+        producer: Ekata Estate
+    flavor_notes:
+      - pear
+      - other-fruit
+      - almond
+      - caramelized
+    roaster_notes: Ripe pear and jackfruit like / Almonds / Deep caramel like sweet
+  - id: excelsa-sequential-naturals
+    name: Excelsa - Sequential An. Naturals
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.gbroastery.com/product-page/excelsa-sequential-naturals
+    retrieved: 2027-01-01
+    process: anaerobic-natural
+    origins:
+      - country: IN
+        producer: Bella Bean Farm
+    varieties:
+      - excelsa
+    altitude_m:
+      min: 1200
+      max: 1200
+    flavor_notes:
+      - other-fruit
+      - cherry
+      - pineapple
+    roaster_notes: Tropical fruits / Ripe papaya / Black cherry / Caramelised pineapple like acidity
+  - id: decaf-co2
+    name: Decaf (CO2 Process)
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.gbroastery.com/product-page/decaf-co2-process
+    retrieved: 2027-01-01
+    process: decaf-co2
+    decaf: true
+    origins:
+      - country: IN
+    flavor_notes:
+      - chocolate
+      - nutty
+      - cereal
+    roaster_notes: Chocolatey as black and nutty and biscuit like with milk
+  - id: ethiopia-bombe-1
+    name: 'Ethiopia Bombe #1'
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.gbroastery.com/product-page/ethiopia-bombe-1
+    retrieved: 2027-01-01
+    process: anaerobic-natural
+    origins:
+      - country: ET
+    altitude_m:
+      min: 2000
+      max: 2300
+    flavor_notes:
+      - jasmine
+      - cocoa
+      - raisin
+      - other-fruit
+      - citrus-fruit
+      - floral
+      - black-tea
+      - chocolate
+    roaster_notes: Jasmine / Cocoa / Raisins / Dried stone fruits / Citrus / Floral black tea like / Milk chocolate
+  - id: ribang-gayo-naturals
+    name: Ribang Gayo Naturals
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.gbroastery.com/product-page/sumatra-ribang-gayo
+    retrieved: 2027-01-01
+    process: natural
+    origins:
+      - country: ID
+        region: Sumatra
+        producer: Ribang Gayo Musara
+    altitude_m:
+      min: 1500
+      max: 1750
+    flavor_notes:
+      - floral
+      - black-tea
+      - brown-sugar
+      - other-fruit
+    roaster_notes: Red florals / Black tea / Brown sugar / Ripe sweet musk melon / Dried stone fruits

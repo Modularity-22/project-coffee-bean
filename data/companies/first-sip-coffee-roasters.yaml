@@ -1,0 +1,44 @@
+id: first-sip-coffee-roasters
+name: First Sip Coffee Roasters
+country: IN
+city: Bengaluru
+website: https://firstsipcoffeeroasters.in
+verified: false
+sources:
+  - url: https://firstsipcoffeeroasters.in
+    retrieved: 2027-01-01
+    note: Read from the roaster's own product pages; not yet checked by a person.
+beans:
+  - id: the-royal-blend
+    name: The Royal Blend
+    forms:
+      - whole_bean
+      - ground
+    url: https://firstsipcoffeeroasters.in/menu/the-royal-blend
+    retrieved: 2027-01-01
+    blend: true
+    flavor_notes:
+      - chocolate
+      - caramelized
+    roaster_notes: Notes of chocolate and caramel
+  - id: roasters-signature
+    name: Roaster's Signature
+    forms:
+      - whole_bean
+      - ground
+    url: https://firstsipcoffeeroasters.in/menu/roaster-s-signature
+    retrieved: 2027-01-01
+    blend: true
+  - id: arabica
+    name: Arabica
+    forms:
+      - whole_bean
+      - ground
+    url: https://firstsipcoffeeroasters.in/menu/arabica
+    retrieved: 2027-01-01
+    flavor_notes:
+      - floral
+    roaster_notes: Bright acidity and floral undertones
+    brew_methods:
+      - pour-over
+      - espresso

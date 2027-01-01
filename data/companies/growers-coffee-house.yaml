@@ -1,0 +1,53 @@
+id: growers-coffee-house
+name: Growers Coffee House
+country: IN
+website: https://growerscoffeehouse.com
+verified: false
+sources:
+  - url: https://growerscoffeehouse.com
+    retrieved: 2027-01-01
+    note: Read from the roaster's own product pages; not yet checked by a person.
+beans:
+  - id: roasted-beans
+    name: Roasted Beans
+    forms:
+      - whole_bean
+    url: https://growerscoffeehouse.com/product/roasted-beans-250-gram/
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+        region: Chikmagalur
+  - id: coffee-powder-80-20
+    name: Coffee Powder (80:20)
+    forms:
+      - ground
+    url: https://growerscoffeehouse.com/product/coffee-powder-250-gram/
+    retrieved: 2027-01-01
+    blend: true
+    origins:
+      - country: IN
+        region: Chikmagalur
+    brew_methods:
+      - south-indian-filter
+  - id: coffee-powder-90-10
+    name: Coffee Powder (90:10)
+    forms:
+      - ground
+    url: https://growerscoffeehouse.com/product/coffee-powder-9010-250-gm/
+    retrieved: 2027-01-01
+    blend: true
+    origins:
+      - country: IN
+        region: Chikmagalur
+    brew_methods:
+      - south-indian-filter
+  - id: pure-arabica
+    name: Pure Arabica
+    forms:
+      - ground
+    url: https://growerscoffeehouse.com/product/pure-arabica-250-gram/
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    origins:
+      - country: IN
+        region: Chikmagalur

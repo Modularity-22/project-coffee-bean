@@ -1,0 +1,44 @@
+id: coorg-coffee-roasters
+name: Coorg Coffee Roasters
+country: IN
+website: https://coorgcoffeeroasters.com
+verified: false
+sources:
+  - url: https://coorgcoffeeroasters.com
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: peaberry-select-filter-coffee
+    name: Peaberry Select Filter Coffee
+    forms:
+      - ground
+    url: https://coorgcoffeeroasters.com/products/peaberry-select-filter-coffee
+    retrieved: 2027-01-01
+    roast_level: medium
+    origins:
+      - country: IN
+    flavor_notes:
+      - chocolate
+      - fruity
+      - overall-sweet
+    roaster_notes: chocolate, a touch of fruit, and a clean sweetness you won't find in any coffee-chicory blend
+  - id: estate-reserve-filter-coffee
+    name: Estate Reserve Filter Coffee
+    forms:
+      - ground
+    url: https://coorgcoffeeroasters.com/products/estate-reserve-filter-coffee
+    retrieved: 2027-01-01
+    roast_level: medium
+    origins:
+      - country: IN
+    profile:
+      body: 4
+  - id: kodagu-classic-filter-coffee
+    name: Kodagu Classic Filter coffee
+    forms:
+      - ground
+    url: https://coorgcoffeeroasters.com/products/kodagu-classic-filter-coffee
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    origins:
+      - country: IN

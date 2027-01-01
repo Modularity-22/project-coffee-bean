@@ -1,0 +1,81 @@
+id: 6-degrees-coffee
+name: 6Degrees
+country: IN
+website: https://6degrees.co.in
+verified: false
+sources:
+  - url: https://6degrees.co.in
+    retrieved: 2027-01-01
+    note: Read from the roaster's own product pages; not yet checked by a person.
+beans:
+  - id: premium-aaa-coffee
+    name: Signature AAA — Premium AAA Coffee
+    forms:
+      - whole_bean
+      - ground
+    url: https://6degrees.co.in/sd_product/premium-aaa-coffee/
+    retrieved: 2027-01-01
+    roast_level: medium
+    flavor_notes:
+      - cocoa
+      - caramelized
+    roaster_notes: Cocoa, caramel and a rounded body
+    brew_methods:
+      - french-press
+      - pour-over
+  - id: house-blend-coffee
+    name: Daily Ritual — House Blend Coffee
+    forms:
+      - whole_bean
+      - ground
+    url: https://6degrees.co.in/sd_product/house-blend-coffee/
+    retrieved: 2027-01-01
+    roast_level: medium
+    blend: true
+    flavor_notes:
+      - chocolate
+      - nutty
+    roaster_notes: Chocolate and toasted nuts
+  - id: indian-filter-coffee
+    name: South Ritual — Indian Filter Coffee
+    forms:
+      - ground
+    url: https://6degrees.co.in/sd_product/indian-filter-coffee/
+    retrieved: 2027-01-01
+    blend: true
+    brew_methods:
+      - south-indian-filter
+  - id: rum-barrel-aged-coffee
+    name: Amber Cask — Rum Barrel Aged Specialty Coffee
+    forms:
+      - whole_bean
+    url: https://6degrees.co.in/sd_product/rum-barrel-aged-specialty-coffee/
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: experimental
+  - id: banana-fermented-coffee
+    name: Banana Dusk — Banana Fermented Specialty Coffee
+    forms:
+      - whole_bean
+      - ground
+    url: https://6degrees.co.in/sd_product/banana-fermented-specialty-coffee/
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: experimental
+  - id: orange-fermented-coffee
+    name: Citrus Bloom — Orange Fermented Specialty Coffee
+    forms:
+      - whole_bean
+      - ground
+    url: https://6degrees.co.in/sd_product/orange-fermented-specialty-coffee/
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: experimental
+  - id: peaberry-no-6
+    name: Peaberry No. 6 — Robusta Peaberry Coffee
+    forms:
+      - whole_bean
+    url: https://6degrees.co.in/sd_product/6d-pby-peaberry-no-6-robusta-peaberry-coffee/
+    retrieved: 2027-01-01
+    varieties:
+      - robusta

@@ -1,0 +1,42 @@
+id: big-cup-coffee
+name: Big Cup Café
+country: IN
+website: https://www.bigcup.in
+verified: false
+sources:
+  - url: https://www.bigcup.in
+    retrieved: 2027-01-01
+    note: Read from the roaster's own product pages; not yet checked by a person.
+beans:
+  - id: arabica
+    name: Single Origin Coffee – 100% Arabica
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.bigcup.in/products/single-origin-coffee
+    retrieved: 2027-01-01
+  - id: robusta
+    name: Single Origin Coffee – 100% Robusta
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.bigcup.in/products/single-origin-coffee
+    retrieved: 2027-01-01
+    varieties:
+      - robusta
+  - id: mix-blend-70-30
+    name: Mix Blend (70:30)
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.bigcup.in/products/single-origin-coffee
+    retrieved: 2027-01-01
+    blend: true
+  - id: south-indian-filter-coffee
+    name: South Indian Filter Coffee
+    forms:
+      - ground
+    url: https://www.bigcup.in/products/single-origin-coffee
+    retrieved: 2027-01-01
+    brew_methods:
+      - south-indian-filter

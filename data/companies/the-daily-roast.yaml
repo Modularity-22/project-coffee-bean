@@ -1,0 +1,152 @@
+id: the-daily-roast
+name: The Daily Roast
+country: IN
+city: Bengaluru
+website: https://dailyroast.in
+verified: false
+sources:
+  - url: https://dailyroast.in/coffee/
+    retrieved: 2027-01-01
+    note: Read from the roaster's own product pages; not yet checked by a person.
+beans:
+  - id: dawn-patrol
+    name: Dawn Patrol Signature Blend
+    forms:
+      - whole_bean
+      - ground
+    url: https://dailyroast.in/coffee/dawn-patrol-morning-blend
+    retrieved: 2027-01-01
+    roast_level: medium
+    blend: true
+    origins:
+      - country: CO
+      - country: BR
+    varieties:
+      - bourbon
+      - catuai
+      - typica
+    altitude_m:
+      min: 1450
+      max: 1450
+    flavor_notes:
+      - caramelized
+      - chocolate
+      - hazelnut
+      - vanilla
+    roaster_notes: Caramel toffee, milk chocolate, roasted hazelnut, vanilla bean
+  - id: midnight-runner
+    name: Midnight Runner Dark Roast Espresso
+    forms:
+      - whole_bean
+      - ground
+    url: https://dailyroast.in/coffee/midnight-runner-espresso
+    retrieved: 2027-01-01
+    roast_level: dark
+    process: washed
+    blend: true
+    origins:
+      - country: BR
+      - country: GT
+      - country: IN
+    altitude_m:
+      min: 1300
+      max: 1300
+    flavor_notes:
+      - cocoa
+      - molasses
+      - almond
+      - smoky
+      - caramelized
+    roaster_notes: Cocoa nibs, dark molasses, toasted almond, smoky caramel
+    brew_methods:
+      - espresso
+      - moka-pot
+      - french-press
+  - id: glacier-steep
+    name: Glacier Steep Cold Brew Blend
+    forms:
+      - whole_bean
+      - ground
+    url: https://dailyroast.in/coffee/glacier-steep-cold-brew-blend
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    blend: true
+    origins:
+      - country: ET
+      - country: GT
+    altitude_m:
+      min: 1700
+      max: 1700
+    flavor_notes:
+      - dark-chocolate
+      - blueberry
+      - nutty
+      - maple-syrup
+    roaster_notes: Baker's chocolate, wild blueberry, macadamia nut, maple syrup
+  - id: colombia-huila-pink-bourbon
+    name: Colombia Huila Pink Bourbon
+    forms:
+      - whole_bean
+      - ground
+    url: https://dailyroast.in/coffee/colombia-huila-pink-bourbon
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    process: washed
+    origins:
+      - country: CO
+        region: San Agustin, Huila
+        producer: Finca El Paraiso
+    varieties:
+      - pink-bourbon
+    altitude_m:
+      min: 1900
+      max: 1900
+    flavor_notes:
+      - other-fruit
+      - lemon
+    roaster_notes: Pink guava, papaya, sugar cane, lemon verbena
+  - id: guatemala-antigua-los-volcanes
+    name: Guatemala Antigua Los Volcanes
+    forms:
+      - whole_bean
+      - ground
+    url: https://dailyroast.in/coffee/guatemala-antigua-los-volcanes
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: washed
+    origins:
+      - country: GT
+        region: Antigua Valley
+    varieties:
+      - bourbon
+      - caturra
+    altitude_m:
+      min: 1650
+      max: 1650
+    flavor_notes:
+      - dark-chocolate
+      - nutty
+      - other-fruit
+      - brown-spice
+    roaster_notes: Dark chocolate, toasted pecan, dried plum, brown spice
+  - id: sumatra-kerinci-anaerobic
+    name: Sumatra Kerinci Anaerobic Natural
+    forms:
+      - whole_bean
+      - ground
+    url: https://dailyroast.in/coffee/sumatra-kerinci-valley-anaerobic
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    process: anaerobic-natural
+    origins:
+      - country: ID
+        region: Kerinci Highlands, Sumatra
+    altitude_m:
+      min: 1600
+      max: 1600
+    flavor_notes:
+      - alcohol-fermented
+      - cherry
+      - cocoa
+      - woody
+    roaster_notes: Spiced rum, black cherry, dark cocoa, pipe cedar

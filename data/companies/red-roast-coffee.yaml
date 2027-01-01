@@ -1,0 +1,22 @@
+id: red-roast-coffee
+name: Red Roast Coffee
+country: IN
+website: https://redroastcoffee.in
+verified: false
+sources:
+  - url: https://redroastcoffee.in
+    retrieved: 2027-01-01
+    note: Read from the roaster's own product pages; not yet checked by a person.
+beans:
+  - id: signature-special-80-20
+    name: Signature Special 80/20
+    forms:
+      - ground
+    url: https://redroastcoffee.in/product/signature-special-80-20/
+    retrieved: 2027-01-01
+    blend: true
+    origins:
+      - country: IN
+        region: Chikmagalur
+    brew_methods:
+      - south-indian-filter

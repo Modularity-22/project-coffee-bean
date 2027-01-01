@@ -1,0 +1,114 @@
+id: pause-and-pour
+name: Pause & Pour
+country: IN
+website: https://pauseandpour.coffee
+verified: false
+sources:
+  - url: https://pauseandpour.coffee
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's WooCommerce product feed; not yet checked by a person.
+beans:
+  - id: dessert-hour
+    name: Dessert Hour Coffee Blend
+    forms:
+      - whole_bean
+      - ground
+    url: https://pauseandpour.coffee/product/dessert-hour/
+    retrieved: 2027-01-01
+    roast_level: light
+    blend: true
+    altitude_m:
+      min: 1500
+      max: 1500
+    flavor_notes:
+      - apple
+      - dried-fruit
+      - berry
+      - orange
+    roaster_notes: Red Apple, Dried Fruits, Berries, Orange
+    brew_methods:
+      - espresso
+      - aeropress
+  - id: smoky-sips
+    name: Smoky Sips Coffee Blend
+    forms:
+      - whole_bean
+      - ground
+    url: https://pauseandpour.coffee/product/smoky-sips/
+    retrieved: 2027-01-01
+    roast_level: medium
+    blend: true
+    altitude_m:
+      min: 1450
+      max: 1450
+    flavor_notes:
+      - cherry
+      - chocolate
+      - other-fruit
+    roaster_notes: Cherry, Mexican Chocolate, Stone Fruit
+    serve: either
+    brew_methods:
+      - moka-pot
+      - aeropress
+  - id: soul-siblings
+    name: Soul Siblings Coffee Blend
+    forms:
+      - whole_bean
+      - ground
+    url: https://pauseandpour.coffee/product/soul-siblings/
+    retrieved: 2027-01-01
+    roast_level: medium
+    blend: true
+    altitude_m:
+      min: 1500
+      max: 1500
+    flavor_notes:
+      - nutty
+      - orange
+      - dark-chocolate
+    roaster_notes: Nutty, Orange Zest, Dark Chocolate
+    serve: either
+    brew_methods:
+      - espresso
+      - french-press
+      - aeropress
+  - id: wine-oclock
+    name: Wine o'Clock Coffee Blend
+    forms:
+      - whole_bean
+      - ground
+    url: https://pauseandpour.coffee/product/wine-oclock/
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    blend: true
+    altitude_m:
+      min: 1450
+      max: 1450
+    flavor_notes:
+      - orange
+      - chocolate
+      - floral
+    roaster_notes: Marmalade, Chocolate, Floral
+    brew_methods:
+      - espresso
+  - id: rise-n-shine
+    name: Rise n' Shine Coffee Blend
+    forms:
+      - whole_bean
+      - ground
+    url: https://pauseandpour.coffee/product/rise-n-shine/
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    blend: true
+    altitude_m:
+      min: 1300
+      max: 1300
+    flavor_notes:
+      - other-fruit
+    roaster_notes: Plum
+    profile:
+      body: 4
+    serve: either
+    brew_methods:
+      - south-indian-filter
+      - moka-pot

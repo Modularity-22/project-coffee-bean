@@ -1,0 +1,92 @@
+id: kaphal-coffees
+name: Kaphal Coffees
+country: IN
+city: Roorkee
+website: https://kaphalcoffees.com
+verified: false
+sources:
+  - url: https://kaphalcoffees.com
+    retrieved: 2027-01-01
+    note: Read from the roaster's own product pages; not yet checked by a person.
+beans:
+  - id: espresso-rise
+    name: Espresso Rise
+    forms:
+      - whole_bean
+      - ground
+    url: https://kaphalcoffees.com/product/espresso-rise
+    retrieved: 2027-01-01
+    roast_level: dark
+    process: washed
+    blend: true
+    origins:
+      - country: IN
+        region: Valparai, Tamil Nadu
+        producer: Greenland Estate
+    varieties:
+      - sln-9
+      - robusta
+    altitude_m:
+      min: 1550
+      max: 1550
+    flavor_notes:
+      - cherry
+      - chocolate
+      - honey
+    roaster_notes: Cherry, chocolate, honey
+    brew_methods:
+      - espresso
+      - moka-pot
+      - south-indian-filter
+  - id: koraput-highlands
+    name: Koraput Highlands
+    forms:
+      - whole_bean
+      - ground
+    url: https://kaphalcoffees.com/product/koraput-highlands
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: experimental
+    origins:
+      - country: IN
+        region: Koraput, Odisha
+        producer: Koraput A1 Coffee Estate
+    altitude_m:
+      min: 900
+      max: 900
+    flavor_notes:
+      - orange
+      - nutty
+      - caramelized
+    roaster_notes: Orange, nuts, caramel
+    brew_methods:
+      - pour-over
+      - french-press
+      - aeropress
+  - id: valley-plum
+    name: Valley Plum
+    forms:
+      - whole_bean
+      - ground
+    url: https://kaphalcoffees.com/product/valley-plum
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: washed
+    origins:
+      - country: IN
+        region: Chikmagalur, Karnataka
+        producer: Udayagiri Estate
+    varieties:
+      - chandragiri
+    altitude_m:
+      min: 1400
+      max: 1400
+    flavor_notes:
+      - other-fruit
+      - caramelized
+      - floral
+    roaster_notes: Plum, caramel, floral
+    brew_methods:
+      - pour-over
+      - french-press
+      - aeropress

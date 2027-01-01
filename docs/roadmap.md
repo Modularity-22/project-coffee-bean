@@ -34,20 +34,20 @@ many contributors and a steady review process.
 
 ## Coverage
 
-Roasters, as of 2027-01-01 (`npm run stats`):
+Roasters, as of 2027-01-02 (`npm run stats`):
 
-| Country       | Companies |   Beans | Menu items |
-| ------------- | --------: | ------: | ---------: |
-| Australia     |         2 |       7 |          0 |
-| Canada        |         1 |       4 |          0 |
-| Germany       |         1 |       4 |          8 |
-| Denmark       |         2 |       8 |          0 |
-| India         |       146 |     849 |          1 |
-| Netherlands   |         1 |       3 |          0 |
-| Norway        |         1 |       3 |          1 |
-| New Zealand   |         1 |       3 |          0 |
-| United States |         2 |       8 |          0 |
-| **Total**     |   **157** | **889** |     **10** |
+| Country       | Companies |     Beans | Menu items |
+| ------------- | --------: | --------: | ---------: |
+| Australia     |         2 |         7 |          0 |
+| Canada        |         1 |         4 |          0 |
+| Germany       |         1 |         4 |          8 |
+| Denmark       |         2 |         8 |          0 |
+| India         |       201 |      1110 |          1 |
+| Netherlands   |         1 |         3 |          0 |
+| Norway        |         1 |         3 |          1 |
+| New Zealand   |         1 |         3 |          0 |
+| United States |         2 |         8 |          0 |
+| **Total**     |   **212** | **1,150** |     **10** |
 
 Of these, 39 companies were checked by a person against the roaster's own site and 118 are
 drafts marked `verified: false`.
