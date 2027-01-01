@@ -4,6 +4,7 @@ import type { ComponentProps, ReactNode } from 'react';
 import {
   ActivityIndicator,
   Linking,
+  Platform,
   Pressable,
   ScrollView,
   StyleSheet,
@@ -21,6 +22,7 @@ import {
   type ShopGroup,
   type ShopRow,
 } from '@/db';
+import { CONTENT_MAX, CONTENT_PADDING, GRID_GAP, useColumns, useWide } from '@/layout';
 import { colors, familyColor, fonts, radius, space } from '@/theme';
 
 /** The app uses one icon set, Material Community Icons. */
@@ -28,15 +30,67 @@ export type IconName = ComponentProps<typeof MaterialCommunityIcons>['name'];
 export const Icon = MaterialCommunityIcons;
 
 export function Screen({ children }: { children: ReactNode }) {
+  const wide = useWide();
   return (
     <ScrollView
       style={styles.screen}
-      contentContainerStyle={styles.screenContent}
+      contentContainerStyle={[styles.screenContent, wide && listStyles.wide]}
       keyboardShouldPersistTaps="handled"
     >
       {children}
     </ScrollView>
   );
+}
+
+/** Desktop only: a main column and a narrower side column. Phones never use it. */
+export function Columns({ main, aside }: { main: ReactNode; aside: ReactNode }) {
+  return (
+    <View style={styles.columns}>
+      <View style={styles.columnMain}>{main}</View>
+      <View style={styles.columnAside}>{aside}</View>
+    </View>
+  );
+}
+
+/**
+ * Cards side by side on desktop (as many as fit at `minWidth`). On phones it
+ * renders its children exactly as before, one under the other.
+ */
+export function Grid({
+  children,
+  minWidth,
+  columns,
+}: {
+  children: ReactNode[];
+  minWidth?: number;
+  /** Fixed column count on desktop, e.g. 2 inside a Columns main column. */
+  columns?: number;
+}) {
+  const fit = useColumns(minWidth);
+  const cols = fit > 1 && columns ? columns : fit;
+  if (cols === 1) return <>{children}</>;
+  return (
+    <View style={styles.grid}>
+      {children.map((child, i) => (
+        <View key={i} style={[styles.gridCell, { width: `${100 / cols}%` }]}>
+          {child}
+        </View>
+      ))}
+    </View>
+  );
+}
+
+/**
+ * Props that turn a FlatList into a grid on desktop; renderItem wraps items in
+ * GridCell. Also give the list `key={cols}`: FlatList cannot change its column
+ * count in place.
+ */
+export function gridProps(cols: number) {
+  return cols > 1 ? { numColumns: cols, columnWrapperStyle: styles.gridRow } : {};
+}
+export function GridCell({ cols, children }: { cols: number; children: ReactNode }) {
+  if (cols === 1) return <>{children}</>;
+  return <View style={[styles.gridCell, { width: `${100 / cols}%` }]}>{children}</View>;
 }
 
 export function Loading() {
@@ -83,11 +137,30 @@ export function TextLink({ label, href }: { label: string; href: Href }) {
   );
 }
 
-function Tappable({ href, children }: { href?: Href; children: ReactNode }) {
+function Tappable({
+  href,
+  children,
+  fill,
+}: {
+  href?: Href;
+  children: ReactNode;
+  /** Cards only: grow to fill a grid cell, so cards in a row line up. */
+  fill?: boolean;
+}) {
   if (!href) return <>{children}</>;
   return (
     <Link href={href} asChild>
-      <Pressable accessibilityRole="link" style={({ pressed }) => pressed && styles.pressed}>
+      {/* On the web Link drops style functions, so it gets a plain style object instead. */}
+      <Pressable
+        accessibilityRole="link"
+        style={
+          Platform.OS === 'web'
+            ? fill
+              ? styles.fill
+              : undefined
+            : ({ pressed }) => pressed && styles.pressed
+        }
+      >
         {children}
       </Pressable>
     </Link>
@@ -108,7 +181,7 @@ export function Card({
   children?: ReactNode;
 }) {
   return (
-    <Tappable href={href}>
+    <Tappable href={href} fill>
       <View style={styles.card}>
         <View style={styles.cardRow}>
           <View style={styles.cardBody}>
@@ -440,8 +513,18 @@ export function SearchBox({
 export const listStyles = StyleSheet.create({
   list: { flex: 1, backgroundColor: colors.background },
   content: { padding: space.lg, gap: space.md, paddingBottom: space.xl * 2 },
+  /** Added on desktop: a centred column of readable width. */
+  wide: {
+    width: '100%',
+    maxWidth: CONTENT_MAX,
+    alignSelf: 'center',
+    paddingHorizontal: CONTENT_PADDING,
+    paddingTop: space.xl,
+  },
   header: { gap: space.md },
   sectionTitle: { marginTop: space.sm },
+  gridRow: { flexDirection: 'row', marginHorizontal: -GRID_GAP / 2 },
+  gridCell: { paddingHorizontal: GRID_GAP / 2 },
 });
 
 const styles = StyleSheet.create({
@@ -449,10 +532,22 @@ const styles = StyleSheet.create({
   screenContent: { padding: space.lg, gap: space.md, paddingBottom: space.xl * 2 },
   center: { flex: 1, alignItems: 'center', justifyContent: 'center', padding: space.xl },
   empty: { textAlign: 'center', paddingVertical: space.lg },
+  columns: { flexDirection: 'row', alignItems: 'flex-start', gap: space.xl },
+  columnMain: { flex: 3, minWidth: 0, gap: space.md },
+  columnAside: { flex: 2, minWidth: 0, gap: space.md },
+  grid: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    rowGap: GRID_GAP,
+    marginHorizontal: -GRID_GAP / 2,
+  },
+  gridRow: { marginHorizontal: -GRID_GAP / 2 },
+  gridCell: { paddingHorizontal: GRID_GAP / 2 },
   section: { gap: space.sm, marginTop: space.lg },
   sectionHead: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
   textLink: { color: colors.primary, fontWeight: '500', fontSize: 14 },
   card: {
+    flexGrow: 1,
     backgroundColor: colors.surface,
     borderColor: colors.border,
     borderWidth: 1,
@@ -463,6 +558,7 @@ const styles = StyleSheet.create({
   cardBody: { flex: 1, gap: space.xs },
   cardDetail: { marginTop: space.xs },
   pressed: { opacity: 0.7 },
+  fill: { flexGrow: 1 },
   chipRow: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm },
   noteChip: {
     flexDirection: 'row',

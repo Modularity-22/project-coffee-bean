@@ -1,6 +1,6 @@
 import { useLocalSearchParams } from 'expo-router';
 import { Text } from 'react-native';
-import { BeanCard, Empty, Loading, Screen, Section, TextLink } from '@/components/ui';
+import { BeanCard, Empty, Loading, Screen, Section, TextLink, Grid } from '@/components/ui';
 import { BEAN_LIST_SQL, useQuery, type BeanRow } from '@/db';
 import { fonts } from '@/theme';
 
@@ -49,9 +49,11 @@ export default function NoteScreen() {
       />
       <Section title={`Beans with this note (${beans.length})`}>
         {beans.length === 0 ? <Empty text="No beans with this note yet" /> : null}
-        {beans.map((b) => (
-          <BeanCard key={b.id} bean={b} />
-        ))}
+        <Grid>
+          {beans.map((b) => (
+            <BeanCard key={b.id} bean={b} />
+          ))}
+        </Grid>
       </Section>
     </Screen>
   );

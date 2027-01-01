@@ -13,6 +13,8 @@ import {
   Section,
   TextLink,
   cafesLabel,
+  Columns,
+  Grid,
 } from '@/components/ui';
 import {
   BEAN_LIST_SQL,
@@ -23,6 +25,7 @@ import {
   type CompanyRow,
   type ShopRow,
 } from '@/db';
+import { useWide } from '@/layout';
 import { fonts } from '@/theme';
 
 interface CafeRow {
@@ -45,6 +48,7 @@ interface MenuRow {
 }
 
 export default function CompanyScreen() {
+  const wide = useWide();
   const { id } = useLocalSearchParams<{ id: string }>();
   const company = useQuery<CompanyRow>(`${COMPANY_LIST_SQL} WHERE c.id = ?`, [id]);
   const beans = useQuery<BeanRow>(`${BEAN_LIST_SQL} WHERE b.company_id = ? ORDER BY b.name`, [id]);
@@ -74,8 +78,8 @@ export default function CompanyScreen() {
   if (!c) return <Empty text="Roaster not found" />;
   const place = [c.city, c.country].filter(Boolean).join(', ');
 
-  return (
-    <Screen>
+  const header = (
+    <>
       <Text style={fonts.display}>{c.name}</Text>
       <ChipRow>
         <Badge label={place} />
@@ -85,13 +89,19 @@ export default function CompanyScreen() {
       </ChipRow>
       {c.description ? <Text style={fonts.body}>{c.description}</Text> : null}
       <Button label="Visit website" icon="open-in-new" onPress={() => Linking.openURL(c.website)} />
-
-      <Section title={`Beans (${beans.length})`}>
+    </>
+  );
+  const beanList = (
+    <Section title={`Beans (${beans.length})`}>
+      <Grid columns={2}>
         {beans.map((b) => (
           <BeanCard key={b.id} bean={b} showRoaster={false} />
         ))}
-      </Section>
-
+      </Grid>
+    </Section>
+  );
+  const more = (
+    <>
       {cafes.length > 0 || (c.has_cafes && shops.length === 0) ? (
         <Section title="Cafes">
           {cafes.length === 0 ? <Empty text="Individual cafes have not been recorded yet" /> : null}
@@ -142,6 +152,29 @@ export default function CompanyScreen() {
           ))}
         </Section>
       ) : null}
+    </>
+  );
+
+  if (wide) {
+    return (
+      <Screen>
+        <Columns
+          main={
+            <>
+              {header}
+              {beanList}
+            </>
+          }
+          aside={more}
+        />
+      </Screen>
+    );
+  }
+  return (
+    <Screen>
+      {header}
+      {beanList}
+      {more}
     </Screen>
   );
 }

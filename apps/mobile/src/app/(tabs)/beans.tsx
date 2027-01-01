@@ -1,8 +1,18 @@
 import { useLocalSearchParams } from 'expo-router';
 import { useState } from 'react';
 import { FlatList, Text, View } from 'react-native';
-import { BeanCard, Empty, FilterRow, Loading, SearchBox, listStyles } from '@/components/ui';
+import {
+  BeanCard,
+  Empty,
+  FilterRow,
+  Loading,
+  SearchBox,
+  listStyles,
+  GridCell,
+  gridProps,
+} from '@/components/ui';
 import { BEAN_LIST_SQL, useQuery, where, type BeanRow } from '@/db';
+import { useColumns, useWide } from '@/layout';
 import { familyColor, fonts } from '@/theme';
 
 interface Option {
@@ -11,6 +21,8 @@ interface Option {
 }
 
 export default function BeansScreen() {
+  const cols = useColumns();
+  const wide = useWide();
   const params = useLocalSearchParams<{ origin?: string; family?: string }>();
   const [search, setSearch] = useState('');
   const [roast, setRoast] = useState<string | null>(null);
@@ -61,12 +73,18 @@ export default function BeansScreen() {
 
   return (
     <FlatList
+      key={cols}
+      {...gridProps(cols)}
       style={listStyles.list}
-      contentContainerStyle={listStyles.content}
+      contentContainerStyle={[listStyles.content, wide && listStyles.wide]}
       keyboardShouldPersistTaps="handled"
       data={rows ?? []}
       keyExtractor={(b) => b.id}
-      renderItem={({ item }) => <BeanCard bean={item} />}
+      renderItem={({ item }) => (
+        <GridCell cols={cols}>
+          <BeanCard bean={item} />
+        </GridCell>
+      )}
       initialNumToRender={12}
       ListHeaderComponent={
         <View style={listStyles.header}>

@@ -1,13 +1,25 @@
 import { useLocalSearchParams } from 'expo-router';
 import { useState } from 'react';
 import { FlatList, Text, View } from 'react-native';
-import { CompanyCard, Empty, FilterRow, Loading, SearchBox, listStyles } from '@/components/ui';
+import {
+  CompanyCard,
+  Empty,
+  FilterRow,
+  Loading,
+  SearchBox,
+  listStyles,
+  GridCell,
+  gridProps,
+} from '@/components/ui';
 import { COMPANY_LIST_SQL, useQuery, where, type CompanyRow } from '@/db';
+import { useColumns, useWide } from '@/layout';
 import { fonts } from '@/theme';
 
 type Kind = 'cafes' | 'verified';
 
 export default function RoastersScreen() {
+  const cols = useColumns();
+  const wide = useWide();
   const params = useLocalSearchParams<{ country?: string }>();
   const [search, setSearch] = useState('');
   const [country, setCountry] = useState<string | null>(params.country ?? null);
@@ -38,12 +50,18 @@ export default function RoastersScreen() {
 
   return (
     <FlatList
+      key={cols}
+      {...gridProps(cols)}
       style={listStyles.list}
-      contentContainerStyle={listStyles.content}
+      contentContainerStyle={[listStyles.content, wide && listStyles.wide]}
       keyboardShouldPersistTaps="handled"
       data={rows ?? []}
       keyExtractor={(c) => c.id}
-      renderItem={({ item }) => <CompanyCard company={item} />}
+      renderItem={({ item }) => (
+        <GridCell cols={cols}>
+          <CompanyCard company={item} />
+        </GridCell>
+      )}
       ListHeaderComponent={
         <View style={listStyles.header}>
           <SearchBox

@@ -1,5 +1,5 @@
 import { StyleSheet, Text, View } from 'react-native';
-import { Screen, Section } from '@/components/ui';
+import { Screen, Section, Grid } from '@/components/ui';
 import { colors, fonts, radius, space } from '@/theme';
 
 // A preview of the planned tasting phase (docs/roadmap.md). Nothing is recorded yet.
@@ -24,17 +24,19 @@ export default function TasteScreen() {
         Until then, here are the six steps the guide will walk you through.
       </Text>
       <Section title="The six steps">
-        {STEPS.map(([name, text], i) => (
-          <View key={name} style={styles.step}>
-            <View style={styles.number}>
-              <Text style={styles.numberText}>{i + 1}</Text>
+        <Grid minWidth={300}>
+          {STEPS.map(([name, text], i) => (
+            <View key={name} style={styles.step}>
+              <View style={styles.number}>
+                <Text style={styles.numberText}>{i + 1}</Text>
+              </View>
+              <View style={styles.stepBody}>
+                <Text style={fonts.heading}>{name}</Text>
+                <Text style={fonts.muted}>{text}</Text>
+              </View>
             </View>
-            <View style={styles.stepBody}>
-              <Text style={fonts.heading}>{name}</Text>
-              <Text style={fonts.muted}>{text}</Text>
-            </View>
-          </View>
-        ))}
+          ))}
+        </Grid>
       </Section>
       <Text style={fonts.muted}>
         Tip: open a bean in the catalogue and compare what you taste with the roaster’s notes.

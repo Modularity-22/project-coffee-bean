@@ -3,6 +3,7 @@ import { Tabs } from 'expo-router';
 import type { ComponentProps } from 'react';
 import { Platform, StyleSheet, View } from 'react-native';
 import { AppHeader } from '@/components/Brand';
+import { useWide } from '@/layout';
 import { colors, radius, space } from '@/theme';
 
 type IconName = ComponentProps<typeof MaterialCommunityIcons>['name'];
@@ -22,16 +23,19 @@ const icon = (idle: IconName, active: IconName) =>
   };
 
 export default function TabsLayout() {
+  // On desktop the sidebar (src/components/Sidebar.tsx) replaces both the tab bar and the header.
+  const wide = useWide();
   return (
     <Tabs
       screenOptions={{
         tabBarActiveTintColor: colors.primary,
         tabBarInactiveTintColor: colors.textMuted,
         tabBarLabelStyle: styles.label,
-        tabBarStyle: styles.bar,
+        tabBarStyle: wide ? styles.hidden : styles.bar,
         tabBarItemStyle: styles.item,
         // One compact header on every tab: logo left, name centred.
         header: () => <AppHeader />,
+        headerShown: !wide,
         sceneStyle: { backgroundColor: colors.background },
       }}
     >
@@ -68,6 +72,7 @@ const styles = StyleSheet.create({
     paddingTop: 6,
     paddingBottom: Platform.select({ ios: 30, default: 12 }),
   },
+  hidden: { display: 'none' },
   item: { paddingVertical: 0 }, // leaves the label its full line height
   label: { fontSize: 12, lineHeight: 16, fontWeight: '500', marginTop: space.xs },
   pill: {

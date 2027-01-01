@@ -8,6 +8,13 @@ All notable changes to this project are recorded here. The format follows
 
 ### Added
 
+- The web app can be installed like an app, on phones (Add to Home Screen, or Install on Android)
+  and on desktops, and opens offline once visited. It has a web app manifest and icons, and its
+  service worker keeps a copy of each build.
+- A desktop layout for windows 1024 px and wider: a sidebar instead of the tab bar, a centred
+  column, card grids, and two-column pages for beans, roasters, shops and drinks. Phones keep their
+  layout.
+
 - Coffee shops in Bengaluru: 550 shops in Bengaluru Urban, Bengaluru North and Bengaluru South. 124
   come from Café Coffee Day's, Third Wave Coffee's and Barista's own outlet lists, 26 from published
   guides and 400 from open maps only. 33 new brands, 9 of them linked to roasters in the database.

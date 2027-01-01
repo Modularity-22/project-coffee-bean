@@ -14,8 +14,10 @@ import {
   Section,
   ShopCard,
   TextLink,
+  Columns,
 } from '@/components/ui';
 import { EVIDENCE, SHOP_LIST_SQL, useQuery, type ShopRow } from '@/db';
+import { useWide } from '@/layout';
 import { colors, fonts, space } from '@/theme';
 
 interface SourceRow {
@@ -66,6 +68,7 @@ function SourceLine({ source }: { source: SourceRow }) {
 }
 
 export default function ShopScreen() {
+  const wide = useWide();
   const { id } = useLocalSearchParams<{ id: string }>();
   const shops = useQuery<ShopRow>(`${SHOP_LIST_SQL} WHERE s.id = ?`, [id]);
   const sources = useQuery<SourceRow>(
@@ -94,8 +97,8 @@ export default function ShopScreen() {
   if (!s) return <Empty text="Coffee shop not found" />;
   const others = (outlets[0]?.n ?? 0) - 1;
 
-  return (
-    <Screen>
+  const top = (
+    <>
       <Text style={fonts.display}>{s.name}</Text>
       <Text style={fonts.body}>{[s.area, s.city].filter(Boolean).join(', ')}</Text>
       <ChipRow>
@@ -135,7 +138,10 @@ export default function ShopScreen() {
           />
         </Section>
       ) : null}
-
+    </>
+  );
+  const near = (
+    <>
       {nearby.length > 0 ? (
         <Section title="Nearby">
           {nearby.map((n) => (
@@ -143,6 +149,10 @@ export default function ShopScreen() {
           ))}
         </Section>
       ) : null}
+    </>
+  );
+  const rest = (
+    <>
       {s.brand_id && others > 0 ? (
         <TextLink
           label={`${others} more ${s.brand} ${others === 1 ? 'shop' : 'shops'} in this list`}
@@ -159,6 +169,29 @@ export default function ShopScreen() {
         ))}
         {sources.some((x) => x.kind !== 'web') ? <MapCredit /> : null}
       </Section>
+    </>
+  );
+
+  if (wide) {
+    return (
+      <Screen>
+        <Columns
+          main={
+            <>
+              {top}
+              {rest}
+            </>
+          }
+          aside={near}
+        />
+      </Screen>
+    );
+  }
+  return (
+    <Screen>
+      {top}
+      {near}
+      {rest}
     </Screen>
   );
 }

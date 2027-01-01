@@ -25,6 +25,10 @@ Scan the QR code with Expo Go on Android or iOS, or press `w` for the web previe
 | `src/components/ui.tsx` | Shared building blocks |
 | `src/db.ts` | Database asset, query hook and shared SQL |
 | `src/theme.ts` | Colours and type, taken from the logo |
+| `src/layout.ts` | The desktop layout: windows 1024 px and wider get a sidebar (`src/components/Sidebar.tsx`), a centred column, card grids and two-column detail pages. Narrower windows keep the phone layout |
+| `src/install.ts` | Installing the web app: the browser's install prompt, or the iPhone hint |
+| `public/manifest.webmanifest`, `public/icons/` | What makes the web app installable on phones and desktops |
+| `public/coi-serviceworker.js` | The web app's service worker: cross-origin isolation for the database, and the offline copy |
 | `assets/data/coffee.db` | Generated. Rebuild with `npm run build:sqlite` at the repository root |
 
 The catalogue database is read-only and is copied to the device once per data version
