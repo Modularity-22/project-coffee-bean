@@ -1,38 +1,24 @@
 /*
- * The app's service worker, for static hosts such as GitHub Pages.
+ * The web app's service worker: it keeps an offline copy, so the installed app
+ * (see manifest.webmanifest) opens without a connection.
  *
- * 1. Cross-origin isolation. The app's in-browser SQLite database needs
- *    SharedArrayBuffer, which browsers only allow on cross-origin isolated pages
- *    (the COOP and COEP headers). The dev server sets those headers itself
- *    (metro.config.js); a static host cannot, so this worker adds them to every
- *    response. Everything the app loads is same-origin, so `require-corp` blocks
- *    nothing.
- * 2. Offline use, so the installed app (see manifest.webmanifest) opens without a
- *    connection. Pages are fetched from the network first and fall back to the
- *    last copy; Expo's build files have a content hash in their name, so they are
- *    served from the cache once fetched. Each build gets its own cache (BUILD is
- *    filled in by scripts/prepare-pages.mjs) and older ones are deleted.
+ * Pages are fetched from the network first and fall back to the last copy.
+ * Expo's build files have a content hash in their name, so they are served from
+ * the cache once fetched. Each build gets its own cache (BUILD is filled in by
+ * scripts/prepare-pages.mjs) and older ones are deleted.
  *
- * Loaded with a <script> tag, this file registers itself as the service worker
- * and reloads the page once.
+ * The file name is historical: this worker used to make the page cross-origin
+ * isolated, which expo-sqlite needed. The web catalogue now runs in memory with
+ * sql.js (src/catalogue.web.tsx) and needs no isolation, but installed copies
+ * update this worker only while it keeps the same URL.
+ *
+ * Loaded with a <script> tag, this file registers itself as the service worker.
  */
 if (typeof window === 'undefined') {
   const BUILD = '__BUILD__';
   const CACHE = `coffee-bean-${BUILD}`;
   const scope = self.registration.scope;
   const HASHED = /\/(_expo\/static|assets)\//;
-
-  const isolated = (response) => {
-    if (response.status === 0) return response; // opaque: headers cannot be read or set
-    const headers = new Headers(response.headers);
-    headers.set('Cross-Origin-Embedder-Policy', 'require-corp');
-    headers.set('Cross-Origin-Opener-Policy', 'same-origin');
-    return new Response(response.body, {
-      status: response.status,
-      statusText: response.statusText,
-      headers,
-    });
-  };
 
   self.addEventListener('install', (event) => {
     // Keep the app's start page, so an installed app opens offline on first use.
@@ -58,34 +44,28 @@ if (typeof window === 'undefined') {
     );
   });
 
+  const remember = (request, response) => {
+    if (response.ok) {
+      const copy = response.clone();
+      caches.open(CACHE).then((cache) => cache.put(request, copy));
+    }
+    return response;
+  };
+
   self.addEventListener('fetch', (event) => {
     const { request } = event;
-    if (request.cache === 'only-if-cached' && request.mode !== 'same-origin') return;
     const url = new URL(request.url);
-    const sameOrigin = url.origin === self.location.origin;
-    const cacheable = sameOrigin && request.method === 'GET' && !request.headers.has('range');
-
-    if (!cacheable || BUILD === '__BUILD__') {
-      event.respondWith(fetch(request).then(isolated));
-      return;
-    }
+    const cacheable =
+      url.origin === self.location.origin && request.method === 'GET' && !request.headers.has('range');
+    if (!cacheable || BUILD === '__BUILD__') return; // the browser handles it as usual
 
     if (request.mode === 'navigate') {
       // Network first; offline, any page of the app opens from the start page.
       event.respondWith(
         fetch(request)
-          .then((response) => {
-            if (response.ok) {
-              const copy = response.clone();
-              caches.open(CACHE).then((cache) => cache.put(scope, copy));
-            }
-            return isolated(response);
-          })
+          .then((response) => remember(scope, response))
           .catch(() =>
-            caches
-              .match(request)
-              .then((hit) => hit || caches.match(scope))
-              .then((hit) => (hit ? isolated(hit) : Response.error())),
+            caches.match(request).then((hit) => hit || caches.match(scope)).then((hit) => hit || Response.error()),
           ),
       );
       return;
@@ -94,17 +74,7 @@ if (typeof window === 'undefined') {
     if (HASHED.test(url.pathname)) {
       // Build files never change under the same name: cache first.
       event.respondWith(
-        caches.match(request).then(
-          (hit) =>
-            (hit && isolated(hit)) ||
-            fetch(request).then((response) => {
-              if (response.ok) {
-                const copy = response.clone();
-                caches.open(CACHE).then((cache) => cache.put(request, copy));
-              }
-              return isolated(response);
-            }),
-        ),
+        caches.match(request).then((hit) => hit || fetch(request).then((response) => remember(request, response))),
       );
       return;
     }
@@ -112,33 +82,10 @@ if (typeof window === 'undefined') {
     // Everything else (manifest, icons, favicon): network first, cached copy offline.
     event.respondWith(
       fetch(request)
-        .then((response) => {
-          if (response.ok) {
-            const copy = response.clone();
-            caches.open(CACHE).then((cache) => cache.put(request, copy));
-          }
-          return isolated(response);
-        })
-        .catch(() => caches.match(request).then((hit) => (hit ? isolated(hit) : Response.error()))),
+        .then((response) => remember(request, response))
+        .catch(() => caches.match(request).then((hit) => hit || Response.error())),
     );
   });
-} else if (!window.crossOriginIsolated && window.isSecureContext && 'serviceWorker' in navigator) {
-  // Reload at most once per tab, so a browser that cannot isolate never loops.
-  const KEY = 'coi-reloaded';
-  const reloadOnce = () => {
-    try {
-      if (sessionStorage.getItem(KEY)) return;
-      sessionStorage.setItem(KEY, '1');
-    } catch {
-      return;
-    }
-    window.location.reload();
-  };
-  navigator.serviceWorker.register(document.currentScript.src).then((registration) => {
-    if (registration.active && !navigator.serviceWorker.controller) reloadOnce();
-    navigator.serviceWorker.addEventListener('controllerchange', reloadOnce);
-  });
 } else if (window.isSecureContext && 'serviceWorker' in navigator) {
-  // Already isolated by this worker: still register, so a new build's worker is picked up.
   navigator.serviceWorker.register(document.currentScript.src).catch(() => {});
 }

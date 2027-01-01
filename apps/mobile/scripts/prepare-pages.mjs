@@ -1,6 +1,6 @@
 // Runs after `expo export -p web` to make dist/ ready for GitHub Pages.
 //
-// - Loads coi-serviceworker.js first thing in the page (see that file for why),
+// - Loads coi-serviceworker.js, the service worker that keeps an offline copy,
 //   and stamps this build into it, so installed apps drop the previous build's
 //   offline copy.
 // - Links the web app manifest and home-screen icons, so the site can be

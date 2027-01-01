@@ -96,3 +96,10 @@ All notable changes to this project are recorded here. The format follows
 
 - App: the dependencies no longer include versions of `css-select`, `css-what`, `domutils` and
   `minimatch` with known vulnerabilities. None of them was part of the built app.
+
+### Fixed
+
+- Web: "already open in another browser tab" when the installed app and a browser tab, or two tabs,
+  were open at once. The web app now loads the read-only catalogue into memory with sql.js instead
+  of expo-sqlite's private file storage, so nothing is locked. It also no longer reloads itself on
+  the first visit, and removes the copies earlier versions stored.
