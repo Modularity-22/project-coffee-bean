@@ -6,7 +6,7 @@ shops:
     name: Café Coffee Day
     brand: cafe-coffee-day
     area: Bangalore Airport
-    city: Anneshvara
+    city: Bengaluru
     address: Departure Hall, Bangalore Airport, Devanahalli, Bengaluru, Karnataka
     postcode: '560300'
     latitude: 13.201107
@@ -20,7 +20,7 @@ shops:
     name: Café Coffee Day
     brand: cafe-coffee-day
     area: Bial Parking
-    city: Anneshvara
+    city: Bengaluru
     address: Quad Parking Area, Kempegowda International Airport Devanahalli, Bengaluru, Karnataka
     postcode: '560300'
     latitude: 13.200375
@@ -33,8 +33,8 @@ shops:
   - id: cafe-coffee-day-hpcl-devanahalli
     name: Café Coffee Day
     brand: cafe-coffee-day
-    area: Hpcl Devanahalli
-    city: Attibele
+    area: HPCL, Devanahalli
+    city: Bengaluru
     address: Hpcl, Devanahalli, Bengaluru, Karnataka
     postcode: '562110'
     latitude: 13.282834
@@ -48,7 +48,7 @@ shops:
     name: Café Coffee Day
     brand: cafe-coffee-day
     area: Inside Kial
-    city: Anneshvara
+    city: Bengaluru
     address: Kempegowda International Airport Bengaluru Arrival Hall Devanahalli, Bengaluru, Karnataka
     postcode: '560300'
     latitude: 13.200672
@@ -60,7 +60,8 @@ shops:
     retrieved: 2027-01-01
   - id: cafe-espresso
     name: Cafe Espresso
-    city: Anneshvara
+    area: Kempegowda International Airport
+    city: Bengaluru
     latitude: 13.200957
     longitude: 77.710079
     evidence: map
@@ -69,7 +70,8 @@ shops:
     retrieved: 2027-01-01
   - id: cafe-sokolade
     name: Café Šokolāde
-    city: Devanahalli
+    area: Devanahalli
+    city: Bengaluru
     address: '@ The Arcade , Near Brigade orchards North gate , Devanahalli'
     postcode: '562110'
     latitude: 13.250109
@@ -81,7 +83,8 @@ shops:
   - id: hatti-kaapi
     name: Hatti Kaapi
     brand: hatti-kaapi
-    city: Anneshvara
+    area: Kempegowda International Airport, Terminal 1
+    city: Bengaluru
     address: Kempegowda International Airport Bengaluru, Terminal 1, Arrivals, Bengaluru
     postcode: '560300'
     latitude: 13.200815
@@ -92,8 +95,8 @@ shops:
     retrieved: 2027-01-01
   - id: hms-vunachuru
     name: HMS
-    area: Vunachuru
-    city: Anneshvara
+    area: Kempegowda International Airport
+    city: Bengaluru
     latitude: 13.199302
     longitude: 77.718606
     evidence: map
@@ -103,7 +106,8 @@ shops:
   - id: starbucks
     name: Starbucks
     brand: starbucks
-    city: Anneshvara
+    area: Kempegowda International Airport, Quad Area
+    city: Bengaluru
     address: Kempegowda International Airport Bengaluru, Quad Area, Bengaluru
     postcode: '560300'
     latitude: 13.199592
@@ -116,7 +120,8 @@ shops:
   - id: starbucks-2
     name: Starbucks
     brand: starbucks
-    city: Anneshvara
+    area: Kempegowda International Airport
+    city: Bengaluru
     latitude: 13.200964
     longitude: 77.709021
     evidence: map
@@ -126,7 +131,8 @@ shops:
   - id: starbucks-3
     name: Starbucks
     brand: starbucks
-    city: Nileri
+    area: Nileri
+    city: Bengaluru
     address: No 2, Gr Floor, Empire Building, NH 44,Tadipatri Bangalore Hwy, Bengaluru
     postcode: '562110'
     latitude: 13.263289
@@ -140,7 +146,8 @@ shops:
   - id: starbucks-4
     name: Starbucks
     brand: starbucks
-    city: Anneshvara
+    area: Kempegowda International Airport
+    city: Bengaluru
     latitude: 13.201074
     longitude: 77.710952
     evidence: map
@@ -150,8 +157,8 @@ shops:
   - id: starbucks-vunachuru
     name: Starbucks
     brand: starbucks
-    area: Vunachuru
-    city: Anneshvara
+    area: Kempegowda International Airport
+    city: Bengaluru
     latitude: 13.198238
     longitude: 77.71901
     evidence: map
@@ -162,7 +169,7 @@ shops:
     name: Third Wave Coffee
     brand: third-wave-coffee
     area: Bangalore Airport Outside
-    city: Anneshvara
+    city: Bengaluru
     address: Exterior East Curbside, Bengaluru International Airport New West Terminal Boulevard, Bengaluru, Karnataka - 560300
     postcode: '560300'
     latitude: 13.200017
@@ -175,8 +182,8 @@ shops:
   - id: tim-hortons-vunachuru
     name: Tim Hortons
     brand: tim-hortons
-    area: Vunachuru
-    city: Anneshvara
+    area: Kempegowda International Airport, Terminal 2
+    city: Bengaluru
     address: T2 Domestic Departure Kempegowda International Airport, Bangalore, Karnataka - 560300, Gangamuthanahalli
     postcode: '560300'
     latitude: 13.198253

@@ -74,6 +74,7 @@ That is why a map listing alone is never called confirmed, and why weaker listin
 - `city` is the name people use. Delhi is one file, not split into its districts.
 - Bengaluru shops are filed by district using the boundaries in Overture Maps (divisions, release
   2026-12-16.0). Shops outside the three Bengaluru districts, such as in Hosur, are left out.
+  All their `city` is Bengaluru, including the airport, Devanahalli and Bidadi; `area` says which.
 - A chain's own coordinates were dropped when they contradicted its address. Such shops have no
   `latitude` and `longitude` until someone adds them.
 

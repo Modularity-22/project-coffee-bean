@@ -74,6 +74,8 @@ All notable changes to this project are recorded here. The format follows
 
 ### Changed
 
+- Coffee shops around Bengaluru's airport, Devanahalli and Bidadi are filed under the city Bengaluru,
+  with the place in their area, instead of under the names of nearby villages.
 - App: coffee shop headings and counts no longer say "Delhi NCR", and search understands "Bangalore"
   and "BLR".
 - App: the flavour families chart is now a wheel of nine fixed slices instead of a radar, so a coffee
