@@ -15,6 +15,7 @@ import {
   ShopGroupCard,
   TextLink,
   Icon,
+  Grid,
 } from '@/components/ui';
 import {
   BEAN_LIST_SQL,
@@ -30,6 +31,8 @@ import {
   type Note,
   type ShopRow,
 } from '@/db';
+import { useInstall } from '@/install';
+import { useWide } from '@/layout';
 import { FAMILIES, colors, fonts, radius, space } from '@/theme';
 
 interface Count {
@@ -77,25 +80,31 @@ function SearchResults({ query }: { query: string }) {
       ) : null}
       {roasters.length > 0 ? (
         <Section title="Roasters">
-          {roasters.map((c) => (
-            <CompanyCard key={c.id} company={c} />
-          ))}
+          <Grid>
+            {roasters.map((c) => (
+              <CompanyCard key={c.id} company={c} />
+            ))}
+          </Grid>
         </Section>
       ) : null}
       {shops.length > 0 ? (
         <Section title="Coffee shops" action={<TextLink label="All shops" href="/shops" />}>
-          {groupShops(shops)
-            .slice(0, 6)
-            .map((g) => (
-              <ShopGroupCard key={g.key} group={g} filter={{ search: query }} />
-            ))}
+          <Grid>
+            {groupShops(shops)
+              .slice(0, 6)
+              .map((g) => (
+                <ShopGroupCard key={g.key} group={g} filter={{ search: query }} />
+              ))}
+          </Grid>
         </Section>
       ) : null}
       {beans.length > 0 ? (
         <Section title="Beans">
-          {beans.map((b) => (
-            <BeanCard key={b.id} bean={b} />
-          ))}
+          <Grid>
+            {beans.map((b) => (
+              <BeanCard key={b.id} bean={b} />
+            ))}
+          </Grid>
         </Section>
       ) : null}
     </>
@@ -176,94 +185,140 @@ function Browse() {
     `SELECT city AS id, city AS name, count(*) AS n FROM coffee_shop WHERE status <> 'closed'
       GROUP BY city ORDER BY n DESC, city LIMIT 6`,
   );
+  const wide = useWide();
   if (!stats || !families || !countries || !origins || !cities) return <Loading />;
   const s = stats[0];
   const familyCount = new Map(families.map((f) => [f.id, f.n]));
 
+  const promo = (
+    <Link href="/taste" asChild>
+      <Pressable accessibilityRole="link">
+        <View style={[styles.promo, wide && styles.promoWide]}>
+          <Icon name="coffee" size={28} color={colors.onPrimary} />
+          <View style={styles.promoText}>
+            <Text style={styles.promoTitle}>Learn to taste coffee</Text>
+            <Text style={styles.promoBody}>Six steps to notice what is in your cup</Text>
+          </View>
+          {wide ? <Text style={styles.promoAction}>Start the guide →</Text> : null}
+          {wide ? null : <Icon name="chevron-right" size={20} color={colors.onPrimary} />}
+        </View>
+      </Pressable>
+    </Link>
+  );
+  const flavours = (
+    <Section title="Explore by flavour">
+      <View style={styles.grid}>
+        {FAMILIES.map((f) => {
+          const n = familyCount.get(f.id) ?? 0;
+          return (
+            <Link key={f.id} href={{ pathname: '/flavour', params: { id: f.id } }} asChild>
+              <Pressable
+                accessibilityRole="link"
+                style={StyleSheet.flatten([styles.tileWrap, wide && styles.tileWrapWide])}
+                disabled={n === 0}
+              >
+                <View style={[styles.tile, n === 0 && styles.tileEmpty]}>
+                  <View style={[styles.tileDot, { backgroundColor: f.color }]} />
+                  <Text style={styles.tileName} numberOfLines={2}>
+                    {f.short}
+                  </Text>
+                  <Text style={styles.tileCount}>
+                    {n === 0 ? 'none yet' : `${n} ${n === 1 ? 'bean' : 'beans'}`}
+                  </Text>
+                </View>
+              </Pressable>
+            </Link>
+          );
+        })}
+      </View>
+    </Section>
+  );
+  const browse = [
+    <Section
+      key="cities"
+      title="Coffee shops by city"
+      action={<TextLink label="See all" href="/shops" />}
+    >
+      <ChipRow>
+        {cities.map((c) => (
+          <Link key={c.id} href={{ pathname: '/shops', params: { city: c.id } }} asChild>
+            <Pressable accessibilityRole="link">
+              <View style={styles.pill}>
+                <Text style={styles.pillText}>{c.name}</Text>
+                <Text style={styles.pillCount}>{c.n}</Text>
+              </View>
+            </Pressable>
+          </Link>
+        ))}
+      </ChipRow>
+    </Section>,
+
+    <Section
+      key="countries"
+      title="Roasters by country"
+      action={<TextLink label="See all" href="/roasters" />}
+    >
+      <ChipRow>
+        {countries.map((c) => (
+          <Link key={c.id} href={{ pathname: '/roasters', params: { country: c.id } }} asChild>
+            <Pressable accessibilityRole="link">
+              <View style={styles.pill}>
+                <Text style={styles.pillText}>{c.name}</Text>
+                <Text style={styles.pillCount}>{c.n}</Text>
+              </View>
+            </Pressable>
+          </Link>
+        ))}
+      </ChipRow>
+    </Section>,
+
+    <Section
+      key="origins"
+      title="Beans by origin"
+      action={<TextLink label="See all" href="/beans" />}
+    >
+      <ChipRow>
+        {origins.map((c) => (
+          <Link key={c.id} href={{ pathname: '/beans', params: { origin: c.id } }} asChild>
+            <Pressable accessibilityRole="link">
+              <View style={styles.pill}>
+                <Text style={styles.pillText}>{c.name}</Text>
+                <Text style={styles.pillCount}>{c.n}</Text>
+              </View>
+            </Pressable>
+          </Link>
+        ))}
+      </ChipRow>
+    </Section>,
+  ];
+
   return (
     <>
-      <BeanOfTheDay />
-
-      <Link href="/taste" asChild>
-        <Pressable accessibilityRole="link">
-          <View style={styles.promo}>
-            <Icon name="coffee" size={28} color={colors.onPrimary} />
-            <View style={styles.promoText}>
-              <Text style={styles.promoTitle}>Learn to taste coffee</Text>
-              <Text style={styles.promoBody}>Six steps to notice what is in your cup</Text>
-            </View>
-            <Icon name="chevron-right" size={20} color={colors.onPrimary} />
+      {wide ? (
+        <View style={styles.heroRow}>
+          <View style={styles.heroMain}>
+            <BeanOfTheDay />
           </View>
-        </Pressable>
-      </Link>
-
-      <Section title="Explore by flavour">
-        <View style={styles.grid}>
-          {FAMILIES.map((f) => {
-            const n = familyCount.get(f.id) ?? 0;
-            return (
-              <Link key={f.id} href={{ pathname: '/flavour', params: { id: f.id } }} asChild>
-                <Pressable accessibilityRole="link" style={styles.tileWrap} disabled={n === 0}>
-                  <View style={[styles.tile, n === 0 && styles.tileEmpty]}>
-                    <View style={[styles.tileDot, { backgroundColor: f.color }]} />
-                    <Text style={styles.tileName} numberOfLines={2}>
-                      {f.short}
-                    </Text>
-                    <Text style={styles.tileCount}>
-                      {n === 0 ? 'none yet' : `${n} ${n === 1 ? 'bean' : 'beans'}`}
-                    </Text>
-                  </View>
-                </Pressable>
-              </Link>
-            );
-          })}
+          <View style={styles.heroSide}>{promo}</View>
         </View>
-      </Section>
-
-      <Section title="Coffee shops by city" action={<TextLink label="See all" href="/shops" />}>
-        <ChipRow>
-          {cities.map((c) => (
-            <Link key={c.id} href={{ pathname: '/shops', params: { city: c.id } }} asChild>
-              <Pressable accessibilityRole="link">
-                <View style={styles.pill}>
-                  <Text style={styles.pillText}>{c.name}</Text>
-                  <Text style={styles.pillCount}>{c.n}</Text>
-                </View>
-              </Pressable>
-            </Link>
+      ) : (
+        <>
+          <BeanOfTheDay />
+          {promo}
+        </>
+      )}
+      {flavours}
+      {wide ? (
+        <View style={styles.threeCol}>
+          {browse.map((section, i) => (
+            <View key={i} style={styles.third}>
+              {section}
+            </View>
           ))}
-        </ChipRow>
-      </Section>
-
-      <Section title="Roasters by country" action={<TextLink label="See all" href="/roasters" />}>
-        <ChipRow>
-          {countries.map((c) => (
-            <Link key={c.id} href={{ pathname: '/roasters', params: { country: c.id } }} asChild>
-              <Pressable accessibilityRole="link">
-                <View style={styles.pill}>
-                  <Text style={styles.pillText}>{c.name}</Text>
-                  <Text style={styles.pillCount}>{c.n}</Text>
-                </View>
-              </Pressable>
-            </Link>
-          ))}
-        </ChipRow>
-      </Section>
-
-      <Section title="Beans by origin" action={<TextLink label="See all" href="/beans" />}>
-        <ChipRow>
-          {origins.map((c) => (
-            <Link key={c.id} href={{ pathname: '/beans', params: { origin: c.id } }} asChild>
-              <Pressable accessibilityRole="link">
-                <View style={styles.pill}>
-                  <Text style={styles.pillText}>{c.name}</Text>
-                  <Text style={styles.pillCount}>{c.n}</Text>
-                </View>
-              </Pressable>
-            </Link>
-          ))}
-        </ChipRow>
-      </Section>
+        </View>
+      ) : (
+        browse
+      )}
 
       {s ? (
         <View style={styles.footer}>
@@ -274,10 +329,31 @@ function Browse() {
           <Text style={[fonts.muted, styles.footerNote]}>
             An open database, built by coffee people. Anyone can add a roaster or a shop.
           </Text>
+          {wide ? null : <InstallHint />}
         </View>
       ) : null}
     </>
   );
+}
+
+/** On phones only: install the web app (the desktop sidebar has its own button). */
+function InstallHint() {
+  const install = useInstall();
+  if (install.kind === 'prompt') {
+    return (
+      <Pressable accessibilityRole="button" onPress={install.install} hitSlop={8}>
+        <Text style={styles.install}>Install the app on this phone</Text>
+      </Pressable>
+    );
+  }
+  if (install.kind === 'ios') {
+    return (
+      <Text style={[fonts.muted, styles.footerNote]}>
+        To install the app, tap Share, then Add to Home Screen.
+      </Text>
+    );
+  }
+  return null;
 }
 
 export default function DiscoverScreen() {
@@ -328,6 +404,7 @@ const styles = StyleSheet.create({
     rowGap: space.sm,
   },
   tileWrap: { width: '31.5%' },
+  tileWrapWide: { width: '10.4%' },
   tile: {
     backgroundColor: colors.surface,
     borderColor: colors.border,
@@ -350,7 +427,21 @@ const styles = StyleSheet.create({
     padding: space.lg,
     marginTop: space.md,
   },
+  promoWide: {
+    flex: 1,
+    flexDirection: 'column',
+    alignItems: 'flex-start',
+    justifyContent: 'space-between',
+    marginTop: space.sm,
+    padding: space.xl,
+  },
   promoText: { flex: 1, gap: space.xs },
+  promoAction: { color: colors.onPrimary, fontWeight: '500', fontSize: 15 },
+  heroRow: { flexDirection: 'row', alignItems: 'stretch', gap: space.lg },
+  heroMain: { flex: 3, minWidth: 0 },
+  heroSide: { flex: 2, minWidth: 0 },
+  threeCol: { flexDirection: 'row', alignItems: 'flex-start', gap: space.xl },
+  third: { flex: 1, minWidth: 0 },
   promoTitle: { ...fonts.heading, fontSize: 17, color: colors.onPrimary },
   promoBody: { ...fonts.muted, color: colors.onPrimary, opacity: 0.85 },
   pill: {
@@ -386,4 +477,5 @@ const styles = StyleSheet.create({
     fontVariant: ['tabular-nums'],
   },
   footerNote: { textAlign: 'center' },
+  install: { color: colors.primary, fontWeight: '500', fontSize: 14, marginTop: space.xs },
 });

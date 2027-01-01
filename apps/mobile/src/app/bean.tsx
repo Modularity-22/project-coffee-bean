@@ -6,15 +6,18 @@ import {
   BeanCard,
   Button,
   Card,
+  Columns,
   ChipRow,
   Empty,
   Fact,
+  Grid,
   Loading,
   NoteChip,
   Screen,
   Section,
 } from '@/components/ui';
 import { BEAN_LIST_SQL, useQuery, type BeanRow } from '@/db';
+import { useWide } from '@/layout';
 import { fonts, space } from '@/theme';
 
 interface BeanDetail {
@@ -44,6 +47,7 @@ interface BeanDetail {
 
 export default function BeanScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
+  const wide = useWide();
   const bean = useQuery<BeanDetail>(
     `SELECT b.*, c.name AS company,
             r.name AS roast, r.sort_order AS roast_order, p.name AS process
@@ -133,8 +137,8 @@ export default function BeanScreen() {
   // Omni is not a darkness level, so it gets no gauge.
   const roastLevel = b.roast_order && b.roast_order <= 5 ? b.roast_order : null;
 
-  return (
-    <Screen>
+  const header = (
+    <>
       <Text style={fonts.display}>{b.name}</Text>
       <ChipRow>
         <Badge label={b.is_blend ? 'Blend' : 'Single origin'} />
@@ -148,44 +152,49 @@ export default function BeanScreen() {
         title={b.company}
         subtitle="Roasted by"
       />
-
-      <Section title="Flavour profile">
-        <FlavourProfile
-          data={{
-            notes,
-            sweetness: b.sweetness,
-            acidity: b.acidity,
-            body: b.body,
-            bitterness: b.bitterness,
-            estimate: estimate.length
-              ? {
-                  families: Object.fromEntries(estimate.map((e) => [e.family, e.strength])),
-                  basis: basis.map((x) => x.basis),
-                }
-              : undefined,
-          }}
-          serving={{
-            roast: b.roast,
-            roastLevel,
-            serve: b.serve,
-            brewMethods: brew.map((m) => m.name),
-          }}
-        />
-        <Text style={styles.subheading}>Tasting notes</Text>
-        {notes.length > 0 ? (
-          <ChipRow>
-            {notes.map((n) => (
-              <NoteChip key={n.id} note={n} href={{ pathname: '/note', params: { id: n.id } }} />
-            ))}
-          </ChipRow>
-        ) : (
-          <Text style={fonts.muted}>None listed by the roaster</Text>
-        )}
-        {b.roaster_notes ? (
-          <Text style={fonts.muted}>In the roaster’s words: “{b.roaster_notes}”</Text>
-        ) : null}
-      </Section>
-
+    </>
+  );
+  const profile = (
+    <FlavourProfile
+      data={{
+        notes,
+        sweetness: b.sweetness,
+        acidity: b.acidity,
+        body: b.body,
+        bitterness: b.bitterness,
+        estimate: estimate.length
+          ? {
+              families: Object.fromEntries(estimate.map((e) => [e.family, e.strength])),
+              basis: basis.map((x) => x.basis),
+            }
+          : undefined,
+      }}
+      serving={{
+        roast: b.roast,
+        roastLevel,
+        serve: b.serve,
+        brewMethods: brew.map((m) => m.name),
+      }}
+    />
+  );
+  const tasting = (
+    <>
+      {notes.length > 0 ? (
+        <ChipRow>
+          {notes.map((n) => (
+            <NoteChip key={n.id} note={n} href={{ pathname: '/note', params: { id: n.id } }} />
+          ))}
+        </ChipRow>
+      ) : (
+        <Text style={fonts.muted}>None listed by the roaster</Text>
+      )}
+      {b.roaster_notes ? (
+        <Text style={fonts.muted}>In the roaster’s words: “{b.roaster_notes}”</Text>
+      ) : null}
+    </>
+  );
+  const rest = (
+    <>
       {origins.length > 0 ? (
         <Section title="Grown in">
           {origins.map((o, i) => (
@@ -220,11 +229,41 @@ export default function BeanScreen() {
 
       {similar.length > 0 ? (
         <Section title="Similar beans">
-          {similar.map((s) => (
-            <BeanCard key={s.id} bean={s} />
-          ))}
+          <Grid columns={2}>
+            {similar.map((s) => (
+              <BeanCard key={s.id} bean={s} />
+            ))}
+          </Grid>
         </Section>
       ) : null}
+    </>
+  );
+
+  if (wide) {
+    return (
+      <Screen>
+        <Columns
+          main={
+            <>
+              {header}
+              <Section title="Tasting notes">{tasting}</Section>
+              {rest}
+            </>
+          }
+          aside={<Section title="Flavour profile">{profile}</Section>}
+        />
+      </Screen>
+    );
+  }
+  return (
+    <Screen>
+      {header}
+      <Section title="Flavour profile">
+        {profile}
+        <Text style={styles.subheading}>Tasting notes</Text>
+        {tasting}
+      </Section>
+      {rest}
     </Screen>
   );
 }

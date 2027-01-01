@@ -7,8 +7,11 @@ import { StatusBar } from 'expo-status-bar';
 import { Suspense, useCallback, useEffect, useState } from 'react';
 import { Image, Platform, StyleSheet, Text, View } from 'react-native';
 import { Intro } from '@/components/Intro';
+import { Sidebar } from '@/components/Sidebar';
 import { Button } from '@/components/ui';
 import { DATABASE_NAME, DATABASE_SOURCE } from '@/db';
+import '@/install'; // catches the browser's install prompt as early as possible
+import { useWide } from '@/layout';
 import { colors, fonts, space } from '@/theme';
 
 // Keep the native splash up until the animated intro has taken its place.
@@ -26,6 +29,7 @@ export default function RootLayout() {
   const [introDone, setIntroDone] = useState(false);
   const markReady = useCallback(() => setReady(true), []);
   const finishIntro = useCallback(() => setIntroDone(true), []);
+  const wide = useWide();
 
   return (
     <View style={styles.root}>
@@ -36,25 +40,30 @@ export default function RootLayout() {
             (tasting logs, planned) must live in a separate database. */}
         <SQLiteProvider databaseName={DATABASE_NAME} assetSource={DATABASE_SOURCE} useSuspense>
           <Ready onReady={markReady} />
-          <Stack
-            screenOptions={{
-              headerStyle: { backgroundColor: colors.background },
-              headerTintColor: colors.primary,
-              headerTitleStyle: { color: colors.text, fontWeight: '500' },
-              headerShadowVisible: false,
-              headerBackButtonDisplayMode: 'minimal',
-              contentStyle: { backgroundColor: colors.background },
-            }}
-          >
-            <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
-            <Stack.Screen name="company" options={{ title: 'Roaster' }} />
-            <Stack.Screen name="chain" options={{ title: 'Locations' }} />
-            <Stack.Screen name="shop" options={{ title: 'Coffee shop' }} />
-            <Stack.Screen name="bean" options={{ title: 'Bean' }} />
-            <Stack.Screen name="flavour" options={{ title: 'Flavour family' }} />
-            <Stack.Screen name="note" options={{ title: 'Flavour' }} />
-            <Stack.Screen name="drink" options={{ title: 'Drink' }} />
-          </Stack>
+          <View style={styles.shell}>
+            {wide ? <Sidebar /> : null}
+            <View style={styles.main}>
+              <Stack
+                screenOptions={{
+                  headerStyle: { backgroundColor: colors.background },
+                  headerTintColor: colors.primary,
+                  headerTitleStyle: { color: colors.text, fontWeight: '500' },
+                  headerShadowVisible: false,
+                  headerBackButtonDisplayMode: 'minimal',
+                  contentStyle: { backgroundColor: colors.background },
+                }}
+              >
+                <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
+                <Stack.Screen name="company" options={{ title: 'Roaster' }} />
+                <Stack.Screen name="chain" options={{ title: 'Locations' }} />
+                <Stack.Screen name="shop" options={{ title: 'Coffee shop' }} />
+                <Stack.Screen name="bean" options={{ title: 'Bean' }} />
+                <Stack.Screen name="flavour" options={{ title: 'Flavour family' }} />
+                <Stack.Screen name="note" options={{ title: 'Flavour' }} />
+                <Stack.Screen name="drink" options={{ title: 'Drink' }} />
+              </Stack>
+            </View>
+          </View>
         </SQLiteProvider>
       </Suspense>
       {introDone ? null : <Intro ready={ready} onFinish={finishIntro} />}
@@ -90,6 +99,8 @@ export function ErrorBoundary({ error, retry }: ErrorBoundaryProps) {
 }
 
 const styles = StyleSheet.create({
+  shell: { flex: 1, flexDirection: 'row' },
+  main: { flex: 1, minWidth: 0 },
   root: { flex: 1, backgroundColor: colors.background },
   error: { alignItems: 'center', justifyContent: 'center', padding: space.xl, gap: space.md },
   errorMark: { width: 120, height: 120 },

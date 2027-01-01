@@ -82,14 +82,14 @@ validator rejects instant products.
 - **10 cafe drinks**. Which drink uses which bean is the thinnest part of the data so far, because
   few roasters publish it.
 
-| Part                                             | What it does                                                                                                                                                                          |
-| ------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [Data files](data/companies)                     | One YAML file per roaster, and one per district for [coffee shops](data/shops). Changes come in as pull requests and are checked by CI.                                               |
-| [Relational database](docs/data-model.md)        | A PostgreSQL schema and seed, and a SQLite snapshot with the same tables.                                                                                                             |
-| [Knowledge graph](docs/ontology.md)              | Neo4j Cypher and CSV, and RDF in Turtle and JSON-LD with schema.org terms.                                                                                                            |
-| [Mobile app](apps/mobile)                        | Android and iOS (Expo, React Native), and [on the web](https://modularity-22.github.io/project-coffee-bean/). Works offline. Browse by coffee shop, roaster, bean, origin or flavour. |
-| [Flavour vocabulary](docs/flavour-vocabulary.md) | A strict set of terms based on the SCA and WCR Coffee Taster's Flavor Wheel.                                                                                                          |
-| [Scraper](docs/scraper.md)                       | Drafts roaster files from Shopify and WooCommerce shops. Makes one request a second and obeys robots.txt.                                                                             |
+| Part                                             | What it does                                                                                                                                                                                                                                  |
+| ------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Data files](data/companies)                     | One YAML file per roaster, and one per district for [coffee shops](data/shops). Changes come in as pull requests and are checked by CI.                                                                                                       |
+| [Relational database](docs/data-model.md)        | A PostgreSQL schema and seed, and a SQLite snapshot with the same tables.                                                                                                                                                                     |
+| [Knowledge graph](docs/ontology.md)              | Neo4j Cypher and CSV, and RDF in Turtle and JSON-LD with schema.org terms.                                                                                                                                                                    |
+| [Mobile app](apps/mobile)                        | Android and iOS (Expo, React Native), and [on the web](https://modularity-22.github.io/project-coffee-bean/), where it installs like an app and has a desktop layout. Works offline. Browse by coffee shop, roaster, bean, origin or flavour. |
+| [Flavour vocabulary](docs/flavour-vocabulary.md) | A strict set of terms based on the SCA and WCR Coffee Taster's Flavor Wheel.                                                                                                                                                                  |
+| [Scraper](docs/scraper.md)                       | Drafts roaster files from Shopify and WooCommerce shops. Makes one request a second and obeys robots.txt.                                                                                                                                     |
 
 ## How it works
 

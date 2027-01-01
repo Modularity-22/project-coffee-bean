@@ -10,12 +10,17 @@ import {
   MapCredit,
   SearchBox,
   listStyles,
+  GridCell,
+  gridProps,
 } from '@/components/ui';
 import { SHOP_LIST_SQL, shopSearch, useQuery, where, type ShopRow } from '@/db';
+import { useColumns, useWide } from '@/layout';
 import { fonts } from '@/theme';
 
 /** Every location of one chain, starting from the filters used in the Shops tab. */
 export default function ChainScreen() {
+  const cols = useColumns();
+  const wide = useWide();
   const params = useLocalSearchParams<{
     id: string;
     city?: string;
@@ -64,12 +69,18 @@ export default function ChainScreen() {
 
   return (
     <FlatList
+      key={cols}
+      {...gridProps(cols)}
       style={listStyles.list}
-      contentContainerStyle={listStyles.content}
+      contentContainerStyle={[listStyles.content, wide && listStyles.wide]}
       keyboardShouldPersistTaps="handled"
       data={rows ?? []}
       keyExtractor={(s) => s.id}
-      renderItem={({ item }) => <LocationCard shop={item} />}
+      renderItem={({ item }) => (
+        <GridCell cols={cols}>
+          <LocationCard shop={item} />
+        </GridCell>
+      )}
       ListHeaderComponent={
         <View style={listStyles.header}>
           <Text style={fonts.display}>{c.name}</Text>

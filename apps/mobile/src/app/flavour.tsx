@@ -9,6 +9,7 @@ import {
   Screen,
   Section,
   TextLink,
+  Grid,
 } from '@/components/ui';
 import { BEAN_LIST_SQL, useQuery, type BeanRow } from '@/db';
 import { familyColor, fonts, space } from '@/theme';
@@ -100,9 +101,11 @@ export default function FlavourFamilyScreen() {
         }
       >
         {beans.length === 0 ? <Empty text="No beans in this category yet" /> : null}
-        {beans.map((b) => (
-          <BeanCard key={b.id} bean={b} />
-        ))}
+        <Grid>
+          {beans.map((b) => (
+            <BeanCard key={b.id} bean={b} />
+          ))}
+        </Grid>
       </Section>
     </Screen>
   );

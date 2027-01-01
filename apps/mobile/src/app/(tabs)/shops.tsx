@@ -10,12 +10,23 @@ import {
   ShopGroupCard,
   listStyles,
 } from '@/components/ui';
-import { SHOP_LIST_SQL, groupShops, shopSearch, useQuery, where, type ShopRow } from '@/db';
+import {
+  SHOP_LIST_SQL,
+  groupShops,
+  shopSearch,
+  useQuery,
+  where,
+  type ShopGroup,
+  type ShopRow,
+} from '@/db';
+import { useColumns, useWide } from '@/layout';
 import { fonts } from '@/theme';
 
 type Kind = 'confirmed' | 'beans';
 
 export default function ShopsScreen() {
+  const cols = useColumns();
+  const wide = useWide();
   const params = useLocalSearchParams<{ city?: string }>();
   const [search, setSearch] = useState('');
   const [city, setCity] = useState<string | null>(params.city ?? null);
@@ -41,15 +52,27 @@ export default function ShopsScreen() {
   const rows = useQuery<ShopRow>(`${SHOP_LIST_SQL} ${filter.sql} ORDER BY s.id`, filter.params);
 
   const groups = groupShops(rows ?? []);
+  // Cards go in rows of `cols`: one per row on phones, a grid on desktop.
+  const inRows = <T,>(list: T[]) =>
+    Array.from({ length: Math.ceil(list.length / cols) }, (_, i) =>
+      list.slice(i * cols, i * cols + cols),
+    );
   const sections = [
-    { title: 'Chains', data: groups.filter((g) => g.shops.length > 1) },
-    { title: 'Other coffee shops', data: groups.filter((g) => g.shops.length === 1) },
+    { title: 'Chains', data: inRows(groups.filter((g) => g.shops.length > 1)) },
+    { title: 'Other coffee shops', data: inRows(groups.filter((g) => g.shops.length === 1)) },
   ].filter((x) => x.data.length > 0);
+  const card = (g: ShopGroup) => (
+    <ShopGroupCard
+      key={g.key}
+      group={g}
+      filter={{ city, search, confirmed: kind === 'confirmed' }}
+    />
+  );
 
   return (
     <SectionList
       style={listStyles.list}
-      contentContainerStyle={listStyles.content}
+      contentContainerStyle={[listStyles.content, wide && listStyles.wide]}
       keyboardShouldPersistTaps="handled"
       sections={sections}
       stickySectionHeadersEnabled={false}
@@ -58,10 +81,20 @@ export default function ShopsScreen() {
           {section.title}
         </Text>
       )}
-      keyExtractor={(g) => g.key}
-      renderItem={({ item }) => (
-        <ShopGroupCard group={item} filter={{ city, search, confirmed: kind === 'confirmed' }} />
-      )}
+      keyExtractor={(row) => row.map((g) => g.key).join('|')}
+      renderItem={({ item: row }) =>
+        cols === 1 ? (
+          card(row[0]!)
+        ) : (
+          <View style={listStyles.gridRow}>
+            {row.map((g) => (
+              <View key={g.key} style={[listStyles.gridCell, { width: `${100 / cols}%` }]}>
+                {card(g)}
+              </View>
+            ))}
+          </View>
+        )
+      }
       ListHeaderComponent={
         <View style={listStyles.header}>
           <SearchBox

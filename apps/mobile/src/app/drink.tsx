@@ -1,8 +1,19 @@
 import { useLocalSearchParams } from 'expo-router';
 import { Text } from 'react-native';
 import { FlavourProfile } from '@/components/FlavourProfile';
-import { Badge, Card, ChipRow, Empty, Loading, NoteChip, Screen, Section } from '@/components/ui';
+import {
+  Badge,
+  Card,
+  ChipRow,
+  Empty,
+  Loading,
+  NoteChip,
+  Screen,
+  Section,
+  Columns,
+} from '@/components/ui';
 import { useQuery } from '@/db';
+import { useWide } from '@/layout';
 import { fonts } from '@/theme';
 
 interface DrinkDetail {
@@ -20,6 +31,7 @@ interface DrinkDetail {
 }
 
 export default function DrinkScreen() {
+  const wide = useWide();
   const { id } = useLocalSearchParams<{ id: string }>();
   const item = useQuery<DrinkDetail>(
     `SELECT m.name, m.notes, m.company_id, c.name AS company,
@@ -49,8 +61,8 @@ export default function DrinkScreen() {
   const d = item[0];
   if (!d) return <Empty text="Drink not found" />;
 
-  return (
-    <Screen>
+  const header = (
+    <>
       <Text style={fonts.display}>{d.name}</Text>
       <ChipRow>
         <Badge label={d.drink} />
@@ -63,34 +75,59 @@ export default function DrinkScreen() {
         title={d.company}
         subtitle="Served by"
       />
+    </>
+  );
+  const profile = (
+    <Section title="Flavour profile">
+      <FlavourProfile
+        data={{
+          notes,
+          sweetness: d.sweetness,
+          acidity: d.acidity,
+          body: d.body,
+          bitterness: d.bitterness,
+        }}
+      />
+      {notes.length > 0 ? (
+        <ChipRow>
+          {notes.map((n) => (
+            <NoteChip key={n.id} note={n} href={{ pathname: '/note', params: { id: n.id } }} />
+          ))}
+        </ChipRow>
+      ) : null}
+    </Section>
+  );
+  const beansUsed = (
+    <Section title="Beans used">
+      {beans.length === 0 ? (
+        <Empty text="This company does not publish which bean goes into the drink. If you know, you can add it: see the project’s contributing guide." />
+      ) : null}
+      {beans.map((b) => (
+        <Card key={b.id} href={{ pathname: '/bean', params: { id: b.id } }} title={b.name} />
+      ))}
+    </Section>
+  );
 
-      <Section title="Flavour profile">
-        <FlavourProfile
-          data={{
-            notes,
-            sweetness: d.sweetness,
-            acidity: d.acidity,
-            body: d.body,
-            bitterness: d.bitterness,
-          }}
+  if (wide) {
+    return (
+      <Screen>
+        <Columns
+          main={
+            <>
+              {header}
+              {beansUsed}
+            </>
+          }
+          aside={profile}
         />
-        {notes.length > 0 ? (
-          <ChipRow>
-            {notes.map((n) => (
-              <NoteChip key={n.id} note={n} href={{ pathname: '/note', params: { id: n.id } }} />
-            ))}
-          </ChipRow>
-        ) : null}
-      </Section>
-
-      <Section title="Beans used">
-        {beans.length === 0 ? (
-          <Empty text="This company does not publish which bean goes into the drink. If you know, you can add it: see the project’s contributing guide." />
-        ) : null}
-        {beans.map((b) => (
-          <Card key={b.id} href={{ pathname: '/bean', params: { id: b.id } }} title={b.name} />
-        ))}
-      </Section>
+      </Screen>
+    );
+  }
+  return (
+    <Screen>
+      {header}
+      {profile}
+      {beansUsed}
     </Screen>
   );
 }
