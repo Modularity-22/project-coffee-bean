@@ -4,11 +4,12 @@
 covered so far:
 
 - **Delhi and the National Capital Region (NCR):** Delhi, Gurugram, Noida, Greater Noida, Ghaziabad,
-  Faridabad and the outer districts. 657 shops, read on 2026-12-17.
-- **Bengaluru:** the districts of Bengaluru Urban, Bengaluru North and Bengaluru South. 686 shops,
+  Faridabad and the outer districts. 658 shops, first read on 2026-12-17. The chains' outlet lists
+  were read again on 2027-01-01.
+- **Bengaluru:** the districts of Bengaluru Urban, Bengaluru North and Bengaluru South. 550 shops,
   read on 2027-01-01.
 
-**1,343 shops in all.** 672 are confirmed: 582 by the business's own site or outlet list and 90 by a
+**1,208 shops in all.** 537 are confirmed: 447 by the business's own site or outlet list and 90 by a
 published guide. The other 671 were found only on open maps and are marked `evidence: map`. Run
 `npm run stats` for the count per district.
 
@@ -38,6 +39,10 @@ Left out on purpose:
 
 Brands such as Starbucks, Tim Hortons and Nothing Before Coffee are `map` entries because their
 store finders do not allow automated reading. Their websites were not worked around.
+
+Café Coffee Day's pages also embed a much longer list that still includes cafes that have closed
+(about 250 in Karnataka, against the 424 cafes the company reported across India for FY26). Only the
+outlets its store finder returns are used.
 
 Bengaluru has no Blue Tokai or Costa Coffee shops yet. On 2027-01-01 Blue Tokai's outlet finder had a
 security certificate that expired on 2026-12-24, and Costa's did not respond. Their map listings were

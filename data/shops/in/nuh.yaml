@@ -58,7 +58,8 @@ shops:
     evidence: official
     sources:
       - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-nh-63-delhi-mumbai-expressway-firojpur-jhirka
-    retrieved: 2026-12-17
+    retrieved: 2027-01-01
+    status: closed
   - id: third-wave-coffee-delhi-mumbai-expressway-jhirka
     name: Third Wave Coffee
     brand: third-wave-coffee
@@ -72,4 +73,5 @@ shops:
     evidence: official
     sources:
       - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-nh-69-delhi-mumbai-expressway-firojpur-jhirka
-    retrieved: 2026-12-17
+    retrieved: 2027-01-01
+    status: closed

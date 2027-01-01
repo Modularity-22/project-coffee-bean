@@ -40,7 +40,8 @@ shops:
     evidence: official
     sources:
       - https://stores.barista.co.in/location/noida
-    retrieved: 2026-12-17
+    retrieved: 2027-01-01
+    status: closed
   - id: barista-gaur-city-mall
     name: Barista
     brand: barista

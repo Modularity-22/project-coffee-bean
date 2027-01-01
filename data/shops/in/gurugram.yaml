@@ -160,7 +160,8 @@ shops:
     evidence: official
     sources:
       - https://stores.barista.co.in/location/gurugram
-    retrieved: 2026-12-17
+    retrieved: 2027-01-01
+    status: closed
   - id: barista-drizzle-and-dust-vatika-business-park
     name: Barista
     brand: barista
@@ -173,7 +174,8 @@ shops:
     evidence: official
     sources:
       - https://stores.barista.co.in/location/gurugram
-    retrieved: 2026-12-17
+    retrieved: 2027-01-01
+    status: closed
   - id: barista-elan-epic
     name: Barista
     brand: barista

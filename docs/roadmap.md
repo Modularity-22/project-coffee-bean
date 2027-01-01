@@ -56,13 +56,13 @@ Coffee shops, as of 2027-01-01:
 
 | District                           | Coffee shops | Official | In a guide | Map only |
 | ---------------------------------- | -----------: | -------: | ---------: | -------: |
-| Bengaluru Urban, Karnataka         |          669 |      253 |         26 |      390 |
-| Delhi                              |          340 |      143 |         30 |      167 |
+| Bengaluru Urban, Karnataka         |          534 |      118 |         26 |      390 |
+| Delhi                              |          341 |      144 |         30 |      167 |
 | Gurugram, Haryana                  |          158 |       88 |         23 |       47 |
 | Gautam Buddha Nagar, Uttar Pradesh |           85 |       54 |         11 |       20 |
-| Bengaluru North and South          |           17 |        7 |          0 |       10 |
+| Bengaluru North and South          |           16 |        6 |          0 |       10 |
 | 15 other NCR districts             |           74 |       37 |          0 |       37 |
-| **Total**                          |    **1,343** |  **582** |     **90** |  **671** |
+| **Total**                          |    **1,208** |  **447** |     **90** |  **671** |
 
 Known gaps:
 

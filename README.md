@@ -76,7 +76,7 @@ validator rejects instant products.
 - **889 beans**, with every tasting note on the same flavour wheel.
 - **39 roasters checked by hand** against their own websites. 118 more are drafts that are
   waiting for a person to check them.
-- **1,343 coffee shops** in Delhi NCR (657) and Bengaluru (686). 672 are confirmed by the shop itself
+- **1,208 coffee shops** in Delhi NCR (658) and Bengaluru (550). 537 are confirmed by the shop itself
   or a published guide. The other 671 come only from open maps and are marked as not confirmed yet
   ([how the list is made](docs/coffee-shops.md)).
 - **10 cafe drinks**. Which drink uses which bean is the thinnest part of the data so far, because
