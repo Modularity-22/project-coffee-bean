@@ -1,0 +1,58 @@
+id: cuppa-city-coffee
+name: Cuppa City Coffee
+country: IN
+website: https://www.cuppacity.com
+verified: false
+sources:
+  - url: https://www.cuppacity.com
+    retrieved: 2027-01-01
+    note: Read from the roaster's own product pages; not yet checked by a person.
+beans:
+  - id: life-line-decaf
+    name: Life Line - decaf coffee
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.cuppacity.com/product-page/life-line-decaf-coffee
+    retrieved: 2027-01-01
+    process: decaf-co2
+    decaf: true
+    flavor_notes:
+      - chocolate
+      - nutty
+      - caramelized
+    roaster_notes: Chocolate, toasted nuts, and caramel
+  - id: chocolate-jazz
+    name: Chocolate Jazz
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.cuppacity.com/product-page/chocolate-jazz
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+        region: Kodagu, Karnataka
+    flavor_notes:
+      - vanilla
+      - dark-chocolate
+    roaster_notes: Vanilla and dark chocolate
+  - id: city-lights
+    name: City Lights
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.cuppacity.com/product-page/city-lights
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    process: mixed
+    blend: true
+  - id: araku-haiku
+    name: Araku Haiku - tribal coffee
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.cuppacity.com/product-page/araku-haiku-tribal-coffee
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+        region: Paderu, Araku Valley, Andhra Pradesh

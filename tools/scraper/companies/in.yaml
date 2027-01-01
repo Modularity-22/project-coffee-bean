@@ -63,6 +63,7 @@
     name: 'Libertario Coffee India',
     website: 'https://www.libertariocoffee.in',
   }
+- { id: coffee-bond, name: 'Coffee Bond', website: 'https://coffeebond.in' }
 
 # --- West
 - { id: subko, name: Subko Specialty Coffee Roasters, website: 'https://www.subko.coffee' }
@@ -137,6 +138,7 @@
 - { id: toise-coffee, name: 'Toise Coffee Roastery', website: 'https://toise.coffee' }
 - { id: flour-and-feine, name: 'Flour & Feine', website: 'https://flourfeine.com' }
 - { id: latin-quarter, name: 'Latin Quarter', website: 'https://latinquarter.in' }
+- { id: cuppa-city-coffee, name: 'Cuppa City Coffee', website: 'https://www.cuppacity.com' }
 
 # --- South
 - { id: araku-coffee, name: ARAKU Coffee, website: 'https://www.arakucoffee.in' }
@@ -294,6 +296,14 @@
 - { id: raj-farms-coorg, name: 'Raj Farms Coorg', website: 'https://rajfarmscoorg.in' }
 - { id: narasus-coffee, name: "Narasu's Coffee", website: 'https://narasuscoffee.in' }
 - { id: gayathri-coffee, name: 'Gayathri Coffee Works', website: 'https://www.gayathricoffee.com' }
+- { id: nila-coffee, name: 'Nila Coffee', website: 'https://nila.shop' }
+- {
+    id: urban-hippie-coffee,
+    name: 'Urban Hippie Coffee Roasters',
+    website: 'https://www.urbanhippiecoffee.in',
+  }
+- { id: beyond-the-bean, name: 'Beyond The Bean', website: 'https://www.beyondthebean.in' }
+- { id: old-babbler, name: 'Old Babbler', website: 'https://oldbabbler.com' }
 
 # --- East and North-East
 - { id: ete-coffee, name: Été Coffee, website: 'https://etecoffeeroasters.com' }
@@ -448,3 +458,6 @@
 # Kadak Specialty Coffee (kadakcoffee.com): not launched; its product list is marked as placeholders (2027-01-02).
 # Estate Monkeys (estatemonkeys.com): on a break while it moves its roastery (2027-01-02).
 # Estate Craft (estatecraft.in): the newest harvest in its shop is 2017-18 (2027-01-02).
+# Flavoured Brew (thefbrew.com), The Taste of Coorg (thetasteofcoorg.com): do not say that they roast (2027-01-02).
+# Coorg Coffee Roastery (coorgcoffeebean.farm): based in Muscat, Oman (2027-01-02).
+# Bulk Green Coffee (bulkgreencoffee.com): the same company as Gray Cup, listed above (2027-01-02).
