@@ -127,11 +127,11 @@ The full rules are in [docs/flavour-vocabulary.md](docs/flavour-vocabulary.md).
 
 ## Where we are going
 
-| Phase                 | Goal                                                                                    | Status                                            |
-| --------------------- | --------------------------------------------------------------------------------------- | ------------------------------------------------- |
-| **1. Open database**  | Schema, pipeline, knowledge graph, a browsing app and a first set of verified roasters. | Working. Data is growing.                         |
-| **2. Every roaster**  | Cover every company that sells roasted beans, country by country, cafes and drinks too. | Started with India.                               |
-| **3. Learn to taste** | A guided tasting walkthrough in the app, and a personal tasting log.                    | Planned. The Taste tab already shows the 6 steps. |
+| Phase                 | Goal                                                                                    | Status                                           |
+| --------------------- | --------------------------------------------------------------------------------------- | ------------------------------------------------ |
+| **1. Open database**  | Schema, pipeline, knowledge graph, a browsing app and a first set of verified roasters. | Working. Data is growing.                        |
+| **2. Every roaster**  | Cover every company that sells roasted beans, country by country, cafes and drinks too. | Started with India.                              |
+| **3. Learn to taste** | A guided tasting walkthrough in the app, and a personal tasting log.                    | The Taste tab has the guide. The log is planned. |
 
 **Next up:**
 

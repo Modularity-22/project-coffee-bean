@@ -197,7 +197,9 @@ function Browse() {
           <Icon name="coffee" size={28} color={colors.onPrimary} />
           <View style={styles.promoText}>
             <Text style={styles.promoTitle}>Learn to taste coffee</Text>
-            <Text style={styles.promoBody}>Six steps to notice what is in your cup</Text>
+            <Text style={styles.promoBody}>
+              What to look for in your cup, by brew, roast and bean
+            </Text>
           </View>
           {wide ? <Text style={styles.promoAction}>Start the guide →</Text> : null}
           {wide ? null : <Icon name="chevron-right" size={20} color={colors.onPrimary} />}

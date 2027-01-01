@@ -1,6 +1,6 @@
 import { MaterialCommunityIcons } from '@expo/vector-icons';
 import { Link, type Href } from 'expo-router';
-import type { ComponentProps, ReactNode } from 'react';
+import { useRef, type ComponentProps, type ReactNode } from 'react';
 import {
   ActivityIndicator,
   Linking,
@@ -11,6 +11,7 @@ import {
   Text,
   TextInput,
   View,
+  type ScrollViewInstance,
 } from 'react-native';
 import {
   EVIDENCE,
@@ -394,11 +395,14 @@ export function FilterRow<T extends string>({
   value: T | null;
   onChange: (value: T | null) => void;
 }) {
+  const scroll = useRef<ScrollViewInstance>(null);
+  const placed = useRef(false);
   if (options.length === 0) return null;
   return (
     <View style={styles.filterRow} accessibilityLabel={`${label} filter`}>
       <Text style={styles.filterLabel}>{label}</Text>
       <ScrollView
+        ref={scroll}
         horizontal
         showsHorizontalScrollIndicator={false}
         contentContainerStyle={styles.filterScroll}
@@ -410,7 +414,17 @@ export function FilterRow<T extends string>({
               key={o.value}
               accessibilityRole="button"
               accessibilityState={{ selected: active }}
-              onPress={() => onChange(active ? null : o.value)}
+              onPress={() => {
+                placed.current = true;
+                onChange(active ? null : o.value);
+              }}
+              // A choice made before the screen opened may be out of sight.
+              onLayout={(e) => {
+                if (!active || placed.current) return;
+                placed.current = true;
+                const x = Math.max(0, e.nativeEvent.layout.x - 72);
+                scroll.current?.scrollTo({ x, animated: false });
+              }}
               style={[styles.filterChip, active && styles.filterChipActive]}
             >
               {o.color ? <View style={[styles.dot, { backgroundColor: o.color }]} /> : null}
