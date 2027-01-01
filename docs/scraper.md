@@ -47,13 +47,30 @@ because the page also shows other products and customer reviews.
 The extraction is pattern matching over marketing text. It is usually right about roast, process
 and tasting notes, and it misses things. So:
 
-- Every scraped company is marked `verified: false`, and the app labels it "Unverified".
+- Every scraped company is marked `verified: false` until a person checks it.
 - `has_cafes` is left out (unknown). When the home page links to something that looks like a cafe
   or locations page, the link is recorded in the source note for a reviewer to follow.
 - Cafes and drinks are never scraped. They need a person.
 
 **To verify a draft:** open the bean links, correct or remove what is wrong, fill in what the
 scraper could not know (city, cafes, menu), set `verified: true`, and open a pull request.
+
+## The daily run
+
+The maintainer runs a scheduled job once a day that grows the Indian list and keeps the repository
+healthy. It works in its own copy of the repository (`.cache/daily/`, ignored by git) and:
+
+1. Finds Indian roasters that are not in `in.yaml` yet, from the web, and adds them. Companies it
+   cannot use are recorded under "Website not confirmed yet" or "Left out on purpose", with a reason,
+   so they are not searched for again.
+2. Runs the scraper on the new entries, validates everything, rebuilds the database and opens one
+   pull request for the day.
+3. Checks open pull requests, `npm audit` in both projects, the Expo versions check and the last CI
+   runs on `main`, and fixes what it safely can.
+
+Pull requests that change only data, the scraper's lists or package versions are merged once every
+check passes. Anything that changes code waits for a maintainer. It never comments on, reviews or
+merges other people's pull requests or issues.
 
 ## Adding companies
 
