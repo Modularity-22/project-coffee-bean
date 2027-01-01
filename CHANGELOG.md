@@ -8,6 +8,12 @@ All notable changes to this project are recorded here. The format follows
 
 ### Added
 
+- Flavour estimates for the 67 beans whose roasters list no tasting notes, from their origin,
+  process, roast, variety and the words in their name. The rules are in
+  `data/taxonomy/flavor-estimates.yaml`; results go in the new tables `bean_flavor_estimate` and
+  `bean_flavor_estimate_basis` and the graph edge `LIKELY_IN_FAMILY`, apart from published notes.
+  The app draws them lighter and says what they were based on.
+
 - Coffee shop directory: 657 shops in Delhi NCR (`data/shops/`), each with its sources and how sure we
   are of it. 386 are confirmed by the business or a published guide; 271 come from open maps only and
   say so. New tables `district`, `shop_brand`, `coffee_shop` and `coffee_shop_source`, and new graph
@@ -58,3 +64,12 @@ All notable changes to this project are recorded here. The format follows
 - Expo (React Native) app: Discover home with search, browsing by flavour family, country and
   origin; filters for roasters and beans; similar beans; offline.
 - Project governance, contribution guide, issue and pull request templates, CI.
+
+### Changed
+
+- App: the flavour families chart is now a wheel of nine fixed slices instead of a radar, so a coffee
+  with notes in only a few families no longer looks like a broken line.
+
+### Removed
+
+- App: the notices and "Unverified" badges saying that data was collected automatically.

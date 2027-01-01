@@ -1,0 +1,116 @@
+# Rules for estimating the flavour families of a bean whose roaster lists no
+# tasting notes. They describe broad tendencies, not facts about any one
+# coffee, so estimates are stored apart from the roasters' notes and the app
+# always says what an estimate was based on.
+# Why and how: docs/adr/0007-flavour-estimates.md.
+#
+# Each rule adds a weight (1 or 2) to flavour families, named by their id in
+# flavor-wheel.yaml. A bean's weights are added up per family and capped at 3;
+# the four strongest families with at least 1 are kept.
+#
+# To improve an estimate, change a rule here. Never add tasting notes to a
+# company file that the roaster did not publish.
+
+roast_levels:
+  light: { fruity: 1, floral: 1 }
+  medium-light: { fruity: 1 }
+  medium: { sweet: 1, nutty-cocoa: 1 }
+  medium-dark: { nutty-cocoa: 1, roasted: 1 }
+  dark: { roasted: 2, nutty-cocoa: 1 }
+
+processes:
+  natural: { fruity: 2, sweet: 1 }
+  honey: { sweet: 2, fruity: 1 }
+  anaerobic-natural: { sour-fermented: 2, fruity: 2 }
+  anaerobic-washed: { sour-fermented: 1, fruity: 1 }
+  carbonic-maceration: { sour-fermented: 2, fruity: 1 }
+  wet-hulled: { other: 2, spices: 1 }
+  monsooned: { other: 2, spices: 1 }
+  experimental: { sour-fermented: 2, fruity: 1 }
+
+# By the ISO code of the country the coffee was grown in. When a bean names no
+# origin, its roaster's country is used instead, if it is listed here.
+origins:
+  BI: { fruity: 1, sweet: 1 }
+  BO: { sweet: 1, fruity: 1 }
+  BR: { nutty-cocoa: 2, sweet: 1 }
+  CO: { sweet: 1, nutty-cocoa: 1, fruity: 1 }
+  CR: { sweet: 1, fruity: 1 }
+  EC: { fruity: 1, sweet: 1 }
+  ET: { floral: 2, fruity: 2 }
+  GT: { nutty-cocoa: 1, sweet: 1 }
+  HN: { sweet: 1, nutty-cocoa: 1 }
+  ID: { other: 1, spices: 1 }
+  IN: { nutty-cocoa: 1, spices: 1 }
+  KE: { fruity: 2 }
+  MX: { nutty-cocoa: 1, sweet: 1 }
+  NI: { nutty-cocoa: 1, sweet: 1 }
+  PA: { floral: 1, fruity: 1 }
+  PE: { nutty-cocoa: 1, sweet: 1 }
+  PG: { fruity: 1, sweet: 1 }
+  RW: { fruity: 1, sweet: 1 }
+  SV: { sweet: 1, nutty-cocoa: 1 }
+  TZ: { fruity: 1 }
+  UG: { fruity: 1, nutty-cocoa: 1 }
+  VN: { roasted: 1, nutty-cocoa: 1 }
+  YE: { fruity: 1, spices: 1 }
+
+varieties:
+  gesha: { floral: 2, fruity: 1 }
+  ethiopian-landrace: { floral: 1, fruity: 1 }
+  sl28: { fruity: 1 }
+  sl34: { fruity: 1 }
+  pacamara: { fruity: 1 }
+  robusta: { roasted: 1, other: 1 }
+  liberica: { other: 1, fruity: 1 }
+  excelsa: { fruity: 1, sour-fermented: 1 }
+
+# Whole words in the bean's name or in the roaster's own description of it.
+# A group is skipped when one of its words is the bean's recorded process or
+# variety, such as "honey" in the name of a honey-process coffee.
+words:
+  - words: [chocolate, chocolatey, cocoa, cacao, mocha]
+    families: { nutty-cocoa: 2 }
+  - words: [nut, nuts, nutty, almond, hazelnut, walnut, peanut]
+    families: { nutty-cocoa: 2 }
+  - words: [caramel, toffee, butterscotch, molasses, vanilla, candy, sugar]
+    families: { sweet: 2 }
+  - words: [honey]
+    families: { sweet: 1 }
+  - words: [fruit, fruits, fruity, berry, berries, cherry, jam]
+    families: { fruity: 2 }
+  - words: [citrus, lemon, lime, orange, mango, pineapple, tropical, peach, apple, grape, plum]
+    families: { fruity: 2 }
+  - words: [bright, vibrant, juicy, tangy, acidity]
+    families: { fruity: 1 }
+  - words: [floral, flower, flowers, jasmine, rose, blossom, lavender]
+    families: { floral: 2 }
+  - words: [gesha, geisha]
+    families: { floral: 2, fruity: 1 }
+  - words: [spice, spiced, spicy, cinnamon, cardamom, clove, nutmeg, pepper, ginger]
+    families: { spices: 2 }
+  - words: [whiskey, whisky, rum, wine, brandy, barrel, cask]
+    families: { sour-fermented: 2, other: 1 }
+  - words: [ferment, fermented, yeast, co-ferment, thermal shock, mosto, anaerobic, carbonic]
+    families: { sour-fermented: 2, fruity: 1 }
+  - words: [earthy, earth]
+    families: { other: 2 }
+  - words: [monsoon, monsooned]
+    families: { other: 2, spices: 1 }
+  - words: [smoky, smoke, smoked]
+    families: { roasted: 2 }
+  - words: [chicory]
+    families: { roasted: 2 }
+  - words: [robusta]
+    families: { roasted: 1, other: 1 }
+  - words: [excelsa, liberica]
+    families: { fruity: 1, sour-fermented: 1 }
+  - words: [espresso]
+    families: { nutty-cocoa: 1, roasted: 1 }
+  - words: [bold, intense, intenso, strong]
+    families: { roasted: 1 }
+
+# Phrases that contain a word above but say nothing about flavour. They are
+# removed before the words are looked for.
+ignore:
+  - extra bold # a bean size grade, as in Mysore Nuggets Extra Bold

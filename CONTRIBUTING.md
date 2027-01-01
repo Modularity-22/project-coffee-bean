@@ -22,7 +22,9 @@ Each roaster is one file: `data/companies/<id>.yaml`. Copy an existing file such
    Flavor Wheel). Map each note to the closest term and go up a level when unsure; if a roaster's
    word is missing, add it to [`flavor-aliases.yaml`](data/taxonomy/flavor-aliases.yaml), never to
    the wheel. Sweetness, acidity, body and bitterness (`profile`, 1–4) are filled in only when the
-   roaster publishes them. Full rules: [docs/flavour-vocabulary.md](docs/flavour-vocabulary.md).
+   roaster publishes them. Never add notes the roaster did not publish: beans without notes get an
+   estimate from [`flavor-estimates.yaml`](data/taxonomy/flavor-estimates.yaml), and improving those
+   rules is welcome. Full rules: [docs/flavour-vocabulary.md](docs/flavour-vocabulary.md).
 5. **Keep quotes short.** Record facts and a brief tasting line, not a roaster's marketing copy or photos.
 6. **Ids are permanent.** They are lowercase with hyphens (`blue-tokai`, `kolli-berri-estate`). Do not
    rename an existing id: other data and, later, people's tasting logs point at it. When a coffee is

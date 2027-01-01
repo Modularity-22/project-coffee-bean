@@ -7,8 +7,10 @@ the same profile for all of them. This page is the standard. It has three layers
 2. **Flavour families**: the nine wheel categories those notes fall into. Counted, not judged.
 3. **Attributes**: sweetness, acidity, body and bitterness, on a 1–4 scale, only as published.
 
-Nothing in any layer is estimated. Every value is either published by the roaster or cafe, or
-counted mechanically from what they published.
+Every value in these layers is either published by the roaster or cafe, or counted mechanically
+from what they published. The one exception is kept apart and always labelled: when a roaster
+lists no tasting notes, the flavour families are estimated (see
+[Beans without tasting notes](#beans-without-tasting-notes)).
 
 ## Why this system
 
@@ -84,24 +86,48 @@ Roasters' words such as jaggery, toffee, cacao nibs or sweet lime are mapped in 
 support a new word, add one line there in your pull request. Teas other than black tea map to the
 Floral category, because the wheel's only tea, black tea, sits there.
 
-## Layer 2: flavour families (the radar)
+## Layer 2: flavour families (the wheel)
 
 For every bean and drink, the app counts how many of its tasting notes fall in each of the nine
-families and draws them on a radar with **nine fixed axes, always in the wheel's own order**:
+families and draws them as a wheel of **nine fixed slices, always in the wheel's own order**,
+starting at the top and going clockwise:
 
 Floral · Fruity · Sour / fermented · Green / vegetative · Other (earthy, woody) · Roasted ·
 Spices · Nutty / cocoa · Sweet
 
-Rings mark 1, 2, and 3 or more notes. A coffee described as "rich dark chocolate, sweet prune and
+A slice reaches out one ring for each note, up to three: 1, 2, and 3 or more notes. Slices never
+join up, so a coffee with notes in only one or two families still reads clearly. A coffee described as "rich dark chocolate, sweet prune and
 zesty orange marmalade" has 2 Fruity (prune, orange) and 1 Nutty / cocoa (dark chocolate).
 
-Because the axes never move, any two coffees can be compared at a glance: a fruity Ethiopian
+Because the slices never move, any two coffees can be compared at a glance: a fruity Ethiopian
 leans to the top right, a chocolatey Indian estate to the left. The count says how much of the
 roaster's description sits in a family, not how intense that family tastes; roasters do not
 publish note intensities, so none are invented.
 
 The same counts are in the database as the views `bean_flavor_family` and
 `menu_item_flavor_family`, so anyone using the data draws the same picture.
+
+### Beans without tasting notes
+
+When a roaster lists no tasting notes, the build estimates the likely families from what else is
+known about the bean, using the rules in
+[`data/taxonomy/flavor-estimates.yaml`](../data/taxonomy/flavor-estimates.yaml):
+
+- Roast level: a dark roast leans Roasted and Nutty / cocoa, a light roast Fruity and Floral.
+- Process: a natural leans Fruity and Sweet, an anaerobic or experimental process Sour / fermented.
+- Country of origin: Ethiopia leans Floral and Fruity, Brazil Nutty / cocoa. When no origin is given,
+  the roaster's country is used if it grows coffee.
+- Variety: Gesha leans Floral, Robusta Roasted.
+- Whole words in the name or the roaster's description: "chocolate", "pineapple", "whiskey",
+  "chicory". A word that only repeats the recorded process or variety is not counted twice.
+
+Each rule adds 1 or 2 to some families. The totals are capped at 3, and the four strongest families
+are kept. The app draws them lighter and dashed, and says what they were estimated from, for
+example "its origin (India), its medium roast and “whiskey” in its name".
+
+Estimates are never written into company files, and they are stored apart from notes (see
+[data-model.md](data-model.md)). If the roaster publishes notes later, they replace the estimate.
+Why: [ADR 0007](adr/0007-flavour-estimates.md).
 
 ## Layer 3: attributes
 
@@ -138,7 +164,8 @@ Also only from the roaster's own recommendation:
 Every bean and drink page has the same card, in the same order, whether the data is rich or
 sparse:
 
-1. **Flavour families**: the nine-axis radar.
+1. **Flavour families**: the nine-slice wheel, or an estimate drawn lighter and dashed, with what it
+   was based on.
 2. **Attributes**: four meters, or "Not published".
 3. **Roast, Have it, Brew with** (beans): the value, or "Not stated by the roaster".
 4. The tasting notes as chips, and the roaster's own words.

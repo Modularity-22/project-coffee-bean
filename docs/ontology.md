@@ -18,26 +18,27 @@ usually a `name`. Bean and MenuItem nodes carry `sweetness`, `acidity`, `body` a
 
 ## Relationships
 
-| Relationship    | From → To                       | Properties                                    |
-| --------------- | ------------------------------- | --------------------------------------------- |
-| `ROASTS`        | Company → Bean                  |                                               |
-| `SOURCED_FROM`  | Bean → Origin                   | `percent` (blends, when published)            |
-| `LOCATED_IN`    | Company, Origin, Cafe → Country |                                               |
-| `HAS_VARIETY`   | Bean → Variety                  |                                               |
-| `PROCESSED_BY`  | Bean → Process                  |                                               |
-| `ROASTED_TO`    | Bean → RoastLevel               |                                               |
-| `HAS_NOTE`      | Bean → FlavorNote               | `position` (order the roaster lists it)       |
-| `SUBNOTE_OF`    | FlavorNote → FlavorNote         | term to its broader term on the flavour wheel |
-| `OPERATES`      | Company → Cafe                  |                                               |
-| `SERVES`        | Company or Cafe → MenuItem      |                                               |
-| `IS_A`          | MenuItem → DrinkType            |                                               |
-| `USES_BEAN`     | MenuItem → Bean                 | only when the company publishes it            |
-| `BREWED_AS`     | Bean → DrinkType                | brew methods the roaster recommends           |
-| `HAS_NOTE`      | MenuItem → FlavorNote           | `position`                                    |
-| `LOCATED_IN`    | CoffeeShop → District → Country |                                               |
-| `HAS_OUTLET`    | ShopBrand → CoffeeShop          |                                               |
-| `OWNS_BRAND`    | Company → ShopBrand             |                                               |
-| `SAME_PLACE_AS` | CoffeeShop → Cafe               | the shop is also listed in a company file     |
+| Relationship       | From → To                       | Properties                                              |
+| ------------------ | ------------------------------- | ------------------------------------------------------- |
+| `ROASTS`           | Company → Bean                  |                                                         |
+| `SOURCED_FROM`     | Bean → Origin                   | `percent` (blends, when published)                      |
+| `LOCATED_IN`       | Company, Origin, Cafe → Country |                                                         |
+| `HAS_VARIETY`      | Bean → Variety                  |                                                         |
+| `PROCESSED_BY`     | Bean → Process                  |                                                         |
+| `ROASTED_TO`       | Bean → RoastLevel               |                                                         |
+| `HAS_NOTE`         | Bean → FlavorNote               | `position` (order the roaster lists it)                 |
+| `LIKELY_IN_FAMILY` | Bean → FlavorNote (a family)    | `strength` 1–3; estimated, only for beans without notes |
+| `SUBNOTE_OF`       | FlavorNote → FlavorNote         | term to its broader term on the flavour wheel           |
+| `OPERATES`         | Company → Cafe                  |                                                         |
+| `SERVES`           | Company or Cafe → MenuItem      |                                                         |
+| `IS_A`             | MenuItem → DrinkType            |                                                         |
+| `USES_BEAN`        | MenuItem → Bean                 | only when the company publishes it                      |
+| `BREWED_AS`        | Bean → DrinkType                | brew methods the roaster recommends                     |
+| `HAS_NOTE`         | MenuItem → FlavorNote           | `position`                                              |
+| `LOCATED_IN`       | CoffeeShop → District → Country |                                                         |
+| `HAS_OUTLET`       | ShopBrand → CoffeeShop          |                                                         |
+| `OWNS_BRAND`       | Company → ShopBrand             |                                                         |
+| `SAME_PLACE_AS`    | CoffeeShop → Cafe               | the shop is also listed in a company file               |
 
 ## Example Cypher
 

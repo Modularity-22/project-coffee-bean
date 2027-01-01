@@ -28,6 +28,7 @@ export function loadTaxonomy(dataDir = DATA_DIR): Taxonomy {
     processes: readYaml(join(dir, 'processes.yaml')),
     roastLevels: readYaml(join(dir, 'roast-levels.yaml')),
     varieties: readYaml(join(dir, 'varieties.yaml')),
+    flavorEstimates: readYaml(join(dir, 'flavor-estimates.yaml')),
   };
 }
 

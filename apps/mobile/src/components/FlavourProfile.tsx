@@ -1,6 +1,6 @@
 import { useState, type ReactNode } from 'react';
 import { Platform, StyleSheet, Text, View, type LayoutChangeEvent } from 'react-native';
-import Svg, { Circle, G, Line, Path, Polygon, Text as SvgText } from 'react-native-svg';
+import Svg, { Circle, G, Path, Text as SvgText } from 'react-native-svg';
 import { Icon } from '@/components/ui';
 import { ATTRIBUTES, FAMILIES, SCALE, colors, fonts, radius, space } from '@/theme';
 
@@ -8,9 +8,11 @@ import { ATTRIBUTES, FAMILIES, SCALE, colors, fonts, radius, space } from '@/the
  * One flavour profile, drawn the same way for every coffee and every drink:
  *
  * 1. Flavour families: the nine categories of the coffee taster's flavour
- *    wheel, always in the same place. Each axis shows how many of the
- *    roaster's tasting notes fall in that family (1, 2, 3 or more). Nothing is
- *    estimated: it is counted from the notes.
+ *    wheel, each a slice that is always in the same place. A slice reaches
+ *    out as far as the number of the roaster's tasting notes in that family
+ *    (1, 2, 3 or more). When the roaster lists no notes, an estimate made from
+ *    the bean's name, origin, process and roast is drawn instead, lighter and
+ *    dashed, and says what it was based on.
  * 2. Attributes: sweetness, acidity, body and bitterness, always in this
  *    order, on the 1-4 scale, only as published by the roaster.
  * 3. How to have it (beans only): roast, black or with milk, brew methods.
@@ -22,6 +24,8 @@ export interface ProfileData {
   acidity: number | null;
   body: number | null;
   bitterness: number | null;
+  /** Likely families (1-3) and what they were estimated from, for beans without notes. */
+  estimate?: { families: Record<string, number>; basis: string[] };
 }
 
 export interface Serving {
@@ -32,16 +36,23 @@ export interface Serving {
   brewMethods: string[];
 }
 
+/** "a", "a and b", "a, b and c". */
+const joinList = (items: string[]) =>
+  items.length < 2 ? (items[0] ?? '') : `${items.slice(0, -1).join(', ')} and ${items.at(-1)}`;
+
 const SERVE_LABEL = { black: 'Black', milk: 'With milk', either: 'Black or with milk' } as const;
 
-// Radar geometry, in viewBox units. Wider than tall so side labels fit.
+// Wheel geometry, in viewBox units. Wider than tall so side labels fit.
 const VIEW_W = 460;
-const VIEW_H = 330;
+const VIEW_H = 340;
 const CX = VIEW_W / 2;
 const CY = VIEW_H / 2;
-const R = 104;
+const R = 124;
+const HOLE = 14; // slices start here, so they never meet in a point
 const RINGS = 3; // 1 note, 2 notes, 3 or more
-const ring = (v: number) => (Math.min(v, RINGS) / RINGS) * R;
+const ring = (v: number) => HOLE + (Math.min(v, RINGS) / RINGS) * (R - HOLE);
+const HALF = Math.PI / FAMILIES.length; // half a slice
+const GAP = 0.045; // between slices, in radians
 // SVG text on the web falls back to a serif font; native already uses the system font.
 const FONT = Platform.select({
   web: 'system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif',
@@ -52,71 +63,71 @@ const point = (angle: number, r: number) => ({
   x: CX + r * Math.cos(angle),
   y: CY + r * Math.sin(angle),
 });
+/** Centre of family i's slice; the first family is at the top, then clockwise. */
 const angleOf = (i: number) => -Math.PI / 2 + (i * 2 * Math.PI) / FAMILIES.length;
 
-function FamilyRadar({ counts, width }: { counts: Record<string, number>; width: number }) {
+/** A ring segment from the hole out to radius r. */
+function slice(i: number, r: number): string {
+  const a0 = angleOf(i) - HALF + GAP / 2;
+  const a1 = angleOf(i) + HALF - GAP / 2;
+  const [p0, p1, p2, p3] = [point(a0, HOLE), point(a0, r), point(a1, r), point(a1, HOLE)];
+  const f = (n: number) => n.toFixed(2);
+  return (
+    `M ${f(p0.x)} ${f(p0.y)} L ${f(p1.x)} ${f(p1.y)} ` +
+    `A ${r} ${r} 0 0 1 ${f(p2.x)} ${f(p2.y)} L ${f(p3.x)} ${f(p3.y)} ` +
+    `A ${HOLE} ${HOLE} 0 0 0 ${f(p0.x)} ${f(p0.y)} Z`
+  );
+}
+
+function FamilyWheel({
+  counts,
+  estimated,
+  width,
+}: {
+  counts: Record<string, number>;
+  estimated: boolean;
+  width: number;
+}) {
   const height = (width * VIEW_H) / VIEW_W;
-  const shape = FAMILIES.map((f, i) => {
-    const p = point(angleOf(i), ring(counts[f.id] ?? 0));
-    return `${p.x},${p.y}`;
-  }).join(' ');
   return (
     <Svg width={width} height={height} viewBox={`0 0 ${VIEW_W} ${VIEW_H}`}>
-      {[1, 2, 3].map((v) => (
+      {/* Every slice at full size, so empty families still have their place. */}
+      {FAMILIES.map((f, i) => (
+        <Path key={f.id} d={slice(i, R)} fill={colors.chip} />
+      ))}
+      {[1, 2].map((v) => (
         <Circle
           key={v}
           cx={CX}
           cy={CY}
           r={ring(v)}
-          stroke={colors.ring}
+          stroke={colors.surface}
           strokeWidth={1.5}
           fill="none"
         />
       ))}
       {FAMILIES.map((f, i) => {
-        const end = point(angleOf(i), R);
-        return (
-          <Line
-            key={f.id}
-            x1={CX}
-            y1={CY}
-            x2={end.x}
-            y2={end.y}
-            stroke={colors.ring}
-            strokeWidth={1.5}
-          />
-        );
-      })}
-      <Polygon
-        points={shape}
-        fill={colors.attribute}
-        fillOpacity={0.18}
-        stroke={colors.attribute}
-        strokeWidth={2}
-      />
-      {FAMILIES.map((f, i) => {
         const n = counts[f.id] ?? 0;
         if (n === 0) return null;
-        const p = point(angleOf(i), ring(n));
         return (
-          <Circle
+          <Path
             key={f.id}
-            cx={p.x}
-            cy={p.y}
-            r={8}
+            d={slice(i, ring(n))}
             fill={f.color}
-            stroke={colors.surface}
-            strokeWidth={2}
+            fillOpacity={estimated ? 0.4 : 0.9}
+            stroke={f.color}
+            strokeWidth={estimated ? 1.5 : 0}
+            strokeDasharray={estimated ? '5 4' : undefined}
           />
         );
       })}
       {FAMILIES.map((f, i) => {
         const angle = angleOf(i);
-        const lab = point(angle, R + 18);
+        const lab = point(angle, R + 14);
         const cos = Math.cos(angle);
         const sin = Math.sin(angle);
         const anchor = Math.abs(cos) < 0.25 ? 'middle' : cos > 0 ? 'start' : 'end';
-        const n = counts[f.id] ?? 0;
+        const on = (counts[f.id] ?? 0) > 0;
         return (
           <G key={f.id}>
             {f.short.split(' / ').map((line, j, lines) => (
@@ -130,9 +141,9 @@ function FamilyRadar({ counts, width }: { counts: Record<string, number>; width:
                   (j - (lines.length - 1) / 2) * 17
                 }
                 fontSize={15}
-                fontWeight={n > 0 ? '600' : '400'}
+                fontWeight={on ? '600' : '400'}
                 fontFamily={FONT}
-                fill={n > 0 ? colors.text : colors.textMuted}
+                fill={on ? colors.text : colors.textMuted}
                 textAnchor={anchor}
               >
                 {lines.length > 1 && j === 0 ? `${line} /` : line}
@@ -225,13 +236,16 @@ function ServingRow({
 
 export function FlavourProfile({ data, serving }: { data: ProfileData; serving?: Serving }) {
   const [width, setWidth] = useState(0);
-  const counts: Record<string, number> = {};
+  const estimate = data.notes.length === 0 ? data.estimate : undefined;
+  const counts: Record<string, number> = { ...estimate?.families };
   for (const n of data.notes) counts[n.family] = (counts[n.family] ?? 0) + 1;
   const chartWidth = Math.min(width, 480);
   const families = FAMILIES.filter((f) => counts[f.id]);
-  const summary = families.length
-    ? `Tasting notes fall in: ${families.map((f) => `${f.name} (${counts[f.id]})`).join(', ')}.`
-    : 'No tasting notes listed.';
+  const summary = !families.length
+    ? 'No tasting notes listed.'
+    : estimate
+      ? `Estimated, likely in: ${families.map((f) => f.name).join(', ')}.`
+      : `Tasting notes fall in: ${families.map((f) => `${f.name} (${counts[f.id]})`).join(', ')}.`;
 
   return (
     <View
@@ -246,13 +260,15 @@ export function FlavourProfile({ data, serving }: { data: ProfileData; serving?:
           accessibilityRole="image"
           accessibilityLabel={`Flavour families chart. ${summary}`}
         >
-          <FamilyRadar counts={counts} width={chartWidth} />
+          <FamilyWheel counts={counts} estimated={!!estimate} width={chartWidth} />
         </View>
       ) : null}
       <Text style={styles.caption}>
         {data.notes.length
-          ? 'Each axis is a family of the coffee taster’s flavour wheel. The rings count how many of the roaster’s tasting notes fall in it: 1, 2, or 3 and more.'
-          : 'The roaster lists no tasting notes, so no family is marked'}
+          ? 'Each slice is a family of the coffee taster’s flavour wheel. The further it reaches, the more of the roaster’s tasting notes fall in it: 1, 2, or 3 and more.'
+          : estimate
+            ? `The roaster lists no tasting notes, so this is an estimate from ${joinList(estimate.basis)}. Taste it to be sure.`
+            : 'No tasting notes are listed, so no family is marked.'}
       </Text>
 
       <View style={styles.divider} />

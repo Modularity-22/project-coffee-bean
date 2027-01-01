@@ -1,4 +1,5 @@
 import type { Dataset, SensoryProfile } from '../../../packages/schema/types.ts';
+import { estimateFamilies } from './estimate.ts';
 import { flattenWheel } from './flavour.ts';
 import { countryName } from './validate.ts';
 
@@ -21,6 +22,8 @@ export const TABLE_ORDER = [
   'bean_variety',
   'bean_flavor_note',
   'bean_brew_method',
+  'bean_flavor_estimate',
+  'bean_flavor_estimate_basis',
   'cafe',
   'menu_item',
   'menu_item_bean',
@@ -157,6 +160,13 @@ export function buildTables(dataset: Dataset): Tables {
       for (const m of b.brew_methods ?? []) {
         t.bean_brew_method.push({ bean_id: beanId, drink_type_id: m });
       }
+      const estimate = estimateFamilies(b, c.country, taxonomy);
+      for (const f of estimate?.families ?? []) {
+        t.bean_flavor_estimate.push({ bean_id: beanId, family_id: f.id, strength: f.strength });
+      }
+      estimate?.basis.forEach((basis, i) => {
+        t.bean_flavor_estimate_basis.push({ bean_id: beanId, position: i + 1, basis });
+      });
     }
 
     for (const cafe of c.cafes ?? []) {
