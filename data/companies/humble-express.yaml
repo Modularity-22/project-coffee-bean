@@ -1,0 +1,65 @@
+id: humble-express
+name: Humble Express Coffee Roasters
+country: IN
+website: https://www.humbleexpress.com
+verified: false
+sources:
+  - url: https://www.humbleexpress.com
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: southern-express-medium-dark-roast-coffee
+    name: Southern Express | Medium-Dark Roast Coffee
+    forms:
+      - ground
+    url: https://www.humbleexpress.com/products/southern-express-medium-dark-roast-coffee
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    process: washed
+    origins:
+      - country: IN
+        region: Chikmagaluru & Coorg
+    flavor_notes:
+      - almond
+      - spices
+    roaster_notes: Smooth Roasted Almonds, Subtle spice & Velvety
+    profile:
+      acidity: 1
+      bitterness: 4
+  - id: am-pm-medium-dark-roast-coffee
+    name: 'AM : PM | Medium-Dark Roast Coffee'
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.humbleexpress.com/products/am-pm-medium-dark-roast-coffee
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    process: mixed
+    altitude_m:
+      min: 1219
+      max: 1219
+    flavor_notes:
+      - chocolate
+      - nutty
+      - caramelized
+    roaster_notes: Milk Chocolate, nutty and toffee
+    profile:
+      acidity: 1
+      bitterness: 2
+    serve: either
+  - id: dare-devil-dark-roast-coffee
+    name: Dare Devil | Dark Roast Coffee
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.humbleexpress.com/products/dare-devil-dark-roast-coffee
+    retrieved: 2027-01-01
+    roast_level: dark
+    process: washed
+    flavor_notes:
+      - caramelized
+    roaster_notes: Caramel, Silky cream
+    profile:
+      acidity: 1
+      bitterness: 4
+    serve: either

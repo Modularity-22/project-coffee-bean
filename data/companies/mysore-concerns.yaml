@@ -1,0 +1,19 @@
+id: mysore-concerns
+name: Mysore Concerns
+country: IN
+city: Mumbai
+website: https://mysoreconcernscoffee.com
+verified: false
+sources:
+  - url: https://mysoreconcernscoffee.com
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: sangoli-strong-monsoon-malabar-aa
+    name: Monsoon Malabar
+    forms:
+      - whole_bean
+      - ground
+    url: https://mysoreconcernscoffee.com/products/sangoli-strong-monsoon-malabar-aa
+    retrieved: 2027-01-01
+    process: monsooned

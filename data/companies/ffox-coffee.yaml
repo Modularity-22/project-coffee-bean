@@ -1,0 +1,77 @@
+id: ffox-coffee
+name: Ffox Coffee
+country: IN
+city: Kochi
+website: https://ffoxcoffee.com
+verified: false
+sources:
+  - url: https://ffoxcoffee.com
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: ffox-coffee-roasters-royale-coffee-gourmet-blend-of-mysore-n
+    name: FFOX ROYALE
+    forms:
+      - whole_bean
+      - ground
+    url: https://ffoxcoffee.com/products/ffox-coffee-roasters-royale-coffee-gourmet-blend-of-mysore-nuggets-extra-bold-aaa-kaapi-royale-roasted-coffee-beans-medium-dark-roast-mysore-coorg-plantation-500-gms-south-indian-filter-grind
+    retrieved: 2027-01-01
+    flavor_notes:
+      - cocoa
+      - fruity
+    roaster_notes: Rich Cocoa and mild sweetness of Dry fruits
+  - id: ffox-coffee-roasters-cafe-grande-coffee-gourmet-blend-of-ara
+    name: FFOX CAFE GRANDE
+    forms:
+      - whole_bean
+      - ground
+    url: https://ffoxcoffee.com/products/ffox-coffee-roasters-cafe-grande-coffee-gourmet-blend-of-arabica-robusta-medium-dark-roast-chikmagalur-coorg-plantations-500-gms-whole-bean
+    retrieved: 2027-01-01
+    blend: true
+    flavor_notes:
+      - fruity
+      - cereal
+    roaster_notes: dry fruits that are rich and mild notes of toasted bread in hints
+  - id: ffox-coffee-roasters-guchi-coffee-gourmet-blend-of-high-grad
+    name: FFOX GUCHI
+    forms:
+      - whole_bean
+      - ground
+    url: https://ffoxcoffee.com/products/ffox-coffee-roasters-guchi-coffee-gourmet-blend-of-high-grade-single-orgin-arabica-robusta-roasted-coffee-beans-medium-dark-roast-araku-valley-500-gms-whole-bean
+    retrieved: 2027-01-01
+    blend: true
+    flavor_notes:
+      - dark-chocolate
+      - nutty
+    roaster_notes: dark chocolates and a mild hint of nutty flavour
+  - id: ffox-coffee-roasters-intenso-coffee-gourmet-blend-of-high-el
+    name: FFOX INTENSO
+    forms:
+      - whole_bean
+      - ground
+    url: https://ffoxcoffee.com/products/ffox-coffee-roasters-intenso-coffee-gourmet-blend-of-high-elevation-arabica-robusta-medium-dark-roast-chikmagalur-coorg-plantations-250gms-moka-pot-grind-choose-the-required-grind-size-based-on-your-brewing-method
+    retrieved: 2027-01-01
+    blend: true
+    flavor_notes:
+      - chocolate
+    roaster_notes: chocolate with a hint of bittersweet aftertaste
+  - id: ffox-coffee-roasters-speciale-coffee-single-orgin-100-arabic
+    name: FFOX SPECIALE
+    forms:
+      - whole_bean
+      - ground
+    url: https://ffoxcoffee.com/products/ffox-coffee-roasters-speciale-coffee-single-orgin-100-arabica-medium-dark-roast-baba-budangiri-hills-250-gms-chemex-grind-choose-the-required-grind-size-based-on-your-brewing-method
+    retrieved: 2027-01-01
+    blend: true
+    profile:
+      body: 4
+  - id: ffox-coffee-roasters-vigoroso-coffee-gourmet-blend-of-arabic
+    name: FFOX VIGOROSO
+    forms:
+      - whole_bean
+      - ground
+    url: https://ffoxcoffee.com/products/ffox-coffee-roasters-vigoroso-coffee-gourmet-blend-of-arabica-robusta-medium-dark-roast-chikmagalur-coorg-plantations-500-gms-whole-bean
+    retrieved: 2027-01-01
+    blend: true
+    flavor_notes:
+      - vanilla

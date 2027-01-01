@@ -8,7 +8,7 @@ All notable changes to this project are recorded here. The format follows
 
 ### Added
 
-- Data: 76 more roasters from India (2027-01-01).
+- Data: 105 more roasters from India (2027-01-01).
 
 - Flavour estimates for the 67 beans whose roasters list no tasting notes, from their origin,
   process, roast, variety and the words in their name. The rules are in

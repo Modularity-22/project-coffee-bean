@@ -1,0 +1,62 @@
+id: mountain-brewed-coffee
+name: Mountain Brewed Coffee
+country: IN
+website: https://mountainbrewedcoffee.com
+verified: false
+sources:
+  - url: https://mountainbrewedcoffee.com
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: monsooned-robusta-coffee-roast-ground
+    name: Monsooned Malabar Robusta Coffee R&G 250g
+    forms:
+      - whole_bean
+      - ground
+    url: https://mountainbrewedcoffee.com/products/monsooned-robusta-coffee-roast-ground
+    retrieved: 2027-01-01
+    process: monsooned
+    varieties:
+      - robusta
+    flavor_notes:
+      - chocolate
+      - nutty
+    roaster_notes: chocolate and nuts
+    profile:
+      acidity: 1
+      body: 4
+  - id: exclusive-wayanaad-robusta-gi-tagged-coffee-r-g
+    name: Wayanaad Robusta GI Tagged Coffee R&G 250g
+    forms:
+      - whole_bean
+      - ground
+    url: https://mountainbrewedcoffee.com/products/exclusive-wayanaad-robusta-gi-tagged-coffee-r-g
+    retrieved: 2027-01-01
+    varieties:
+      - robusta
+    flavor_notes:
+      - chocolate
+      - nutty
+      - spices
+    roaster_notes: chocolate, nuts and spices
+  - id: premium-wayanad-robusta-r-g
+    name: Premium Wayanad Robusta Coffee R&G 250g
+    forms:
+      - whole_bean
+      - ground
+    url: https://mountainbrewedcoffee.com/products/premium-wayanad-robusta-r-g
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+    varieties:
+      - robusta
+  - id: premium-washed-robusta-r-g
+    name: Premium Washed Robusta Coffee R&G 250g
+    forms:
+      - whole_bean
+      - ground
+    url: https://mountainbrewedcoffee.com/products/premium-washed-robusta-r-g
+    retrieved: 2027-01-01
+    process: washed
+    varieties:
+      - robusta

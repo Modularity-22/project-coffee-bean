@@ -42,14 +42,14 @@ Roasters, as of 2027-01-01 (`npm run stats`):
 | Canada        |         1 |       4 |          0 |
 | Germany       |         1 |       4 |          8 |
 | Denmark       |         2 |       8 |          0 |
-| India         |       117 |     689 |          1 |
+| India         |       146 |     849 |          1 |
 | Netherlands   |         1 |       3 |          0 |
 | Norway        |         1 |       3 |          1 |
 | New Zealand   |         1 |       3 |          0 |
 | United States |         2 |       8 |          0 |
-| **Total**     |   **128** | **729** |     **10** |
+| **Total**     |   **157** | **889** |     **10** |
 
-Of these, 39 companies were checked by a person against the roaster's own site and 89 are
+Of these, 39 companies were checked by a person against the roaster's own site and 118 are
 drafts marked `verified: false`.
 
 Coffee shops, as of 2026-12-17:
@@ -66,7 +66,7 @@ Coffee shops, as of 2026-12-17:
 
 Known gaps:
 
-- **India is not complete.** The list in `tools/scraper/companies/in.yaml` names about 25 more
+- **India is not complete.** The list in `tools/scraper/companies/in.yaml` names about 40 more
   companies whose website could not be confirmed, whose shop has no readable feed, or which refused
   the scraper. Many small and regional roasters are not on the list at all yet.
 - Most roasters have only a sample of their range (two to four beans by hand, up to ten scraped).

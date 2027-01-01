@@ -1,0 +1,124 @@
+id: indian-roasted-coffee
+name: Indian Roasted Coffee
+country: IN
+website: https://indianroastedcoffee.com
+verified: false
+sources:
+  - url: https://indianroastedcoffee.com
+    retrieved: 2027-01-01
+    note: Entered by hand from the roaster's own product pages; not yet checked by a second person.
+beans:
+  - id: coorg-arabica
+    name: Coorg Arabica
+    forms:
+      - whole_bean
+      - ground
+    url: https://indianroastedcoffee.com/products/coorg-arabica/
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    origins:
+      - country: IN
+        region: Kodagu, Karnataka
+    flavor_notes:
+      - floral
+      - citrus-fruit
+    roaster_notes: bright floral notes and a citrus finish
+  - id: chikmagalur-robusta
+    name: Chikmagalur Robusta
+    forms:
+      - whole_bean
+      - ground
+    url: https://indianroastedcoffee.com/products/chikmagalur-robusta/
+    retrieved: 2027-01-01
+    roast_level: dark
+    origins:
+      - country: IN
+        region: Chikmagalur, Karnataka
+    varieties:
+      - robusta
+    flavor_notes:
+      - chocolate
+      - smoky
+      - musty-earthy
+    roaster_notes: deep chocolatey undertones and a smoky, earthy finish
+  - id: wayanad-specialty
+    name: Wayanad Specialty Blend
+    forms:
+      - whole_bean
+      - ground
+    url: https://indianroastedcoffee.com/products/wayanad-specialty/
+    retrieved: 2027-01-01
+    roast_level: medium
+    blend: true
+    origins:
+      - country: IN
+        region: Wayanad, Kerala
+    flavor_notes:
+      - caramelized
+    roaster_notes: caramel sweetness
+  - id: nilgiri-estate
+    name: Nilgiri Estate Dark
+    forms:
+      - whole_bean
+      - ground
+    url: https://indianroastedcoffee.com/products/nilgiri-estate/
+    retrieved: 2027-01-01
+    roast_level: dark
+    origins:
+      - country: IN
+        region: Nilgiris, Tamil Nadu
+    flavor_notes:
+      - fruity
+      - woody
+      - dark-chocolate
+    roaster_notes: dark fruit, cedar, and bittersweet chocolate
+  - id: koraput-odisha
+    name: Koraput Tribal Arabica
+    forms:
+      - whole_bean
+      - ground
+    url: https://indianroastedcoffee.com/products/koraput-odisha/
+    retrieved: 2027-01-01
+    roast_level: medium
+    origins:
+      - country: IN
+        region: Koraput, Odisha
+    flavor_notes:
+      - berry
+      - brown-sugar
+    roaster_notes: berry, brown sugar, and a clean lingering finish
+  - id: halflong-assam
+    name: Halflong Highland Blend
+    forms:
+      - whole_bean
+      - ground
+    url: https://indianroastedcoffee.com/products/halflong-assam/
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    blend: true
+    origins:
+      - country: IN
+        region: Haflong, Assam
+    flavor_notes:
+      - caramelized
+      - dried-fruit
+      - smoky
+    roaster_notes: dark toffee, dried fruit, and a subtle smoky finish
+  - id: chirang-assam
+    name: Chirang Forest Robusta
+    forms:
+      - whole_bean
+      - ground
+    url: https://indianroastedcoffee.com/products/chirang-assam/
+    retrieved: 2027-01-01
+    roast_level: dark
+    origins:
+      - country: IN
+        region: Chirang, Assam
+    varieties:
+      - robusta
+    flavor_notes:
+      - cocoa
+      - woody
+      - smoky
+    roaster_notes: deep cocoa, earthy wood, and a lasting smoky finish

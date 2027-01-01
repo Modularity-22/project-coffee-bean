@@ -1,0 +1,36 @@
+id: okiru-coffee
+name: Okiru Coffee Roasters
+country: IN
+website: https://okiru.in
+verified: false
+sources:
+  - url: https://okiru.in
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: tora
+    name: Tora
+    forms:
+      - whole_bean
+      - ground
+    url: https://okiru.in/products/tora
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    profile:
+      acidity: 1
+  - id: sensei
+    name: Sensei
+    forms:
+      - whole_bean
+      - ground
+    url: https://okiru.in/products/sensei
+    retrieved: 2027-01-01
+    roast_level: medium
+  - id: kujaku
+    name: Kujaku
+    forms:
+      - whole_bean
+      - ground
+    url: https://okiru.in/products/kujaku
+    retrieved: 2027-01-01
+    roast_level: medium

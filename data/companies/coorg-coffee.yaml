@@ -1,0 +1,106 @@
+id: coorg-coffee
+name: Coorg Coffee
+country: IN
+website: https://coorgcoffee.in
+verified: false
+sources:
+  - url: https://coorgcoffee.in
+    retrieved: 2027-01-01
+    note: "Collected automatically from the shop's WooCommerce product feed; not yet checked by a person. The site has a page that may list cafes: https://coorgcoffee.in/product-category/express-cafes/"
+beans:
+  - id: monsoon-malabar
+    name: Monsoon Malabar
+    forms:
+      - whole_bean
+      - ground
+    url: https://coorgcoffee.in/product/monsoon-malabar/
+    retrieved: 2027-01-01
+    process: monsooned
+    flavor_notes:
+      - spices
+      - cocoa
+    roaster_notes: spice, wood, and cocoa
+    profile:
+      acidity: 1
+  - id: plantation-a-bababudangiri
+    name: Plantation A Bababudangiri
+    forms:
+      - whole_bean
+      - ground
+    url: https://coorgcoffee.in/product/plantation-a-bababudangiri/
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+    altitude_m:
+      min: 1100
+      max: 1400
+    profile:
+      body: 2
+  - id: plantation-pb-bababudangiri
+    name: Plantation PB Bababudangiri
+    forms:
+      - whole_bean
+      - ground
+    url: https://coorgcoffee.in/product/plantation-pb-bababudangiri/
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+    altitude_m:
+      min: 1100
+      max: 1400
+    profile:
+      body: 2
+  - id: deluxe-filter-coffee
+    name: Deluxe Filter Coffee
+    forms:
+      - ground
+    url: https://coorgcoffee.in/product/deluxe-filter-coffee/
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+        region: Coorg, Sakleshpur & Chikmagalur
+    brew_methods:
+      - south-indian-filter
+      - espresso
+  - id: pure-coffee-powder
+    name: Pure Coffee Powder
+    forms:
+      - ground
+    url: https://coorgcoffee.in/product/pure-coffee-powder/
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+        region: Coorg, Chikmagalur & Western Ghats
+    brew_methods:
+      - french-press
+  - id: specialty-filter-coffee
+    name: Specialty Filter Coffee
+    forms:
+      - ground
+    url: https://coorgcoffee.in/product/specialty-filter-coffee/
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+        region: Coorg, Chikmagalur & Western Ghats
+    brew_methods:
+      - french-press
+  - id: mysore-nuggets-extra-bold
+    name: Mysore Nuggets Extra Bold
+    forms:
+      - whole_bean
+      - ground
+    url: https://coorgcoffee.in/product/mysore-nuggets-extra-bold/
+    retrieved: 2027-01-01
+    flavor_notes:
+      - berry
+      - floral
+    roaster_notes: a rich, aromatic cup with a velvety mouthfeel, delicate berry and floral notes, and a clean finish
+  - id: deluxe-coffee-beans
+    name: Deluxe Coffee Beans
+    forms:
+      - whole_bean
+      - ground
+    url: https://coorgcoffee.in/product/deluxe-coffee-beans/
+    retrieved: 2027-01-01
+    profile:
+      body: 4

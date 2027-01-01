@@ -1,0 +1,60 @@
+id: leo-coffee
+name: Leo Coffee
+country: IN
+website: https://www.leocoffee.co.in
+verified: false
+sources:
+  - url: https://www.leocoffee.co.in
+    retrieved: 2027-01-01
+    note: "Collected automatically from the shop's Shopify product feed; not yet checked by a person. The site has a page that may list cafes: https://www.leocoffee.co.in/pages/store-locator"
+beans:
+  - id: special-peaberry
+    name: Special Peaberry Coffee Blend
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.leocoffee.co.in/products/special-peaberry
+    retrieved: 2027-01-01
+    blend: true
+    profile:
+      body: 1
+  - id: special-a
+    name: Special "A" Coffee Blend
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.leocoffee.co.in/products/special-a
+    retrieved: 2027-01-01
+    blend: true
+    flavor_notes:
+      - woody
+    roaster_notes: medium strong coffee with a woody after taste
+  - id: house-blend
+    name: House Blend
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.leocoffee.co.in/products/house-blend
+    retrieved: 2027-01-01
+    blend: true
+    flavor_notes:
+      - bitter
+    roaster_notes: strong and full bodied with a bitter aftertaste
+    brew_methods:
+      - south-indian-filter
+  - id: caffe-blend
+    name: Caffé Blend
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.leocoffee.co.in/products/caffe-blend
+    retrieved: 2027-01-01
+    blend: true
+    flavor_notes:
+      - cocoa
+    roaster_notes: mild to medium strong, and bittersweet aftertaste with a hint of cocoa
+    brew_methods:
+      - espresso
+      - french-press
+      - pour-over
+      - south-indian-filter

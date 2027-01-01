@@ -1,0 +1,108 @@
+id: avancos-coffee
+name: Avanços Coffee
+country: IN
+website: https://avancoscoffee.com
+verified: false
+sources:
+  - url: https://avancoscoffee.com
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: prodigy-dark-roast-avancos-coffee
+    name: PRODIGY - DARK+ ROAST - 100% ARABICA
+    forms:
+      - whole_bean
+      - ground
+    url: https://avancoscoffee.com/products/prodigy-dark-roast-avancos-coffee
+    retrieved: 2027-01-01
+    roast_level: dark
+    process: washed
+    flavor_notes:
+      - nutty
+      - dark-chocolate
+    brew_methods:
+      - cold-brew
+      - espresso
+      - moka-pot
+  - id: idyll-dark-honey-processing-medium-light-roast-coffee-beans
+    name: IDYLL | DARK HONEY PROCESSING | MEDIUM-LIGHT ROAST COFFEE BEANS | 250G
+    forms:
+      - whole_bean
+    url: https://avancoscoffee.com/products/idyll-dark-honey-processing-medium-light-roast-coffee-beans-250g
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    process: honey
+    brew_methods:
+      - cold-brew
+      - pour-over
+  - id: nouveau-light-roast-culture-process-naturals-limited-edition
+    name: NOUVEAU | CULTURE PROCESS NATURALS | LIGHT ROAST COFFEE BEANS Limited Edition
+    forms:
+      - whole_bean
+      - ground
+    url: https://avancoscoffee.com/products/nouveau-light-roast-culture-process-naturals-limited-edition
+    retrieved: 2027-01-01
+    roast_level: light
+    process: natural
+    brew_methods:
+      - pour-over
+  - id: prologue-attikan-estate-honey-sun-dried-light-roast
+    name: PROLOGUE - HONEY SUN DRIED - LIGHT ROAST
+    forms:
+      - whole_bean
+      - ground
+    url: https://avancoscoffee.com/products/prologue-attikan-estate-honey-sun-dried-light-roast
+    retrieved: 2027-01-01
+    roast_level: light
+    process: honey
+    brew_methods:
+      - cold-brew
+      - pour-over
+  - id: barbara-estate-washed-medium-roast-copy
+    name: BETTADAMALALI ESTATE | WASHED | MEDIUM ROAST
+    forms:
+      - whole_bean
+      - ground
+    url: https://avancoscoffee.com/products/barbara-estate-washed-medium-roast-copy
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: washed
+  - id: optimist-wash-processed-medium-roast-coffee-beans-avancoscof
+    name: OPTIMIST | Nutty, Cocoa, Brown Sugar | Washed | Medium Roast
+    forms:
+      - whole_bean
+    url: https://avancoscoffee.com/products/optimist-wash-processed-medium-roast-coffee-beans-avancoscoffee
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: washed
+  - id: highland-espresso-roast-medium-dark-100-arabica
+    name: HIGHLAND - ESPRESSO ROAST - MEDIUM DARK - 100% ARABICA
+    forms:
+      - ground
+    url: https://avancoscoffee.com/products/highland-espresso-roast-medium-dark-100-arabica
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    brew_methods:
+      - espresso
+  - id: muse-1only-craft-blend-wash-processed
+    name: MUSE - 1'ONLY - CRAFT BLEND -WASH PROCESSED
+    forms:
+      - whole_bean
+    url: https://avancoscoffee.com/products/muse-1only-craft-blend-wash-processed
+    retrieved: 2027-01-01
+    process: washed
+    blend: true
+  - id: prodigy-1only-dark-roast
+    name: PRODIGY - 1'ONLY - Dark Roast
+    forms:
+      - whole_bean
+    url: https://avancoscoffee.com/products/prodigy-1only-dark-roast
+    retrieved: 2027-01-01
+    roast_level: dark
+  - id: pride-1only-medium-roast
+    name: PRIDE - 1'ONLY - Medium Roast
+    forms:
+      - whole_bean
+    url: https://avancoscoffee.com/products/pride-1only-medium-roast
+    retrieved: 2027-01-01
+    roast_level: medium

@@ -1,0 +1,172 @@
+id: agastya-coffee
+name: Agastya Coffee
+country: IN
+city: Madikeri
+website: https://www.agastyacoffee.com
+verified: false
+sources:
+  - url: https://www.agastyacoffee.com
+    retrieved: 2027-01-01
+    note: Entered by hand from the roaster's own product pages; not yet checked by a second person.
+beans:
+  - id: modur-estate
+    name: Modur Estate
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.agastyacoffee.com/product-page/modur-estate-mysore-nuggets
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    process: washed
+    altitude_m:
+      min: 1000
+      max: 1000
+    flavor_notes:
+      - orange
+      - brown-sugar
+      - dark-chocolate
+      - jasmine
+    roaster_notes: Coorg mandarin, cane sugar, dark chocolate, jasmine aroma
+  - id: robusta-anaerobic-fermentation
+    name: Robusta Anaerobic Fermentation
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.agastyacoffee.com/product-page/robusta-anaerobic-naturals-200-gms
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    process: natural
+    origins:
+      - country: IN
+        region: Hatti, Kodagu
+        producer: Sri Krishna Estate
+    varieties:
+      - robusta
+    altitude_m:
+      min: 850
+      max: 850
+    flavor_notes:
+      - dried-fruit
+      - apple
+    roaster_notes: dried fruits and green Apple
+  - id: orange-infused-dark-honey-arabica
+    name: Orange Infused Dark Honey Arabica
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.agastyacoffee.com/product-page/orange-infused-dark-honey-arabica-200-gms
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: experimental
+    varieties:
+      - sln-795
+    altitude_m:
+      min: 1100
+      max: 1100
+    flavor_notes:
+      - orange
+      - citrus-fruit
+      - berry
+      - fruity
+    roaster_notes: pronounced orange, citrus rind, berries and candied fruit notes
+  - id: excelsa-coffea-liberica
+    name: Excelsa (Coffea Liberica)
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.agastyacoffee.com/product-page/excelsa-coffea-liberica
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: natural
+    origins:
+      - country: IN
+        region: Coorg
+    varieties:
+      - excelsa
+    altitude_m:
+      min: 1000
+      max: 1000
+    flavor_notes:
+      - fruity
+      - other-fruit
+    roaster_notes: Fruity (with tropical notes like Jackfruit, mango)
+  - id: peaberry-arabica
+    name: Peaberry Arabica
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.agastyacoffee.com/product-page/peaberry-arabica
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    process: washed
+    origins:
+      - country: IN
+        region: Coorg
+    altitude_m:
+      min: 1000
+      max: 1000
+    flavor_notes:
+      - citrus-fruit
+      - chocolate
+      - caramelized
+      - floral
+    roaster_notes: Bright Citrus Acidity, Milk Chocolate, Caramel with Floral aroma
+  - id: sandalkad-estate
+    name: Sandalkad - Natural Shade Dry
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.agastyacoffee.com/product-page/sandalkad-estate
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: natural
+    altitude_m:
+      min: 1170
+      max: 1170
+    flavor_notes:
+      - prune
+      - raisin
+      - berry
+      - woody
+    roaster_notes: Prunes, Dark Raisin, Mixed Berries, Lingering Notes Of Gauva & Cedar
+  - id: palace-field-estate
+    name: Palace Field Estate
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.agastyacoffee.com/product-page/palace-field-estate
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: washed
+    varieties:
+      - chandragiri
+    altitude_m:
+      min: 1000
+      max: 1000
+    flavor_notes:
+      - spices
+      - chocolate
+    roaster_notes: Spice like intense dry aroma, slight chocolaty at break
+  - id: arecad-estate
+    name: Arecad Estate (Honey Processed)
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.agastyacoffee.com/product-page/arecad-estate
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: honey
+    origins:
+      - country: IN
+        region: Kodagu
+    varieties:
+      - chandragiri
+      - sln-795
+    altitude_m:
+      min: 1000
+      max: 1000
+    flavor_notes:
+      - floral
+      - honey
+      - orange
+    roaster_notes: Intense floral & honey dry aroma, juicy sweet mandarin

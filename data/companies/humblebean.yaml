@@ -1,0 +1,67 @@
+id: humblebean
+name: HumbleBean
+country: IN
+website: https://www.humblebean.com
+verified: false
+sources:
+  - url: https://www.humblebean.com
+    retrieved: 2027-01-01
+    note: Entered by hand from the roaster's own product pages; not yet checked by a second person.
+beans:
+  - id: house-blend-medium-roast
+    name: House Blend - Medium Roast
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.humblebean.com/product-page/house-blend-medium-roast
+    retrieved: 2027-01-01
+    roast_level: medium
+    blend: true
+    origins:
+      - country: IN
+        region: Coorg
+    altitude_m:
+      min: 1000
+      max: 1200
+    flavor_notes:
+      - nutty
+      - dark-chocolate
+    roaster_notes: Nutty, dark chocolate notes with a balanced body
+  - id: coorg-washed-whiskey-barrel-aged
+    name: Coorg, Washed Whiskey Barrel Aged
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.humblebean.com/product-page/coorg-washed-whiskey-barrel-aged-100-arabica
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: experimental
+    origins:
+      - country: IN
+        region: Coorg, Karnataka
+    flavor_notes:
+      - fruity
+      - vanilla
+      - woody
+      - spices
+    roaster_notes: Bright fruit, vanilla, toasted oak, spice, boozy warmth
+  - id: coorg-naturals-liberica
+    name: Coorg, Naturals (Liberica)
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.humblebean.com/product-page/coorg-naturals-100-liberica
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: natural
+    origins:
+      - country: IN
+        region: Coorg, Karnataka
+    varieties:
+      - liberica
+    flavor_notes:
+      - other-fruit
+      - raisin
+      - woody
+      - nutty
+    roaster_notes: Plum, Raisin, Cedar, Roasted nut

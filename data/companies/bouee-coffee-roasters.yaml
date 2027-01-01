@@ -1,0 +1,148 @@
+id: bouee-coffee-roasters
+name: Bouée Coffee Roasters
+country: IN
+city: Surat
+website: https://boueecoffeeroasters.com
+verified: false
+sources:
+  - url: https://boueecoffeeroasters.com
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: untitled-oct16-13-32
+    name: Inoculated Naturals
+    forms:
+      - whole_bean
+      - ground
+    url: https://boueecoffeeroasters.com/products/untitled-oct16_13-32
+    retrieved: 2027-01-01
+    roast_level: light
+    process: experimental
+    varieties:
+      - catuai
+    altitude_m:
+      min: 1091
+      max: 1091
+    flavor_notes:
+      - raisin
+      - nutty
+      - cocoa
+      - berry
+      - winey
+    roaster_notes: Raisin tart, nutty cacao, Indian gooseberry, winey
+    profile:
+      body: 2
+  - id: pichia-yeast-anaerobic-naturals
+    name: Pichia Yeast Anaerobic Naturals
+    forms:
+      - whole_bean
+      - ground
+    url: https://boueecoffeeroasters.com/products/pichia-yeast-anaerobic-naturals
+    retrieved: 2027-01-01
+    process: experimental
+    origins:
+      - country: IN
+        producer: Amikulavi Estate
+    varieties:
+      - sln-795
+      - sln-9
+    altitude_m:
+      min: 1091
+      max: 1091
+    flavor_notes:
+      - berry
+      - other-fruit
+      - dried-fruit
+    roaster_notes: Exotic berries, ripe mango, jammy black dates
+    profile:
+      body: 2
+  - id: gold-barrel
+    name: Gold Barrel
+    forms:
+      - whole_bean
+      - ground
+    url: https://boueecoffeeroasters.com/products/gold-barrel
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: experimental
+    varieties:
+      - catuai
+    altitude_m:
+      min: 1250
+      max: 1250
+    flavor_notes:
+      - vanilla
+      - whiskey
+      - woody
+    roaster_notes: Vanilla, whiskey-aged oak, velvet finish
+  - id: wine-barrel-aged
+    name: Wine Barrel Aged
+    forms:
+      - whole_bean
+      - ground
+    url: https://boueecoffeeroasters.com/products/wine-barrel-aged
+    retrieved: 2027-01-01
+    roast_level: light
+    process: experimental
+    varieties:
+      - sln-9
+    altitude_m:
+      min: 1268
+      max: 1268
+    flavor_notes:
+      - winey
+      - apple
+      - clove
+    roaster_notes: Red wine, green apple, clove
+  - id: ratnagiri-mosto-washed
+    name: Ratnagiri Mosto Washed
+    forms:
+      - whole_bean
+      - ground
+    url: https://boueecoffeeroasters.com/products/ratnagiri-mosto-washed
+    retrieved: 2027-01-01
+    process: washed
+    flavor_notes:
+      - citrus-fruit
+      - honey
+      - overall-sweet
+      - other-fruit
+    brew_methods:
+      - espresso
+      - aeropress
+  - id: dark-room-rose
+    name: Dark room (rose)
+    forms:
+      - whole_bean
+      - ground
+    url: https://boueecoffeeroasters.com/products/dark-room-rose
+    retrieved: 2027-01-01
+    roast_level: dark
+    flavor_notes:
+      - rose
+      - apple
+      - raspberry
+    roaster_notes: rose,green apple and raspberry, finishing with a bold, assertive character that demands respect
+  - id: rum-barrel-aged
+    name: Rum Barrel aged
+    forms:
+      - whole_bean
+      - ground
+    url: https://boueecoffeeroasters.com/products/rum-barrel-aged
+    retrieved: 2027-01-01
+    roast_level: light
+    process: experimental
+    roaster_notes: CAKE PLUM, RUM, HICKORY WOOD
+  - id: ratnagiri-bouee-house-blend
+    name: Ratnagiri bouee house blend
+    forms:
+      - whole_bean
+      - ground
+    url: https://boueecoffeeroasters.com/products/ratnagiri-bouee-house-blend
+    retrieved: 2027-01-01
+    blend: true
+    flavor_notes:
+      - malt
+    roaster_notes: roasted malt that awakens the palate
+    brew_methods:
+      - espresso

@@ -1,0 +1,100 @@
+id: handcrafted-coffee
+name: Handcrafted Cafe & Roastery
+country: IN
+city: Bhopal
+website: https://www.cafehandcrafted.com
+verified: false
+sources:
+  - url: https://www.cafehandcrafted.com
+    retrieved: 2027-01-01
+    note: Entered by hand from the roaster's own product pages; not yet checked by a second person.
+beans:
+  - id: baarbara-frozen-cherry
+    name: Baarbara Frozen Cherry
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.cafehandcrafted.com/product-page/baarbara-frozen-cherry
+    retrieved: 2027-01-01
+    process: experimental
+    flavor_notes:
+      - berry
+      - winey
+      - honey
+    roaster_notes: dried berries, red wine tannins and syrupy honey like mouthfeel
+  - id: bison-valley-estate
+    name: Bison Valley Estate
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.cafehandcrafted.com/product-page/bison-valley-estate
+    retrieved: 2027-01-01
+    flavor_notes:
+      - caramelized
+      - chocolate
+      - other-fruit
+      - honey
+    roaster_notes: Jam Biscuits, Caramel, Chocolate; aromas of Stone Fruits, Honey
+  - id: gemblary-anaerobic-naturals
+    name: Gemblary Anaerobic Naturals
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.cafehandcrafted.com/product-page/gemblary-estate
+    retrieved: 2027-01-01
+    process: anaerobic-natural
+    flavor_notes:
+      - winey
+      - caramelized
+      - berry
+      - raisin
+    roaster_notes: Winey, Apricots, Caramel; aromas of Black Berries, Raisins
+  - id: salawara-anaerobic-naturals
+    name: Salawara Anaerobic Naturals
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.cafehandcrafted.com/product-page/salawara-estate
+    retrieved: 2027-01-01
+    process: anaerobic-natural
+    flavor_notes:
+      - other-fruit
+      - apple
+      - winey
+      - honey
+      - nutty
+    roaster_notes: Plums, Green Apples; aromas of Aged Wine, Raw Honey, Toasted Nuts
+  - id: ratnagiri-estate-yeast-natural
+    name: Ratnagiri Estate Yeast Natural
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.cafehandcrafted.com/product-page/ratnagiri-estate-yeast-natural
+    retrieved: 2027-01-01
+    process: experimental
+    flavor_notes:
+      - nutty
+      - caramelized
+    roaster_notes: nutty taste with a hint of caramel like sweetness
+  - id: liquid-luck
+    name: Liquid Luck
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.cafehandcrafted.com/product-page/liquid-luck
+    retrieved: 2027-01-01
+    blend: true
+    flavor_notes:
+      - chocolate
+      - nutty
+    roaster_notes: bold, chocolatey and nutty
+  - id: orchardale-estate
+    name: Orchardale Estate
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.cafehandcrafted.com/product-page/orchardale-estate
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+        region: Yercaud, Tamil Nadu

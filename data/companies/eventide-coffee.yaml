@@ -1,0 +1,43 @@
+id: eventide-coffee
+name: Eventide Coffee
+country: IN
+city: Chennai
+website: https://eventidecoffee.com
+verified: false
+sources:
+  - url: https://eventidecoffee.com
+    retrieved: 2027-01-01
+    note: "Collected automatically from the shop's Shopify product feed; not yet checked by a person. The site has a page that may list cafes: https://eventidecoffee.com/pages/cafe-near-ecr-chennai"
+beans:
+  - id: featherlight
+    name: Featherlight
+    forms:
+      - whole_bean
+      - ground
+    url: https://eventidecoffee.com/products/featherlight
+    retrieved: 2027-01-01
+    roast_level: omni
+  - id: clementine
+    name: Clementine
+    forms:
+      - whole_bean
+      - ground
+    url: https://eventidecoffee.com/products/clementine
+    retrieved: 2027-01-01
+    roast_level: omni
+  - id: bloom-jasmine-coffee
+    name: Bloom [Jasmine Coffee]
+    forms:
+      - whole_bean
+      - ground
+    url: https://eventidecoffee.com/products/bloom-jasmine-coffee
+    retrieved: 2027-01-01
+    roast_level: omni
+  - id: mundane-routine
+    name: Mundane Routine
+    forms:
+      - whole_bean
+      - ground
+    url: https://eventidecoffee.com/products/mundane-routine
+    retrieved: 2027-01-01
+    roast_level: omni

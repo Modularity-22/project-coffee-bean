@@ -1,0 +1,151 @@
+id: coffeego
+name: CoffeeGo
+country: IN
+website: https://coffeego.in
+verified: false
+sources:
+  - url: https://coffeego.in
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: 60-arabica-40-robusta-coffeego-chikmagalur-coffee-100-pure-c
+    name: 60% Arabica - 40% Robusta, CoffeeGo - Chikmagalur Coffee (100% Pure Coffee)
+    forms:
+      - whole_bean
+      - ground
+    url: https://coffeego.in/products/60-arabica-40-robusta-coffeego-chikmagalur-coffee-100-pure-coffee
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+    varieties:
+      - robusta
+    flavor_notes:
+      - nutty
+      - floral
+      - chocolate
+    profile:
+      body: 2
+    brew_methods:
+      - south-indian-filter
+      - french-press
+  - id: 50-arabica-50-robusta-coffeego-chikmagalur-coffee-100-pure-c
+    name: 50% Arabica - 50% Robusta, CoffeeGo - Chikmagalur Coffee (100% Pure Coffee)
+    forms:
+      - whole_bean
+      - ground
+    url: https://coffeego.in/products/50-arabica-50-robusta-coffeego-chikmagalur-coffee-100-pure-coffee
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+    varieties:
+      - robusta
+    flavor_notes:
+      - nutty
+      - floral
+      - chocolate
+    profile:
+      body: 2
+    brew_methods:
+      - south-indian-filter
+      - french-press
+  - id: 70-arabica-30-robusta-coffeego-chikmagalur-coffee-100-pure-c
+    name: 70% Arabica | 30% Robusta, CoffeeGo - Chikmagalur Coffee (100% Pure Coffee)
+    forms:
+      - whole_bean
+      - ground
+    url: https://coffeego.in/products/70-arabica-30-robusta-coffeego-chikmagalur-coffee-100-pure-coffee
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+    varieties:
+      - robusta
+    flavor_notes:
+      - nutty
+      - floral
+      - chocolate
+    profile:
+      body: 2
+    brew_methods:
+      - south-indian-filter
+      - french-press
+  - id: 80-arabica-20-robusta-coffeego-chikmagalur-coffee-100-pure-c
+    name: 80% Arabica | 20% Robusta, CoffeeGo - Chikmagalur Coffee (100% Pure Coffee)
+    forms:
+      - whole_bean
+      - ground
+    url: https://coffeego.in/products/80-arabica-20-robusta-coffeego-chikmagalur-coffee-100-pure-coffee
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+    varieties:
+      - robusta
+    flavor_notes:
+      - nutty
+      - floral
+      - chocolate
+    profile:
+      body: 2
+    brew_methods:
+      - south-indian-filter
+      - french-press
+  - id: chikmagalur-blend-premium-filter-coffee
+    name: CHIKMAGALUR BLEND, Premium Filter Coffee | CoffeeGo Chikmagalur Coffee
+    forms:
+      - ground
+    url: https://coffeego.in/products/chikmagalur-blend-premium-filter-coffee
+    retrieved: 2027-01-01
+    blend: true
+    origins:
+      - country: IN
+    flavor_notes:
+      - fruity
+      - caramelized
+      - chocolate
+    brew_methods:
+      - south-indian-filter
+      - moka-pot
+      - french-press
+  - id: peaberry-roasted-coffee-beans-chikmagalur-coffee
+    name: PeaBerry Roasted Coffee Beans - Chikmagalur Coffee
+    forms:
+      - whole_bean
+    url: https://coffeego.in/products/peaberry-roasted-coffee-beans-chikmagalur-coffee
+    retrieved: 2027-01-01
+    roast_level: medium
+    origins:
+      - country: IN
+    flavor_notes:
+      - overall-sweet
+    brew_methods:
+      - south-indian-filter
+      - espresso
+  - id: once-upon-a-farm-mylemoney-single-origin-coffee-powder
+    name: ONCE Upon A Farm Mylemoney Single Origin Coffee Powder
+    forms:
+      - whole_bean
+      - ground
+    url: https://coffeego.in/products/once-upon-a-farm-mylemoney-single-origin-coffee-powder
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+        region: Mylemoney, Chikmagalur
+    altitude_m:
+      min: 1220
+      max: 1220
+    flavor_notes:
+      - nutty
+      - cinnamon
+  - id: 100-arabica-dark-roasted-coffee-beans
+    name: 100% Arabica Dark Roasted Coffee Beans
+    forms:
+      - whole_bean
+    url: https://coffeego.in/products/100-arabica-dark-roasted-coffee-beans
+    retrieved: 2027-01-01
+    roast_level: dark
+    flavor_notes:
+      - dark-chocolate
+      - caramelized
+    roaster_notes: dark chocolate, caramel, and a hint of smokiness
+    brew_methods:
+      - south-indian-filter
+      - espresso
