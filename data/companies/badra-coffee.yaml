@@ -1,0 +1,202 @@
+id: badra-coffee
+name: Badra Coffee
+country: IN
+website: https://badracoffee.com
+verified: false
+sources:
+  - url: https://badracoffee.com
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: elephant-hill-reserve
+    name: Elephant Hill Reserve
+    forms:
+      - whole_bean
+      - ground
+    url: https://badracoffee.com/products/elephant-hill-reserve
+    retrieved: 2027-01-01
+    roast_level: medium
+    flavor_notes:
+      - dark-chocolate
+      - caramelized
+      - citrus-fruit
+      - honey
+      - nutty
+    roaster_notes: Dark chocolate, caramel, citrus, honey, roasted nuts
+    profile:
+      body: 2
+    brew_methods:
+      - espresso
+      - moka-pot
+      - french-press
+      - aeropress
+      - pour-over
+  - id: liberica-berry-reserve
+    name: Liberica Berry Reserve
+    forms:
+      - whole_bean
+      - ground
+    url: https://badracoffee.com/products/liberica-berry-reserve
+    retrieved: 2027-01-01
+    roast_level: medium
+    varieties:
+      - liberica
+    flavor_notes:
+      - berry
+      - dried-fruit
+      - brown-spice
+      - anise
+    roaster_notes: Sweet Berry | Dried Fruit | Brown Spice | Star Anise
+    profile:
+      body: 2
+  - id: agave-barrel-reserve
+    name: Agave Barrel Reserve
+    forms:
+      - whole_bean
+      - ground
+    url: https://badracoffee.com/products/agave-barrel-reserve
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: experimental
+    flavor_notes:
+      - overall-sweet
+      - caramelized
+      - vanilla
+      - woody
+    roaster_notes: Agave Sweetness | Caramel | Vanilla | Oak
+  - id: temple-mountain
+    name: Temple Mountain
+    forms:
+      - whole_bean
+      - ground
+    url: https://badracoffee.com/products/temple-mountain
+    retrieved: 2027-01-01
+    roast_level: medium
+    altitude_m:
+      min: 1097
+      max: 1433
+    flavor_notes:
+      - overall-sweet
+      - vanilla
+      - caramelized
+      - jasmine
+      - cinnamon
+    roaster_notes: Sweet and mellow aromatics of Vanilla, Caramel, Jasmine, Cinnamon
+    brew_methods:
+      - espresso
+      - moka-pot
+      - french-press
+      - aeropress
+      - pour-over
+  - id: kaapi-nirvana
+    name: Kaapi Nirvana
+    forms:
+      - whole_bean
+      - ground
+    url: https://badracoffee.com/products/kaapi-nirvana
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    flavor_notes:
+      - other-fruit
+      - floral
+      - almond
+      - vanilla
+      - honey
+    roaster_notes: Plum, Elderflower, Almond, Vanilla, Honey
+    brew_methods:
+      - espresso
+      - moka-pot
+      - french-press
+      - aeropress
+      - pour-over
+  - id: mocha
+    name: Mocha Magic
+    forms:
+      - whole_bean
+      - ground
+    url: https://badracoffee.com/products/mocha
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    flavor_notes:
+      - dark-chocolate
+      - nutty
+      - hazelnut
+      - orange
+    roaster_notes: Dark chocolate, roasted nuts, praline, tangerine
+    brew_methods:
+      - espresso
+      - moka-pot
+      - french-press
+      - aeropress
+      - pour-over
+  - id: cascara
+    name: Crimson Trail- Coffee Cherry Infusion
+    forms:
+      - whole_bean
+    url: https://badracoffee.com/products/cascara
+    retrieved: 2027-01-01
+    process: experimental
+    flavor_notes:
+      - cherry
+      - raisin
+      - dried-fruit
+      - floral
+    roaster_notes: dried cherry, raisins, dates, and subtle floral notes like hibiscus, complemented by a mild tartness
+  - id: misty-heights
+    name: Misty Heights
+    forms:
+      - whole_bean
+      - ground
+    url: https://badracoffee.com/products/misty-heights
+    retrieved: 2027-01-01
+    roast_level: medium
+    flavor_notes:
+      - other-fruit
+      - orange
+      - honey
+      - vanilla
+    roaster_notes: Delicate & fragrant flavors of Apricot, Orange, Blossom, Honey, Vanilla
+    brew_methods:
+      - espresso
+      - moka-pot
+      - french-press
+      - aeropress
+      - pour-over
+  - id: ethiopian-agaro-reserve
+    name: Ethiopian Agaro Reserve
+    forms:
+      - whole_bean
+      - ground
+    url: https://badracoffee.com/products/ethiopian-agaro-reserve
+    retrieved: 2027-01-01
+    roast_level: medium
+    flavor_notes:
+      - orange
+      - caramelized
+      - dried-fruit
+    roaster_notes: Orange Zest | Caramel | Dried Fruit
+    brew_methods:
+      - espresso
+      - moka-pot
+      - french-press
+      - aeropress
+      - pour-over
+  - id: obsidian-reserve-microlot
+    name: Obsidian Reserve (Microlot)
+    forms:
+      - whole_bean
+      - ground
+    url: https://badracoffee.com/products/obsidian-reserve-microlot
+    retrieved: 2027-01-01
+    roast_level: medium
+    flavor_notes:
+      - dried-fruit
+      - cocoa
+      - brown-sugar
+    roaster_notes: Dates, Cocoa, Brown Sugar
+    brew_methods:
+      - espresso
+      - moka-pot
+      - french-press
+      - aeropress
+      - pour-over

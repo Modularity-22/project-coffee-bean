@@ -1,0 +1,51 @@
+id: ko-ho-coffee
+name: Ko Ho Coffee Co
+country: IN
+website: https://kohocoffee.co.in
+verified: false
+sources:
+  - url: https://kohocoffee.co.in
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's WooCommerce product feed; not yet checked by a person.
+beans:
+  - id: kodagu-robusta-anaerobic-naturals
+    name: Kodagu, Robusta Anaerobic Naturals
+    forms:
+      - whole_bean
+      - ground
+    url: https://kohocoffee.co.in/product/kodagu-robusta-anaerobic-naturals/
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: anaerobic-natural
+    origins:
+      - country: IN
+    varieties:
+      - robusta
+    flavor_notes:
+      - other-fruit
+      - berry
+    roaster_notes: ripe tropical fruits and berries with a lingering finish
+  - id: koraput-naturals
+    name: Koraput - Naturals
+    forms:
+      - whole_bean
+      - ground
+    url: https://kohocoffee.co.in/product/koraput-naturals/
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: natural
+    origins:
+      - country: IN
+  - id: kodagu-robusta-naturals
+    name: Kodagu, Robusta Naturals
+    forms:
+      - whole_bean
+      - ground
+    url: https://kohocoffee.co.in/product/kodagu-robusta-naturals/
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: natural
+    origins:
+      - country: IN
+    varieties:
+      - robusta

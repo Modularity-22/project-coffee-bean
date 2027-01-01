@@ -1,0 +1,105 @@
+id: kaivo
+name: KAIVO
+country: IN
+website: https://www.kaivo.in
+verified: false
+sources:
+  - url: https://www.kaivo.in
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: the-daily-swing-whole-beans
+    name: The Daily Swing
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.kaivo.in/products/the-daily-swing-whole-beans
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: mixed
+    flavor_notes:
+      - hazelnut
+      - chocolate
+      - nutmeg
+    roaster_notes: hazelnut, milk chocolate and nutmeg
+    profile:
+      body: 2
+      acidity: 1
+  - id: the-roar-whole-beans
+    name: The Roar
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.kaivo.in/products/the-roar-whole-beans
+    retrieved: 2027-01-01
+    process: washed
+    flavor_notes:
+      - dark-chocolate
+      - nutty
+      - cocoa
+      - caramelized
+    roaster_notes: dark chocolate, roasted nuts, cocoa and caramelised sugar
+    profile:
+      acidity: 1
+      body: 4
+  - id: the-wildcard-whole-beans
+    name: The Wildcard
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.kaivo.in/products/the-wildcard-whole-beans
+    retrieved: 2027-01-01
+    roast_level: light
+    process: anaerobic-natural
+    flavor_notes:
+      - orange
+      - other-fruit
+      - pomegranate
+    roaster_notes: tangerine, passion fruit and pomegranate
+    profile:
+      body: 1
+    brew_methods:
+      - aeropress
+      - pour-over
+      - siphon
+  - id: the-slow-charge-whole-beans
+    name: The Slow Charge
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.kaivo.in/products/the-slow-charge-whole-beans
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: washed
+    flavor_notes:
+      - chocolate
+      - caramelized
+      - almond
+    roaster_notes: milk chocolate, caramel and toasted almonds
+    profile:
+      acidity: 3
+    brew_methods:
+      - cold-brew
+      - espresso
+      - moka-pot
+      - french-press
+      - aeropress
+  - id: the-leap-whole-beans
+    name: The Leap
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.kaivo.in/products/the-leap-whole-beans
+    retrieved: 2027-01-01
+    process: experimental
+    flavor_notes:
+      - grapefruit
+      - berry
+      - peach
+      - other-fruit
+    roaster_notes: grapefruit, mulberry, peach and stone fruits
+    profile:
+      acidity: 4
+    brew_methods:
+      - aeropress
+      - pour-over

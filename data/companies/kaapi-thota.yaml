@@ -1,0 +1,65 @@
+id: kaapi-thota
+name: Kaapi Thota
+country: IN
+website: https://kaapithota.com
+verified: false
+sources:
+  - url: https://kaapithota.com
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: kogile-filter-coffee-blend-with-100-coffee-beans-chikmagalur
+    name: Kogile - Filter Coffee Powder with 100% Coffee - Chikmagalur
+    forms:
+      - ground
+    url: https://kaapithota.com/products/kogile-filter-coffee-blend-with-100-coffee-beans-chikmagalur
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    process: washed
+    origins:
+      - country: IN
+        region: Chikmagalur
+    brew_methods:
+      - south-indian-filter
+      - moka-pot
+      - batch-brew
+  - id: gubbacchi-filter-coffee-with-chicory-80-20-blend-chikmagalur
+    name: Gubbacchi - Filter Coffee with Chicory - 80:20 Blend - Chikmagalur Coffee
+    forms:
+      - ground
+    url: https://kaapithota.com/products/gubbacchi-filter-coffee-with-chicory-80-20-blend-chikmagalur-coffee
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    process: washed
+    blend: true
+    origins:
+      - country: IN
+        region: Chikmagalur
+    altitude_m:
+      min: 1250
+      max: 1250
+    brew_methods:
+      - south-indian-filter
+      - moka-pot
+      - batch-brew
+  - id: navilu-100-arabica-coffee-beans-jagtahalli-estate-chikmagalu
+    name: Navilu - 100% Arabica Coffee Beans - Jagtahalli Estate, Chikmagalur
+    forms:
+      - whole_bean
+      - ground
+    url: https://kaapithota.com/products/navilu-100-arabica-coffee-beans-jagtahalli-estate-chikmagalur
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    process: washed
+    origins:
+      - country: IN
+        region: Jagtahalli Estate, Chikmagalur
+        producer: Jagtahalli Estate
+    serve: either
+    brew_methods:
+      - south-indian-filter
+      - moka-pot
+      - french-press
+      - aeropress
+      - pour-over
+      - batch-brew

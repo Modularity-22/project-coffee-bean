@@ -1,0 +1,204 @@
+id: monsoon-coffee-co
+name: Monsoon Coffee Co.
+country: IN
+website: https://monsooncoffee.co
+verified: false
+sources:
+  - url: https://monsooncoffee.co
+    retrieved: 2027-01-01
+    note: Entered by hand from the roaster's own product pages; not yet checked by a second person.
+beans:
+  - id: daily-driver
+    name: Daily Driver
+    forms:
+      - whole_bean
+      - ground
+    url: https://monsooncoffee.co/collection/daily-driver
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    process: anaerobic-natural
+    origins:
+      - country: IN
+        region: Coorg
+        producer: Bollamudi Estate
+    flavor_notes:
+      - apple
+      - winey
+      - molasses
+      - dried-fruit
+    roaster_notes: apple, wine, molasses and dates
+  - id: excelsa
+    name: Excelsa
+    forms:
+      - whole_bean
+      - ground
+    url: https://monsooncoffee.co/collection/excelsa
+    retrieved: 2027-01-01
+    roast_level: light
+    process: anaerobic-natural
+    origins:
+      - country: IN
+        region: Kodagu, Karnataka
+        producer: Bollamudi Estate
+    varieties:
+      - excelsa
+    altitude_m:
+      min: 1400
+      max: 1400
+    flavor_notes:
+      - winey
+      - dried-fruit
+      - strawberry
+    roaster_notes: fermented fruits, rich red wine, dates, strawberries
+  - id: sproberries
+    name: Sproberries
+    forms:
+      - whole_bean
+      - ground
+    url: https://monsooncoffee.co/collection/sproberries
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    process: experimental
+    origins:
+      - country: IN
+        region: Kodagu, Karnataka
+        producer: Bollamudi Estate
+    varieties:
+      - excelsa
+    altitude_m:
+      min: 1400
+      max: 1400
+    flavor_notes:
+      - strawberry
+      - coconut
+    roaster_notes: fresh strawberry, coconut water, clean sugar finish
+  - id: catimor
+    name: Catimor
+    forms:
+      - whole_bean
+      - ground
+    url: https://monsooncoffee.co/collection/catimor
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    process: anaerobic-natural
+    varieties:
+      - catimor
+      - chandragiri
+      - sln-9
+    flavor_notes:
+      - strawberry
+      - coconut
+      - other-fruit
+      - floral
+    roaster_notes: strawberry, fresh coconut, tropical fruits, delicate florals
+  - id: mosaic
+    name: Mosaic
+    forms:
+      - whole_bean
+      - ground
+    url: https://monsooncoffee.co/collection/mosaic
+    retrieved: 2027-01-01
+    roast_level: light
+    process: natural
+    varieties:
+      - chandragiri
+    flavor_notes:
+      - pineapple
+      - fruity
+      - brown-spice
+    roaster_notes: pineapple and mixed fruits, brown spice
+  - id: mango-wine
+    name: Mango Wine
+    forms:
+      - whole_bean
+      - ground
+    url: https://monsooncoffee.co/collection/mango-wine
+    retrieved: 2027-01-01
+    roast_level: light
+    process: natural
+    origins:
+      - country: IN
+        region: Kodagu, Karnataka
+        producer: Mooleh Manay Estate
+    altitude_m:
+      min: 850
+      max: 1000
+    flavor_notes:
+      - other-fruit
+      - black-tea
+    roaster_notes: Juicy mango, verjus, delicate black tea
+  - id: gesha
+    name: Gesha
+    forms:
+      - whole_bean
+    url: https://monsooncoffee.co/collection/gesha
+    retrieved: 2027-01-01
+    roast_level: light
+    origins:
+      - country: ET
+        region: Bench Maji
+    varieties:
+      - gesha
+    altitude_m:
+      min: 2000
+      max: 2000
+    flavor_notes:
+      - other-fruit
+      - blueberry
+      - floral
+    roaster_notes: Mango, Blueberry, and Florals
+  - id: marmalade
+    name: Marmalade
+    forms:
+      - whole_bean
+    url: https://monsooncoffee.co/collection/marmalade
+    retrieved: 2027-01-01
+    roast_level: light
+    process: natural
+    origins:
+      - country: CR
+        region: Pérez Zeledón
+    varieties:
+      - caturra
+      - catuai
+    altitude_m:
+      min: 1400
+      max: 1700
+    flavor_notes:
+      - citrus-fruit
+      - floral
+      - dried-fruit
+      - berry
+      - chocolate
+    roaster_notes: bright citrus, delicate florals, dried fruits, berries, chocolate
+  - id: jalebi
+    name: Jalebi
+    forms:
+      - whole_bean
+    url: https://monsooncoffee.co/collection/jalebi
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    process: decaf-sugarcane
+    decaf: true
+    origins:
+      - country: CO
+    flavor_notes:
+      - overall-sweet
+      - grape
+    roaster_notes: Indian Sweets, Grapes and gentle sweetness
+  - id: supernaturals
+    name: Supernaturals
+    forms:
+      - whole_bean
+    url: https://monsooncoffee.co/collection/supernaturals
+    retrieved: 2027-01-01
+    roast_level: light
+    process: experimental
+    origins:
+      - country: ET
+        region: Guji
+    flavor_notes:
+      - other-fruit
+      - blueberry
+      - winey
+    roaster_notes: tropical fruits, blueberry, wine-like complexity

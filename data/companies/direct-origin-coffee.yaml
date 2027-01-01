@@ -1,0 +1,127 @@
+id: direct-origin-coffee
+name: Direct Origin Coffee Roasters
+country: IN
+website: https://directorigincoffee.com
+verified: false
+sources:
+  - url: https://directorigincoffee.com
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's WooCommerce product feed; not yet checked by a person.
+beans:
+  - id: mountain-majesty-high-elevation-washed-chikmagalur-coffee-be
+    name: Mountain Majesty - High Elevation Washed Chikmagalur Coffee Bean | Whole Roasted Coffee
+    forms:
+      - whole_bean
+      - ground
+    url: https://directorigincoffee.com/product/mountain-majesty-high-elevation-washed-chikmagalur-coffee-bean-whole-roasted-coffee/
+    retrieved: 2027-01-01
+    process: washed
+    origins:
+      - country: IN
+    altitude_m:
+      min: 1463
+      max: 1463
+    flavor_notes:
+      - chocolate
+      - caramelized
+      - spices
+      - nutty
+      - berry
+      - herb-like
+      - other-fruit
+    roaster_notes: a symphony of chocolate, caramel, and spice, with hints of nutty, berry, lemongrass, and even stone fruit
+  - id: hidden-peak-honey-red-honey-sun-dried-chikmagalur-coffee-bea
+    name: Hidden Peak Honey - Red Honey Sun Dried Chikmagalur Coffee Bean | Whole Roasted Coffee
+    forms:
+      - whole_bean
+      - ground
+    url: https://directorigincoffee.com/product/hidden-peak-honey-red-honey-sun-dried-chikmagalur-coffee-bean-whole-roasted-coffee/
+    retrieved: 2027-01-01
+    process: honey
+    origins:
+      - country: IN
+    flavor_notes:
+      - overall-sweet
+    roaster_notes: a smooth cup with subtle sweetness and a touch of mild bitterness
+  - id: cauvery-kiss-fermented-naturals-coorg-morning-mastery-coffee
+    name: Cauvery Kiss - Fermented Naturals Coorg Morning Mastery Coffee Bean | Whole Roasted Coffee
+    forms:
+      - whole_bean
+      - ground
+    url: https://directorigincoffee.com/product/cauvery-kiss-fermented-naturals-coorg-morning-mastery-coffee-bean-whole-roasted-coffee/
+    retrieved: 2027-01-01
+    process: natural
+    origins:
+      - country: IN
+    altitude_m:
+      min: 1036
+      max: 1036
+    profile:
+      body: 4
+  - id: whiskey-barrel-bonanza-natural-coffee-beans-from-baba-budan
+    name: Whiskey Barrel Bonanza - natural coffee beans from Baba Budan Giri hills and aged in scotch oak wood barels
+    forms:
+      - whole_bean
+      - ground
+    url: https://directorigincoffee.com/product/whiskey-barrel-bonanza-natural-coffee-beans-from-baba-budan-giri-hills-and-aged-in-scotch-oak-wood-barels/
+    retrieved: 2027-01-01
+    process: experimental
+    origins:
+      - country: IN
+  - id: whispering-tiger-roasted-coffee-beans-80-arabica-20-robusta
+    name: Whispering Tiger - Roasted Coffee Beans 80% Arabica 20% Robusta
+    forms:
+      - whole_bean
+      - ground
+    url: https://directorigincoffee.com/product/whispering-tiger-roasted-coffee-beans-80-arabica-20-robusta/
+    retrieved: 2027-01-01
+    varieties:
+      - robusta
+    flavor_notes:
+      - dark-chocolate
+    profile:
+      acidity: 2
+      sweetness: 1
+  - id: coorg-crystal-100-arabica-dark-house-coffee-bean-whole-roast
+    name: Coorg Crystal - 100% Arabica Dark House Coffee Bean | Whole Roasted Coffee
+    forms:
+      - whole_bean
+      - ground
+    url: https://directorigincoffee.com/product/coorg-crystal-100-arabica-dark-house-coffee-bean-whole-roasted-coffee/
+    retrieved: 2027-01-01
+    roast_level: dark
+    origins:
+      - country: IN
+  - id: golden-sunrise-roasted-coffee-bean-plantation-grade-aaa-100
+    name: Golden Horizon - Roasted Coffee Bean PLantation grade AAA 100% arabica
+    forms:
+      - whole_bean
+      - ground
+    url: https://directorigincoffee.com/product/golden-sunrise-roasted-coffee-bean-plantation-grade-aaa-100-arabica/
+    retrieved: 2027-01-01
+    flavor_notes:
+      - berry
+    roaster_notes: a smooth, full-bodied cup with a delightful sweetness reminiscent of berries
+    profile:
+      acidity: 1
+  - id: direct-origin-whiskey-barrel-aged-espresso-coffee-premium-ar
+    name: Direct Origin Whiskey Barrel Aged ESPRESSO Coffee – Premium Arabica Coffee, Rich & Smooth 100G
+    forms:
+      - ground
+    url: https://directorigincoffee.com/product/direct-origin-whiskey-barrel-aged-espresso-coffee-premium-arabica-coffee-rich-smooth-100g/
+    retrieved: 2027-01-01
+    process: experimental
+    serve: milk
+    brew_methods:
+      - espresso
+      - moka-pot
+      - french-press
+  - id: direct-origin-coffee-roaster-red-honey-process-coffee
+    name: Direct Origin Coffee Roaster Red Honey Process Coffee
+    forms:
+      - whole_bean
+    url: https://directorigincoffee.com/product/direct-origin-coffee-roaster-red-honey-process-coffee/
+    retrieved: 2027-01-01
+    process: honey
+    brew_methods:
+      - espresso

@@ -1,0 +1,52 @@
+id: namma-coffee
+name: Namma Coffee
+country: IN
+website: https://namma.coffee
+verified: false
+sources:
+  - url: https://namma.coffee
+    retrieved: 2027-01-01
+    note: Entered by hand from the roaster's own product pages; not yet checked by a second person.
+beans:
+  - id: pure-blend
+    name: Pure Blend
+    forms:
+      - ground
+    url: https://namma.coffee/products/pure-blend
+    retrieved: 2027-01-01
+    blend: true
+  - id: rich-blend
+    name: Rich Blend
+    forms:
+      - ground
+    url: https://namma.coffee/products/rich-blend
+    retrieved: 2027-01-01
+    blend: true
+  - id: classic-blend
+    name: Classic Blend
+    forms:
+      - ground
+    url: https://namma.coffee/products/classic-blend
+    retrieved: 2027-01-01
+    blend: true
+  - id: gentle-blend
+    name: Gentle Blend
+    forms:
+      - ground
+    url: https://namma.coffee/products/gentle-blend
+    retrieved: 2027-01-01
+    blend: true
+  - id: chicory-blend
+    name: Chicory Blend
+    forms:
+      - ground
+    url: https://namma.coffee/products/chicory-blend
+    retrieved: 2027-01-01
+    blend: true
+  - id: balanced-blend
+    name: Balanced Blend
+    forms:
+      - ground
+    url: https://namma.coffee/products/balanced-blend
+    retrieved: 2027-01-01
+    blend: true

@@ -1,0 +1,124 @@
+id: zenforest-coffee
+name: Zenforest Coffee Roasters
+country: IN
+website: https://zenforestcoffee.com
+verified: false
+sources:
+  - url: https://zenforestcoffee.com
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's WooCommerce product feed; not yet checked by a person.
+beans:
+  - id: monsoon-malabar-aa
+    name: Monsoon Malabar AA
+    forms:
+      - whole_bean
+      - ground
+    url: https://zenforestcoffee.com/product/monsoon-malabar-aa/
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    process: monsooned
+    flavor_notes:
+      - cocoa
+      - nutty
+      - dried-fruit
+      - malt
+      - musty-earthy
+    roaster_notes: cocoa, nuts, dried fruits, and malt, delivering a smooth, low-acid cup with earthy warmth and a mellow finish
+    profile:
+      acidity: 1
+    brew_methods:
+      - espresso
+      - moka-pot
+      - french-press
+  - id: mathavara-estate
+    name: Mathavara Estate
+    forms:
+      - whole_bean
+      - ground
+    url: https://zenforestcoffee.com/product/mathavara-estate/
+    retrieved: 2027-01-01
+    roast_level: medium
+    flavor_notes:
+      - cocoa
+      - berry
+      - spices
+    roaster_notes: cocoa, ripe berries, and subtle spice, this cup offers a bold yet balanced experience with a smooth, lingering finish
+    profile:
+      body: 4
+    brew_methods:
+      - espresso
+      - moka-pot
+      - french-press
+  - id: black-honey-coffee
+    name: Black Honey
+    forms:
+      - whole_bean
+      - ground
+    url: https://zenforestcoffee.com/product/black-honey-coffee/
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: honey
+    flavor_notes:
+      - fruity
+      - caramelized
+      - chocolate
+    roaster_notes: dark fruit, caramel, and a subtle hint of chocolate, delivering a vibrant and satisfying experience
+    brew_methods:
+      - espresso
+      - french-press
+      - pour-over
+  - id: coorg-highlands
+    name: Coorg Highlands
+    forms:
+      - whole_bean
+      - ground
+    url: https://zenforestcoffee.com/product/coorg-highlands/
+    retrieved: 2027-01-01
+    roast_level: medium
+    blend: true
+    origins:
+      - country: IN
+    roaster_notes: Stone fruits (peach, apricot) tea-like notes
+    brew_methods:
+      - french-press
+      - aeropress
+      - pour-over
+  - id: cappuccino-blend
+    name: Cappuccino Blend
+    forms:
+      - whole_bean
+      - ground
+    url: https://zenforestcoffee.com/product/cappuccino-blend/
+    retrieved: 2027-01-01
+    roast_level: dark
+    blend: true
+    profile:
+      body: 4
+    serve: milk
+    brew_methods:
+      - espresso
+  - id: rose-and-lavender
+    name: Rose and Lavender
+    forms:
+      - whole_bean
+      - ground
+    url: https://zenforestcoffee.com/product/rose-and-lavender/
+    retrieved: 2027-01-01
+    roast_level: light
+    brew_methods:
+      - french-press
+      - aeropress
+      - pour-over
+  - id: cinnamon-fermented-coffee
+    name: Cinnamon Fermented
+    forms:
+      - whole_bean
+      - ground
+    url: https://zenforestcoffee.com/product/cinnamon-fermented-coffee/
+    retrieved: 2027-01-01
+    roast_level: medium
+    roaster_notes: Cinnamon, Clove, Apple
+    brew_methods:
+      - moka-pot
+      - french-press
+      - pour-over

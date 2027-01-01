@@ -1,0 +1,55 @@
+id: stockholm-roasters
+name: Stockholm Roasters Co.
+country: IN
+website: https://stockholmroastersco.co.in
+verified: false
+sources:
+  - url: https://stockholmroastersco.co.in
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: the-safe-bet
+    name: THE SAFE BET / PURE WASHED ARABICA
+    forms:
+      - whole_bean
+    url: https://stockholmroastersco.co.in/products/the-safe-bet
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    process: washed
+    altitude_m:
+      min: 1300
+      max: 1300
+    serve: black
+  - id: the-daily-driver-100-arabica
+    name: The Daily Driver 100% ARABICA – 500g
+    forms:
+      - whole_bean
+    url: https://stockholmroastersco.co.in/products/the-daily-driver-100-arabica
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: mixed
+    altitude_m:
+      min: 1300
+      max: 1600
+    roaster_notes: Caramel
+    brew_methods:
+      - espresso
+      - aeropress
+      - pour-over
+  - id: baarbara-estate-medium-roast
+    name: BAARBARA ESTATE ARABICA WASHED MEDIUM ROAST
+    forms:
+      - whole_bean
+      - ground
+    url: https://stockholmroastersco.co.in/products/baarbara-estate-medium-roast
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: washed
+    altitude_m:
+      min: 1400
+      max: 1400
+    brew_methods:
+      - espresso
+      - french-press
+      - aeropress
+      - pour-over

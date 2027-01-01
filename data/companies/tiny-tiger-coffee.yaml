@@ -1,0 +1,122 @@
+id: tiny-tiger-coffee
+name: Tiny Tiger Coffee
+country: IN
+website: https://www.tinytigercoffee.in
+verified: false
+sources:
+  - url: https://www.tinytigercoffee.in
+    retrieved: 2027-01-01
+    note: "Collected automatically from the shop's Shopify product feed; not yet checked by a person. The site has a page that may list cafes: https://www.tinytigercoffee.in/pages/cafe-program"
+beans:
+  - id: decaffeinated-toasted-almond
+    name: Decaffeinated Toasted Almond
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.tinytigercoffee.in/products/decaffeinated-toasted-almond
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    process: natural
+    decaf: true
+    brew_methods:
+      - cold-brew
+      - french-press
+      - aeropress
+  - id: bright-side
+    name: Bright Side
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.tinytigercoffee.in/products/bright-side
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: washed
+    altitude_m:
+      min: 1200
+      max: 1200
+    brew_methods:
+      - aeropress
+      - french-press
+  - id: side-chick
+    name: Side Chick
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.tinytigercoffee.in/products/side-chick
+    retrieved: 2027-01-01
+    roast_level: dark
+    process: washed
+    altitude_m:
+      min: 1200
+      max: 1200
+    brew_methods:
+      - moka-pot
+      - french-press
+      - aeropress
+  - id: favourite-child
+    name: Favourite Child
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.tinytigercoffee.in/products/favourite-child
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    process: monsooned
+    altitude_m:
+      min: 1200
+      max: 1200
+    brew_methods:
+      - moka-pot
+      - french-press
+      - aeropress
+  - id: frozen-candy
+    name: Frozen Candy
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.tinytigercoffee.in/products/frozen-candy
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: natural
+    altitude_m:
+      min: 1200
+      max: 1200
+    brew_methods:
+      - espresso
+      - french-press
+      - aeropress
+  - id: caramel-espresso
+    name: Caramel Espresso
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.tinytigercoffee.in/products/caramel-espresso
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    process: natural
+    altitude_m:
+      min: 1200
+      max: 1200
+    brew_methods:
+      - cold-brew
+      - espresso
+      - french-press
+      - aeropress
+  - id: toasted-almond
+    name: Toasted Almond
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.tinytigercoffee.in/products/toasted-almond
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    process: washed
+    altitude_m:
+      min: 1200
+      max: 1200
+    roaster_notes: coffee, not just milk
+    brew_methods:
+      - cold-brew
+      - moka-pot
+      - french-press
+      - aeropress

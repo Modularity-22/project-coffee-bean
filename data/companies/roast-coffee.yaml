@@ -1,0 +1,266 @@
+id: roast-coffee
+name: Roast Coffee
+country: IN
+website: https://roastcoffee.in
+verified: false
+sources:
+  - url: https://roastcoffee.in
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: ethiopia-washed
+    name: Ethiopia Washed
+    forms:
+      - whole_bean
+      - ground
+    url: https://roastcoffee.in/products/ethiopia-washed
+    retrieved: 2027-01-01
+    roast_level: light
+    process: washed
+    origins:
+      - country: ET
+        region: Anasora, Guji
+    altitude_m:
+      min: 2350
+      max: 2350
+    flavor_notes:
+      - jasmine
+      - black-tea
+      - pear
+      - floral
+    roaster_notes: Jasmine, Earl Grey, Pear, Orange Blossom
+    brew_methods:
+      - aeropress
+      - pour-over
+  - id: arabica-naturals
+    name: Arabica Naturals
+    forms:
+      - whole_bean
+      - ground
+    url: https://roastcoffee.in/products/arabica-naturals
+    retrieved: 2027-01-01
+    roast_level: light
+    process: natural
+    origins:
+      - country: IN
+        region: Peria Karamalai Estate, Valparai, Tamil Nadu
+        producer: Peria Karamalai Estate
+    varieties:
+      - chandragiri
+    altitude_m:
+      min: 1150
+      max: 1150
+    flavor_notes:
+      - other-fruit
+      - dried-fruit
+      - raisin
+    roaster_notes: Passion Fruit, Dried Fig, Green Raisins
+    serve: black
+    brew_methods:
+      - aeropress
+      - pour-over
+      - espresso
+  - id: new-coffee-fig-reactor
+    name: Ratnagiri Estate | Fig Reactor
+    forms:
+      - whole_bean
+      - ground
+    url: https://roastcoffee.in/products/new-coffee_fig-reactor
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    process: experimental
+    origins:
+      - country: IN
+        region: Ratnagiri Estate, Chikkamagaluru, Karnataka
+        producer: Ratnagiri Estate
+    varieties:
+      - catuai
+    altitude_m:
+      min: 1340
+      max: 1340
+    flavor_notes:
+      - dried-fruit
+      - grape
+      - berry
+    roaster_notes: Dried Fig, Grapes, Mixed Berry
+    serve: black
+    brew_methods:
+      - espresso
+      - aeropress
+      - pour-over
+  - id: new-coffee-lavender-herb
+    name: Sandalkad Estate | Lavender Herb
+    forms:
+      - whole_bean
+      - ground
+    url: https://roastcoffee.in/products/new-coffee_lavender_herb
+    retrieved: 2027-01-01
+    roast_level: light
+    process: natural
+    origins:
+      - country: IN
+        region: Sandalkad Estate, Coorg, Karnataka
+        producer: Sandalkad Estate
+    altitude_m:
+      min: 1170
+      max: 1370
+    flavor_notes:
+      - orange
+      - coconut
+      - floral
+    roaster_notes: Orange, Coconut Bounty, Lavender
+    serve: black
+    brew_methods:
+      - french-press
+      - aeropress
+      - pour-over
+  - id: new-coffee-unakki-washed-arabica
+    name: Unakki Washed Arabica
+    forms:
+      - whole_bean
+      - ground
+    url: https://roastcoffee.in/products/new-coffee_unakki-washed-arabica
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: washed
+    origins:
+      - country: IN
+        region: Unakki Estate, Chikkamagaluru, Karnataka
+        producer: Unakki Estate
+    varieties:
+      - chandragiri
+    altitude_m:
+      min: 1220
+      max: 1220
+    flavor_notes:
+      - almond
+      - brown-sugar
+      - orange
+    roaster_notes: Roasted Almond, Brown Sugar, Orange
+    serve: black
+    brew_methods:
+      - aeropress
+      - pour-over
+      - espresso
+      - french-press
+  - id: ratnagiri-estate-black-current-dark-room
+    name: Ratnagiri Estate | Black Current Dark Room
+    forms:
+      - whole_bean
+    url: https://roastcoffee.in/products/ratnagiri-estate-black-current-dark-room
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    process: experimental
+    origins:
+      - country: IN
+        region: Ratnagiri Estate, Chikkamagaluru, Karnataka
+        producer: Ratnagiri Estate
+    varieties:
+      - sln-9
+    altitude_m:
+      min: 1340
+      max: 1340
+    flavor_notes:
+      - blackberry
+      - berry
+      - raisin
+    roaster_notes: Blackberry, Black Currant, Raisins
+    serve: black
+    brew_methods:
+      - aeropress
+      - pour-over
+  - id: panama-green-tip-geisha
+    name: Panama Green Tip Geisha - 50g
+    forms:
+      - whole_bean
+    url: https://roastcoffee.in/products/panama-green-tip-geisha
+    retrieved: 2027-01-01
+    process: washed
+    origins:
+      - country: PA
+        producer: Finca Lorayne
+    varieties:
+      - gesha
+    altitude_m:
+      min: 1750
+      max: 1750
+    flavor_notes:
+      - orange
+      - peach
+      - grape
+      - floral
+    roaster_notes: Mandarin, Peach, Red Grape, Orange Blossom
+    brew_methods:
+      - aeropress
+      - pour-over
+  - id: ratnagiri-estate-ratnagiri-rose
+    name: Ratnagiri Rose
+    forms:
+      - whole_bean
+      - ground
+    url: https://roastcoffee.in/products/ratnagiri-estate-ratnagiri-rose
+    retrieved: 2027-01-01
+    roast_level: light
+    process: natural
+    origins:
+      - country: IN
+        region: Ratnagiri Estate, Chikkamagaluru, Karnataka
+        producer: Ratnagiri Estate
+    varieties:
+      - sln-9
+    altitude_m:
+      min: 1340
+      max: 1340
+    flavor_notes:
+      - rose
+      - other-fruit
+    roaster_notes: Rose, Litchi
+    serve: black
+    brew_methods:
+      - espresso
+      - aeropress
+      - pour-over
+      - cold-brew
+  - id: melkodige-anaerobic-wine-yeast-coffee
+    name: Melkodige Anaerobic Wine yeast
+    forms:
+      - whole_bean
+      - ground
+    url: https://roastcoffee.in/products/melkodige-anaerobic-wine-yeast-coffee
+    retrieved: 2027-01-01
+    roast_level: light
+    process: experimental
+    origins:
+      - country: IN
+        region: Melkodige Estate, Chikkamagaluru, Karnataka
+        producer: Melkodige Estate
+    varieties:
+      - sln-9
+    altitude_m:
+      min: 1280
+      max: 1280
+    flavor_notes:
+      - berry
+      - other-fruit
+    roaster_notes: gojiberry, balanced by red mulberry sweetness and finishing with a smooth papaya-like roundness
+    brew_methods:
+      - french-press
+      - aeropress
+      - pour-over
+  - id: unakki-washed
+    name: Unakki Washed
+    forms:
+      - whole_bean
+      - ground
+    url: https://roastcoffee.in/products/unakki-washed
+    retrieved: 2027-01-01
+    process: washed
+    flavor_notes:
+      - orange
+      - floral
+      - honey
+      - nutty
+    roaster_notes: zesty mandarin, floral honey, and toasted nuts, resulting in a cup that is smooth, comforting, and vibrant without being overpowering
+    profile:
+      body: 2
+    serve: either

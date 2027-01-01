@@ -1,0 +1,75 @@
+id: kaffenum
+name: Kaffenum
+country: IN
+website: https://www.kaffenumcoffee.com
+verified: false
+sources:
+  - url: https://www.kaffenumcoffee.com
+    retrieved: 2027-01-01
+    note: Entered by hand from the roaster's own product pages; not yet checked by a second person.
+beans:
+  - id: a1-naturals
+    name: A1 Naturals
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.kaffenumcoffee.com/product-page/a1-naturals-250g
+    retrieved: 2027-01-01
+    process: anaerobic-natural
+    origins:
+      - country: IN
+        region: Koraput, Odisha
+        producer: Koraput A-1 Coffee Estate
+    altitude_m:
+      min: 900
+      max: 900
+  - id: hydro-naturals
+    name: Hydro Naturals
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.kaffenumcoffee.com/product-page/hydro-naturals
+    retrieved: 2027-01-01
+    process: anaerobic-natural
+    origins:
+      - country: IN
+        region: Koraput, Odisha
+        producer: Koraput A-1 Coffee Estate
+    altitude_m:
+      min: 900
+      max: 900
+  - id: kanakam
+    name: Kanakam
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.kaffenumcoffee.com/product-page/kanakam-250g
+    retrieved: 2027-01-01
+    process: washed
+    origins:
+      - country: IN
+        region: Araku
+    altitude_m:
+      min: 910
+      max: 1100
+  - id: jangala-ra-dhana
+    name: Jangala Ra Dhana
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.kaffenumcoffee.com/product-page/jangala-ra-dhana-250g
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+        region: Koraput, Odisha
+  - id: dawnspire
+    name: Dawnspire
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.kaffenumcoffee.com/product-page/dawnspire
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+        region: Bababudangiri
+        producer: Udayagiri Estate

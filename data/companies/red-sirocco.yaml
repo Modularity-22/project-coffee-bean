@@ -1,0 +1,130 @@
+id: red-sirocco
+name: Red Sirocco
+country: IN
+website: https://redsirocco.com
+verified: false
+sources:
+  - url: https://redsirocco.com
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's WooCommerce product feed; not yet checked by a person.
+beans:
+  - id: reverie-at-kenya
+    name: Reverie at Kenya
+    forms:
+      - whole_bean
+      - ground
+    url: https://redsirocco.com/product/reverie-at-kenya/
+    retrieved: 2027-01-01
+    origins:
+      - country: KE
+    flavor_notes:
+      - other-fruit
+      - caramelized
+    roaster_notes: mango lassi, creamy malai, and buttery butterscotch sweetness
+  - id: whisky-barrel-aged
+    name: Whisky Barrel Aged
+    forms:
+      - whole_bean
+      - ground
+    url: https://redsirocco.com/product/whisky-barrel-aged/
+    retrieved: 2027-01-01
+    process: experimental
+    flavor_notes:
+      - peach
+      - apple
+      - caramelized
+    roaster_notes: ripe peach, baked apple, and caramelized sweetness, creating a complex and memorable cup
+  - id: coorg-naturals
+    name: Coorg Naturals
+    forms:
+      - whole_bean
+      - ground
+    url: https://redsirocco.com/product/coorg-naturals/
+    retrieved: 2027-01-01
+    process: natural
+    origins:
+      - country: IN
+    profile:
+      body: 2
+  - id: wilderness-of-ngronogoro
+    name: Wilderness of Ngronogoro
+    forms:
+      - whole_bean
+      - ground
+    url: https://redsirocco.com/product/wilderness-of-ngronogoro/
+    retrieved: 2027-01-01
+    flavor_notes:
+      - strawberry
+      - cinnamon
+      - overall-sweet
+    roaster_notes: ripe strawberry, warm cinnamon, and sweet chikoo
+  - id: daybreak-over-nyeri
+    name: Daybreak over Nyeri
+    forms:
+      - whole_bean
+      - ground
+    url: https://redsirocco.com/product/daybreak-over-nyeri/
+    retrieved: 2027-01-01
+    flavor_notes:
+      - berry
+      - brown-sugar
+      - lemon
+    roaster_notes: blackcurrant jam, golden jaggery, and refreshing lemon zest
+  - id: high-tide-at-cauca
+    name: High Tide at Cauca
+    forms:
+      - whole_bean
+      - ground
+    url: https://redsirocco.com/product/high-tide-at-cauca/
+    retrieved: 2027-01-01
+    flavor_notes:
+      - other-fruit
+      - lemon
+      - winey
+    roaster_notes: guava syrup, fresh lemon peel, and a distinctive wine-like complexity
+  - id: sunny-over-hulikere
+    name: Sunny Over Hulikere
+    forms:
+      - whole_bean
+      - ground
+    url: https://redsirocco.com/product/sunny-over-hulikere/
+    retrieved: 2027-01-01
+    flavor_notes:
+      - citrus-fruit
+      - fruity
+      - spices
+    roaster_notes: sun-ripened citrus, orchard fruit preserves, and delicate spice emerge with elegance
+  - id: arakku-valley
+    name: Arakku Valley
+    forms:
+      - whole_bean
+      - ground
+    url: https://redsirocco.com/product/arakku-valley/
+    retrieved: 2027-01-01
+    flavor_notes:
+      - citrus-fruit
+      - vanilla
+    roaster_notes: citrus zest and mellow vanilla undertones, unfolding gently across the palate
+    profile:
+      body: 2
+  - id: deep-linger-of-gujji
+    name: Deep Linger of Guji
+    forms:
+      - whole_bean
+      - ground
+    url: https://redsirocco.com/product/deep-linger-of-gujji/
+    retrieved: 2027-01-01
+    flavor_notes:
+      - winey
+      - dark-chocolate
+    roaster_notes: winey fruits, dark chocolate, and juicy jamun
+  - id: monsoon-malabar
+    name: Monsoon Malabar
+    forms:
+      - whole_bean
+      - ground
+    url: https://redsirocco.com/product/monsoon-malabar/
+    retrieved: 2027-01-01
+    process: monsooned
+    profile:
+      body: 2

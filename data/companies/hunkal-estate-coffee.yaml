@@ -1,0 +1,62 @@
+id: hunkal-estate-coffee
+name: Hunkal Estate Coffee
+country: IN
+website: https://www.hunkalestatecoffee.com
+verified: false
+sources:
+  - url: https://www.hunkalestatecoffee.com
+    retrieved: 2027-01-01
+    note: "Collected automatically from the shop's Shopify product feed; not yet checked by a person. The site has a page that may list cafes: https://www.hunkalestatecoffee.com/pages/bengaluru-cafe-stores"
+beans:
+  - id: aranya-gold-coffee-beans
+    name: Aranya Gold Coffee Beans
+    forms:
+      - whole_bean
+    url: https://www.hunkalestatecoffee.com/products/aranya-gold-coffee-beans
+    retrieved: 2027-01-01
+    flavor_notes:
+      - citrus-fruit
+      - berry
+      - overall-sweet
+    roaster_notes: citrus, berries, and a gentle sweetness unpack on your palate
+    brew_methods:
+      - espresso
+      - french-press
+      - batch-brew
+  - id: tiger-reserve-coffee-beans
+    name: Tiger Reserve Coffee Beans
+    forms:
+      - whole_bean
+    url: https://www.hunkalestatecoffee.com/products/tiger-reserve-coffee-beans
+    retrieved: 2027-01-01
+    flavor_notes:
+      - nutty
+      - cocoa
+    roaster_notes: nuts and cocoa that reflect the wild beauty of the estate
+    brew_methods:
+      - espresso
+      - french-press
+      - batch-brew
+  - id: filter-coffee-dark
+    name: Filter Coffee Dark
+    forms:
+      - ground
+    url: https://www.hunkalestatecoffee.com/products/filter-coffee-dark
+    retrieved: 2027-01-01
+    roast_level: dark
+    brew_methods:
+      - south-indian-filter
+  - id: aranya-gold-pure-ground-coffee
+    name: Aranya Gold - Pure Ground Coffee (Prev. All Day Brew)
+    forms:
+      - ground
+    url: https://www.hunkalestatecoffee.com/products/aranya-gold-pure-ground-coffee
+    retrieved: 2027-01-01
+    flavor_notes:
+      - fruity
+    roaster_notes: fruit, adding complexity to the flavor
+    brew_methods:
+      - south-indian-filter
+      - espresso
+      - pour-over
+      - batch-brew

@@ -1,0 +1,81 @@
+id: mercara-gold-estate
+name: Mercara Gold Estate
+country: IN
+website: https://mercaragoldestate.com
+verified: false
+sources:
+  - url: https://mercaragoldestate.com
+    retrieved: 2027-01-01
+    note: "Collected automatically from the shop's WooCommerce product feed; not yet checked by a person. The site has a page that may list cafes: https://mercaragoldestate.com/chocolate-factory-visit/"
+beans:
+  - id: india-monsooned-malabar
+    name: India Monsooned Malabar Single Origin
+    forms:
+      - whole_bean
+      - ground
+    url: https://mercaragoldestate.com/product/india-monsooned-malabar/
+    retrieved: 2027-01-01
+    process: monsooned
+    origins:
+      - country: IN
+  - id: dark-love-turkish-coffee-blend
+    name: Dark Love Turkish Coffee Blend
+    forms:
+      - ground
+    url: https://mercaragoldestate.com/product/dark-love-turkish-coffee-blend/
+    retrieved: 2027-01-01
+    roast_level: dark
+    blend: true
+  - id: kaveri
+    name: Kaveri Blend
+    forms:
+      - ground
+    url: https://mercaragoldestate.com/product/kaveri/
+    retrieved: 2027-01-01
+    blend: true
+  - id: dakshin
+    name: Dakshin Blend
+    forms:
+      - ground
+    url: https://mercaragoldestate.com/product/dakshin/
+    retrieved: 2027-01-01
+    blend: true
+  - id: cafe-mercara
+    name: Cafe Mercara Blend
+    forms:
+      - ground
+    url: https://mercaragoldestate.com/product/cafe-mercara/
+    retrieved: 2027-01-01
+    blend: true
+  - id: sicilian-gold-balanced
+    name: Sicilian Gold Balanced Blend
+    forms:
+      - whole_bean
+      - ground
+    url: https://mercaragoldestate.com/product/sicilian-gold-balanced/
+    retrieved: 2027-01-01
+    blend: true
+  - id: sicilian-gold-classic-italian
+    name: Sicilian Gold Classic Italian Blend
+    forms:
+      - whole_bean
+      - ground
+    url: https://mercaragoldestate.com/product/sicilian-gold-classic-italian/
+    retrieved: 2027-01-01
+    blend: true
+  - id: after-8
+    name: After 8' Blend
+    forms:
+      - whole_bean
+      - ground
+    url: https://mercaragoldestate.com/product/after-8/
+    retrieved: 2027-01-01
+    blend: true
+  - id: anytime
+    name: Anytime Blend
+    forms:
+      - whole_bean
+      - ground
+    url: https://mercaragoldestate.com/product/anytime/
+    retrieved: 2027-01-01
+    blend: true

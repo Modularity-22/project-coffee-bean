@@ -1,0 +1,92 @@
+id: hill-groove-coffee
+name: Hill Groove Coffee
+country: IN
+website: https://hillgroove.coffee
+verified: false
+sources:
+  - url: https://hillgroove.coffee
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: el-cerro-washed-gesha-colombia
+    name: Washed Gesha
+    forms:
+      - whole_bean
+    url: https://hillgroove.coffee/products/el-cerro-washed-gesha-colombia
+    retrieved: 2027-01-01
+    process: washed
+    varieties:
+      - gesha
+    altitude_m:
+      min: 1950
+      max: 1950
+  - id: la-cedrela-natural-caturra-colombia
+    name: Natural Caturra
+    forms:
+      - whole_bean
+    url: https://hillgroove.coffee/products/la-cedrela-natural-caturra-colombia
+    retrieved: 2027-01-01
+    process: natural
+    varieties:
+      - caturra
+    altitude_m:
+      min: 1700
+      max: 1700
+  - id: bisal-munti-carbonic-maceration-naturals
+    name: Bisal Munti - Carbonic Maceration Naturals
+    forms:
+      - whole_bean
+    url: https://hillgroove.coffee/products/bisal-munti-carbonic-maceration-naturals
+    retrieved: 2027-01-01
+    process: carbonic-maceration
+  - id: the-cosmik-funk-ammikulavi-estate-120-hrs-anaerobic-naturals
+    name: The Cosmik Funk - Ammikulavi Estate (120 hrs Anaerobic Naturals)
+    forms:
+      - whole_bean
+    url: https://hillgroove.coffee/products/the-cosmik-funk-ammikulavi-estate-120-hrs-anaerobic-naturals
+    retrieved: 2027-01-01
+    process: anaerobic-natural
+  - id: stanmore
+    name: Stanmore Estate - 72 hrs Alt Multi Fermented Naturals
+    forms:
+      - whole_bean
+    url: https://hillgroove.coffee/products/stanmore
+    retrieved: 2027-01-01
+    process: natural
+  - id: ratnagiri-estate-thermal-shock-naturals
+    name: Ratnagiri Estate Thermal Shock Naturals
+    forms:
+      - whole_bean
+    url: https://hillgroove.coffee/products/ratnagiri-estate-thermal-shock-naturals
+    retrieved: 2027-01-01
+    process: experimental
+  - id: ratnagiri-estate-carbonic-yeast-maceration-naturals
+    name: Ratnagiri Estate Carbonic Yeast Maceration Naturals
+    forms:
+      - whole_bean
+    url: https://hillgroove.coffee/products/ratnagiri-estate-carbonic-yeast-maceration-naturals
+    retrieved: 2027-01-01
+    process: experimental
+  - id: salawara-estate-anaerobic-yeast-naturals-96-hrs-fermented
+    name: Salawara Estate Anaerobic Yeast Naturals Liberica (96 Hrs Fermented)
+    forms:
+      - whole_bean
+    url: https://hillgroove.coffee/products/salawara-estate-anaerobic-yeast-naturals-96-hrs-fermented
+    retrieved: 2027-01-01
+    process: experimental
+    varieties:
+      - liberica
+  - id: biccode-estate-32-hrs-oro-fermented-naturals
+    name: Biccode Estate 32 Hrs ORO Fermented Naturals
+    forms:
+      - whole_bean
+    url: https://hillgroove.coffee/products/biccode-estate-32-hrs-oro-fermented-naturals
+    retrieved: 2027-01-01
+    process: natural
+  - id: madhu-agro-estate-sequentially-fermented-washed
+    name: Madhu Agro Estate Sequentially Fermented Washed
+    forms:
+      - whole_bean
+    url: https://hillgroove.coffee/products/madhu-agro-estate-sequentially-fermented-washed
+    retrieved: 2027-01-01
+    process: washed

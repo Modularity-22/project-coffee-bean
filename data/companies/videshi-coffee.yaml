@@ -1,0 +1,82 @@
+id: videshi-coffee
+name: Videshi Coffee
+country: IN
+website: https://videshicoffee.com
+verified: false
+sources:
+  - url: https://videshicoffee.com
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: rwanda-mushonyi-experimental-fully-washed
+    name: Rwanda Mushonyi Experimental Fully Washed Roasted Coffee Beans
+    forms:
+      - whole_bean
+    url: https://videshicoffee.com/products/rwanda-mushonyi-experimental-fully-washed
+    retrieved: 2027-01-01
+    process: washed
+    origins:
+      - country: RW
+    flavor_notes:
+      - grape
+      - other-fruit
+    roaster_notes: white grape and ripe apricot gradually unfold
+  - id: rwanda-isimbi-fully-washed
+    name: Rwanda Isimbi Fully Washed Roasted Coffee Beans
+    forms:
+      - whole_bean
+    url: https://videshicoffee.com/products/rwanda-isimbi-fully-washed
+    retrieved: 2027-01-01
+    process: washed
+    origins:
+      - country: RW
+  - id: idido-yirgacheffe-natural
+    name: Ethiopia Idido Yirgacheffe Natural Roasted Coffee Beans
+    forms:
+      - whole_bean
+    url: https://videshicoffee.com/products/idido-yirgacheffe-natural
+    retrieved: 2027-01-01
+    process: natural
+    origins:
+      - country: ET
+    altitude_m:
+      min: 2090
+      max: 2090
+  - id: ethiopia-gori-gesha
+    name: Ethiopia Gori Gesha Roasted Coffee Bean
+    forms:
+      - whole_bean
+    url: https://videshicoffee.com/products/ethiopia-gori-gesha
+    retrieved: 2027-01-01
+    origins:
+      - country: ET
+    varieties:
+      - gesha
+  - id: ethiopia-sidama-taferi-kela
+    name: Ethiopia Sidama Taferi Kela Roasted Coffee Beans
+    forms:
+      - whole_bean
+    url: https://videshicoffee.com/products/ethiopia-sidama-taferi-kela
+    retrieved: 2027-01-01
+    origins:
+      - country: ET
+    brew_methods:
+      - espresso
+      - aeropress
+      - pour-over
+  - id: ethiopia-west-arsi
+    name: Ethiopia West Arsi Roasted Coffee Beans
+    forms:
+      - whole_bean
+    url: https://videshicoffee.com/products/ethiopia-west-arsi
+    retrieved: 2027-01-01
+    origins:
+      - country: ET
+  - id: el-salvador-finca-miramar
+    name: El Salvador Finca Miramar Roasted Coffee Beans
+    forms:
+      - whole_bean
+    url: https://videshicoffee.com/products/el-salvador-finca-miramar
+    retrieved: 2027-01-01
+    origins:
+      - country: SV

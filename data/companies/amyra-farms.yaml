@@ -1,0 +1,42 @@
+id: amyra-farms
+name: Amyra Farms
+country: IN
+website: https://amyrafarms.in
+verified: false
+sources:
+  - url: https://amyrafarms.in
+    retrieved: 2027-01-01
+    note: Entered by hand from the roaster's own product pages; not yet checked by a second person.
+beans:
+  - id: arabica-dark-roast
+    name: Arabica Dark Roast
+    forms:
+      - whole_bean
+      - ground
+    url: https://amyrafarms.in/products/arabica-dark-roast
+    retrieved: 2027-01-01
+    roast_level: dark
+    origins:
+      - country: IN
+        region: Baba Budan Giri
+    flavor_notes:
+      - dark-chocolate
+      - woody
+      - pepper
+    roaster_notes: dark chocolate, charred oak and black pepper
+  - id: arabica-medium-roast
+    name: Arabica Medium Roast
+    forms:
+      - whole_bean
+      - ground
+    url: https://amyrafarms.in/products/arabica-medium-roast
+    retrieved: 2027-01-01
+    roast_level: medium
+    origins:
+      - country: IN
+        region: Baba Budan Giri
+    flavor_notes:
+      - caramelized
+      - orange
+      - hazelnut
+    roaster_notes: toffee, orange peel and toasted hazelnut

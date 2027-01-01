@@ -1,0 +1,218 @@
+id: genetics-coffee
+name: Genetics Coffee
+country: IN
+city: Bengaluru
+website: https://genetics.coffee
+verified: false
+sources:
+  - url: https://genetics.coffee
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: whiskey-barrel-aged
+    name: Whiskey barrel aged (intense)
+    forms:
+      - whole_bean
+      - ground
+    url: https://genetics.coffee/products/whiskey-barrel-aged
+    retrieved: 2027-01-01
+    roast_level: light
+    process: experimental
+    origins:
+      - country: IN
+        region: Ratnagiri Estate, Karnataka
+        producer: Ratnagiri Estate
+    varieties:
+      - catuai
+    altitude_m:
+      min: 1350
+      max: 1350
+    flavor_notes:
+      - woody
+      - nutty
+      - almond
+      - sweet-aromatics
+      - whiskey
+    roaster_notes: Oak Barrel, Pecan, Almond, Nougat, Bourbon Finish
+  - id: sl-34-super-naturals
+    name: SL-34 Super Naturals
+    forms:
+      - whole_bean
+      - ground
+    url: https://genetics.coffee/products/sl-34-super-naturals
+    retrieved: 2027-01-01
+    roast_level: light
+    process: natural
+    varieties:
+      - sl34
+    altitude_m:
+      min: 1219
+      max: 1372
+    flavor_notes:
+      - other-fruit
+      - apple
+      - chocolate
+      - orange
+      - honey
+    roaster_notes: Dried Plum | Baked Apple | Milk Chocolate | Mandarin Zest | Honey
+  - id: candy-shop
+    name: Candy Shop
+    forms:
+      - whole_bean
+      - ground
+    url: https://genetics.coffee/products/candy-shop
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    process: experimental
+    varieties:
+      - caturra
+    altitude_m:
+      min: 1350
+      max: 1350
+    flavor_notes:
+      - strawberry
+      - other-fruit
+      - orange
+      - floral
+      - berry
+    roaster_notes: Strawberry Cheesecake | Strawberry Jam | Watermelon | Orange Candy | Soft Florals | Cranberry
+  - id: sl-28-lactic-naturals
+    name: SL-28 Lactic Naturals
+    forms:
+      - whole_bean
+      - ground
+    url: https://genetics.coffee/products/sl-28-lactic-naturals
+    retrieved: 2027-01-01
+    roast_level: light
+    process: natural
+    varieties:
+      - sl28
+    altitude_m:
+      min: 1219
+      max: 1372
+    flavor_notes:
+      - other-fruit
+      - floral
+      - berry
+      - raw
+      - honey
+    roaster_notes: Burgundy Plum | Violet Florals | Dark Berry | Raw Honey
+  - id: flores-blancas
+    name: Flores Blancas
+    forms:
+      - whole_bean
+      - ground
+    url: https://genetics.coffee/products/flores-blancas
+    retrieved: 2027-01-01
+    roast_level: light
+    origins:
+      - country: IN
+        region: Pearl Mountain, Karnataka
+    varieties:
+      - catuai
+    altitude_m:
+      min: 1350
+      max: 1350
+    flavor_notes:
+      - jasmine
+      - citrus-fruit
+      - apple
+      - other-fruit
+    roaster_notes: Jasmine, Bergamot, Water Apple, Dried Plum
+  - id: symphony
+    name: Symphony
+    forms:
+      - whole_bean
+      - ground
+    url: https://genetics.coffee/products/symphony
+    retrieved: 2027-01-01
+    roast_level: light
+    origins:
+      - country: IN
+        region: Chikmagalur, Shevaroys
+        producer: Ratnagiri Estate
+    varieties:
+      - sln-9
+    altitude_m:
+      min: 1250
+      max: 1450
+    flavor_notes:
+      - orange
+      - blueberry
+      - dark-chocolate
+    roaster_notes: Tangerine | Blueberry | Dark Chocolate
+  - id: sl-34-carbonic-maceration
+    name: SL-34 Carbonic Maceration
+    forms:
+      - whole_bean
+      - ground
+    url: https://genetics.coffee/products/sl-34-carbonic-maceration
+    retrieved: 2027-01-01
+    roast_level: omni
+    process: carbonic-maceration
+    varieties:
+      - sl34
+    altitude_m:
+      min: 1350
+      max: 1350
+    flavor_notes:
+      - blackberry
+      - other-fruit
+      - raisin
+      - cherry
+    roaster_notes: Blackberry | Dried Plum | Dark Raisin | Black Cherry | Lilac
+  - id: thermal-shock
+    name: SL-28 Thermal Shock
+    forms:
+      - whole_bean
+      - ground
+    url: https://genetics.coffee/products/thermal-shock
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    process: experimental
+    varieties:
+      - sl28
+    altitude_m:
+      min: 1350
+      max: 1350
+    flavor_notes:
+      - grape
+      - orange
+      - maple-syrup
+      - cereal
+    roaster_notes: Concord Grapes | Tangerine | Maple Syrup | Biscotti
+  - id: blossom-washed-90hrs-sequential-yeast-culture
+    name: Blossom Washed - 90Hrs Sequential yeast Culture
+    forms:
+      - whole_bean
+      - ground
+    url: https://genetics.coffee/products/blossom-washed-90hrs-sequential-yeast-culture
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    process: carbonic-maceration
+    varieties:
+      - catuai
+    altitude_m:
+      min: 1300
+      max: 1400
+    flavor_notes:
+      - other-fruit
+      - rose
+      - orange
+      - honey
+    roaster_notes: Passion Fruit | Rose | Tangerine | Wild Honey | Litchi
+  - id: jack-sparrow
+    name: Jack Sparrow - Rum Barrel Aged Coffee
+    forms:
+      - whole_bean
+      - ground
+    url: https://genetics.coffee/products/jack-sparrow
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: experimental
+    flavor_notes:
+      - raisin
+      - molasses
+      - woody
+      - alcohol-fermented
+    roaster_notes: Dark Raisin, Molasses, Oak Barrel, Spiced Rum

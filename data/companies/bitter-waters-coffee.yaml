@@ -1,0 +1,72 @@
+id: bitter-waters-coffee
+name: Bitter Waters Coffee
+country: IN
+city: Vadodara
+website: https://bitterwaterscoffee.in
+verified: false
+sources:
+  - url: https://bitterwaterscoffee.in
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's WooCommerce product feed; not yet checked by a person.
+beans:
+  - id: citrusly-speaking-sca-89
+    name: Citrusly Speaking ( SCA 89 )
+    forms:
+      - whole_bean
+      - ground
+    url: https://bitterwaterscoffee.in/product/citrusly-speaking-sca-89/
+    retrieved: 2027-01-01
+    flavor_notes:
+      - citrus-fruit
+      - berry
+      - pineapple
+      - other-fruit
+    roaster_notes: yuzu lemonade, cranberry, and pineapple make for a bright, tropical cup with lively acidity and a clean, refreshing finish
+  - id: berry-me-softly-sca-88-25
+    name: Berry Me Softly ( SCA 88.25 )
+    forms:
+      - whole_bean
+      - ground
+    url: https://bitterwaterscoffee.in/product/berry-me-softly-sca-88-25/
+    retrieved: 2027-01-01
+    flavor_notes:
+      - raspberry
+      - chocolate
+      - caramelized
+    roaster_notes: bright raspberry tartness, followed by rich chocolate depth and a long, sweet caramel finish
+  - id: juicy-allegations-sca-87-5
+    name: Juicy Allegations ( SCA 87.5 )
+    forms:
+      - whole_bean
+      - ground
+    url: https://bitterwaterscoffee.in/product/juicy-allegations-sca-87-5/
+    retrieved: 2027-01-01
+    flavor_notes:
+      - other-fruit
+      - black-tea
+      - fruity
+    roaster_notes: lychee, plum, and black tea deliver a gently sweet, fruit-driven cup with quiet complexity and a clean, structured finish
+  - id: umber-and-silk
+    name: Umber and Silk
+    forms:
+      - whole_bean
+      - ground
+    url: https://bitterwaterscoffee.in/product/umber-and-silk/
+    retrieved: 2027-01-01
+    flavor_notes:
+      - caramelized
+      - cocoa
+      - nutty
+    roaster_notes: toffee, cacao nibs and toasted pecans are supported by a dense, buttery body and a lingering finish
+  - id: bon-bock-cafe-sca-88-2
+    name: Bon Bock Cafe ( SCA 88.2 )
+    forms:
+      - whole_bean
+      - ground
+    url: https://bitterwaterscoffee.in/product/bon-bock-cafe-sca-88-2/
+    retrieved: 2027-01-01
+    flavor_notes:
+      - winey
+      - cherry
+      - other-fruit
+    roaster_notes: red wine, red cherries, and tropical fruits

@@ -1,0 +1,125 @@
+id: mindful-coffee-roaster
+name: Mindful Coffee Roaster
+country: IN
+website: https://mindfulcoffeeroaster.com
+verified: false
+sources:
+  - url: https://mindfulcoffeeroaster.com
+    retrieved: 2027-01-01
+    note: "Collected automatically from the shop's Shopify product feed; not yet checked by a person. The site has a page that may list cafes: https://mindfulcoffeeroaster.com/pages/for-cafes"
+beans:
+  - id: mulled-wine
+    name: Mulled Wine
+    forms:
+      - whole_bean
+      - ground
+    url: https://mindfulcoffeeroaster.com/products/mulled-wine
+    retrieved: 2027-01-01
+    flavor_notes:
+      - winey
+      - dried-fruit
+      - spices
+    roaster_notes: red wine, dried fruit and lingering baking spice
+    profile:
+      acidity: 2
+      sweetness: 4
+      body: 4
+  - id: solstice-lot-45
+    name: Solstice | Lot 45
+    forms:
+      - whole_bean
+      - ground
+    url: https://mindfulcoffeeroaster.com/products/solstice-lot-45
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+        region: Chikkamagaluru, Karnataka
+        producer: Ratnagiri Estate
+    altitude_m:
+      min: 1350
+      max: 1350
+    flavor_notes:
+      - peach
+      - cocoa
+      - cereal
+      - roasted
+    roaster_notes: Peach · Cocoa Biscuit · Tiramisu
+  - id: first-light
+    name: First Light
+    forms:
+      - whole_bean
+      - ground
+    url: https://mindfulcoffeeroaster.com/products/first-light
+    retrieved: 2027-01-01
+    roast_level: light
+    flavor_notes:
+      - apple
+      - peach
+      - brown-sugar
+      - citrus-fruit
+      - floral
+    roaster_notes: green apple and white peach upfront, followed by the soft sweetness of cane sugar and an aromatic bergamot-tea finish
+    brew_methods:
+      - aeropress
+      - pour-over
+  - id: stillness
+    name: Stillness
+    forms:
+      - whole_bean
+      - ground
+    url: https://mindfulcoffeeroaster.com/products/stillness
+    retrieved: 2027-01-01
+    flavor_notes:
+      - dark-chocolate
+      - molasses
+      - nutty
+      - clove
+    roaster_notes: dark chocolate and blackstrap molasses at the centre of the cup, followed by the nuttiness of toasted walnut and the gentle warmth of clove
+    profile:
+      acidity: 1
+    brew_methods:
+      - espresso
+      - moka-pot
+  - id: radiance
+    name: Radiance
+    forms:
+      - whole_bean
+      - ground
+    url: https://mindfulcoffeeroaster.com/products/radiance
+    retrieved: 2027-01-01
+    flavor_notes:
+      - honey
+    roaster_notes: dark honey
+    profile:
+      acidity: 4
+      sweetness: 4
+      body: 4
+  - id: gather
+    name: Gather
+    forms:
+      - whole_bean
+      - ground
+    url: https://mindfulcoffeeroaster.com/products/gather
+    retrieved: 2027-01-01
+    flavor_notes:
+      - other-fruit
+      - grape
+      - honey
+      - dried-fruit
+    roaster_notes: the rich sweetness of plum jam and black grape, followed by dark honey and dried fig
+    brew_methods:
+      - aeropress
+      - pour-over
+  - id: table
+    name: Table
+    forms:
+      - whole_bean
+      - ground
+    url: https://mindfulcoffeeroaster.com/products/table
+    retrieved: 2027-01-01
+    flavor_notes:
+      - overall-sweet
+    roaster_notes: a rounded body, juicy acidity and lingering sweetness
+    brew_methods:
+      - espresso
+      - aeropress

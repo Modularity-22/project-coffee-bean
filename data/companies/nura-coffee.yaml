@@ -1,0 +1,103 @@
+id: nura-coffee
+name: Nura Coffee
+country: IN
+website: https://www.nuracoffee.com
+verified: false
+sources:
+  - url: https://www.nuracoffee.com
+    retrieved: 2027-01-01
+    note: Entered by hand from the roaster's own product pages; not yet checked by a second person.
+beans:
+  - id: sidamo-ethiopia
+    name: Sidamo, Ethiopia (Naturals)
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.nuracoffee.com/product-page/whole-beans-sidamo-ethiopia
+    retrieved: 2027-01-01
+    process: natural
+    origins:
+      - country: ET
+        region: Sidamo
+    altitude_m:
+      min: 1800
+      max: 2100
+  - id: yirgacheffe-ethiopia-naturals
+    name: Yirgacheffe, Ethiopia (Naturals)
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.nuracoffee.com/product-page/yirgacheffe-ethiopia-naturals
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: natural
+    origins:
+      - country: ET
+        region: Yirgacheffe
+    altitude_m:
+      min: 1900
+      max: 2100
+  - id: colombia-fruit-coferment
+    name: Fruit CoFerment 2.0, Colombia
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.nuracoffee.com/product-page/colombia-whole-fruit-co-ferment
+    retrieved: 2027-01-01
+    process: experimental
+    origins:
+      - country: CO
+    flavor_notes:
+      - raspberry
+      - cherry
+    roaster_notes: Raspberry Jam & Cherry Cola
+  - id: jd-tennessee-honey-barrel-aged-colombia
+    name: JD Tennessee Honey Barrel Aged, Colombia
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.nuracoffee.com/product-page/jd-tennessee-honey-barrel-aged-colombia
+    retrieved: 2027-01-01
+    process: experimental
+    origins:
+      - country: CO
+    flavor_notes:
+      - honey
+      - whiskey
+      - smoky
+      - other-fruit
+      - vanilla
+    roaster_notes: Honey Bourbon, Smoked Oak, Tropical Fruits & Vanilla
+  - id: spiced-rum-barrel-aged-colombia
+    name: Canadian Spiced Rum Barrel Aged, Colombia
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.nuracoffee.com/product-page/spiced-rum-barrel-aged-colombia
+    retrieved: 2027-01-01
+    process: experimental
+    origins:
+      - country: CO
+    flavor_notes:
+      - alcohol-fermented
+      - cocoa
+      - berry
+      - woody
+    roaster_notes: Dark Rum, Cocoa, Rich Berries & Oak Barrel
+  - id: kenya-sl-28-extended-ferments
+    name: Kenya SL 28 Extended Ferments
+    forms:
+      - whole_bean
+    url: https://www.nuracoffee.com/product-page/kenya-extended-naturals-kimunye-450-hr-ferment
+    retrieved: 2027-01-01
+    roast_level: omni
+    process: natural
+    origins:
+      - country: KE
+        region: Kimunye
+    varieties:
+      - sl28
+    flavor_notes:
+      - strawberry
+      - dark-chocolate
+    roaster_notes: Strawberries and Dark Chocolate

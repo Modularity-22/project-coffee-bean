@@ -1,0 +1,239 @@
+id: telaa
+name: Telaa
+country: IN
+website: https://telaa.in
+verified: false
+sources:
+  - url: https://telaa.in
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's WooCommerce product feed; not yet checked by a person.
+beans:
+  - id: vineyard-honey-aa-grade-single-origin-specialty-coffee-chikk
+    name: Vineyard Honey | AA Grade Single Origin Specialty Coffee | Chikkamagaluru Arabica | Honey Process Coffee Beans
+    forms:
+      - whole_bean
+    url: https://telaa.in/product/vineyard-honey-aa-grade-single-origin-specialty-coffee-chikkamagaluru-arabica-honey-process-coffee-beans/
+    retrieved: 2027-01-01
+    process: honey
+    origins:
+      - country: IN
+    flavor_notes:
+      - grape
+      - honey
+      - brown-sugar
+      - nutty
+    roaster_notes: grape, honey, brown sugar, and roasted nuts with exceptional clarity and balance
+    profile:
+      sweetness: 4
+      acidity: 3
+      bitterness: 1
+      body: 2
+    brew_methods:
+      - espresso
+      - cold-brew
+      - moka-pot
+      - french-press
+      - aeropress
+      - pour-over
+  - id: harmony-nectar-thermal-shock-anaerobic-washed-specialty-coff
+    name: Harmony Nectar | Thermal Shock Anaerobic Washed Specialty Coffee | Chikkamagaluru AA Arabica Coffee Beans
+    forms:
+      - whole_bean
+    url: https://telaa.in/product/harmony-nectar-thermal-shock-anaerobic-washed-specialty-coffee-chikkamagaluru-aa-arabica-coffee-beans/
+    retrieved: 2027-01-01
+    roast_level: light
+    process: experimental
+    origins:
+      - country: IN
+        region: Chikkamagaluru, Karnataka
+        producer: Chikkamagaluru Estate
+    varieties:
+      - chandragiri
+    altitude_m:
+      min: 1220
+      max: 1370
+    flavor_notes:
+      - other-fruit
+      - berry
+      - honey
+    roaster_notes: a lively and aromatic cup where tropical fruit brightness meets jammy berry sweetness, followed by delicate honey-like sweetness and the ric
+    brew_methods:
+      - cold-brew
+      - espresso
+      - french-press
+      - aeropress
+      - pour-over
+      - moka-pot
+  - id: ember-honey-single-origin-specialty-coffee-honey-process-ara
+    name: Ember Honey | Single Origin Specialty Coffee | Honey Process Arabica | Chikkamagaluru AA Grade Coffee Beans
+    forms:
+      - whole_bean
+    url: https://telaa.in/product/ember-honey-single-origin-specialty-coffee-honey-process-arabica-chikkamagaluru-aa-grade-coffee-beans/
+    retrieved: 2027-01-01
+    process: honey
+    origins:
+      - country: IN
+    profile:
+      sweetness: 4
+      acidity: 2
+      bitterness: 1
+      body: 2
+    brew_methods:
+      - espresso
+      - cold-brew
+      - moka-pot
+      - french-press
+      - aeropress
+      - pour-over
+  - id: jaggery-fire-roast-coffee-beans-250g-fire-roasted-arabica-sm
+    name: Jaggery Fire Roast Coffee Beans
+    forms:
+      - whole_bean
+    url: https://telaa.in/product/jaggery-fire-roast-coffee-beans-250g-fire-roasted-arabica-smoky-jaggery-sweetness-date-spice-notes-bold-rustic-body-small-batch-artisan-specialty-coffee/
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    flavor_notes:
+      - smoky
+      - brown-sugar
+      - molasses
+      - spices
+    roaster_notes: A bold, smoky specialty coffee inspired by traditional jaggery fire roasting—delivering deep notes of molasses sweetness, warm spice, and ea
+    profile:
+      body: 4
+      acidity: 1
+    brew_methods:
+      - cold-brew
+      - espresso
+      - french-press
+      - aeropress
+      - pour-over
+  - id: monsoon-malabar-roasted-coffee-beans-250gm
+    name: Monsoon Malabar Roasted Coffee Beans
+    forms:
+      - whole_bean
+    url: https://telaa.in/product/monsoon-malabar-roasted-coffee-beans-250gm/
+    retrieved: 2027-01-01
+    process: monsooned
+    flavor_notes:
+      - grain
+      - cocoa
+      - tobacco
+    roaster_notes: toasted grain, rich cocoa, and subtle tobacco
+    profile:
+      bitterness: 2
+      acidity: 1
+      body: 4
+  - id: caramel-velvet-cultured-washed-specialty-coffee-baba-budangi
+    name: Caramel Velvet | Cultured Washed Specialty Coffee | Baba Budangiri Arabica Coffee Beans
+    forms:
+      - whole_bean
+    url: https://telaa.in/product/caramel-velvet-cultured-washed-specialty-coffee-baba-budangiri-arabica-coffee-beans/
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: washed
+    origins:
+      - country: IN
+        region: Baba Budangiri, Chikkamagaluru, Karnataka
+        producer: Annapurna Estate
+    varieties:
+      - sln-795
+    altitude_m:
+      min: 1000
+      max: 1200
+    flavor_notes:
+      - overall-sweet
+      - chocolate
+    roaster_notes: Sweet • Creamy • Balanced • Smooth • Chocolatey
+    brew_methods:
+      - espresso
+      - moka-pot
+      - french-press
+      - aeropress
+      - pour-over
+  - id: vienna-noir-vienna-roast-specialty-coffee-baba-budangiri-ara
+    name: Vienna Noir | Vienna Roast Specialty Coffee | Baba Budangiri Arabica Coffee Beans
+    forms:
+      - whole_bean
+    url: https://telaa.in/product/vienna-noir-vienna-roast-specialty-coffee-baba-budangiri-arabica-coffee-beans/
+    retrieved: 2027-01-01
+    process: mixed
+    origins:
+      - country: IN
+        region: Baba Budangiri, Chikkamagaluru, Karnataka
+        producer: Annapurna Estate
+    varieties:
+      - sln-795
+      - sln-9
+    altitude_m:
+      min: 1000
+      max: 1200
+    flavor_notes:
+      - chocolate
+    roaster_notes: Rich • Chocolatey • Full-bodied • Smooth • Classic
+    profile:
+      acidity: 1
+    brew_methods:
+      - espresso
+      - moka-pot
+      - french-press
+      - aeropress
+      - pour-over
+  - id: artisan-blend-coffee-beans-premium-roast-for-espresso-americ
+    name: Artisan Blend Coffee Beans
+    forms:
+      - ground
+    url: https://telaa.in/product/artisan-blend-coffee-beans-premium-roast-for-espresso-americano-cappuccino-pour-over/
+    retrieved: 2027-01-01
+    roast_level: medium
+    blend: true
+    flavor_notes:
+      - dark-chocolate
+      - caramelized
+      - dried-fruit
+    roaster_notes: dark chocolate, caramel, and dried fruit
+    profile:
+      body: 2
+      bitterness: 1
+    brew_methods:
+      - espresso
+      - pour-over
+  - id: pineapple-ember-roast-fruit-fermented-coffee-beans-250g-exot
+    name: Pineapple Ember Roast Fruit Fermented Coffee Beans
+    forms:
+      - whole_bean
+    url: https://telaa.in/product/pineapple-ember-roast-fruit-fermented-coffee-beans-250g-exotic-process-arabica-tropical-pineapple-sweetness-toasted-ember-caramel-notes-smooth-rich-body-small-batch-artisan-roast-spec/
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    flavor_notes:
+      - other-fruit
+      - pineapple
+      - caramelized
+      - roasted
+    roaster_notes: A vibrant tropical specialty coffee with juicy pineapple brightness, caramelized sweetness, and a subtle roasted warmth
+    profile:
+      bitterness: 1
+    brew_methods:
+      - cold-brew
+      - espresso
+      - french-press
+      - aeropress
+      - pour-over
+  - id: orange-bloom-reserve-fruit-fermented-coffee-beans-250g-exoti
+    name: Orange Bloom Reserve Fruit Fermented Coffee Beans
+    forms:
+      - whole_bean
+    url: https://telaa.in/product/orange-bloom-reserve-fruit-fermented-coffee-beans-250g-exotic-process-arabica-zesty-orange-blossom-floral-sweetness-bright-lively-acidity-small-batch-artisan-roast-specialty-gourmet-co/
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    flavor_notes:
+      - citrus-fruit
+      - floral
+      - overall-sweet
+    roaster_notes: A bright, citrus-forward specialty coffee with delicate orange blossom florals, zesty sweetness, and a clean, refreshing finish
+    profile:
+      body: 1
+      bitterness: 1
+    brew_methods:
+      - french-press
+      - aeropress
+      - pour-over

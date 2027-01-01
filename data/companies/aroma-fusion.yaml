@@ -1,0 +1,69 @@
+id: aroma-fusion
+name: The Aroma Fusion Coffee Roasters
+country: IN
+website: https://thearomafusioncoffeeroasters.com
+verified: false
+sources:
+  - url: https://thearomafusioncoffeeroasters.com
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: bindiga-raspberry-red-honey
+    name: Bindiga Raspberry Red Honey
+    forms:
+      - whole_bean
+    url: https://thearomafusioncoffeeroasters.com/products/bindiga-raspberry-red-honey
+    retrieved: 2027-01-01
+    roast_level: light
+    process: honey
+    origins:
+      - country: IN
+        region: Bindiga Estate
+        producer: Bindiga Estate
+    flavor_notes:
+      - raspberry
+      - winey
+      - floral
+      - peach
+      - chocolate
+      - fruity
+    roaster_notes: Raspberry wine, Hints of Florals, undertone of peach & Layered Chocolate
+  - id: sidamo-g1-naturals
+    name: Sidamo G1 Naturals
+    forms:
+      - whole_bean
+    url: https://thearomafusioncoffeeroasters.com/products/sidamo-g1-naturals
+    retrieved: 2027-01-01
+    roast_level: light
+    process: natural
+    origins:
+      - country: ET
+        region: Bensa, Sidamo
+    varieties:
+      - ethiopian-landrace
+    altitude_m:
+      min: 2100
+      max: 2100
+  - id: colombia-pina-colada
+    name: Colombia – Piña Colada
+    forms:
+      - whole_bean
+    url: https://thearomafusioncoffeeroasters.com/products/colombia-pina-colada
+    retrieved: 2027-01-01
+    process: experimental
+    origins:
+      - country: CO
+        region: Huila
+        producer: Renacer Coffee
+    varieties:
+      - bourbon
+      - caturra
+      - colombia
+  - id: crown-of-pulneys
+    name: Crown of Pulney's
+    forms:
+      - whole_bean
+    url: https://thearomafusioncoffeeroasters.com/products/crown-of-pulneys
+    retrieved: 2027-01-01
+    origins:
+      - country: IN

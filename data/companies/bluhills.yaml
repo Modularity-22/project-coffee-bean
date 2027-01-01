@@ -1,0 +1,57 @@
+id: bluhills
+name: Bluhills
+country: IN
+website: https://www.bluhills.shop
+verified: false
+sources:
+  - url: https://www.bluhills.shop
+    retrieved: 2027-01-01
+    note: Entered by hand from the roaster's own product pages; not yet checked by a second person.
+beans:
+  - id: roaring-beans
+    name: Roaring Beans
+    forms:
+      - whole_bean
+    url: https://www.bluhills.shop/products/roaring-beans/1347929000000960422
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+        region: Wayanad
+    varieties:
+      - robusta
+    flavor_notes:
+      - chocolate
+    roaster_notes: natural chocolate note
+  - id: bean-symphony
+    name: Bean Symphony
+    forms:
+      - whole_bean
+    url: https://www.bluhills.shop/products/bean-symphony/1347929000000960595
+    retrieved: 2027-01-01
+    blend: true
+    origins:
+      - country: IN
+        region: Wayanad
+    flavor_notes:
+      - nutty
+    roaster_notes: Mild, nutty aroma
+  - id: mellow-medley
+    name: Mellow Medley
+    forms:
+      - ground
+    url: https://www.bluhills.shop/products/mellow-medley/1347929000001124013
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+        region: Wayanad
+  - id: bold-buzz
+    name: Bold Buzz
+    forms:
+      - ground
+    url: https://www.bluhills.shop/products/bold-buzz/1347929000001135078
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+        region: Wayanad
+    varieties:
+      - robusta

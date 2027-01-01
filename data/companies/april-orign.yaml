@@ -1,0 +1,95 @@
+id: april-orign
+name: April Orign
+country: IN
+website: https://aprilorign.com
+verified: false
+sources:
+  - url: https://aprilorign.com
+    retrieved: 2027-01-01
+    note: Entered by hand from the roaster's own product pages; not yet checked by a second person.
+beans:
+  - id: rm001-cm-naturals
+    name: (RM001) 120HR Carbonic Macerated
+    forms:
+      - whole_bean
+      - ground
+    url: https://aprilorign.com/product/rm001-cm-naturals
+    retrieved: 2027-01-01
+    roast_level: light
+    process: carbonic-maceration
+    origins:
+      - country: IN
+        region: Kodaikanal, Tamil Nadu
+        producer: Ram Estate
+    flavor_notes:
+      - berry
+      - other-fruit
+      - winey
+    roaster_notes: Mixed berries, plum, wine
+  - id: rm002-anaerobic-naturals
+    name: (RM002) Anaerobic Naturals
+    forms:
+      - whole_bean
+      - ground
+    url: https://aprilorign.com/product/rm002-anaerobic-naturals
+    retrieved: 2027-01-01
+    roast_level: light
+    process: anaerobic-natural
+    origins:
+      - country: IN
+        region: Kodaikanal, Tamil Nadu
+        producer: Ram Estate
+    flavor_notes:
+      - orange
+      - lime
+      - caramelized
+    roaster_notes: Orange, lime, caramel
+  - id: ak001-classic-washed
+    name: (AK001) Classic Washed
+    forms:
+      - whole_bean
+      - ground
+    url: https://aprilorign.com/product/ak001-classic-washed
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: washed
+    origins:
+      - country: IN
+        region: Chamarajanagar, Karnataka
+        producer: Attikan Estate
+    flavor_notes:
+      - orange
+      - other-fruit
+      - floral
+    roaster_notes: Mandarin, golden kiwi, white floral
+  - id: kdk001-gud-naturals
+    name: (KDK001) Gud Naturals
+    forms:
+      - whole_bean
+      - ground
+    url: https://aprilorign.com/product/kdk001-gud-naturals
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    process: natural
+    origins:
+      - country: IN
+        region: Aldur, Karnataka
+        producer: Karadykan Estate
+    flavor_notes:
+      - orange
+      - berry
+      - chamomile
+    roaster_notes: Orange zest, mulberry, chamomile
+  - id: midnight-orchard
+    name: Midnight Orchard
+    forms:
+      - whole_bean
+      - ground
+    url: https://aprilorign.com/product/midnight-orchard
+    retrieved: 2027-01-01
+    roast_level: medium
+    blend: true
+    flavor_notes:
+      - dark-chocolate
+      - caramelized
+    roaster_notes: Dark chocolate, toffee, caramel

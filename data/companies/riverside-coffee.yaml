@@ -1,0 +1,134 @@
+id: riverside-coffee
+name: Riverside Coffee
+country: IN
+website: https://www.riversidecoffee.co.in
+verified: false
+sources:
+  - url: https://www.riversidecoffee.co.in
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: filter-raja
+    name: Filter Raja
+    forms:
+      - ground
+    url: https://www.riversidecoffee.co.in/products/filter-raja
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: natural
+    flavor_notes:
+      - chocolate
+      - peanuts
+      - caramelized
+      - dark-chocolate
+    roaster_notes: milk chocolate, peanut butter, and caramel, complemented by a rich, chocolaty mouthfeel and a lingering dark chocolate finish
+    profile:
+      acidity: 2
+  - id: mad-monkey-medium
+    name: Mad Monkey Medium
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.riversidecoffee.co.in/products/mad-monkey-medium
+    retrieved: 2027-01-01
+    roast_level: medium
+    flavor_notes:
+      - blueberry
+      - peach
+      - black-tea
+      - apple
+    roaster_notes: Blueberry, peach and black tea with hints of green apple
+  - id: 100-speciality-excesla-coffee
+    name: 100% Speciality Excelsa Coffee
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.riversidecoffee.co.in/products/100-speciality-excesla-coffee
+    retrieved: 2027-01-01
+    process: anaerobic-natural
+    varieties:
+      - excelsa
+    flavor_notes:
+      - dried-fruit
+      - grape
+      - almond
+    roaster_notes: Fig, grapes and almonds
+  - id: dapper-dog-dark
+    name: Dapper Dog Dark
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.riversidecoffee.co.in/products/dapper-dog-dark
+    retrieved: 2027-01-01
+    roast_level: dark
+    flavor_notes:
+      - cocoa
+      - tobacco
+      - pepper
+    roaster_notes: Cocoa, Tobacco and Pepper
+  - id: lazy-leopard-light
+    name: Lazy Leopard Light
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.riversidecoffee.co.in/products/lovely-ladybug-light
+    retrieved: 2027-01-01
+    roast_level: light
+    flavor_notes:
+      - cocoa
+      - tobacco
+      - pepper
+    roaster_notes: Cocoa, Tobacco and Pepper
+  - id: sree-ram-estate-thora
+    name: Sree Ram Estate, Thora
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.riversidecoffee.co.in/products/sree-ram-estate-thora
+    retrieved: 2027-01-01
+    flavor_notes:
+      - other-fruit
+      - berry
+      - dark-chocolate
+    roaster_notes: tropical berries and dark chocolate
+  - id: 100-speciality-arabica-coffee
+    name: 100% Speciality Arabica Coffee
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.riversidecoffee.co.in/products/100-speciality-arabica-coffee
+    retrieved: 2027-01-01
+    flavor_notes:
+      - caramelized
+      - chocolate
+      - other-fruit
+    roaster_notes: Caramel, Pomelo and Milk Chocolate with a Plum Like Finish
+  - id: 100-speciality-robusta-coffee
+    name: 100% Speciality Robusta Coffee
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.riversidecoffee.co.in/products/100-speciality-robusta-coffee
+    retrieved: 2027-01-01
+    varieties:
+      - robusta
+    flavor_notes:
+      - other-fruit
+      - peach
+    roaster_notes: Juicy Stone Fruit,Hint of Peach with dark choclate
+  - id: queen-red-honey
+    name: Queen (Red Honey)
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.riversidecoffee.co.in/products/queen-red-honey
+    retrieved: 2027-01-01
+    process: honey
+  - id: king-black-honey
+    name: King (Black Honey)
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.riversidecoffee.co.in/products/king-black-honey
+    retrieved: 2027-01-01
+    process: honey

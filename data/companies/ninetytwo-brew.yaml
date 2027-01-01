@@ -1,0 +1,58 @@
+id: ninetytwo-brew
+name: NinetyTwo Brew
+country: IN
+website: https://ninetytwobrew.com
+verified: false
+sources:
+  - url: https://ninetytwobrew.com
+    retrieved: 2027-01-01
+    note: Entered by hand from the roaster's own product pages; not yet checked by a second person.
+beans:
+  - id: 100-specialty-arabica
+    name: 100% Specialty Arabica
+    forms:
+      - whole_bean
+      - ground
+    url: https://ninetytwobrew.com/products/100-specialty-arabica
+    retrieved: 2027-01-01
+    process: honey
+    origins:
+      - country: IN
+        region: Coorg
+    flavor_notes:
+      - caramelized
+      - nutty
+      - other-fruit
+    roaster_notes: caramel, butterscotch, roasted nuts and a bright plum-like finish
+  - id: 100-specialty-robusta
+    name: 100% Specialty Robusta
+    forms:
+      - whole_bean
+      - ground
+    url: https://ninetytwobrew.com/products/100-specialty-robusta
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+        region: Coorg
+    varieties:
+      - robusta
+    altitude_m:
+      min: 800
+      max: 800
+    flavor_notes:
+      - other-fruit
+    roaster_notes: juicy stone fruit notes
+  - id: 100-specialty-excelsa
+    name: 100% Specialty Excelsa
+    forms:
+      - whole_bean
+      - ground
+    url: https://ninetytwobrew.com/products/100-specialty-excelsa
+    retrieved: 2027-01-01
+    varieties:
+      - excelsa
+    flavor_notes:
+      - dried-fruit
+      - grape
+      - almond
+    roaster_notes: figs, grapes and almonds

@@ -1,0 +1,43 @@
+id: boojee-beans
+name: Boojee Cafe
+country: IN
+website: https://boojeecafe.com
+verified: false
+sources:
+  - url: https://boojeecafe.com
+    retrieved: 2027-01-01
+    note: "Collected automatically from the shop's Shopify product feed; not yet checked by a person. The site has a page that may list cafes: https://boojeecafe.com/"
+beans:
+  - id: dark-matter-aura
+    name: Dark Matter • Aura
+    forms:
+      - whole_bean
+      - ground
+    url: https://boojeecafe.com/products/silver-lining-aura-cup-score-84-25-copy
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    origins:
+      - country: IN
+        region: Mudigere, Karnataka
+    varieties:
+      - robusta
+    altitude_m:
+      min: 1127
+      max: 1127
+  - id: yellow-honey-salawara
+    name: Yellow Honey • Salawara
+    forms:
+      - whole_bean
+      - ground
+    url: https://boojeecafe.com/products/watermelon-sugar-ratnagiri-copy
+    retrieved: 2027-01-01
+    process: experimental
+    varieties:
+      - sln-795
+    altitude_m:
+      min: 1082
+      max: 1082
+    flavor_notes:
+      - floral
+      - honey
+    roaster_notes: Pomelo • Orange Blossom Honey • Kettle Corn

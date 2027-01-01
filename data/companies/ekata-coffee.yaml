@@ -1,0 +1,50 @@
+id: ekata-coffee
+name: Ekata Coffee
+country: IN
+website: https://ekatacoffee.com
+verified: false
+sources:
+  - url: https://ekatacoffee.com
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: wild-flora-one-of-a-kind
+    name: Wild Flora - One of a Kind
+    forms:
+      - whole_bean
+      - ground
+    url: https://ekatacoffee.com/products/wild-flora-one-of-a-kind
+    retrieved: 2027-01-01
+    flavor_notes:
+      - berry
+      - grape
+      - fruity
+    roaster_notes: berry and grape with a juicy acidity and a long, fruity finish
+    brew_methods:
+      - cold-brew
+      - aeropress
+      - pour-over
+  - id: rocket-fuel
+    name: Rocket Fuel
+    forms:
+      - whole_bean
+      - ground
+    url: https://ekatacoffee.com/products/rocket-fuel
+    retrieved: 2027-01-01
+    flavor_notes:
+      - dark-chocolate
+      - alcohol-fermented
+      - raisin
+    roaster_notes: dark chocolate, rum, and dry raisins
+  - id: king-of-ghats
+    name: King of Ghats
+    forms:
+      - whole_bean
+      - ground
+    url: https://ekatacoffee.com/products/king-of-ghats
+    retrieved: 2027-01-01
+    flavor_notes:
+      - other-fruit
+      - lemon
+      - chocolate
+    roaster_notes: tropical fruits and lemon create a refreshing experience, while its underlying chocolatey sweetness adds depth and warmth

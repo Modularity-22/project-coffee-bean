@@ -1,0 +1,280 @@
+id: bean-by-nation
+name: Bean By Nation
+country: IN
+website: https://beanbynation.com
+verified: false
+sources:
+  - url: https://beanbynation.com
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: himalayan-light-nepal-select-single-origin-coffee
+    name: Himalayan Light - Nepal Select | Single Origin Coffee
+    forms:
+      - whole_bean
+      - ground
+    url: https://beanbynation.com/products/himalayan-light-nepal-select-single-origin-coffee
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    origins:
+      - country: NP
+    varieties:
+      - bourbon
+      - typica
+      - caturra
+    altitude_m:
+      min: 1300
+      max: 1300
+    flavor_notes:
+      - chocolate
+      - honey
+      - floral
+      - apple
+      - orange
+      - overall-sweet
+    roaster_notes: aromas of white chocolate and honey florals, then red apple and mandarin, lifted by bright, juicy malic acidity and a sweetness that stands
+    profile:
+      body: 2
+      sweetness: 4
+      acidity: 2
+    serve: either
+    brew_methods:
+      - moka-pot
+      - french-press
+      - aeropress
+      - pour-over
+  - id: bombe-bloom-ethiopia-natural-light-medium-roast
+    name: Bombe Bloom - Ethiopia Natural (Light - Medium Roast)
+    forms:
+      - whole_bean
+      - ground
+    url: https://beanbynation.com/products/bombe-bloom-ethiopia-natural-light-medium-roast
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    process: natural
+    origins:
+      - country: ET
+    flavor_notes:
+      - jasmine
+      - other-fruit
+      - chocolate
+    roaster_notes: jasmine, dried stone fruit, and milk chocolate - SCA rated 87
+    profile:
+      body: 4
+      sweetness: 4
+      acidity: 4
+    serve: black
+    brew_methods:
+      - french-press
+      - pour-over
+      - aeropress
+  - id: vulcan-natural-sumatra-gayo-light-medium-roast
+    name: Vulcan Natural - Sumatra Gayo (Light - Medium Roast)
+    forms:
+      - whole_bean
+      - ground
+    url: https://beanbynation.com/products/vulcan-natural-sumatra-gayo-light-medium-roast
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    process: natural
+    origins:
+      - country: ID
+    altitude_m:
+      min: 1500
+      max: 1750
+    flavor_notes:
+      - grape
+      - other-fruit
+      - brown-sugar
+    roaster_notes: black grape, ripe plum and brown sugar
+    profile:
+      body: 4
+      sweetness: 4
+      acidity: 2
+    serve: black
+    brew_methods:
+      - pour-over
+      - cold-brew
+      - espresso
+      - moka-pot
+      - french-press
+      - aeropress
+  - id: tropical-wildcard-excelsa-natural-medium-roast
+    name: Tropical Wildcard - Excelsa Natural (Medium Roast)
+    forms:
+      - whole_bean
+      - ground
+    url: https://beanbynation.com/products/tropical-wildcard-excelsa-natural-medium-roast
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: natural
+    varieties:
+      - excelsa
+    altitude_m:
+      min: 1200
+      max: 1200
+    flavor_notes:
+      - other-fruit
+      - cherry
+      - caramelized
+      - pineapple
+    roaster_notes: ripe papaya, black cherry and caramelised pineapple
+    profile:
+      body: 2
+      sweetness: 2
+      acidity: 2
+    serve: either
+    brew_methods:
+      - pour-over
+      - cold-brew
+      - aeropress
+  - id: naga-mist-highland-washed
+    name: Naga Mist - Highland Washed I Nagaland Single Origin
+    forms:
+      - whole_bean
+      - ground
+    url: https://beanbynation.com/products/naga-mist-highland-washed
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    process: washed
+    origins:
+      - country: IN
+    altitude_m:
+      min: 1300
+      max: 1500
+    flavor_notes:
+      - citrus-fruit
+      - floral
+    roaster_notes: bright citrus, floral aromatics and a clean finish
+    profile:
+      body: 2
+      sweetness: 2
+      acidity: 2
+    serve: either
+    brew_methods:
+      - south-indian-filter
+      - cold-brew
+      - espresso
+      - moka-pot
+      - aeropress
+      - pour-over
+  - id: mondul-peak-aa-tanzanian-highlands
+    name: Tanzania AA Coffee - Mondul Peak (Light Roast)
+    forms:
+      - whole_bean
+      - ground
+    url: https://beanbynation.com/products/mondul-peak-aa-tanzanian-highlands
+    retrieved: 2027-01-01
+    roast_level: light
+    origins:
+      - country: TZ
+    altitude_m:
+      min: 1600
+      max: 1800
+    flavor_notes:
+      - black-tea
+      - apple
+    roaster_notes: black tea, tamarind brightness and wood apple sweetness
+    profile:
+      body: 2
+      sweetness: 2
+      acidity: 2
+    serve: either
+    brew_methods:
+      - aeropress
+      - pour-over
+      - espresso
+      - french-press
+      - cold-brew
+  - id: koraput-natural-crimson-peak-odisha-single-origin
+    name: Koraput Natural Crimson Peak | Odisha Single Origin Coffee
+    forms:
+      - whole_bean
+      - ground
+    url: https://beanbynation.com/products/koraput-natural-crimson-peak-odisha-single-origin
+    retrieved: 2027-01-01
+    process: natural
+    origins:
+      - country: IN
+    altitude_m:
+      min: 900
+      max: 900
+    flavor_notes:
+      - cherry
+    roaster_notes: ripe red cherries
+    profile:
+      body: 2
+      sweetness: 3
+      acidity: 2
+    serve: black
+    brew_methods:
+      - south-indian-filter
+      - cold-brew
+      - espresso
+      - moka-pot
+      - french-press
+      - aeropress
+      - pour-over
+  - id: whiskey-barrel-aged-coffee-arabica
+    name: Whiskey Barrel Aged Coffee - 100% Arabica
+    forms:
+      - whole_bean
+      - ground
+    url: https://beanbynation.com/products/whiskey-barrel-aged-coffee-arabica
+    retrieved: 2027-01-01
+    process: experimental
+    blend: true
+    flavor_notes:
+      - cocoa
+      - woody
+      - nutty
+    roaster_notes: rich cocoa nibs, warm oak, and pecan undertones in an indulgent cup with complex aroma and smooth finish
+    profile:
+      body: 2
+      sweetness: 2
+      acidity: 2
+    serve: either
+    brew_methods:
+      - espresso
+      - french-press
+      - aeropress
+  - id: mysore-nuggets-tiger-white
+    name: Mysore Nuggets - Tiger White
+    forms:
+      - whole_bean
+      - ground
+    url: https://beanbynation.com/products/mysore-nuggets-tiger-white
+    retrieved: 2027-01-01
+    roast_level: medium
+    flavor_notes:
+      - berry
+      - floral
+      - overall-sweet
+    roaster_notes: delicate berry and floral scents, balanced sweetness and a clean, refined finish
+    profile:
+      body: 2
+      sweetness: 2
+      acidity: 2
+    brew_methods:
+      - french-press
+      - aeropress
+  - id: monsoon-malabar-morning-mist-light-roast
+    name: Monsoon Malabar - Morning Mist (Light Roast)
+    forms:
+      - whole_bean
+      - ground
+    url: https://beanbynation.com/products/monsoon-malabar-morning-mist-light-roast
+    retrieved: 2027-01-01
+    roast_level: light
+    process: monsooned
+    flavor_notes:
+      - spices
+      - cocoa
+    roaster_notes: spice, wood and cocoa - perfect for bold black brews or robust espresso blends
+    profile:
+      sweetness: 2
+      acidity: 1
+    serve: black
+    brew_methods:
+      - espresso
+      - moka-pot

@@ -1,0 +1,105 @@
+id: crema-coffee
+name: Crema
+country: IN
+city: Bengaluru
+website: https://www.brewcrema.coffee
+verified: false
+sources:
+  - url: https://www.brewcrema.coffee
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: forza
+    name: Forza
+    forms:
+      - whole_bean
+    url: https://www.brewcrema.coffee/products/forza
+    retrieved: 2027-01-01
+    process: natural
+    origins:
+      - country: IN
+        producer: Dream Hill, Koraput, Odisha
+    altitude_m:
+      min: 900
+      max: 1000
+    flavor_notes:
+      - cocoa
+      - nutty
+      - other-fruit
+      - berry
+    roaster_notes: Subtle Cacao, Cashew, Oud, Ripe Banana, Cranberry Jam
+    profile:
+      acidity: 2
+      body: 2
+  - id: primavera-ethiopean-sidamo-naturals
+    name: Primavera | Ethiopean Sidamo Naturals
+    forms:
+      - whole_bean
+    url: https://www.brewcrema.coffee/products/primavera-ethiopean-sidamo-naturals
+    retrieved: 2027-01-01
+    process: natural
+    flavor_notes:
+      - blueberry
+      - strawberry
+      - other-fruit
+      - floral
+      - jasmine
+      - overall-sweet
+    roaster_notes: blueberry, strawberry and ripe stone fruit, a hint of floral jasmine, and a sweet, honeyed finish
+  - id: bolamudi-naturals
+    name: Bolamudi Naturals
+    forms:
+      - whole_bean
+    url: https://www.brewcrema.coffee/products/bolamudi-naturals
+    retrieved: 2027-01-01
+    roast_level: omni
+    process: natural
+    origins:
+      - country: IN
+        producer: Bolamudi Estate
+    flavor_notes:
+      - other-fruit
+      - brown-sugar
+      - dried-fruit
+    roaster_notes: Apricot, Cane Sugar, Dried Fig
+  - id: giorno-filter-roast
+    name: Giorno Filter Roast
+    forms:
+      - ground
+    url: https://www.brewcrema.coffee/products/giorno-filter-roast
+    retrieved: 2027-01-01
+    roast_level: omni
+    origins:
+      - country: IN
+        producer: Bolamudi Estate
+    flavor_notes:
+      - lemon
+      - brown-spice
+      - black-tea
+    roaster_notes: Lemon, Allspice, Black Tea
+  - id: excelsea
+    name: Dolce Far Niente
+    forms:
+      - whole_bean
+    url: https://www.brewcrema.coffee/products/excelsea
+    retrieved: 2027-01-01
+    roast_level: medium
+    origins:
+      - country: IN
+        producer: Bolamudi Estate
+    flavor_notes:
+      - other-fruit
+      - cocoa
+    roaster_notes: Tropical Jackfruit, Tamarind, Toasted Cacao
+  - id: notte-espresso-roast
+    name: Notte Espresso Roast
+    forms:
+      - ground
+    url: https://www.brewcrema.coffee/products/notte-espresso-roast
+    retrieved: 2027-01-01
+    roast_level: dark
+    flavor_notes:
+      - cocoa
+      - almond
+      - caramelized
+    roaster_notes: Cacao, Almonds, Caramel

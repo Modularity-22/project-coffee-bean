@@ -1,0 +1,106 @@
+id: gray-cup
+name: Gray Cup
+country: IN
+website: https://graycup.in
+verified: false
+sources:
+  - url: https://graycup.in
+    retrieved: 2027-01-01
+    note: Entered by hand from the roaster's own product pages; not yet checked by a second person.
+beans:
+  - id: koraput-odisha-hsd-coffee
+    name: Koraput, Odisha Honey Sundried Coffee
+    forms:
+      - whole_bean
+      - ground
+    url: https://graycup.in/products/koraput-odisha-hsd-coffee
+    retrieved: 2027-01-01
+    process: honey
+    origins:
+      - country: IN
+        region: Koraput, Odisha
+  - id: koraput-odisha-natural-coffee
+    name: Koraput, Odisha Naturals Coffee
+    forms:
+      - whole_bean
+      - ground
+    url: https://graycup.in/products/koraput-odisha-natural-coffee
+    retrieved: 2027-01-01
+    process: natural
+    origins:
+      - country: IN
+        region: Koraput, Odisha
+    flavor_notes:
+      - fruity
+      - winey
+    roaster_notes: fruity, wine-like notes
+  - id: koraput-odisha-washed-coffee
+    name: Koraput, Odisha Washed Coffee
+    forms:
+      - whole_bean
+      - ground
+    url: https://graycup.in/products/koraput-odisha-washed-coffee
+    retrieved: 2027-01-01
+    process: washed
+    origins:
+      - country: IN
+        region: Koraput, Odisha
+  - id: brown-valley-hsd-coffee
+    name: Brown Valley HSD Coffee
+    forms:
+      - whole_bean
+      - ground
+    url: https://graycup.in/products/brown-valley-hsd-coffee
+    retrieved: 2027-01-01
+    process: honey
+    origins:
+      - country: IN
+        region: Boipariguda, Koraput
+  - id: biccode-estate-coffee
+    name: Biccode Estate Coffee
+    forms:
+      - whole_bean
+      - ground
+    url: https://graycup.in/products/biccode-estate-coffee
+    retrieved: 2027-01-01
+    process: washed
+    varieties:
+      - sln-795
+    flavor_notes:
+      - lemon
+      - cocoa
+      - caramelized
+    roaster_notes: lemon zest, cacao nibs, caramel and toasted notes
+  - id: attikan-estate-honey-sundried-coffee
+    name: Attikan Honey Sundried Coffee
+    forms:
+      - whole_bean
+      - ground
+    url: https://graycup.in/products/attikan-estate-honey-sundried-coffee
+    retrieved: 2027-01-01
+    process: honey
+    flavor_notes:
+      - dried-fruit
+    roaster_notes: syrupy sweetness and dried-fruit notes
+  - id: attikan-estate-washed-coffee
+    name: Attikan Washed Coffee
+    forms:
+      - whole_bean
+      - ground
+    url: https://graycup.in/products/attikan-estate-washed-coffee
+    retrieved: 2027-01-01
+    process: washed
+    flavor_notes:
+      - floral
+      - citrus-fruit
+    roaster_notes: delicate floral and citrus notes
+  - id: halflong-assam-coffee
+    name: Halflong Assam Coffee
+    forms:
+      - whole_bean
+      - ground
+    url: https://graycup.in/products/halflong-assam-coffee
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+        region: Haflong, Assam

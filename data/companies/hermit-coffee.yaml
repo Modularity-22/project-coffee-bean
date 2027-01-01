@@ -1,0 +1,63 @@
+id: hermit-coffee
+name: Hermit Coffee
+country: IN
+city: Delhi
+website: https://hermitcoffee.in
+verified: false
+sources:
+  - url: https://hermitcoffee.in
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: whiskey-barrel-aged-coffee-100-arabica
+    name: Whiskey Barrel-Aged Coffee| 100% Arabica
+    forms:
+      - whole_bean
+      - ground
+    url: https://hermitcoffee.in/products/whiskey-barrel-aged-coffee-100-arabica
+    retrieved: 2027-01-01
+    process: experimental
+    flavor_notes:
+      - woody
+      - vanilla
+      - caramelized
+      - spices
+    roaster_notes: Explore complex aromas with potential notes of oak, vanilla, caramel and warm spice
+  - id: monsoon-malabar-aa
+    name: Monsoon Malabar AA | 100% Arabica
+    forms:
+      - whole_bean
+      - ground
+    url: https://hermitcoffee.in/products/monsoon-malabar-aa
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: monsooned
+  - id: vienna-roast
+    name: Vienna Roast | 100% Arabica
+    forms:
+      - whole_bean
+      - ground
+    url: https://hermitcoffee.in/products/vienna-roast
+    retrieved: 2027-01-01
+    roast_level: dark
+    serve: milk
+  - id: sunrise-blend
+    name: Sunrise Blend | 80% Arabica 20% Robusta
+    forms:
+      - whole_bean
+      - ground
+    url: https://hermitcoffee.in/products/sunrise-blend
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    blend: true
+    varieties:
+      - robusta
+  - id: original-blend
+    name: Original Blend | 100% Arabica
+    forms:
+      - whole_bean
+      - ground
+    url: https://hermitcoffee.in/products/original-blend
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    blend: true

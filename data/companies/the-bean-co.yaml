@@ -1,0 +1,139 @@
+id: the-bean-co
+name: The Bean Co
+country: IN
+website: https://thebeanco.in
+verified: false
+sources:
+  - url: https://thebeanco.in
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's WooCommerce product feed; not yet checked by a person.
+beans:
+  - id: wine-barrel-fermented-roasted-coffee-100-arabica
+    name: Wine Barrel Fermented Roasted Coffee | 100% Arabica
+    forms:
+      - whole_bean
+      - ground
+    url: https://thebeanco.in/product/wine-barrel-fermented-roasted-coffee-100-arabica/
+    retrieved: 2027-01-01
+    process: experimental
+    flavor_notes:
+      - berry
+      - grape
+      - dark-chocolate
+      - floral
+      - winey
+    roaster_notes: Delight in refined flavours of red berries, black grapes, dark chocolate, floral sweetness and a smooth wine-like finish
+    brew_methods:
+      - cold-brew
+      - espresso
+      - french-press
+      - aeropress
+      - pour-over
+  - id: rum-barrel-fermented-roasted-coffee-100-arabica
+    name: Rum Barrel Fermented Roasted Coffee | 100% Arabica
+    forms:
+      - whole_bean
+      - ground
+    url: https://thebeanco.in/product/rum-barrel-fermented-roasted-coffee-100-arabica/
+    retrieved: 2027-01-01
+    process: experimental
+    flavor_notes:
+      - molasses
+      - vanilla
+      - dark-chocolate
+      - almond
+      - other-fruit
+    roaster_notes: Molasses Vanilla Dark chocolate Roasted almonds Tropical fruit finish
+    brew_methods:
+      - espresso
+      - french-press
+      - aeropress
+      - batch-brew
+  - id: brandy-barrel-fermented-roasted-coffee
+    name: Brandy Barrel Fermented Roasted Coffee | 100% Arabica
+    forms:
+      - whole_bean
+      - ground
+    url: https://thebeanco.in/product/brandy-barrel-fermented-roasted-coffee/
+    retrieved: 2027-01-01
+    process: experimental
+    flavor_notes:
+      - dried-fruit
+      - caramelized
+      - cocoa
+      - woody
+      - brown-sugar
+    roaster_notes: Dried figs Caramel Cocoa Toasted oak Brown sugar sweetness
+    brew_methods:
+      - espresso
+      - french-press
+      - aeropress
+      - batch-brew
+  - id: plantation-aaa-roasted-coffee-beans
+    name: Plantation AAA Single-Origin Coffee Beans | Medium Roast
+    forms:
+      - whole_bean
+      - ground
+    url: https://thebeanco.in/product/plantation-aaa-roasted-coffee-beans/
+    retrieved: 2027-01-01
+    roast_level: medium
+    origins:
+      - country: IN
+    roaster_notes: Chikmagalur in every cup
+    brew_methods:
+      - espresso
+      - french-press
+  - id: whiskey-barrel-fermented-roasted-coffee-100-arabica
+    name: Whiskey Barrel Fermented Roasted Coffee
+    forms:
+      - whole_bean
+      - ground
+    url: https://thebeanco.in/product/whiskey-barrel-fermented-roasted-coffee-100-arabica/
+    retrieved: 2027-01-01
+    process: experimental
+    profile:
+      bitterness: 1
+    brew_methods:
+      - espresso
+      - moka-pot
+      - french-press
+  - id: the-beanco-roasters-aa-monsooned-robusta-coffee-beans-100-ro
+    name: Plantation AA Monsooned Robusta Coffee Beans (GI-Tagged) | Medium Roast
+    forms:
+      - whole_bean
+      - ground
+    url: https://thebeanco.in/product/the-beanco-roasters-aa-monsooned-robusta-coffee-beans-100-robusta/
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: monsooned
+    varieties:
+      - robusta
+    roaster_notes: India’s coffee heritage with TheBeanCo Roasters Plantation AA Monsooned Robusta
+    brew_methods:
+      - espresso
+      - moka-pot
+      - french-press
+  - id: decaf-freshly-roasted-coffee
+    name: Decaf Freshly Roasted Coffee
+    forms:
+      - whole_bean
+      - ground
+    url: https://thebeanco.in/product/decaf-freshly-roasted-coffee/
+    retrieved: 2027-01-01
+    decaf: true
+    roaster_notes: coffee — without the caffeine
+    profile:
+      bitterness: 1
+  - id: vienna-roast-coffee-grounds-medium-dark-roast-aromatic-full
+    name: Vienna Roast Coffee Grounds
+    forms:
+      - ground
+    url: https://thebeanco.in/product/vienna-roast-coffee-grounds-medium-dark-roast-aromatic-full-bodied-smooth-freshly-roasted-premium-coffee-for-french-press/
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    roaster_notes: Smooth body with subtle notes of roastiness, perfect for coffee lovers seeking character and complexity
+    serve: either
+    brew_methods:
+      - french-press
+      - pour-over
+      - batch-brew

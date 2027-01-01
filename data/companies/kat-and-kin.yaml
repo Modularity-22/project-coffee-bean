@@ -1,0 +1,152 @@
+id: kat-and-kin
+name: Kat & Kin Coffee Roasters
+country: IN
+website: https://katandkincoffee.com
+verified: false
+sources:
+  - url: https://katandkincoffee.com
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: sarchimor
+    name: Sarchimor
+    forms:
+      - whole_bean
+      - ground
+    url: https://katandkincoffee.com/products/sarchimor
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: washed
+    blend: true
+    origins:
+      - country: IN
+        region: The Natural Farmer, Kodaikanal
+    flavor_notes:
+      - almond
+      - honey
+      - vanilla
+    roaster_notes: toasted almond give way to a rich, buttery mouthfeel, perfectly balanced by a smooth, lingering honey and vanilla finish
+  - id: dark-moon
+    name: Dark Moon
+    forms:
+      - whole_bean
+      - ground
+    url: https://katandkincoffee.com/products/dark-moon
+    retrieved: 2027-01-01
+    roast_level: dark
+    process: washed
+    origins:
+      - country: IN
+        region: M.S. Estate, Chikmagalur
+        producer: M.S. Estate
+    flavor_notes:
+      - nutty
+      - cherry
+      - cocoa
+    roaster_notes: walnuts, ripened bing cherries, and cocoa nibs
+  - id: cauvery
+    name: Cauvery
+    forms:
+      - whole_bean
+      - ground
+    url: https://katandkincoffee.com/products/cauvery
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: washed
+    origins:
+      - country: IN
+        region: M.S. Estates, Chikmagalur
+        producer: M.S. Estates
+    flavor_notes:
+      - grapefruit
+      - citrus-fruit
+    roaster_notes: grapefruit that add a bright citrus lift
+  - id: shieldtail
+    name: Shieldtail
+    forms:
+      - whole_bean
+      - ground
+    url: https://katandkincoffee.com/products/shieldtail
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: washed
+    origins:
+      - country: IN
+        region: Kerehaklu, Chikmagalur
+    flavor_notes:
+      - dark-chocolate
+      - lime
+    roaster_notes: dark chocolate and lime
+  - id: monsooned-malabar
+    name: Monsooned Malabar
+    forms:
+      - whole_bean
+      - ground
+    url: https://katandkincoffee.com/products/monsooned-malabar
+    retrieved: 2027-01-01
+    roast_level: light
+    process: monsooned
+    origins:
+      - country: IN
+        region: Karnataka
+    flavor_notes:
+      - cocoa
+      - spices
+    roaster_notes: cocoa and spices
+  - id: kodai-reserve
+    name: Kodai Reserve
+    forms:
+      - whole_bean
+      - ground
+    url: https://katandkincoffee.com/products/kodai-reserve
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: anaerobic-natural
+    blend: true
+    origins:
+      - country: IN
+        region: Anughraha Estates, Kodaikanal
+        producer: Anughraha Estates
+  - id: kodai-natural
+    name: Kodai Natural
+    forms:
+      - whole_bean
+      - ground
+    url: https://katandkincoffee.com/products/kodai-natural
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: natural
+    origins:
+      - country: IN
+        region: Anughraha Estates, Kodaikanal
+        producer: Anughraha Estates
+    roaster_notes: hazelnut, molasses, and a medium-bodied Merlot
+  - id: ethiopian-heirloom
+    name: Ethiopian Heirloom
+    forms:
+      - whole_bean
+      - ground
+    url: https://katandkincoffee.com/products/ethiopian-heirloom
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: washed
+    origins:
+      - country: IN
+        region: M.S. Estate, Chikmagalur
+        producer: M.S. Estate
+    varieties:
+      - ethiopian-landrace
+    roaster_notes: the bean
+  - id: the-rice-mill-expresso-blend
+    name: Espresso Blend
+    forms:
+      - whole_bean
+      - ground
+    url: https://katandkincoffee.com/products/the-rice-mill-expresso-blend
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: washed
+    blend: true
+    flavor_notes:
+      - grapefruit
+    roaster_notes: grapefruit

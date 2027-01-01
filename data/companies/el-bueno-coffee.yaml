@@ -1,0 +1,207 @@
+id: el-bueno-coffee
+name: El Bueno Coffee Roasters
+country: IN
+city: Delhi
+website: https://elbuenocoffee.com
+verified: false
+sources:
+  - url: https://elbuenocoffee.com
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: christmas-blend
+    name: Christmas Blend
+    forms:
+      - whole_bean
+      - ground
+    url: https://elbuenocoffee.com/products/christmas-blend
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: experimental
+    blend: true
+    origins:
+      - country: IN
+        producer: Karnataka Estates
+    altitude_m:
+      min: 640
+      max: 1219
+    flavor_notes:
+      - caramelized
+      - hazelnut
+      - malt
+    roaster_notes: Golden Toffee, Toasted Hazelnut, Malty Finish
+    profile:
+      bitterness: 1
+  - id: c-and-t-washed-aa
+    name: C&T Washed AA
+    forms:
+      - whole_bean
+      - ground
+    url: https://elbuenocoffee.com/products/c-and-t-washed-aa
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    process: washed
+    origins:
+      - country: IN
+        region: Chikkamagaluru, Karnataka
+    varieties:
+      - sln-9
+    flavor_notes:
+      - chocolate
+      - nutty
+      - cocoa
+    roaster_notes: rich chocolate, roasted nuts, cocoa
+    serve: either
+  - id: balanoor-fermented-washed-bbtc
+    name: Balanoor Fermented Washed - BBTC
+    forms:
+      - whole_bean
+      - ground
+    url: https://elbuenocoffee.com/products/balanoor-fermented-washed-bbtc
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: washed
+    origins:
+      - country: IN
+        producer: MS Estate
+    flavor_notes:
+      - other-fruit
+      - caramelized
+      - citrus-fruit
+    roaster_notes: plum, toffee, citrus
+    serve: either
+  - id: attikan-estate-dual-fermented-washed
+    name: Attikan Estate- Dual Fermented Washed
+    forms:
+      - whole_bean
+      - ground
+    url: https://elbuenocoffee.com/products/attikan-estate-dual-fermented-washed
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: washed
+    origins:
+      - country: IN
+        producer: Attikan Estate
+    flavor_notes:
+      - berry
+      - brown-sugar
+      - citrus-fruit
+    roaster_notes: mulberry, cane sugar, citrus
+    serve: black
+    brew_methods:
+      - espresso
+      - aeropress
+  - id: balanoor-fermented-washed-chandragiri
+    name: Balanoor Fermented Washed - Chandragiri
+    forms:
+      - whole_bean
+      - ground
+    url: https://elbuenocoffee.com/products/balanoor-fermented-washed-chandragiri
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    process: washed
+    origins:
+      - country: IN
+        producer: Vontekad Estate
+    varieties:
+      - chandragiri
+    flavor_notes:
+      - peach
+      - raspberry
+      - brown-sugar
+    roaster_notes: peach, raspberry, sugarcane
+    serve: either
+  - id: baarbara-washed-aa
+    name: Baarbara Washed AA
+    forms:
+      - whole_bean
+      - ground
+    url: https://elbuenocoffee.com/products/baarbara-washed-aa
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    process: washed
+    origins:
+      - country: IN
+        producer: Baarbara Estate
+    flavor_notes:
+      - caramelized
+      - other-fruit
+      - orange
+    roaster_notes: toffee, stone fruit, orange zest
+    serve: either
+  - id: salawara-fermented-washed
+    name: Salawara Fermented Washed
+    forms:
+      - whole_bean
+      - ground
+    url: https://elbuenocoffee.com/products/salawara-fermented-washed
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    process: washed
+    origins:
+      - country: IN
+        producer: Salawara Estate
+    flavor_notes:
+      - dark-chocolate
+      - caramelized
+      - hazelnut
+    roaster_notes: dark chocolate, caramelised sugar, praline
+    serve: either
+  - id: ratnagiri-washed-aa
+    name: Ratnagiri Washed AA
+    forms:
+      - whole_bean
+      - ground
+    url: https://elbuenocoffee.com/products/ratnagiri-washed-aa
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    process: washed
+    origins:
+      - country: IN
+        producer: Ratnagiri Estate
+    flavor_notes:
+      - other-fruit
+      - caramelized
+      - apple
+    roaster_notes: plum, caramel, green apple
+    serve: either
+  - id: bisal-munti-naturals
+    name: Bisal Munti Naturals
+    forms:
+      - whole_bean
+      - ground
+    url: https://elbuenocoffee.com/products/bisal-munti-naturals
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    process: natural
+    origins:
+      - country: IN
+        producer: Bisal Munti Estate
+    flavor_notes:
+      - dark-chocolate
+      - dried-fruit
+      - hazelnut
+    roaster_notes: dark chocolate, dried figs, toasted hazelnut
+    serve: either
+  - id: melkodige-indian-geisha
+    name: Melkodige- Indian Geisha
+    forms:
+      - whole_bean
+      - ground
+    url: https://elbuenocoffee.com/products/melkodige-indian-geisha
+    retrieved: 2027-01-01
+    roast_level: medium
+    origins:
+      - country: IN
+        producer: Melkodige Estate
+    varieties:
+      - gesha
+    flavor_notes:
+      - other-fruit
+      - honey
+      - floral
+    roaster_notes: lychee, honey, orange blossom
+    serve: black
+    brew_methods:
+      - french-press
+      - aeropress

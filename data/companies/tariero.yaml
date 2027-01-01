@@ -1,0 +1,26 @@
+id: tariero
+name: Tariero Artisan Roastery
+country: IN
+website: https://tariero.com
+verified: false
+sources:
+  - url: https://tariero.com
+    retrieved: 2027-01-01
+    note: Entered by hand from the roaster's own product pages; not yet checked by a second person.
+beans:
+  - id: pipe-dreams
+    name: Pipe-Dreams
+    forms:
+      - whole_bean
+      - ground
+    url: https://tariero.com/products/pipedreams-coorg-coffee-powder
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: honey
+    origins:
+      - country: IN
+        region: South Coorg
+    flavor_notes:
+      - spices
+      - tobacco
+      - dark-chocolate

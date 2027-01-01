@@ -1,0 +1,287 @@
+id: korero-coffee
+name: Korero Coffee Roasters
+country: IN
+website: https://korerocoffee.com
+verified: false
+sources:
+  - url: https://korerocoffee.com
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: laks-farm-classic-natural
+    name: Laks Farm Classic Natural
+    forms:
+      - whole_bean
+      - ground
+    url: https://korerocoffee.com/products/laks-farm-classic-natural
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    process: natural
+    origins:
+      - country: IN
+        region: Lower Pulney Hills, Dindigul, Tamil Nadu
+        producer: Pulney Laks Farm
+    varieties:
+      - sln-9
+    altitude_m:
+      min: 1500
+      max: 1500
+    flavor_notes:
+      - dark-chocolate
+      - lime
+      - orange
+      - fruity
+      - spices
+    roaster_notes: Dark chocolate and lime marmalade, gentle sweet fruit and spicy aroma
+    brew_methods:
+      - south-indian-filter
+      - espresso
+      - moka-pot
+      - french-press
+  - id: karadykan-classic-washed
+    name: Karadykan Classic Washed
+    forms:
+      - whole_bean
+      - ground
+    url: https://korerocoffee.com/products/karadykan-classic-washed
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    process: washed
+    origins:
+      - country: IN
+        region: Bababudangiri, Chikmagalur, Karnataka
+        producer: Karadykan
+    varieties:
+      - sln-9
+    altitude_m:
+      min: 1300
+      max: 1300
+    flavor_notes:
+      - chocolate
+      - caramelized
+      - citrus-fruit
+      - orange
+      - nutty
+    roaster_notes: Mild chocolate, caramel, citrus, orange, toasted nuts
+    brew_methods:
+      - espresso
+      - moka-pot
+      - south-indian-filter
+      - french-press
+  - id: attikan-yele-washed
+    name: Attikan Yele Washed
+    forms:
+      - whole_bean
+      - ground
+    url: https://korerocoffee.com/products/attikan-yele-washed
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: washed
+    origins:
+      - country: IN
+        region: BR Hills, Karnataka
+        producer: Attikan
+    varieties:
+      - catimor
+    altitude_m:
+      min: 1550
+      max: 1550
+    flavor_notes:
+      - chocolate
+      - caramelized
+      - cocoa
+      - nutty
+      - citrus-fruit
+    roaster_notes: Chocolate, caramel, cocoa, toasted nuts and citrus fruits
+    brew_methods:
+      - south-indian-filter
+      - moka-pot
+      - french-press
+  - id: kerehaklu-mosto-culture-washed
+    name: Kerehaklu Mosto Culture Washed
+    forms:
+      - whole_bean
+      - ground
+    url: https://korerocoffee.com/products/kerehaklu-mosto-culture-washed
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    process: washed
+    origins:
+      - country: IN
+        region: Chikmagalur, Karnataka
+        producer: Kerehaklu
+    altitude_m:
+      min: 1200
+      max: 1200
+    flavor_notes:
+      - herb-like
+      - cherry
+      - hazelnut
+      - other-fruit
+    roaster_notes: Bright herbs, dark cherry, hazelnut, aromatic plum
+    brew_methods:
+      - aeropress
+      - pour-over
+  - id: karadykan-floral-natural
+    name: Karadykan Floral Natural
+    forms:
+      - whole_bean
+      - ground
+    url: https://korerocoffee.com/products/karadykan-floral-natural
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    process: natural
+    origins:
+      - country: IN
+        region: Bababudangiri, Chikmagalur, Karnataka
+        producer: Karadykan
+    varieties:
+      - sln-9
+    altitude_m:
+      min: 1300
+      max: 1300
+    flavor_notes:
+      - floral
+      - orange
+      - cocoa
+      - dried-fruit
+    roaster_notes: Light floral aroma, orange zest, cacao nibs and dried fruits
+    serve: black
+    brew_methods:
+      - aeropress
+      - pour-over
+  - id: ratnagiri-culture-process-natural
+    name: Ratnagiri Culture Process Natural
+    forms:
+      - whole_bean
+      - ground
+    url: https://korerocoffee.com/products/ratnagiri-culture-process-natural
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    process: experimental
+    origins:
+      - country: IN
+        region: Bababudangiri, Chikmagalur, Karnataka
+        producer: Ratnagiri
+    varieties:
+      - catuai
+    altitude_m:
+      min: 1300
+      max: 1300
+    flavor_notes:
+      - floral
+      - fermented
+      - grape
+      - other-fruit
+    roaster_notes: Intensely floral and fermented grape aroma, kiwi, fruit tea finish
+    brew_methods:
+      - aeropress
+      - pour-over
+  - id: laks-farm-classic-washed
+    name: Laks Farm Classic Washed
+    forms:
+      - whole_bean
+      - ground
+    url: https://korerocoffee.com/products/laks-farm-classic-washed
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    process: washed
+    origins:
+      - country: IN
+        region: Lower Pulney Hills, Dindigul, Tamil Nadu
+        producer: Laks Farm
+    varieties:
+      - sln-9
+    altitude_m:
+      min: 1500
+      max: 1500
+    flavor_notes:
+      - citrus-fruit
+      - lemon
+      - nutty
+    roaster_notes: Citrus fruits, lemon zest, nutty and creamy finish and oaky aroma
+    brew_methods:
+      - south-indian-filter
+      - espresso
+      - moka-pot
+      - french-press
+  - id: melkodige-classic-washed
+    name: Melkodige Classic Washed
+    forms:
+      - whole_bean
+      - ground
+    url: https://korerocoffee.com/products/melkodige-classic-washed
+    retrieved: 2027-01-01
+    roast_level: light
+    process: washed
+    origins:
+      - country: IN
+        region: Chikmagalur, Karnataka
+        producer: Melkodige
+    varieties:
+      - sln-795
+    altitude_m:
+      min: 1250
+      max: 1250
+    flavor_notes:
+      - cherry
+      - dark-chocolate
+      - citrus-fruit
+    roaster_notes: Black cherry, dark chocolate, citrus fruits
+    brew_methods:
+      - aeropress
+      - pour-over
+  - id: st-joseph-washed-intenso
+    name: St. Joseph Washed Intenso
+    forms:
+      - whole_bean
+      - ground
+    url: https://korerocoffee.com/products/st-joseph-washed-intenso
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: washed
+    origins:
+      - country: IN
+        region: Perumal Malai Hills, Kodaikanal, Tamil Nadu
+        producer: St Joseph
+    varieties:
+      - catimor
+    altitude_m:
+      min: 1500
+      max: 1500
+    flavor_notes:
+      - cherry
+      - spices
+      - musty-earthy
+    roaster_notes: cherry, spices, mushroom, earthy
+    brew_methods:
+      - south-indian-filter
+      - moka-pot
+      - french-press
+      - aeropress
+      - pour-over
+  - id: melkodige-anoxic-wine-yeast-natural
+    name: Melkodige Anoxic Wine Yeast Natural
+    forms:
+      - whole_bean
+      - ground
+    url: https://korerocoffee.com/products/melkodige-anoxic-wine-yeast-natural
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    process: experimental
+    origins:
+      - country: IN
+        region: Chikmagalur, Karnataka
+        producer: Melkodige
+    altitude_m:
+      min: 1250
+      max: 1250
+    flavor_notes:
+      - berry
+      - dried-fruit
+      - fruity
+    roaster_notes: Basque cheesecake fragrance, round acidity, berries, dates and fruity aroma
+    serve: black
+    brew_methods:
+      - aeropress
+      - pour-over

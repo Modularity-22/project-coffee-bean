@@ -1,0 +1,197 @@
+id: bare-bean-roastery
+name: Bare Bean Roastery
+country: IN
+website: https://barebeanroastery.com
+verified: false
+sources:
+  - url: https://barebeanroastery.com
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's WooCommerce product feed; not yet checked by a person.
+beans:
+  - id: koraput-a1-coffee-estate-pendam-cofermented-natural
+    name: Koraput A1 Coffee Estate - Pendam Powder Co-Fermented Natural
+    forms:
+      - whole_bean
+      - ground
+    url: https://barebeanroastery.com/product/koraput-a1-coffee-estate-pendam-cofermented-natural/
+    retrieved: 2027-01-01
+    roast_level: light
+    process: experimental
+    origins:
+      - country: IN
+        producer: Koraput A1 Coffee Estate
+    altitude_m:
+      min: 900
+      max: 900
+    flavor_notes:
+      - citrus-fruit
+      - lemon
+      - malt
+      - nutty
+    roaster_notes: a profile with notes of citrus lemon, malt beer and toasted nuts, finishing with a silky texture
+    brew_methods:
+      - aeropress
+  - id: gunibylu-farms-rum-cask-aged
+    name: Gunibylu Farms - Rum Cask Aged
+    forms:
+      - whole_bean
+      - ground
+    url: https://barebeanroastery.com/product/gunibylu-farms-rum-cask-aged/
+    retrieved: 2027-01-01
+    process: experimental
+    altitude_m:
+      min: 1000
+      max: 1100
+    flavor_notes:
+      - overall-sweet
+      - raisin
+      - spices
+      - caramelized
+      - vanilla
+      - woody
+    roaster_notes: a sweet, layered profile with notes of raisins, mild spices, caramel, and vanilla, finishing with a warm oak finish that lingers
+    brew_methods:
+      - cold-brew
+  - id: koraput-a1-triple-fermented-natural
+    name: Koraput A1 Coffee Estate - Triple Fermented Natural
+    forms:
+      - whole_bean
+      - ground
+    url: https://barebeanroastery.com/product/koraput-a1-triple-fermented-natural/
+    retrieved: 2027-01-01
+    roast_level: light
+    process: natural
+    origins:
+      - country: IN
+        producer: Koraput A1 Coffee Estate
+    altitude_m:
+      min: 900
+      max: 900
+    flavor_notes:
+      - berry
+      - honey
+      - vanilla
+    roaster_notes: a profile with notes of red berries and hints of honey and vanilla, wrapped in a smooth texture
+    brew_methods:
+      - aeropress
+  - id: ammikulavi-estate-an-canephora
+    name: Ammikulavi Estate - 72-96Hrs Anaerobic Natural Canephora
+    forms:
+      - whole_bean
+      - ground
+    url: https://barebeanroastery.com/product/ammikulavi-estate-an-canephora/
+    retrieved: 2027-01-01
+    roast_level: light
+    process: anaerobic-natural
+    flavor_notes:
+      - cherry
+      - brown-sugar
+      - woody
+      - caramelized
+    roaster_notes: a cup layered with notes of ripe cherry, sugarcane sweetness, subtle cedar, and a lingering caramel finish
+  - id: punjisil-tribal-farm-natural
+    name: Punjisil Tribal Farm - Natural Arabica
+    forms:
+      - whole_bean
+      - ground
+    url: https://barebeanroastery.com/product/punjisil-tribal-farm-natural/
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: natural
+    flavor_notes:
+      - fruity
+      - orange
+      - brown-sugar
+      - other-fruit
+    roaster_notes: a bright, fruit-forward profile with notes of orange, sugarcane, and delicate hints of lychee and jackfruit
+    brew_methods:
+      - aeropress
+  - id: kolliberri-estate-agave-barrel-aged
+    name: Kolliberri Estate - Agave Barrel Aged
+    forms:
+      - whole_bean
+      - ground
+    url: https://barebeanroastery.com/product/kolliberri-estate-agave-barrel-aged/
+    retrieved: 2027-01-01
+    process: experimental
+    altitude_m:
+      min: 1000
+      max: 1100
+    flavor_notes:
+      - overall-sweet
+      - caramelized
+      - vanilla
+      - woody
+    roaster_notes: a sweet, layered profile with notes of agave sweetness, caramel, and vanilla, finishing with a warm oak finish that lingers
+    brew_methods:
+      - cold-brew
+  - id: melkodige-estate-anaerobic-yeast-fermented-natural
+    name: Melkodige Estate - Anaerobic Yeast Fermented Natural
+    forms:
+      - whole_bean
+      - ground
+    url: https://barebeanroastery.com/product/melkodige-estate-anaerobic-yeast-fermented-natural/
+    retrieved: 2027-01-01
+    roast_level: light
+    process: experimental
+    flavor_notes:
+      - strawberry
+      - other-fruit
+      - overall-sweet
+    roaster_notes: a profile with notes of strawberry and stone fruits, leading into a sweet aftertaste
+    brew_methods:
+      - aeropress
+  - id: dumbriguda-collective-or
+    name: Dumbriguda Collective - Natural Fruit Fermentation Arabica (OR)
+    forms:
+      - whole_bean
+      - ground
+    url: https://barebeanroastery.com/product/dumbriguda-collective-or/
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: natural
+    altitude_m:
+      min: 1100
+      max: 1200
+    flavor_notes:
+      - orange
+      - vanilla
+      - fruity
+    roaster_notes: a vibrant cup with notes of orange candy, and sweetness of vanilla, rounded off by a jam-like finish
+    brew_methods:
+      - aeropress
+      - pour-over
+  - id: tat-tvam-asi-yhsd
+    name: Tat Tvam Asi Organic Farm - Yellow Honey Sun-dried Arabica
+    forms:
+      - whole_bean
+      - ground
+    url: https://barebeanroastery.com/product/tat-tvam-asi-yhsd/
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: honey
+    altitude_m:
+      min: 1400
+      max: 1400
+    flavor_notes:
+      - fruity
+      - overall-sweet
+    roaster_notes: a vibrant, fruit-forward profile with bright acidity, rounded sweetness, and a clean, silky finish
+    brew_methods:
+      - french-press
+      - aeropress
+  - id: baarbara-estate-washed-arabica
+    name: Baarbara Estate - Washed Arabica
+    forms:
+      - whole_bean
+      - ground
+    url: https://barebeanroastery.com/product/baarbara-estate-washed-arabica/
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: washed
+    altitude_m:
+      min: 1400
+      max: 1500
+    brew_methods:
+      - espresso
+      - moka-pot

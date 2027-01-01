@@ -1,0 +1,87 @@
+id: dream-hill-coffee
+name: Dream Hill Coffee
+country: IN
+website: https://dreamhillcoffee.com
+verified: false
+sources:
+  - url: https://dreamhillcoffee.com
+    retrieved: 2027-01-01
+    note: "Collected automatically from the shop's Shopify product feed; not yet checked by a person. The site has a page that may list cafes: https://dreamhillcoffee.com/pages/visit-our-estate"
+beans:
+  - id: monsoon-mist
+    name: Monsoon Mist
+    forms:
+      - whole_bean
+      - ground
+    url: https://dreamhillcoffee.com/products/monsoon-mist
+    retrieved: 2027-01-01
+    process: monsooned
+    flavor_notes:
+      - cocoa
+      - molasses
+      - woody
+      - smoky
+    roaster_notes: Dark Cocoa, Molasses and Toasted Cedar with a bold, smoky finish
+    brew_methods:
+      - espresso
+      - moka-pot
+      - french-press
+  - id: summer-breeze
+    name: Summer Breeze - Washed
+    forms:
+      - whole_bean
+      - ground
+    url: https://dreamhillcoffee.com/products/summer-breeze
+    retrieved: 2027-01-01
+    process: washed
+    flavor_notes:
+      - lemon
+      - black-tea
+      - jasmine
+      - floral
+    roaster_notes: Sweet Lemon, Black Tea and Jasmine with a clean, floral finish
+  - id: summer-breeze-natural-sundried
+    name: Summer Breeze - Natural Sundried
+    forms:
+      - whole_bean
+      - ground
+    url: https://dreamhillcoffee.com/products/summer-breeze-natural-sundried
+    retrieved: 2027-01-01
+    process: natural
+    flavor_notes:
+      - berry
+      - cherry
+      - winey
+    roaster_notes: Wild Berries, Dark Cherry and Wine with a jammy, full-bodied finish
+  - id: spring-bloom
+    name: Spring Bloom
+    forms:
+      - whole_bean
+      - ground
+    url: https://dreamhillcoffee.com/products/spring-bloom
+    retrieved: 2027-01-01
+    flavor_notes:
+      - chocolate
+      - almond
+      - brown-sugar
+    roaster_notes: Milk Chocolate, Roasted Almonds and Brown Sugar with a heavy, comforting finish
+    brew_methods:
+      - espresso
+      - moka-pot
+      - french-press
+  - id: autumn-bright
+    name: Autumn Bright
+    forms:
+      - whole_bean
+      - ground
+    url: https://dreamhillcoffee.com/products/autumn-bright
+    retrieved: 2027-01-01
+    flavor_notes:
+      - caramelized
+      - other-fruit
+      - overall-sweet
+    roaster_notes: Caramel, Ripe Plum and Honeycomb with a lingering golden sweetness
+    brew_methods:
+      - moka-pot
+      - french-press
+      - pour-over
