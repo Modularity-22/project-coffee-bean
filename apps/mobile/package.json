@@ -37,5 +37,17 @@
     "export:pages": "expo export -p web && node scripts/prepare-pages.mjs"
   },
   "private": true,
-  "license": "MIT"
+  "license": "MIT",
+  "overrides": {
+    "react-native-svg": {
+      "css-select": {
+        ".": "^7.0.0",
+        "css-what": "^8.1.0",
+        "domutils": "^4.1.2"
+      }
+    },
+    "@expo/fingerprint": {
+      "minimatch": "^11.0.33"
+    }
+  }
 }
