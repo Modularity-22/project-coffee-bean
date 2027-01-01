@@ -1,0 +1,110 @@
+id: percup-coffee
+name: Percup Coffee Roasters
+country: IN
+city: Hyderabad
+website: https://www.percup.coffee
+verified: false
+sources:
+  - url: https://www.percup.coffee
+    retrieved: 2027-01-01
+    note: Read from the roaster's own product pages; not yet checked by a person.
+beans:
+  - id: mist-of-palani
+    name: Mist of Palani Coffee - Anughraha Estate
+    forms:
+      - whole_bean
+    url: https://www.percup.coffee/washed-coffee-beans-anughraha-estate
+    retrieved: 2027-01-01
+    process: washed
+    origins:
+      - country: IN
+        region: Kodaikanal, Tamil Nadu
+        producer: Anughraha Estate
+    varieties:
+      - sln-795
+    altitude_m:
+      min: 1340
+      max: 1450
+    flavor_notes:
+      - jasmine
+      - floral
+      - almond
+    roaster_notes: Jasmine-like florals, soft almond sweetness
+  - id: the-ghats-reserve
+    name: The Ghats Reserve Espresso Coffee
+    forms:
+      - whole_bean
+    url: https://www.percup.coffee/the-ghats-reserve-espresso-coffee
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: washed
+    origins:
+      - country: IN
+        region: Koraput, Odisha
+    flavor_notes:
+      - floral
+      - vanilla
+      - chocolate
+      - nutty
+    roaster_notes: Wild flower, vanilla, chocolate, and nutty undertones
+    brew_methods:
+      - espresso
+  - id: frozen-cherry
+    name: Frozen Cherry - Ammikulavi Estate
+    forms:
+      - whole_bean
+    url: https://www.percup.coffee/percup-frozen-cherry-specialty-coffee-200g
+    retrieved: 2027-01-01
+    process: anaerobic-natural
+    origins:
+      - country: IN
+        region: Tamil Nadu
+        producer: Ammikulavi Estate
+    flavor_notes:
+      - berry
+      - other-fruit
+      - grape
+      - cherry
+      - honey
+    roaster_notes: Red berries, passion fruit, grape; cherry jam, honey
+  - id: salawara-fermented-washed
+    name: Salawara Estate – Fermented Washed
+    forms:
+      - whole_bean
+    url: https://www.percup.coffee/percup-fermented-washed-single-origin-coffee-200g
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    process: washed
+    origins:
+      - country: IN
+        region: Belur, Karnataka
+        producer: Salawara Estate
+    varieties:
+      - chandragiri
+      - sln-795
+    altitude_m:
+      min: 1035
+      max: 1035
+    flavor_notes:
+      - other-fruit
+      - lemon
+    roaster_notes: Custard apple, lemon
+  - id: salawara-liberica
+    name: Liberica - Salawara Estate
+    forms:
+      - whole_bean
+    url: https://www.percup.coffee/percup-liberica-single-origin-coffee-200g
+    retrieved: 2027-01-01
+    roast_level: light
+    process: anaerobic-natural
+    origins:
+      - country: IN
+        region: Belur, Karnataka
+        producer: Salawara Estate
+    varieties:
+      - liberica
+    flavor_notes:
+      - other-fruit
+      - winey
+      - overall-sweet
+    roaster_notes: Tropical fruits, wine-like complexity, dark sweetness

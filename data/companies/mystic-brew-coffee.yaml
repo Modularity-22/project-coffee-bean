@@ -1,0 +1,55 @@
+id: mystic-brew-coffee
+name: Mystic Brew Coffee
+country: IN
+website: https://mysticbrewcoffee.com
+verified: false
+sources:
+  - url: https://mysticbrewcoffee.com
+    retrieved: 2027-01-01
+    note: Read from the roaster's own product pages; not yet checked by a person.
+beans:
+  - id: the-eternal-ritual
+    name: The Eternal Ritual
+    forms:
+      - ground
+    url: https://mysticbrewcoffee.com/product/the-eternal-ritual
+    retrieved: 2027-01-01
+    roast_level: medium
+    blend: true
+    origins:
+      - country: IN
+        region: Chikmagalur
+    brew_methods:
+      - south-indian-filter
+  - id: the-midnight-alchemist
+    name: The Midnight Alchemist
+    forms:
+      - whole_bean
+      - ground
+    url: https://mysticbrewcoffee.com/product/the-midnight-alchemist
+    retrieved: 2027-01-01
+    roast_level: dark
+    origins:
+      - country: IN
+        region: Chikmagalur
+    flavor_notes:
+      - dark-chocolate
+      - nutty
+      - smoky
+    roaster_notes: Dark chocolate, roasted nuts and a smoky finish
+  - id: the-mystic-moonset
+    name: The Mystic Moonset
+    forms:
+      - whole_bean
+      - ground
+    url: https://mysticbrewcoffee.com/product/the-mystic-moonset
+    retrieved: 2027-01-01
+    blend: true
+    origins:
+      - country: IN
+        region: Chikmagalur
+    flavor_notes:
+      - chocolate
+      - caramelized
+      - almond
+    roaster_notes: Milk chocolate, caramel and toasted almond

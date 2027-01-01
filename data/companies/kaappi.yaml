@@ -1,0 +1,19 @@
+id: kaappi
+name: Kaappi Coffee
+country: IN
+website: https://www.kaappi.in
+verified: false
+sources:
+  - url: https://www.kaappi.in
+    retrieved: 2027-01-01
+    note: Read from the roaster's own product pages; not yet checked by a person.
+beans:
+  - id: roasted-coffee-beans
+    name: Roasted Coffee Beans
+    forms:
+      - whole_bean
+    url: https://www.kaappi.in/product-page/roasted-coffee-beans
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+        region: Kerala

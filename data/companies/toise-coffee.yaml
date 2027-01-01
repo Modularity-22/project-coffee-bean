@@ -1,0 +1,150 @@
+id: toise-coffee
+name: Toise Coffee Roastery
+country: IN
+website: https://toise.coffee
+verified: false
+sources:
+  - url: https://toise.coffee
+    retrieved: 2027-01-01
+    note: Read from the roaster's own product pages; not yet checked by a person.
+beans:
+  - id: the-energizer
+    name: The Energizer
+    forms:
+      - whole_bean
+      - ground
+    url: https://toise.coffee/products/the-energizer
+    retrieved: 2027-01-01
+    roast_level: light
+    process: experimental
+    origins:
+      - country: IN
+        region: Chikmagalur, Karnataka
+        producer: Gungegiri Estate
+    flavor_notes:
+      - other-fruit
+      - blueberry
+    roaster_notes: Plum, blueberries and jamun
+    brew_methods:
+      - pour-over
+      - aeropress
+  - id: the-drifter
+    name: The Drifter - Nanolot
+    forms:
+      - whole_bean
+      - ground
+    url: https://toise.coffee/products/the-drifter
+    retrieved: 2027-01-01
+    process: experimental
+    origins:
+      - country: IN
+        region: Karnataka
+        producer: Kerehaklu Estate
+    brew_methods:
+      - aeropress
+      - pour-over
+      - moka-pot
+  - id: the-charmer
+    name: The Charmer
+    forms:
+      - whole_bean
+      - ground
+    url: https://toise.coffee/products/the-charmer
+    retrieved: 2027-01-01
+    process: washed
+    flavor_notes:
+      - chocolate
+      - cereal
+    roaster_notes: Reminds you of fruity chocolate and cookies
+    brew_methods:
+      - pour-over
+      - moka-pot
+      - espresso
+  - id: the-rager
+    name: The Rager
+    forms:
+      - whole_bean
+      - ground
+    url: https://toise.coffee/products/the-rager
+    retrieved: 2027-01-01
+    process: natural
+    flavor_notes:
+      - maple-syrup
+      - other-fruit
+    roaster_notes: Syrupy body, reminding you of maple and muskmelon
+    brew_methods:
+      - aeropress
+      - pour-over
+      - moka-pot
+  - id: the-riddler
+    name: The Riddler
+    forms:
+      - whole_bean
+      - ground
+    url: https://toise.coffee/products/the-riddler
+    retrieved: 2027-01-01
+    process: honey
+    origins:
+      - country: IN
+        region: Karnataka
+        producer: Salawara Estate
+    flavor_notes:
+      - floral
+      - other-fruit
+    roaster_notes: Hibiscus tea to apricots
+    brew_methods:
+      - pour-over
+      - aeropress
+  - id: the-lounger
+    name: The Lounger
+    forms:
+      - whole_bean
+      - ground
+    url: https://toise.coffee/products/the-lounger
+    retrieved: 2027-01-01
+    roast_level: dark
+    flavor_notes:
+      - cocoa
+    roaster_notes: Cacao nib notes
+    brew_methods:
+      - espresso
+      - french-press
+  - id: the-enchanter
+    name: The Enchanter
+    forms:
+      - whole_bean
+      - ground
+    url: https://toise.coffee/products/the-enchanter
+    retrieved: 2027-01-01
+    roast_level: medium
+    origins:
+      - country: IN
+        region: Koraput, Odisha
+        producer: Duduma Farmer Producer Company
+    flavor_notes:
+      - citrus-fruit
+      - pear
+      - apple
+    roaster_notes: Mosambi, pear and apple juice
+    brew_methods:
+      - aeropress
+      - pour-over
+  - id: the-classic
+    name: The Classic
+    forms:
+      - whole_bean
+      - ground
+    url: https://toise.coffee/products/the-classic
+    retrieved: 2027-01-01
+    process: washed
+    origins:
+      - country: IN
+        region: Chikmagalur
+    flavor_notes:
+      - chocolate
+      - orange
+    roaster_notes: An aroma of chocolate that reminds you of chocolate-dipped oranges
+    brew_methods:
+      - pour-over
+      - moka-pot
+      - espresso

@@ -1,0 +1,91 @@
+id: sidapur-coffee
+name: Sidapur
+country: IN
+website: https://sidapur.com
+verified: false
+sources:
+  - url: https://sidapur.com
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: dark-gold
+    name: Dark Gold Washed Arabica & Robusta Naturals | Anaerobic Fermented | Elkhill Estates
+    forms:
+      - whole_bean
+      - ground
+    url: https://sidapur.com/products/dark-gold
+    retrieved: 2027-01-01
+    roast_level: dark
+    process: anaerobic-natural
+    varieties:
+      - robusta
+    serve: either
+  - id: giris-arabica-black-coffee-for-french-press
+    name: Giri's Arabica Black
+    forms:
+      - whole_bean
+    url: https://sidapur.com/products/giris-arabica-black-coffee-for-french-press
+    retrieved: 2027-01-01
+    flavor_notes:
+      - chocolate
+      - caramelized
+    roaster_notes: chocolate, an aftertaste of caramel and just a mild hint of bitterness
+  - id: giris-arabica
+    name: Espresso Giri’s Arabica
+    forms:
+      - ground
+    url: https://sidapur.com/products/giris-arabica
+    retrieved: 2027-01-01
+    flavor_notes:
+      - chocolate
+      - caramelized
+    roaster_notes: chocolate, an aftertaste of caramel and just a mild hint of bitterness
+  - id: terra-intensa
+    name: Terra Intensa Organic Arabica & Robusta Fermented Washed | Tipperary & Elkhill Estates
+    forms:
+      - whole_bean
+      - ground
+    url: https://sidapur.com/products/terra-intensa
+    retrieved: 2027-01-01
+    process: washed
+    varieties:
+      - robusta
+    serve: either
+  - id: pure-harmony
+    name: Pure Harmony Organic Arabica Fermented Washed | Tipperary Estate
+    forms:
+      - whole_bean
+      - ground
+    url: https://sidapur.com/products/pure-harmony
+    retrieved: 2027-01-01
+    process: washed
+    serve: either
+  - id: velvet-sun
+    name: Velvet Sun Arabica Anaerobic Fermented Washed | Elkhill Estates
+    forms:
+      - whole_bean
+      - ground
+    url: https://sidapur.com/products/velvet-sun
+    retrieved: 2027-01-01
+    process: anaerobic-washed
+    serve: either
+  - id: forest-nectar
+    name: Forest Nectar Liberica Anaerobic Fermented Naturals| Elkhill Estates
+    forms:
+      - whole_bean
+      - ground
+    url: https://sidapur.com/products/forest-nectar
+    retrieved: 2027-01-01
+    process: anaerobic-natural
+    varieties:
+      - liberica
+    serve: black
+  - id: tropical-bloom
+    name: Tropical Bloom Arabica Slow, Shade dried Naturals | Elkhill Estates
+    forms:
+      - whole_bean
+      - ground
+    url: https://sidapur.com/products/tropical-bloom
+    retrieved: 2027-01-01
+    process: natural
+    serve: black

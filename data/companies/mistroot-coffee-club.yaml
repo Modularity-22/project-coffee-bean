@@ -1,0 +1,83 @@
+id: mistroot-coffee-club
+name: MistRoot Coffee Club
+country: IN
+website: https://mistrootcoffee.com
+verified: false
+sources:
+  - url: https://mistrootcoffee.com
+    retrieved: 2027-01-01
+    note: Read from the roaster's own product pages; not yet checked by a person.
+beans:
+  - id: highland-reserve
+    name: MistRoot Highland Reserve — Arabica AAA
+    forms:
+      - whole_bean
+      - ground
+    url: https://mistrootcoffee.com/shop/highland-reserve
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: natural
+    origins:
+      - country: IN
+        region: Coorg
+    flavor_notes:
+      - floral
+      - citrus-fruit
+      - honey
+    roaster_notes: Floral, citrus and honey
+  - id: highland-arabica
+    name: MistRoot Highland Arabica — Arabica AA
+    forms:
+      - whole_bean
+      - ground
+    url: https://mistrootcoffee.com/shop/highland-arabica
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: natural
+    origins:
+      - country: IN
+        region: Coorg
+    flavor_notes:
+      - chocolate
+      - nutty
+      - caramelized
+    roaster_notes: Chocolate, nuts and caramel
+  - id: forest-reserve
+    name: MistRoot Forest Reserve — Robusta AAA
+    forms:
+      - whole_bean
+      - ground
+    url: https://mistrootcoffee.com/shop/forest-reserve
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: natural
+    origins:
+      - country: IN
+        region: Coorg
+    varieties:
+      - robusta
+    flavor_notes:
+      - dark-chocolate
+      - spices
+      - musty-earthy
+    roaster_notes: Dark chocolate, spice and an earthy finish
+  - id: estate-robusta
+    name: MistRoot Estate Robusta — Robusta AA
+    forms:
+      - whole_bean
+      - ground
+    url: https://mistrootcoffee.com/shop/estate-robusta
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: natural
+    origins:
+      - country: IN
+        region: Coorg
+    varieties:
+      - robusta
+    flavor_notes:
+      - cocoa
+      - malt
+      - nutty
+    roaster_notes: Cocoa, malt and roasted nut
+    serve: milk

@@ -1,0 +1,54 @@
+id: kumbakonam-degree-coffee
+name: Kumbakonam Degree Coffee
+country: IN
+website: https://kumbakonamcoffeeindia.com
+verified: false
+sources:
+  - url: https://kumbakonamcoffeeindia.com
+    retrieved: 2027-01-01
+    note: Read from the roaster's own product pages; not yet checked by a person.
+beans:
+  - id: filter-coffee-60-40
+    name: Premium Filter Coffee Powder 60:40
+    forms:
+      - ground
+    url: https://kumbakonamcoffeeindia.com/product/buy-filter-coffee-powder-60-40/
+    retrieved: 2027-01-01
+    blend: true
+    brew_methods:
+      - south-indian-filter
+  - id: filter-coffee-70-30
+    name: Traditional Filter Coffee Powder 70:30
+    forms:
+      - ground
+    url: https://kumbakonamcoffeeindia.com/product/70-30-filter-coffee-powder/
+    retrieved: 2027-01-01
+    blend: true
+    brew_methods:
+      - south-indian-filter
+  - id: filter-coffee-80-20
+    name: South Indian Filter Coffee Powder 80:20
+    forms:
+      - ground
+    url: https://kumbakonamcoffeeindia.com/product/south-indian-filter-coffee-powder/
+    retrieved: 2027-01-01
+    blend: true
+    brew_methods:
+      - south-indian-filter
+  - id: filter-coffee-90-10
+    name: Authentic Filter Coffee Powder 90:10
+    forms:
+      - ground
+    url: https://kumbakonamcoffeeindia.com/product/authentic-filter-coffee-powder/
+    retrieved: 2027-01-01
+    blend: true
+    brew_methods:
+      - south-indian-filter
+  - id: pure-filter-coffee
+    name: Pure Filter Coffee Powder
+    forms:
+      - ground
+    url: https://kumbakonamcoffeeindia.com/product/pure-filter-coffee-powder/
+    retrieved: 2027-01-01
+    brew_methods:
+      - south-indian-filter

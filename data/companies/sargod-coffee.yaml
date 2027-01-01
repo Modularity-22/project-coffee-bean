@@ -1,0 +1,63 @@
+id: sargod-coffee
+name: Sargod Coffee
+country: IN
+website: https://sargodcoffee.com
+verified: false
+sources:
+  - url: https://sargodcoffee.com
+    retrieved: 2027-01-01
+    note: Read from the roaster's own product pages; not yet checked by a person.
+beans:
+  - id: south-indian-filter-coffee
+    name: 'South Indian Filter Coffee (70% Coffee : 30% Chicory)'
+    forms:
+      - ground
+    url: https://sargodcoffee.com/products/sargod-coffee-south-indian-filter-coffee
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    blend: true
+    origins:
+      - country: IN
+        region: Chikmagalur
+    serve: milk
+    brew_methods:
+      - south-indian-filter
+  - id: sunbird
+    name: Sunbird (100% Pure Roasted Coffee)
+    forms:
+      - whole_bean
+    url: https://sargodcoffee.com/products/sargod-sunbird-coffee-250g
+    retrieved: 2027-01-01
+    roast_level: dark
+    blend: true
+    origins:
+      - country: IN
+        region: Chikmagalur
+    flavor_notes:
+      - honey
+      - spices
+    roaster_notes: Fine aroma and sharp acidity; hints of honey and spice
+  - id: chikka-coffee
+    name: 'Chikka Coffee (90% Coffee : 10% Chicory)'
+    forms:
+      - ground
+    url: https://sargodcoffee.com/products/sargod-chikka-coffee-250g
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    blend: true
+    origins:
+      - country: IN
+        region: Chikmagalur
+    flavor_notes:
+      - dark-chocolate
+    roaster_notes: Bold dark-chocolate tasting notes
+  - id: blend-577
+    name: 'Blend 577 (80% Coffee : 20% Chicory)'
+    forms:
+      - ground
+    url: https://sargodcoffee.com/products/sargod-blend-577-coffee-250g
+    retrieved: 2027-01-01
+    blend: true
+    flavor_notes:
+      - berry
+    roaster_notes: Gentle touches of berry notes

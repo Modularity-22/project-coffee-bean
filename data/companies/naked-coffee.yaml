@@ -1,0 +1,80 @@
+id: naked-coffee
+name: Naked Coffee
+country: IN
+website: https://nakedcoffee.in
+verified: false
+sources:
+  - url: https://nakedcoffee.in
+    retrieved: 2027-01-01
+    note: "Collected automatically from the shop's Shopify product feed; not yet checked by a person. The site has a page that may list cafes: https://nakedcoffee.in/pages/visit-us"
+beans:
+  - id: melkodige-estate-washed
+    name: Melkodige Estate - Washed
+    forms:
+      - whole_bean
+      - ground
+    url: https://nakedcoffee.in/products/melkodige-estate-washed
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    process: washed
+    flavor_notes:
+      - clove
+      - cocoa
+    roaster_notes: clove, grounded by rich cacao nibs
+  - id: ratnagiri-estate-mosto-double-washed
+    name: Ratnagiri Estate - Mosto Double Washed
+    forms:
+      - whole_bean
+      - ground
+    url: https://nakedcoffee.in/products/ratnagiri-estate-mosto-double-washed
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: washed
+    flavor_notes:
+      - almond
+    roaster_notes: ALMOND—BALANCED, MELLOW, AND ALWAYS EASY TO COME BACK TO
+  - id: ct-estate-briosa-naturals
+    name: CT Estate - Briosa Naturals
+    forms:
+      - whole_bean
+      - ground
+    url: https://nakedcoffee.in/products/ct-estate-briosa-naturals
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: natural
+  - id: ratnagiri-estate-yeast-carbonic-naturals
+    name: Ratnagiri Estate - Yeast Carbonic Naturals
+    forms:
+      - whole_bean
+      - ground
+    url: https://nakedcoffee.in/products/ratnagiri-estate-yeast-carbonic-naturals
+    retrieved: 2027-01-01
+    roast_level: light
+    process: experimental
+  - id: ratnagiri-estate-cultured-naturals
+    name: Ratnagiri Estate - Cultured Naturals
+    forms:
+      - whole_bean
+      - ground
+    url: https://nakedcoffee.in/products/ratnagiri-estate-cultured-naturals
+    retrieved: 2027-01-01
+    roast_level: light
+    process: natural
+  - id: pkc-estate-hydro-honey
+    name: PKC Estate - Hydro Honey
+    forms:
+      - whole_bean
+      - ground
+    url: https://nakedcoffee.in/products/pkc-estate-hydro-honey
+    retrieved: 2027-01-01
+    roast_level: light
+    process: honey
+  - id: krishnagiri-estate-carbonic-maceration
+    name: Krishnagiri Estate - Carbonic Maceration
+    forms:
+      - whole_bean
+      - ground
+    url: https://nakedcoffee.in/products/krishnagiri-estate-carbonic-maceration
+    retrieved: 2027-01-01
+    roast_level: light
+    process: carbonic-maceration

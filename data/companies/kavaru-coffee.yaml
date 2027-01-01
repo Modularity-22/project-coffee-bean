@@ -1,0 +1,54 @@
+id: kavaru-coffee
+name: Kavaru Coffee
+country: IN
+website: https://kavaru.co
+verified: false
+sources:
+  - url: https://kavaru.co
+    retrieved: 2027-01-01
+    note: Read from the roaster's own product pages; not yet checked by a person.
+beans:
+  - id: naga-arabica-light-medium
+    name: Naga Arabica – Light-Medium Roast
+    forms:
+      - whole_bean
+    url: https://kavaru.co/
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    process: natural
+    origins:
+      - country: IN
+        region: Pangti, Nagaland
+    flavor_notes:
+      - nutty
+      - citrus-fruit
+      - caramelized
+    roaster_notes: Roasted nuts, bright citrus and caramel
+  - id: naga-arabica-medium
+    name: Naga Arabica – Medium Roast
+    forms:
+      - whole_bean
+    url: https://kavaru.co/
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: natural
+    origins:
+      - country: IN
+        region: Pangti, Nagaland
+    flavor_notes:
+      - nutty
+      - citrus-fruit
+      - caramelized
+    roaster_notes: Roasted nuts, bright citrus and caramel
+  - id: coorg-robusta-medium
+    name: Coorg Robusta – Medium Roast
+    forms:
+      - whole_bean
+    url: https://kavaru.co/
+    retrieved: 2027-01-01
+    roast_level: medium
+    origins:
+      - country: IN
+        region: Coorg, Karnataka
+    varieties:
+      - robusta

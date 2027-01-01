@@ -1,0 +1,46 @@
+id: flour-and-feine
+name: Flour & Feine
+country: IN
+website: https://flourfeine.com
+verified: false
+sources:
+  - url: https://flourfeine.com
+    retrieved: 2027-01-01
+    note: "Collected automatically from the shop's Shopify product feed; not yet checked by a person. The site has a page that may list cafes: https://flourfeine.com/pages/locations"
+beans:
+  - id: kaimara-belt-shariff-estate-coffee
+    name: Kaimara Belt, Shariff Estate
+    forms:
+      - whole_bean
+      - ground
+    url: https://flourfeine.com/products/kaimara-belt-shariff-estate-coffee
+    retrieved: 2027-01-01
+    roast_level: medium
+    flavor_notes:
+      - apple
+      - overall-sweet
+      - dark-chocolate
+      - brown-sugar
+    roaster_notes: crisp apple , sweet kharik , rich dark chocolate and brown sugar sweetness
+    brew_methods:
+      - french-press
+      - aeropress
+      - batch-brew
+  - id: c-t-estate-coffee
+    name: C&T Estate Coffee
+    forms:
+      - whole_bean
+      - ground
+    url: https://flourfeine.com/products/c-t-estate-coffee
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    flavor_notes:
+      - chocolate
+      - citrus-fruit
+      - honey
+    roaster_notes: chocolate wafer , bright citrus and sweet honey notes
+    brew_methods:
+      - espresso
+      - moka-pot
+      - french-press
+      - batch-brew

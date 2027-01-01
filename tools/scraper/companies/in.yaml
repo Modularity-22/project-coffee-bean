@@ -51,6 +51,18 @@
   }
 - { id: hermit-coffee, name: 'Hermit Coffee', website: 'https://hermitcoffee.in' }
 - { id: gray-cup, name: 'Gray Cup', website: 'https://graycup.in' }
+- {
+    id: kaphal-coffees,
+    name: 'Kaphal Coffees',
+    website: 'https://kaphalcoffees.com',
+    city: Roorkee,
+  }
+- { id: pause-and-pour, name: 'Pause & Pour', website: 'https://pauseandpour.coffee' }
+- {
+    id: libertario-coffee,
+    name: 'Libertario Coffee India',
+    website: 'https://www.libertariocoffee.in',
+  }
 
 # --- West
 - { id: subko, name: Subko Specialty Coffee Roasters, website: 'https://www.subko.coffee' }
@@ -119,6 +131,12 @@
     name: 'Handcrafted Cafe & Roastery',
     website: 'https://www.cafehandcrafted.com',
   }
+- { id: coffee-culture-goa, name: 'Coffee Culture', website: 'https://coffeeculture.co.in' }
+- { id: naked-coffee, name: 'Naked Coffee', website: 'https://nakedcoffee.in' }
+- { id: silk-road-coffee, name: 'Silk Road Coffee Company', website: 'https://silkroad.coffee' }
+- { id: toise-coffee, name: 'Toise Coffee Roastery', website: 'https://toise.coffee' }
+- { id: flour-and-feine, name: 'Flour & Feine', website: 'https://flourfeine.com' }
+- { id: latin-quarter, name: 'Latin Quarter', website: 'https://latinquarter.in' }
 
 # --- South
 - { id: araku-coffee, name: ARAKU Coffee, website: 'https://www.arakucoffee.in' }
@@ -138,7 +156,6 @@
 - { id: hatti-kaapi, name: Hatti Kaapi, website: 'https://hattikaapi.com' }
 - { id: cothas-coffee, name: Cothas Coffee, website: 'https://cothas.com' }
 - { id: bayars-coffee, name: Bayar's Coffee, website: 'https://bayarscoffee.com' }
-- { id: the-indian-bean, name: The Indian Bean, website: 'https://theindianbean.com' }
 - { id: seven-beans, name: Seven Beans Coffee Company, website: 'https://sevenbeans.co' }
 - { id: fraction9-coffee, name: Fraction9 Coffee, website: 'https://fraction9coffee.com' }
 - { id: mokka-farms, name: MokkaFarms, website: 'https://mokkafarms.com' }
@@ -201,7 +218,6 @@
 - { id: kalmane-koffees, name: 'Kalmane Koffees', website: 'https://kalmanekoffees.com' }
 - { id: agastya-coffee, name: 'Agastya Coffee', website: 'https://www.agastyacoffee.com' }
 - { id: amyra-farms, name: 'Amyra Farms', website: 'https://amyrafarms.in' }
-- { id: bean-and-elephant, name: 'Bean & Elephant', website: 'https://beanandelephant.co' }
 - { id: bluhills, name: 'Bluhills', website: 'https://www.bluhills.shop' }
 - { id: cauvery-peak, name: 'Cauvery Peak', website: 'https://cauverypeakestate.com' }
 - { id: coffeego, name: 'CoffeeGo', website: 'https://coffeego.in' }
@@ -220,10 +236,67 @@
 - { id: namma-coffee, name: 'Namma Coffee', website: 'https://namma.coffee' }
 - { id: nithara-coffee, name: 'Nithara Coffee', website: 'https://nithara.com' }
 - { id: west-mount-coffee, name: 'West Mount Coffee', website: 'https://www.westmountcaffe.com' }
+- { id: sargod-coffee, name: 'Sargod Coffee', website: 'https://sargodcoffee.com' }
+- {
+    id: coorg-coffee-roasters,
+    name: 'Coorg Coffee Roasters',
+    website: 'https://coorgcoffeeroasters.com',
+  }
+- { id: vaishnavi-estate, name: 'Vaishnavi Estate', website: 'https://vaishnaviestate.com' }
+- { id: black-fuel, name: 'Black Fuel', website: 'https://blackfuel.coffee' }
+- {
+    id: kumbakonam-degree-coffee,
+    name: 'Kumbakonam Degree Coffee',
+    website: 'https://kumbakonamcoffeeindia.com',
+  }
+- { id: alive-filter-coffee, name: 'Alive Filter Coffee', website: 'https://alivefiltercoffee.com' }
+- {
+    id: growers-coffee-house,
+    name: 'Growers Coffee House',
+    website: 'https://growerscoffeehouse.com',
+  }
+- { id: jayanthi-coffee, name: 'Jayanthi Coffee', website: 'https://jayanthicoffee1952.com' }
+- { id: sidapur-coffee, name: 'Sidapur', website: 'https://sidapur.com' }
+- { id: bean-song-coffee, name: 'Bean Song Coffee', website: 'https://beansongcoffee.in' }
+- { id: mistroot-coffee-club, name: 'MistRoot Coffee Club', website: 'https://mistrootcoffee.com' }
+- { id: mystic-brew-coffee, name: 'Mystic Brew Coffee', website: 'https://mysticbrewcoffee.com' }
+- { id: vithai-coffee, name: 'Vithai Coffee', website: 'https://vithaicoffee.in', city: Chennai }
+- { id: coorg-coffee-madikeri, name: 'Coorg Coffee (Madikeri)', website: 'https://coorgcoffees.in' }
+- { id: magundi-coffee, name: 'Magundi Coffee', website: 'https://magundicoffee.com' }
+- {
+    id: saravana-coffee,
+    name: 'Saravana Coffee',
+    website: 'https://saravanacoffee.com',
+    city: Chennai,
+  }
+- { id: toops-coffee, name: 'Toops Coffee', website: 'https://toopscoffee.com', city: Hyderabad }
+- { id: anughraha-estates, name: 'Anughraha Estates', website: 'https://www.anughrahaestates.com' }
+- { id: capi, name: 'Capi', website: 'https://www.capiroast.com', city: Kochi }
+- {
+    id: coorgexpress,
+    name: 'CoorgExpress Coffee Roastery',
+    website: 'https://shop.coorgexpress.com',
+  }
+- {
+    id: the-daily-roast,
+    name: 'The Daily Roast',
+    website: 'https://dailyroast.in',
+    city: Bengaluru,
+  }
+- {
+    id: first-sip-coffee-roasters,
+    name: 'First Sip Coffee Roasters',
+    website: 'https://firstsipcoffeeroasters.in',
+    city: Bengaluru,
+  }
+- { id: red-roast-coffee, name: 'Red Roast Coffee', website: 'https://redroastcoffee.in' }
+- { id: nicko-coffee, name: 'Nicko Coffee', website: 'https://nickocoffee.com' }
+- { id: raj-farms-coorg, name: 'Raj Farms Coorg', website: 'https://rajfarmscoorg.in' }
+- { id: narasus-coffee, name: "Narasu's Coffee", website: 'https://narasuscoffee.in' }
+- { id: gayathri-coffee, name: 'Gayathri Coffee Works', website: 'https://www.gayathricoffee.com' }
 
 # --- East and North-East
 - { id: ete-coffee, name: Été Coffee, website: 'https://etecoffeeroasters.com' }
-- { id: nagaland-coffee, name: Nagaland Coffee, website: 'https://nagalandcoffee.com' }
 - { id: dream-hill-coffee, name: 'Dream Hill Coffee', website: 'https://dreamhillcoffee.com' }
 - { id: kruti-coffee, name: 'Kruti Coffee', website: 'https://kruticoffee.com' }
 - {
@@ -245,6 +318,15 @@
     name: 'Yours Truly Coffee Roaster',
     website: 'https://yourstrulycoffee.in',
   }
+- { id: 11a-roastery, name: '11A Roastery', website: 'https://www.11aroastery.com' }
+- { id: eastern-brew, name: 'Eastern Brew', website: 'https://www.easternbrew.co.in' }
+- {
+    id: prospera-coffee-roasters,
+    name: 'Prospera Coffee Roasters',
+    website: 'https://www.prosperaroasters.com',
+    city: Kolkata,
+  }
+- { id: deomali-coffee, name: 'Deomali Coffee', website: 'https://deomalicoffee.in' }
 
 # --- Region not recorded
 - { id: alchemist-coffee, name: 'Alchemist Roastery', website: 'https://alchemistcoffeecompany.in' }
@@ -307,6 +389,13 @@
 - { id: nura-coffee, name: 'Nura Coffee', website: 'https://www.nuracoffee.com' }
 - { id: okiru-coffee, name: 'Okiru Coffee Roasters', website: 'https://okiru.in' }
 - { id: telaa, name: 'Telaa', website: 'https://telaa.in' }
+- { id: capulus-beans, name: 'Capulus Beans Coffee Roasters', website: 'https://capulusbeans.com' }
+- { id: 6-degrees-coffee, name: '6Degrees', website: 'https://6degrees.co.in' }
+- {
+    id: first-crack-coffee,
+    name: 'First Crack Coffee Roasters',
+    website: 'https://firstcrackcoffeeroasters.com',
+  }
 # --- Website not confirmed yet
 # These companies are known to sell roasted coffee, but the address tried did not
 # answer or did not name them. Add the right `website` and move the line up.
@@ -314,7 +403,6 @@
 # - { id: perch-coffee, name: Perch Coffee }
 # - { id: first-coffee, name: First Coffee Roasters }
 # - { id: ratnagiri-estate, name: Ratnagiri Estate }
-# - { id: narasus-coffee, name: "Narasu's Coffee" }
 # - { id: coffee-day, name: Café Coffee Day }
 # - { id: beanrove, name: Beanrove Coffee Roasters }
 # - { id: harley-estate, name: Harley Estate Coffee }
@@ -330,6 +418,8 @@
 # - { id: bizibean, name: BiziBean Coffee, website: 'https://www.bizibean.com' } # robots.txt (2027-01-01)
 # - { id: 17ad-coffee, name: 17AD Coffee, website: 'https://17adcoffee.com' } # robots.txt (2027-01-01)
 # - { id: chikmagalur-estate-coffee, name: Chikmagalur Estate Coffee, website: 'https://chikmagalurestatecoffee.com' } # robots.txt (2027-01-01)
+# - { id: slay-coffee, name: SLAY Coffee, website: 'https://www.slay.coffee' } # robots.txt (2027-01-02)
+# - { id: coorg-coffee-store, name: Coorg Coffee Store, website: 'https://www.coorgcoffee.store' } # HTTP 403 (2027-01-02)
 
 # --- Left out on purpose
 # Levista: its shop is almost entirely instant coffee, which is out of scope.
@@ -347,3 +437,14 @@
 #   (nativearakucoffee.com), Cosmic Beans (cosmicbeans.com): do not say that they roast (2027-01-01).
 # Paul John Caffeine (pauljohncaffeine.com): roasts in the USA (2027-01-01).
 # Coffeeza (coffeeza.in): capsules and machines (2027-01-01).
+# The Indian Bean (theindianbean.com): now a shop for other roasters' coffee (2027-01-02).
+# Bean & Elephant (beanandelephant.co): sells and delivers in Toronto, Canada (2027-01-02).
+# Nagaland Coffee (nagalandcoffee.com): its roastery is in Cape Town, and orders are by quote (2027-01-02).
+# Coffee Man Roasters (coffeemanroasters.com): unfinished shop; does not say that it roasts (2027-01-02).
+# Iniya Organic (iniyaorganicestate.com), Before British Raj (beforebritishraj.com), ratio (at-ratio.in),
+#   Soroco House (soroco.coffee), Codagu (codagu.com): do not say that they roast (2027-01-02).
+# The Dark Roast Company (thedarkroastcompany.com): mostly instant coffee (2027-01-02).
+# Total Coffee (total.coffee), Fix Coffee (fixcoffee.shop): sell other roasters' coffee and equipment (2027-01-02).
+# Kadak Specialty Coffee (kadakcoffee.com): not launched; its product list is marked as placeholders (2027-01-02).
+# Estate Monkeys (estatemonkeys.com): on a break while it moves its roastery (2027-01-02).
+# Estate Craft (estatecraft.in): the newest harvest in its shop is 2017-18 (2027-01-02).

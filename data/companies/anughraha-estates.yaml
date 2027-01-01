@@ -1,0 +1,31 @@
+id: anughraha-estates
+name: Anughraha Estates
+country: IN
+website: https://www.anughrahaestates.com
+verified: false
+sources:
+  - url: https://www.anughrahaestates.com
+    retrieved: 2027-01-01
+    note: Read from the roaster's own product pages; not yet checked by a person.
+beans:
+  - id: organic-arabica-whole-bean
+    name: Organic Arabica Whole Bean
+    forms:
+      - whole_bean
+    url: https://www.anughrahaestates.com/
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+        region: Kodaikanal, Palani Hills, Tamil Nadu
+        producer: Anughraha Estates
+    varieties:
+      - sln-795
+    altitude_m:
+      min: 1570
+      max: 1570
+    flavor_notes:
+      - jasmine
+      - honey
+      - almond
+      - peach
+    roaster_notes: Jasmine and honey, almonds and peach

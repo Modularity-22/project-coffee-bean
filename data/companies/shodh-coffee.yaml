@@ -1,0 +1,67 @@
+id: shodh-coffee
+name: Shodh Coffee
+country: IN
+website: https://www.shodhcoffee.in
+verified: false
+sources:
+  - url: https://www.shodhcoffee.in
+    retrieved: 2027-01-01
+    note: Read from the roaster's own product pages; not yet checked by a person.
+beans:
+  - id: kavre
+    name: Kavre
+    forms:
+      - whole_bean
+    url: https://www.shodhcoffee.in/products/kavre
+    retrieved: 2027-01-01
+    roast_level: light
+    process: anaerobic-natural
+    varieties:
+      - red-bourbon
+      - typica
+      - caturra
+    altitude_m:
+      min: 1300
+      max: 1500
+    flavor_notes:
+      - berry
+      - other-fruit
+      - winey
+    roaster_notes: Berry jam, ripe plum, port wine
+  - id: gentle-cups
+    name: Gentle Cups
+    forms:
+      - whole_bean
+    url: https://www.shodhcoffee.in/products/gentle-cups
+    retrieved: 2027-01-01
+    roast_level: omni
+    process: honey
+    varieties:
+      - chandragiri
+    altitude_m:
+      min: 1300
+      max: 1300
+    flavor_notes:
+      - orange
+      - berry
+      - raisin
+    roaster_notes: Mandarin orange, berries, raisin sweetness
+  - id: after-all
+    name: After All
+    forms:
+      - whole_bean
+    url: https://www.shodhcoffee.in/products/after-all
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: anaerobic-washed
+    varieties:
+      - sln-9
+      - catimor
+    altitude_m:
+      min: 1402
+      max: 1402
+    flavor_notes:
+      - berry
+      - orange
+      - brown-sugar
+    roaster_notes: Amla (Indian gooseberry), orange, sugarcane

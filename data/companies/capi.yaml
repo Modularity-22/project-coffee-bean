@@ -1,0 +1,220 @@
+id: capi
+name: Capi
+country: IN
+city: Kochi
+website: https://www.capiroast.com
+verified: false
+sources:
+  - url: https://www.capiroast.com/explore/specialty-coffee-india/
+    retrieved: 2027-01-01
+    note: Read from the roaster's own product pages; not yet checked by a person.
+beans:
+  - id: salawara-liberica
+    name: Salawara Liberica
+    forms:
+      - whole_bean
+    url: https://www.capiroast.com/coffee/salawara-liberica/
+    retrieved: 2027-01-01
+    roast_level: light
+    process: natural
+    origins:
+      - country: IN
+        region: Belur, Karnataka
+        producer: Salawara Estate
+    varieties:
+      - liberica
+    altitude_m:
+      min: 1100
+      max: 1100
+    flavor_notes:
+      - other-fruit
+      - cocoa
+      - maple-syrup
+    roaster_notes: Ripe jackfruit, cacao nib, maple
+    brew_methods:
+      - pour-over
+  - id: ratnagiri-strawberry
+    name: Ratnagiri Strawberry
+    forms:
+      - whole_bean
+    url: https://www.capiroast.com/coffee/ratnagiri-strawberry/
+    retrieved: 2027-01-01
+    roast_level: light
+    process: experimental
+    origins:
+      - country: IN
+        region: Baba Budangiri, Chikmagalur
+        producer: Ratnagiri Estate
+    varieties:
+      - catuai
+    altitude_m:
+      min: 1340
+      max: 1340
+    flavor_notes:
+      - strawberry
+      - berry
+      - overall-sweet
+    roaster_notes: Strawberry, red berries, sweet finish
+    brew_methods:
+      - pour-over
+  - id: ratnagiri-peach
+    name: Ratnagiri Peach
+    forms:
+      - whole_bean
+    url: https://www.capiroast.com/coffee/ratnagiri-peach/
+    retrieved: 2027-01-01
+    roast_level: light
+    process: experimental
+    origins:
+      - country: IN
+        region: Baba Budangiri, Chikmagalur
+        producer: Ratnagiri Estate
+    varieties:
+      - catuai
+    altitude_m:
+      min: 1310
+      max: 1310
+    flavor_notes:
+      - peach
+    roaster_notes: Peach candy, cantaloupe, starfruit
+    brew_methods:
+      - pour-over
+  - id: ratnagiri-jasmine
+    name: Ratnagiri Jasmine
+    forms:
+      - whole_bean
+    url: https://www.capiroast.com/coffee/ratnagiri-jasmine/
+    retrieved: 2027-01-01
+    roast_level: light
+    process: natural
+    origins:
+      - country: IN
+        region: Baba Budangiri, Chikmagalur
+        producer: Ratnagiri Estate
+    varieties:
+      - catuai
+    altitude_m:
+      min: 1310
+      max: 1310
+    flavor_notes:
+      - jasmine
+    roaster_notes: Jasmine, magnolia, tuberose
+    brew_methods:
+      - pour-over
+  - id: ratnagiri-watermelon
+    name: Ratnagiri Watermelon
+    forms:
+      - whole_bean
+    url: https://www.capiroast.com/coffee/ratnagiri-watermelon/
+    retrieved: 2027-01-01
+    roast_level: light
+    process: experimental
+    origins:
+      - country: IN
+        region: Baba Budangiri, Chikmagalur
+        producer: Ratnagiri Estate
+    varieties:
+      - catuai
+    altitude_m:
+      min: 1310
+      max: 1310
+    flavor_notes:
+      - other-fruit
+    roaster_notes: Watermelon, honeydew, ripe banana
+    brew_methods:
+      - pour-over
+  - id: ratnagiri-mosto-washed
+    name: Ratnagiri Mosto Washed
+    forms:
+      - whole_bean
+    url: https://www.capiroast.com/coffee/ratnagiri-espresso/
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: washed
+    origins:
+      - country: IN
+        region: Baba Budangiri, Chikmagalur
+        producer: Ratnagiri Estate
+    varieties:
+      - chandragiri
+    altitude_m:
+      min: 1340
+      max: 1340
+    flavor_notes:
+      - other-fruit
+      - brown-sugar
+      - apple
+    roaster_notes: Macerated plum, brown sugar, red apple
+    brew_methods:
+      - espresso
+  - id: salawara-mosto-washed
+    name: Salawara Mosto Washed
+    forms:
+      - whole_bean
+    url: https://www.capiroast.com/coffee/salawara-mosto-washed/
+    retrieved: 2027-01-01
+    roast_level: light
+    process: washed
+    origins:
+      - country: IN
+        region: Belur, Karnataka
+        producer: Salawara Estate
+    varieties:
+      - sln-795
+    altitude_m:
+      min: 1100
+      max: 1200
+    flavor_notes:
+      - raspberry
+      - citrus-fruit
+      - chocolate
+    roaster_notes: Raspberry jam, candied citrus, milk chocolate
+    brew_methods:
+      - pour-over
+  - id: salawara-washed-48h
+    name: Salawara Washed 48H
+    forms:
+      - whole_bean
+    url: https://www.capiroast.com/coffee/salawara-washed-48h/
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: washed
+    origins:
+      - country: IN
+        region: Belur, Karnataka
+        producer: Salawara Estate
+    altitude_m:
+      min: 1100
+      max: 1200
+    flavor_notes:
+      - other-fruit
+      - lemon
+      - vanilla
+    roaster_notes: Custard apple, lemon, vanilla cream
+    brew_methods:
+      - espresso
+  - id: salawara-robusta
+    name: Salawara Robusta
+    forms:
+      - whole_bean
+    url: https://www.capiroast.com/coffee/salawara-robusta/
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: natural
+    origins:
+      - country: IN
+        region: Belur, Karnataka
+        producer: Salawara Estate
+    varieties:
+      - robusta
+    altitude_m:
+      min: 1100
+      max: 1100
+    flavor_notes:
+      - dark-chocolate
+      - dried-fruit
+      - molasses
+    roaster_notes: Dark chocolate, dried fig, molasses
+    brew_methods:
+      - espresso
+      - moka-pot

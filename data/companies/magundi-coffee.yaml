@@ -1,0 +1,75 @@
+id: magundi-coffee
+name: Magundi Coffee
+country: IN
+website: https://magundicoffee.com
+verified: false
+sources:
+  - url: https://magundicoffee.com
+    retrieved: 2027-01-01
+    note: Read from the roaster's own product pages; not yet checked by a person.
+  - url: https://magundicoffee.com/magundi-coffee-about-us
+    retrieved: 2027-01-01
+    note: Read from the roaster's own product pages; not yet checked by a person.
+beans:
+  - id: estate-select-beans
+    name: Estate Select Coffee Beans
+    forms:
+      - whole_bean
+    url: https://magundicoffee.com/estate-select-coffee-beans
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+        region: Chikmagalur
+    varieties:
+      - robusta
+  - id: highland-reserve-beans
+    name: Highland Reserve Premium Coffee Beans
+    forms:
+      - whole_bean
+    url: https://magundicoffee.com/highland-reserve-premium-coffee-beans
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+        region: Chikmagalur
+    brew_methods:
+      - espresso
+      - french-press
+      - pour-over
+  - id: highland-blend
+    name: Highland Coffee Blend
+    forms:
+      - ground
+    url: https://magundicoffee.com/highland-coffee-blend
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+        region: Chikmagalur
+  - id: estate-reserve
+    name: Estate Reserve Coffee Blend
+    forms:
+      - ground
+    url: https://magundicoffee.com/estate-reserve-coffee-blend
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+        region: Chikmagalur
+    varieties:
+      - robusta
+  - id: heritage-brew
+    name: Heritage Brew Coffee Blend
+    forms:
+      - ground
+    url: https://magundicoffee.com/heritage-brew-coffee-blend
+    retrieved: 2027-01-01
+    blend: true
+    brew_methods:
+      - south-indian-filter
+  - id: filter-classic
+    name: Filter Classic Blend Coffee
+    forms:
+      - ground
+    url: https://magundicoffee.com/filter-classic-blend-coffee
+    retrieved: 2027-01-01
+    blend: true
+    brew_methods:
+      - south-indian-filter

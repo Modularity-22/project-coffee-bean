@@ -1,0 +1,50 @@
+id: libertario-coffee
+name: Libertario Coffee India
+country: IN
+website: https://www.libertariocoffee.in
+verified: false
+sources:
+  - url: https://www.libertariocoffee.in
+    retrieved: 2027-01-01
+    note: Read from the roaster's own product pages; not yet checked by a person.
+  - url: https://www.libertariocoffee.in/pages/about-us
+    retrieved: 2027-01-01
+    note: Read from the roaster's own product pages; not yet checked by a person.
+beans:
+  - id: paz
+    name: Paz
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.libertariocoffee.in/products/paz
+    retrieved: 2027-01-01
+  - id: libre
+    name: Libre
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.libertariocoffee.in/products/libre
+    retrieved: 2027-01-01
+  - id: rebel
+    name: Rebel
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.libertariocoffee.in/products/rebel
+    retrieved: 2027-01-01
+    process: experimental
+  - id: voyage
+    name: Voyage
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.libertariocoffee.in/products/voyage
+    retrieved: 2027-01-01
+    process: experimental
+  - id: impact
+    name: Impact
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.libertariocoffee.in/products/impact
+    retrieved: 2027-01-01

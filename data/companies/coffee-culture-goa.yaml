@@ -1,0 +1,167 @@
+id: coffee-culture-goa
+name: Coffee Culture
+country: IN
+website: https://coffeeculture.co.in
+verified: false
+sources:
+  - url: https://coffeeculture.co.in
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: baarbara-intenso-naturals-light-roast-microlot
+    name: Baarbara Intenso Naturals – Light Roast Microlot
+    forms:
+      - whole_bean
+      - ground
+    url: https://coffeeculture.co.in/products/baarbara-intenso-naturals-light-roast-microlot
+    retrieved: 2027-01-01
+    roast_level: light
+    process: experimental
+    origins:
+      - country: IN
+        region: Baarbara Estate, Chikmagalur, Karnataka
+        producer: Baarbara Estate
+    flavor_notes:
+      - berry
+      - chocolate
+      - floral
+    roaster_notes: Berry-forward, chocolate undertones, floral complexity
+    profile:
+      acidity: 3
+      body: 2
+    brew_methods:
+      - cold-brew
+      - aeropress
+      - pour-over
+  - id: stanmore-estate-fermented-naturals
+    name: Stanmore Estate Fermented Naturals
+    forms:
+      - whole_bean
+    url: https://coffeeculture.co.in/products/stanmore-estate-fermented-naturals
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: natural
+    origins:
+      - country: IN
+        region: Stanmore Estate, Shevray Hills, Tamil Nadu
+        producer: Stanmore Estate
+    flavor_notes:
+      - other-fruit
+      - citrus-fruit
+      - floral
+      - berry
+    roaster_notes: Mango, Citrus Tea, Apricot, Gooseberry
+    brew_methods:
+      - french-press
+      - aeropress
+      - pour-over
+      - batch-brew
+  - id: orchardale-estate-s-fermented-naturals
+    name: Orchardale Estate’s fermented naturals
+    forms:
+      - whole_bean
+    url: https://coffeeculture.co.in/products/orchardale-estate-s-fermented-naturals
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: natural
+    origins:
+      - country: IN
+        region: Orchardale Estate, Shevroy Hills, Tamil Nadu
+        producer: Orchardale Estate
+    altitude_m:
+      min: 1524
+      max: 1524
+    flavor_notes:
+      - chamomile
+      - citrus-fruit
+      - grape
+      - berry
+    roaster_notes: Chamomile, Citrus Candy, Grape, Blackcurrant
+    brew_methods:
+      - french-press
+      - aeropress
+      - pour-over
+      - batch-brew
+  - id: colombia-microlot-thermal-shocked-medium-roast
+    name: Colombia Microlot – Thermal Shocked (Medium Roast)
+    forms:
+      - whole_bean
+    url: https://coffeeculture.co.in/products/colombia-microlot-thermal-shocked-medium-roast
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: experimental
+    origins:
+      - country: CO
+    altitude_m:
+      min: 1402
+      max: 1402
+    flavor_notes:
+      - cherry
+      - cocoa
+      - black-tea
+      - nutmeg
+    roaster_notes: Cherry, Cocoa, Black Tea, Nutmeg
+    brew_methods:
+      - aeropress
+      - pour-over
+      - batch-brew
+  - id: attikan-culture-process-light-roast-microlot
+    name: Attikan Culture Process – Light Roast Microlot
+    forms:
+      - whole_bean
+      - ground
+    url: https://coffeeculture.co.in/products/attikan-culture-process-light-roast-microlot
+    retrieved: 2027-01-01
+    roast_level: light
+    process: natural
+    origins:
+      - country: IN
+        region: Attikan Estate, Biligiri Ranjan Hills, Karnataka
+        producer: Attikan Estate
+    flavor_notes:
+      - fruity
+      - floral
+      - winey
+    roaster_notes: Fruit-forward, floral, wine-like, incredibly complex
+    profile:
+      body: 2
+    brew_methods:
+      - cold-brew
+      - pour-over
+  - id: coffee-culture-french-roast-washed-aa-extra-dark-roast-250g
+    name: Coffee Culture French Roast – Washed AA (Extra Dark Roast) | 250g
+    forms:
+      - whole_bean
+    url: https://coffeeculture.co.in/products/coffee-culture-french-roast-washed-aa-extra-dark-roast-250g
+    retrieved: 2027-01-01
+    roast_level: dark
+    process: washed
+    origins:
+      - country: IN
+        region: Chikmagalur, Karnataka
+    flavor_notes:
+      - smoky
+      - overall-sweet
+    roaster_notes: Smoky, Bold, Sweet Finish
+    brew_methods:
+      - south-indian-filter
+      - espresso
+      - moka-pot
+      - french-press
+  - id: colombia-microlot-145-hour-koji-anaerobic-natural-light-roas
+    name: Colombia Microlot – 145-Hour Koji Anaerobic Natural (Light Roast)
+    forms:
+      - whole_bean
+    url: https://coffeeculture.co.in/products/colombia-microlot-145-hour-koji-anaerobic-natural-light-roast
+    retrieved: 2027-01-01
+    roast_level: light
+    process: experimental
+    origins:
+      - country: CO
+    altitude_m:
+      min: 1554
+      max: 1554
+    flavor_notes:
+      - grape
+      - other-fruit
+    roaster_notes: grape and dry apricot on the finish
