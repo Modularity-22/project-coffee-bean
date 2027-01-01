@@ -1,0 +1,86 @@
+id: kafeido
+name: Kafeido Roasters
+country: IN
+city: Gurugram
+website: https://www.kafeido.com
+verified: false
+sources:
+  - url: https://www.kafeido.com
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: nicaragua-san-jose-estate-yellow-pacamara-medium-roast
+    name: Nicaragua - San José Estate, Yellow Pacamara - Medium Roast
+    forms:
+      - whole_bean
+    url: https://www.kafeido.com/products/nicaragua-san-jose-estate-yellow-pacamara-medium-roast
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: washed
+    origins:
+      - country: NI
+        region: Lipululo, Jinotega
+        producer: Finca San José
+    varieties:
+      - pacamara
+    altitude_m:
+      min: 1400
+      max: 1400
+    flavor_notes:
+      - other-fruit
+      - peach
+      - cherry
+      - brown-sugar
+      - spices
+    roaster_notes: Tropical fruit, peach, cherry, brown sugar and gentle spice
+  - id: colombia-popayan-cauca-sup-medium-roast
+    name: Colombia - Popayán Cauca SUP - Medium-Dark Roast
+    forms:
+      - whole_bean
+    url: https://www.kafeido.com/products/colombia-popayan-cauca-sup-medium-roast
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    origins:
+      - country: CO
+    varieties:
+      - colombia
+    flavor_notes:
+      - citrus-fruit
+      - grape
+      - cocoa
+      - caramelized
+    roaster_notes: citrus fruit and grape up front, followed by a rounded cocoa-caramel impression
+    profile:
+      body: 2
+  - id: india-mysore-nuggets-extra-bold-medium-roast
+    name: India - Mysore Nuggets Extra Bold – Medium Roast
+    forms:
+      - whole_bean
+    url: https://www.kafeido.com/products/india-mysore-nuggets-extra-bold-medium-roast
+    retrieved: 2027-01-01
+    roast_level: medium
+    origins:
+      - country: IN
+    flavor_notes:
+      - floral
+      - jasmine
+      - rose
+    roaster_notes: jamun, mocha, floral jasmine, and rose
+  - id: guatemala-mam-grace-exotico-medium-roast
+    name: Guatemala - MAM Grace EXOTICO - Medium Roast
+    forms:
+      - whole_bean
+    url: https://www.kafeido.com/products/guatemala-mam-grace-exotico-medium-roast
+    retrieved: 2027-01-01
+    roast_level: medium
+    origins:
+      - country: GT
+  - id: papua-new-guinea-jiwaka-highland-sweet-medium-roast
+    name: Papua New Guinea - Jiwaka Highland Sweet- Medium Roast
+    forms:
+      - whole_bean
+    url: https://www.kafeido.com/products/papua-new-guinea-jiwaka-highland-sweet-medium-roast
+    retrieved: 2027-01-01
+    roast_level: medium
+    origins:
+      - country: PG

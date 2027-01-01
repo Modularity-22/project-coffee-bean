@@ -1,0 +1,113 @@
+id: five-farms
+name: FiveFarms
+country: IN
+website: https://fivefarms.in
+verified: false
+sources:
+  - url: https://fivefarms.in
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's WooCommerce product feed; not yet checked by a person.
+beans:
+  - id: palangaala-wlid-forest-harvested-naturals
+    name: Palangaala - Wild Forest harvested naturals
+    forms:
+      - whole_bean
+    url: https://fivefarms.in/product/palangaala-wlid-forest-harvested-naturals/
+    retrieved: 2027-01-01
+    process: natural
+    flavor_notes:
+      - cocoa
+      - spices
+    roaster_notes: cocoa and spice, capturing the essence of the forest
+  - id: crystal-valley-ot
+    name: Crystal Valley - OT
+    forms:
+      - whole_bean
+    url: https://fivefarms.in/product/crystal-valley-ot/
+    retrieved: 2027-01-01
+    flavor_notes:
+      - overall-sweet
+      - pungent
+      - cinnamon
+    roaster_notes: spiced sweetness, a touch of zesty ginger, and a rich, lingering cinnamon finish
+  - id: malhar-monsoon-malabar
+    name: Malhar - Monsoon Malabar
+    forms:
+      - whole_bean
+    url: https://fivefarms.in/product/malhar-monsoon-malabar/
+    retrieved: 2027-01-01
+    process: monsooned
+    flavor_notes:
+      - roasted
+    roaster_notes: the only roasted on order monsoon Malabar coffee in India
+    profile:
+      acidity: 1
+  - id: the-artists-blend-honey-wash
+    name: The Artist's Blend - Honey wash
+    forms:
+      - whole_bean
+    url: https://fivefarms.in/product/the-artists-blend-honey-wash/
+    retrieved: 2027-01-01
+    process: mixed
+    blend: true
+    flavor_notes:
+      - cherry
+    roaster_notes: the coffee cherries
+  - id: chaundikad-arabica-naturals
+    name: Chaundikad - Arabica naturals
+    forms:
+      - whole_bean
+    url: https://fivefarms.in/product/chaundikad-arabica-naturals/
+    retrieved: 2027-01-01
+    process: natural
+    flavor_notes:
+      - floral
+    roaster_notes: forest flowers
+  - id: the-artists-blend-stream-glory-breakfast-robusta
+    name: The Artist's Blend - Stream Glory - Breakfast robusta
+    forms:
+      - whole_bean
+    url: https://fivefarms.in/product/the-artists-blend-stream-glory-breakfast-robusta/
+    retrieved: 2027-01-01
+    blend: true
+    varieties:
+      - robusta
+    flavor_notes:
+      - musty-earthy
+    roaster_notes: Robusta beans, delivering a cup that is powerfully aromatic with deep, earthy undertones
+  - id: crystal-valley-tangerine
+    name: Crystal Valley - Tangerine
+    forms:
+      - whole_bean
+    url: https://fivefarms.in/product/crystal-valley-tangerine/
+    retrieved: 2027-01-01
+    flavor_notes:
+      - orange
+    roaster_notes: tangerine, balanced by the rich, smooth undertones of premium Coorg coffee beans
+  - id: eterna-premium-washed-naturals
+    name: Eterna - Premium washed naturals
+    forms:
+      - whole_bean
+    url: https://fivefarms.in/product/eterna-premium-washed-naturals/
+    retrieved: 2027-01-01
+    process: natural
+  - id: malakodu-by-karna-coffee-naturale
+    name: Malakodu - by Karna - Coffee naturale'
+    forms:
+      - whole_bean
+    url: https://fivefarms.in/product/malakodu-by-karna-coffee-naturale/
+    retrieved: 2027-01-01
+    process: natural
+    roaster_notes: sun-dried Robusta and the nuanced complexities of select Arabicas to create a blend that epitomizes excellence
+  - id: malakodu-select-premium-espresso-blend
+    name: Malakodu - Select - Premium espresso blend
+    forms:
+      - ground
+    url: https://fivefarms.in/product/malakodu-select-premium-espresso-blend/
+    retrieved: 2027-01-01
+    blend: true
+    flavor_notes:
+      - roasted
+    roaster_notes: three coffees roasted in three different ways
+    brew_methods:
+      - espresso

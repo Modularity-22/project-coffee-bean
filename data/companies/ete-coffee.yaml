@@ -1,0 +1,25 @@
+id: ete-coffee
+name: Été Coffee
+country: IN
+website: https://etecoffeeroasters.com
+verified: false
+sources:
+  - url: https://etecoffeeroasters.com
+    retrieved: 2027-01-01
+    note: Read from the shop's Shopify product feed and entered by hand; not yet checked by a person.
+beans:
+  - id: nr-37
+    name: NR-37
+    forms:
+      - whole_bean
+      - ground
+    url: https://etecoffeeroasters.com/products/nr-37-coffee
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+        region: Meluri, Nagaland
+    flavor_notes:
+      - grape
+      - other-fruit
+      - apple
+    roaster_notes: Burmese grape, naseberry, crisp red apple

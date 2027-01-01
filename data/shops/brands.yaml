@@ -75,6 +75,7 @@
   name: Pour Over Coffee Roasters
 - id: quick-brown-fox
   name: Quick Brown Fox Coffee Roasters
+  company: quick-brown-fox
 - id: roastery-coffee-house
   name: Roastery Coffee House
   company: roastery-coffee-house

@@ -1,0 +1,24 @@
+id: kohi-roasters
+name: KŌHĪ Roasters
+country: IN
+website: https://kohiroasters.in
+verified: false
+sources:
+  - url: https://kohiroasters.in
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: concoct-tribute-1
+    name: CONCOCT TRIBUTE
+    forms:
+      - whole_bean
+      - ground
+    url: https://kohiroasters.in/products/concoct-tribute-1
+    retrieved: 2027-01-01
+    flavor_notes:
+      - black-tea
+      - brown-sugar
+    roaster_notes: black tea accompanied with sweet jaggery and bright mosambi notes
+    profile:
+      sweetness: 2
+      body: 2

@@ -1,0 +1,125 @@
+id: dancing-goat-coffee
+name: Dancing Goat Coffee Roasters
+country: IN
+website: https://www.dancinggoatcoffee.in
+verified: false
+sources:
+  - url: https://www.dancinggoatcoffee.in
+    retrieved: 2027-01-01
+    note: Entered by hand from the roaster's own product pages; not yet checked by a second person.
+beans:
+  - id: blossom
+    name: Blossom
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.dancinggoatcoffee.in/products/blossom/2037129000007727387
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    origins:
+      - country: IN
+        region: Bababudangiri
+    flavor_notes:
+      - floral
+      - orange
+      - caramelized
+      - almond
+      - chamomile
+    roaster_notes: white flowers, orange rind, toffee, almonds, chamomile
+  - id: dg-espresso-roast
+    name: DG Espresso Roast
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.dancinggoatcoffee.in/products/dg-espresso-roast/2037129000007727310
+    retrieved: 2027-01-01
+    roast_level: dark
+    origins:
+      - country: IN
+        region: Coorg
+    flavor_notes:
+      - dark-chocolate
+      - cocoa
+    roaster_notes: Dark Chocolates and Cacao
+  - id: hunkal-estate
+    name: Hunkal Estate
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.dancinggoatcoffee.in/products/hunkal-estate/2037129000007727079
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: honey
+    origins:
+      - country: IN
+        region: Mullayanagiri
+        producer: Hunkal Estate
+    flavor_notes:
+      - lime
+      - orange
+      - cocoa
+    roaster_notes: Sweet Lime & Orange, Cacao
+  - id: ratnagiri-estate
+    name: Ratnagiri Estate
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.dancinggoatcoffee.in/products/ratnagiri-estate/2037129000007727156
+    retrieved: 2027-01-01
+    roast_level: dark
+    process: washed
+    origins:
+      - country: IN
+        region: Western Ghats
+        producer: Ratnagiri Estate
+    flavor_notes:
+      - chocolate
+      - cherry
+      - raisin
+    roaster_notes: milk chocolate, ripe cherry and raisin
+  - id: baarbara-estate
+    name: Baarbara Estate
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.dancinggoatcoffee.in/products/baarbara-estate/2037129000007727002
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+        region: Bababudangiri
+        producer: Baarbara Estate
+    flavor_notes:
+      - dark-chocolate
+    roaster_notes: rich dark chocolate
+  - id: rum-barrel-aged
+    name: Rum Barrel Aged
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.dancinggoatcoffee.in/products/rum-barrel-aged/2037129000007727464
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    process: experimental
+    origins:
+      - country: IN
+        producer: Ratnagiri Estate
+    flavor_notes:
+      - woody
+      - caramelized
+    roaster_notes: woody oak notes, subtle hints of caramel
+  - id: whiskey-barrel-aged
+    name: Whiskey Barrel Aged
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.dancinggoatcoffee.in/products/whiskey-barrel-aged/2037129000007727541
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    process: experimental
+    origins:
+      - country: IN
+        producer: Ratnagiri Estate
+    flavor_notes:
+      - woody
+      - caramelized
+    roaster_notes: woody oak notes, subtle hints of caramel

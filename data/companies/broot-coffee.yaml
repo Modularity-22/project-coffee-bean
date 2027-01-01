@@ -1,0 +1,147 @@
+id: broot-coffee
+name: BROOT Coffee Roasters
+country: IN
+city: Delhi
+website: https://brootcoffee.com
+verified: false
+sources:
+  - url: https://brootcoffee.com
+    retrieved: 2027-01-01
+    note: "Collected automatically from the shop's Shopify product feed; not yet checked by a person. The site has a page that may list cafes: https://brootcoffee.com/pages/cafe-cost-calculator"
+beans:
+  - id: ratnagiri-natural-cut-1
+    name: RATNAGIRI NATURAL CUT
+    forms:
+      - whole_bean
+      - ground
+    url: https://brootcoffee.com/products/ratnagiri-natural-cut-1
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: natural
+    profile:
+      bitterness: 1
+    brew_methods:
+      - espresso
+      - aeropress
+  - id: ratnagiri-washed-cut
+    name: RATNAGIRI WASHED CUT
+    forms:
+      - whole_bean
+      - ground
+    url: https://brootcoffee.com/products/ratnagiri-washed-cut
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: washed
+    altitude_m:
+      min: 1310
+      max: 1310
+    profile:
+      bitterness: 1
+    brew_methods:
+      - espresso
+      - french-press
+  - id: north-pole-dhauladhar-lot-himachal
+    name: NORTH POLE
+    forms:
+      - whole_bean
+      - ground
+    url: https://brootcoffee.com/products/north-pole-dhauladhar-lot-himachal
+    retrieved: 2027-01-01
+    roast_level: medium
+    profile:
+      acidity: 1
+    brew_methods:
+      - espresso
+      - french-press
+      - aeropress
+  - id: sur-lie-melkodige-obata-wine-yeast-anoxic-natural
+    name: SUR LIE
+    forms:
+      - whole_bean
+      - ground
+    url: https://brootcoffee.com/products/sur-lie-melkodige-obata-wine-yeast-anoxic-natural
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    flavor_notes:
+      - winey
+    brew_methods:
+      - espresso
+  - id: vyom-01
+    name: VYOM 01
+    forms:
+      - whole_bean
+      - ground
+    url: https://brootcoffee.com/products/vyom-01
+    retrieved: 2027-01-01
+    roast_level: medium
+    profile:
+      bitterness: 1
+    brew_methods:
+      - espresso
+      - aeropress
+  - id: house-no-02
+    name: HOUSE NO. 02
+    forms:
+      - whole_bean
+      - ground
+    url: https://brootcoffee.com/products/grindstone-copy
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    blend: true
+    roaster_notes: a bold, deep cup
+    profile:
+      acidity: 2
+    serve: either
+    brew_methods:
+      - south-indian-filter
+      - cold-brew
+      - espresso
+      - moka-pot
+      - french-press
+  - id: monsoon-malabar
+    name: DRIFTWOOD
+    forms:
+      - whole_bean
+      - ground
+    url: https://brootcoffee.com/products/monsoon-malabar
+    retrieved: 2027-01-01
+    profile:
+      bitterness: 1
+    brew_methods:
+      - cold-brew
+      - espresso
+      - moka-pot
+      - french-press
+      - aeropress
+  - id: yule-ember-winter-blend
+    name: YULE EMBER
+    forms:
+      - whole_bean
+      - ground
+    url: https://brootcoffee.com/products/yule-ember-winter-blend
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    blend: true
+    brew_methods:
+      - espresso
+  - id: cold-front
+    name: COLD FRONT
+    forms:
+      - whole_bean
+      - ground
+    url: https://brootcoffee.com/products/cold-front
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    brew_methods:
+      - cold-brew
+  - id: deep-field
+    name: DEEP FIELD
+    forms:
+      - whole_bean
+      - ground
+    url: https://brootcoffee.com/products/deep-field
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    brew_methods:
+      - espresso
+      - moka-pot

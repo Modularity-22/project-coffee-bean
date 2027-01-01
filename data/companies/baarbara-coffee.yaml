@@ -1,0 +1,194 @@
+id: baarbara-coffee
+name: Baarbara Coffee
+country: IN
+website: https://www.baarbaracoffee.com
+verified: false
+sources:
+  - url: https://www.baarbaracoffee.com
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: sugarcane-fermentation-roasted-coffee-beans
+    name: Sugarcane Fermentation Roasted Coffee Beans
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.baarbaracoffee.com/products/sugarcane-fermentation-roasted-coffee-beans
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    process: experimental
+    origins:
+      - country: IN
+        region: Bababudangiri, Chikmagalur, Karnataka
+        producer: BAARBARA ESTATE
+    varieties:
+      - sln-795
+    altitude_m:
+      min: 1173
+      max: 1631
+    flavor_notes:
+      - pineapple
+      - brown-sugar
+      - honey
+      - floral
+      - other-fruit
+      - overall-sweet
+    roaster_notes: ripe pineapple, brown sugar, honey and delicate florals, supported by stone fruit juicy acidity, silky body and a clean, lingering sweetness
+  - id: thermal-shock-roasted-coffee-beans
+    name: Thermal Shock Roasted Coffee Beans
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.baarbaracoffee.com/products/thermal-shock-roasted-coffee-beans
+    retrieved: 2027-01-01
+    process: experimental
+    blend: true
+    origins:
+      - country: IN
+        region: Baarbara, Chikmagalur, Karnataka
+    varieties:
+      - sln-795
+    altitude_m:
+      min: 1372
+      max: 1372
+    flavor_notes:
+      - berry
+      - floral
+      - overall-sweet
+      - chocolate
+    roaster_notes: Bright Cranberry, Delicate Florals, Honeyed Sweetness, Milk Chocolate, Syrupy Mouthfeel, Clean Balanced Acidity
+  - id: blend-agni
+    name: Blend Surya / ಬ್ಲೆಂಡ್ ಅಗ್ನಿ / ब्लेंड अग्नि
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.baarbaracoffee.com/products/blend-agni
+    retrieved: 2027-01-01
+    blend: true
+    flavor_notes:
+      - brown-sugar
+      - chocolate
+      - nutty
+      - spices
+    roaster_notes: jaggery, milk chocolate, toasted nuts, and gentle spice
+    profile:
+      acidity: 1
+      sweetness: 4
+  - id: fruit-melody-fermented-coffee-beans
+    name: Fruit Melody Fermented Coffee Beans
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.baarbaracoffee.com/products/fruit-melody-fermented-coffee-beans
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+        region: Baarbara, Chikmagalur, Karnataka
+    varieties:
+      - sln-795
+    altitude_m:
+      min: 1372
+      max: 1372
+    flavor_notes:
+      - apple
+      - pomegranate
+      - black-tea
+      - chocolate
+    roaster_notes: Carambola, Crisp Apple, Juicy Pomegranate, Refined Black Tea, Sweet Chocolate, Syrupy Body
+  - id: grapes-fermented-roasted-coffee-beans
+    name: Grapes Fermented Roasted Coffee Beans
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.baarbaracoffee.com/products/grapes-fermented-roasted-coffee-beans
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+        region: Baarbara, Chikmagalur, Karnataka
+    varieties:
+      - sln-795
+    altitude_m:
+      min: 1372
+      max: 1372
+    flavor_notes:
+      - other-fruit
+      - grape
+      - berry
+    roaster_notes: Apricot, Guava, Sweet Red Grapes, Jamun-like Finish, Vibrant Berry Tones
+  - id: blend-akasha
+    name: Blend Akasha/ ಬ್ಲೆಂಡ್ ಆಕಾಶ/ ब्लेंड आकाश
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.baarbaracoffee.com/products/blend-akasha
+    retrieved: 2027-01-01
+    blend: true
+    flavor_notes:
+      - berry
+      - dried-fruit
+      - vanilla
+      - alcohol-fermented
+      - woody
+    roaster_notes: ripe berries, dried fruit, vanilla, and soft rum-soaked oak
+  - id: cima-yeast-fermentation-roasted-coffee-beans
+    name: Cima Yeast Fermentation Roasted Coffee Beans
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.baarbaracoffee.com/products/cima-yeast-fermentation-roasted-coffee-beans
+    retrieved: 2027-01-01
+    process: experimental
+    varieties:
+      - sln-795
+    altitude_m:
+      min: 1372
+      max: 1372
+    flavor_notes:
+      - pomegranate
+      - cherry
+      - fruity
+      - prune
+    roaster_notes: Pomegranate, Cherry, Candied Fruit & Prunes
+    brew_methods:
+      - pour-over
+  - id: intenso-fermentation-1
+    name: Intenso Yeast Roasted Coffee Beans
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.baarbaracoffee.com/products/intenso-fermentation-1
+    retrieved: 2027-01-01
+    process: experimental
+    varieties:
+      - sln-795
+    altitude_m:
+      min: 1372
+      max: 1372
+    flavor_notes:
+      - pomegranate
+      - cherry
+      - fruity
+      - prune
+    roaster_notes: Pomegranate, Cherry, Candied Fruit & Prunes
+    brew_methods:
+      - pour-over
+  - id: naturals
+    name: Naturals Roasted Coffee Beans
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.baarbaracoffee.com/products/naturals
+    retrieved: 2027-01-01
+    process: natural
+    origins:
+      - country: IN
+        region: Baarbara, Chikmagalur, Karnataka
+    varieties:
+      - sln-795
+    altitude_m:
+      min: 1372
+      max: 1372
+    flavor_notes:
+      - coconut
+      - other-fruit
+    roaster_notes: Coconut Chips, Mango

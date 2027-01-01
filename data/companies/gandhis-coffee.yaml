@@ -1,0 +1,177 @@
+id: gandhis-coffee
+name: Gandhis Coffee
+country: IN
+website: https://gandhis.coffee
+verified: false
+sources:
+  - url: https://gandhis.coffee
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's WooCommerce product feed; not yet checked by a person.
+beans:
+  - id: honey-sundried
+    name: Honey Sundried
+    forms:
+      - whole_bean
+      - ground
+    url: https://gandhis.coffee/product/honey-sundried/
+    retrieved: 2027-01-01
+    process: natural
+    origins:
+      - country: IN
+        region: Chikmagalur, Karnataka
+        producer: Baarbara
+    varieties:
+      - sln-795
+    altitude_m:
+      min: 1173
+      max: 1631
+    flavor_notes:
+      - orange
+      - herb-like
+      - caramelized
+    roaster_notes: Orange, Lemongrass, Caramel
+  - id: pineapple-fermented
+    name: Pineapple Fermented
+    forms:
+      - whole_bean
+      - ground
+    url: https://gandhis.coffee/product/pineapple-fermented/
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+        region: Chikmagalur, Karnataka
+        producer: Baarbara
+    varieties:
+      - sln-795
+    altitude_m:
+      min: 1173
+      max: 1631
+    flavor_notes:
+      - pineapple
+      - apple
+      - orange
+      - other-fruit
+    roaster_notes: Pineapple, Green Apple, Marmalade Tones This coffee is a true tropical delight
+  - id: mysore-nuggets
+    name: Mysore Nuggets
+    forms:
+      - whole_bean
+      - ground
+    url: https://gandhis.coffee/product/mysore-nuggets/
+    retrieved: 2027-01-01
+    process: washed
+    origins:
+      - country: IN
+        region: Chikmagalur, Karnataka
+        producer: Baarbara
+    varieties:
+      - sln-795
+    altitude_m:
+      min: 1173
+      max: 1631
+    flavor_notes:
+      - nutty
+      - chocolate
+      - roasted
+    roaster_notes: Nutty, Chocolate, Spicy
+  - id: bababudangiri
+    name: Bababudangiri
+    forms:
+      - whole_bean
+      - ground
+    url: https://gandhis.coffee/product/bababudangiri/
+    retrieved: 2027-01-01
+    process: washed
+    origins:
+      - country: IN
+        region: Chikmagalur, Karnataka
+        producer: Baarbara
+    varieties:
+      - sln-795
+    altitude_m:
+      min: 1173
+      max: 1631
+    flavor_notes:
+      - grapefruit
+    roaster_notes: Grapefruit, Sweetlime
+  - id: ms-estate
+    name: MS Estate
+    forms:
+      - whole_bean
+      - ground
+    url: https://gandhis.coffee/product/ms-estate/
+    retrieved: 2027-01-01
+    process: washed
+    origins:
+      - country: IN
+        region: Chikmagalur, Karnataka
+        producer: MS Estate
+    varieties:
+      - sln-795
+    altitude_m:
+      min: 1158
+      max: 1372
+    roaster_notes: Chocolate With Brown Sugars
+  - id: monsoon-malabar
+    name: Monsoon Malabar
+    forms:
+      - whole_bean
+      - ground
+    url: https://gandhis.coffee/product/monsoon-malabar/
+    retrieved: 2027-01-01
+    process: natural
+    origins:
+      - country: IN
+        region: Chikmagalur, Karnataka
+        producer: Baarbara
+    varieties:
+      - sln-795
+    altitude_m:
+      min: 1173
+      max: 1631
+    roaster_notes: Musty, Chocolate, Nuts, Spicy
+  - id: rich-blend
+    name: Rich Blend
+    forms:
+      - whole_bean
+      - ground
+    url: https://gandhis.coffee/product/rich-blend/
+    retrieved: 2027-01-01
+    blend: true
+    origins:
+      - country: IN
+    flavor_notes:
+      - musty-earthy
+    roaster_notes: bitterness and earthy notes
+  - id: american-dark-roast
+    name: American Dark Roast
+    forms:
+      - whole_bean
+      - ground
+    url: https://gandhis.coffee/product/american-dark-roast/
+    retrieved: 2027-01-01
+    roast_level: dark
+    origins:
+      - country: IN
+    roaster_notes: a dark roast
+  - id: plantation-a-peaberry-blend
+    name: Plantation A & Peaberry Blend
+    forms:
+      - whole_bean
+      - ground
+    url: https://gandhis.coffee/product/plantation-a-peaberry-blend/
+    retrieved: 2027-01-01
+    blend: true
+    origins:
+      - country: IN
+    roaster_notes: Arabica A and the unique elegance of Arabica PB and Robusta beans
+  - id: peaberry-a-blend
+    name: Peaberry A Blend
+    forms:
+      - whole_bean
+      - ground
+    url: https://gandhis.coffee/product/peaberry-a-blend/
+    retrieved: 2027-01-01
+    blend: true
+    origins:
+      - country: IN

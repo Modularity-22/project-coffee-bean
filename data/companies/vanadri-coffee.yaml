@@ -1,0 +1,140 @@
+id: vanadri-coffee
+name: Vanadri Coffee
+country: IN
+website: https://vanadri.com
+verified: false
+sources:
+  - url: https://vanadri.com
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: the-dark-sky-fusion
+    name: The Dark Sky Fusion
+    forms:
+      - whole_bean
+      - ground
+    url: https://vanadri.com/products/the-dark-sky-fusion
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    blend: true
+    origins:
+      - country: IN
+        producer: Vanadri Estate
+    flavor_notes:
+      - almond
+      - hazelnut
+      - citrus-fruit
+      - molasses
+    roaster_notes: Roasted almonds, hazelnuts, citrus, molasses
+    profile:
+      body: 4
+    serve: black
+    brew_methods:
+      - cold-brew
+      - south-indian-filter
+      - espresso
+      - moka-pot
+      - french-press
+  - id: the-arabica-ivory
+    name: The Arabica Ivory
+    forms:
+      - whole_bean
+      - ground
+    url: https://vanadri.com/products/the-arabica-ivory
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: mixed
+    origins:
+      - country: IN
+        producer: Vanadri Estate
+    flavor_notes:
+      - chocolate
+      - caramelized
+      - raisin
+    roaster_notes: Milk chocolate, caramel, raisin
+    profile:
+      body: 4
+    brew_methods:
+      - cold-brew
+      - french-press
+      - pour-over
+  - id: south-indian-filter-kaapi
+    name: Filter Kaapi
+    forms:
+      - ground
+    url: https://vanadri.com/products/south-indian-filter-kaapi
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    origins:
+      - country: IN
+        region: Vanadri Estate, Chikmagalur, Western Ghats, Karnataka
+        producer: Vanadri Estate
+    flavor_notes:
+      - honey
+      - caramelized
+      - overall-sweet
+    roaster_notes: Warm honey, caramel, sweet mouthfeel
+    brew_methods:
+      - south-indian-filter
+  - id: the-rain-lily-mosaic
+    name: The Rain Lily Mosaic
+    forms:
+      - whole_bean
+      - ground
+    url: https://vanadri.com/products/the-rain-lily-mosaic
+    retrieved: 2027-01-01
+    roast_level: medium
+    blend: true
+    origins:
+      - country: IN
+        producer: Vanadri Estate
+    flavor_notes:
+      - chocolate
+      - brown-sugar
+      - citrus-fruit
+    roaster_notes: Milk chocolate, jaggery, nuanced citrus
+    brew_methods:
+      - cold-brew
+      - espresso
+      - french-press
+  - id: fine-robusta-ember
+    name: Fine Robusta Ember
+    forms:
+      - whole_bean
+      - ground
+    url: https://vanadri.com/products/fine-robusta-ember
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: washed
+    origins:
+      - country: IN
+        producer: Vanadri Estate
+    varieties:
+      - robusta
+    flavor_notes:
+      - dark-chocolate
+      - citrus-fruit
+    roaster_notes: Dark chocolate, nuanced citrus, syrupy mouthfeel
+    brew_methods:
+      - south-indian-filter
+      - cold-brew
+      - espresso
+      - moka-pot
+      - french-press
+  - id: supreme-south-indian-filter-kaapi
+    name: Supreme Filter Kaapi
+    forms:
+      - ground
+    url: https://vanadri.com/products/supreme-south-indian-filter-kaapi
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    origins:
+      - country: IN
+        region: Vanadri Estate, Chikmagalur, Western Ghats, Karnataka
+        producer: Vanadri Estate
+    flavor_notes:
+      - dried-fruit
+      - caramelized
+    roaster_notes: Dates, rich caramel, syrupy bold mouthfeel
+    brew_methods:
+      - south-indian-filter

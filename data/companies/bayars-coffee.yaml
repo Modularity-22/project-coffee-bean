@@ -1,0 +1,22 @@
+id: bayars-coffee
+name: Bayar's Coffee
+country: IN
+website: https://bayarscoffee.com
+verified: false
+sources:
+  - url: https://bayarscoffee.com
+    retrieved: 2027-01-01
+    note: Entered by hand from the roaster's own product pages; not yet checked by a second person.
+beans:
+  - id: bayars-city-roast-powder
+    name: Bayar's City Roast Powder
+    forms:
+      - ground
+    url: https://bayarscoffee.com/product/bayars-city-roast-powder/
+    retrieved: 2027-01-01
+  - id: bayars-premium-coffee-powder
+    name: Bayar's Premium Coffee Powder
+    forms:
+      - ground
+    url: https://bayarscoffee.com/product/bayars-premium-coffee-powder/
+    retrieved: 2027-01-01

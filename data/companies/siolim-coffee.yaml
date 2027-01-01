@@ -1,0 +1,120 @@
+id: siolim-coffee
+name: Siolim Coffee Roasters
+country: IN
+city: Indore
+website: https://www.siolim.coffee
+verified: false
+sources:
+  - url: https://www.siolim.coffee
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: bewild
+    name: Bewild
+    forms:
+      - whole_bean
+    url: https://www.siolim.coffee/products/bewild
+    retrieved: 2027-01-01
+    flavor_notes:
+      - dark-chocolate
+      - cherry
+      - clove
+      - apple
+      - fruity
+    roaster_notes: notes of dark chocolate, dark cherry, clove, and apple wood, creating a layered cup that balances fruit-forward character with depth and str
+    profile:
+      acidity: 3
+  - id: ripple
+    name: RIPPLE
+    forms:
+      - whole_bean
+    url: https://www.siolim.coffee/products/ripple
+    retrieved: 2027-01-01
+    flavor_notes:
+      - peach
+      - floral
+      - other-fruit
+      - winey
+    roaster_notes: peach, elderflower, apricot, and winey character
+  - id: aster
+    name: ASTER
+    forms:
+      - whole_bean
+    url: https://www.siolim.coffee/products/aster
+    retrieved: 2027-01-01
+    flavor_notes:
+      - fruity
+      - chocolate
+    roaster_notes: to find in the same cup, pairing fruit-driven complexity with the depth of chocolate
+  - id: excelsa
+    name: Excelsa
+    forms:
+      - whole_bean
+    url: https://www.siolim.coffee/products/excelsa
+    retrieved: 2027-01-01
+    blend: true
+    varieties:
+      - excelsa
+    flavor_notes:
+      - cherry
+      - other-fruit
+    roaster_notes: sweet cherry and lychee
+  - id: rum-barrel-aged
+    name: Rum Barrel Aged
+    forms:
+      - whole_bean
+    url: https://www.siolim.coffee/products/rum-barrel-aged
+    retrieved: 2027-01-01
+    process: experimental
+    flavor_notes:
+      - overall-sweet
+    roaster_notes: rum's sweetness
+  - id: christmas-blend
+    name: Christmas Blend
+    forms:
+      - whole_bean
+    url: https://www.siolim.coffee/products/christmas-blend
+    retrieved: 2027-01-01
+    blend: true
+    profile:
+      body: 2
+  - id: candolim-blend
+    name: Candolim Blend
+    forms:
+      - whole_bean
+    url: https://www.siolim.coffee/products/candolim-blend
+    retrieved: 2027-01-01
+    blend: true
+    flavor_notes:
+      - spices
+    roaster_notes: sweet spice adds intrigue
+    brew_methods:
+      - espresso
+  - id: whiskey-barrel-aged
+    name: Whiskey Barrel Aged
+    forms:
+      - whole_bean
+    url: https://www.siolim.coffee/products/whiskey-barrel-aged
+    retrieved: 2027-01-01
+    process: experimental
+  - id: ratnagiri-washed
+    name: Ratnagiri Estate Washed Coffee
+    forms:
+      - whole_bean
+    url: https://www.siolim.coffee/products/ratnagiri-washed
+    retrieved: 2027-01-01
+    process: washed
+    altitude_m:
+      min: 1350
+      max: 1350
+    roaster_notes: dark chocolate, cherry fruit, and raisins, making it a clean and vibrant cup grown at 1350 MASL
+  - id: vasco-da-gama-cold-brew-blend
+    name: Vasco Da Gama Blend
+    forms:
+      - whole_bean
+    url: https://www.siolim.coffee/products/vasco-da-gama-cold-brew-blend
+    retrieved: 2027-01-01
+    blend: true
+    flavor_notes:
+      - apple
+    roaster_notes: apple add brightness and balance

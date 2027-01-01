@@ -1,0 +1,176 @@
+id: kup-coffee-roasters
+name: Kup Coffee Roasters
+country: IN
+website: https://www.kup.world
+verified: false
+sources:
+  - url: https://www.kup.world
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: mad-monk-100-arabica-rum-barrel-aged-medium-roasted-coffee-b
+    name: Mad Monk | 100% Arabica | Rum Barrel Aged Medium Roasted Coffee Beans | 250g
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.kup.world/products/mad-monk-100-arabica-rum-barrel-aged-medium-roasted-coffee-beans-250-grams
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: experimental
+    flavor_notes:
+      - citrus-fruit
+      - orange
+      - musty-earthy
+      - nutty
+      - fruity
+    roaster_notes: Bright citrus from orange peel meets earthy walnut for a layered, refined cup
+    brew_methods:
+      - south-indian-filter
+      - cold-brew
+      - french-press
+      - aeropress
+  - id: kaapi-royale-harley-estate-sakleshpur-robusta-espresso-roast
+    name: Kaapi Royale Harley Estate | Sakleshpur | Robusta | Espresso Roast | 250g
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.kup.world/products/kaapi-royale-harley-estate-sakleshpur-robusta-espresso-roast-250g
+    retrieved: 2027-01-01
+    roast_level: dark
+    origins:
+      - country: IN
+        producer: Kaapi Royale Harley Estate
+    varieties:
+      - robusta
+    flavor_notes:
+      - caramelized
+      - chocolate
+      - overall-sweet
+    roaster_notes: caramel, milk chocolate, and sweet cream
+    brew_methods:
+      - espresso
+  - id: ratnagiri-estate-chikmagalur-arabica-omni-roast-250g
+    name: Ratnagiri Estate | Chikmagalur | 100% Arabica | Omni Roast | 250g
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.kup.world/products/ratnagiri-estate-chikmagalur-arabica-omni-roast-250g
+    retrieved: 2027-01-01
+    roast_level: omni
+    origins:
+      - country: IN
+        producer: Ratnagiri Estate
+    flavor_notes:
+      - peach
+      - berry
+      - orange
+    roaster_notes: peach, black currant, and mandarin that lead to a gratifying, grapy finish
+  - id: chennai-express-100-arabica-filter-roast-coffee-beans-250-gr
+    name: Chennai Express - LIMITED EDITION | 100% Arabica | Filter Roast Coffee Beans | 250g
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.kup.world/products/chennai-express-100-arabica-filter-roast-coffee-beans-250-grams
+    retrieved: 2027-01-01
+    roast_level: light
+    process: natural
+    altitude_m:
+      min: 1150
+      max: 1150
+    flavor_notes:
+      - raspberry
+      - berry
+      - other-fruit
+    roaster_notes: Raspberry, Black Currant, Guava, Merlot
+  - id: sober-jack-100-arabica-medium-smoky-roasted-coffee-beans-250
+    name: Sober Jack | 100% Arabica | Medium Smoky Roasted Coffee Beans 250g
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.kup.world/products/sober-jack-100-arabica-medium-smoky-roasted-coffee-beans-250-grams
+    retrieved: 2027-01-01
+    roast_level: medium
+    flavor_notes:
+      - berry
+      - alcohol-fermented
+      - smoky
+    roaster_notes: Tasting notes of black currant, dark rum, and jujube with a medium smoky finish and velvety body
+    profile:
+      body: 2
+    brew_methods:
+      - south-indian-filter
+      - cold-brew
+      - french-press
+      - aeropress
+  - id: sugar-daddy-coffee-100-arabica-medium-roast-beans-250-grams
+    name: Sugar Daddy | 100% Arabica | Medium Roast Beans | 250g
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.kup.world/products/sugar-daddy-coffee-100-arabica-medium-roast-beans-250-grams
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: mixed
+    flavor_notes:
+      - honey
+      - berry
+      - cherry
+    roaster_notes: coffee, honey, mulberry, and cherry for a sweet and complex taste
+    brew_methods:
+      - espresso
+  - id: love-you-berry-much-coffee-100-arabica-medium-roast-beans-25
+    name: Love You Berry Much Coffee | 100% Arabica | Medium Roast Beans | 250g
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.kup.world/products/love-you-berry-much-coffee-100-arabica-medium-roast-beans-250-grams
+    retrieved: 2027-01-01
+    roast_level: medium
+    flavor_notes:
+      - berry
+      - honey
+      - other-fruit
+      - alcohol-fermented
+    roaster_notes: Medium roast coffee featuring natural extended anaerobic fermentation process, delivering tasting notes of berries, honey, dark plum, rum, d
+    brew_methods:
+      - cold-brew
+      - espresso
+  - id: dkaf-medium-roasted-beans-250-grams-100-arabica-single-origi
+    name: Dkaf Medium Roasted Beans | 100% Arabica Single-Origin | 250g
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.kup.world/products/dkaf-medium-roasted-beans-250-grams-100-arabica-single-origin
+    retrieved: 2027-01-01
+    roast_level: medium
+    flavor_notes:
+      - orange
+      - raisin
+    roaster_notes: blood orange and raisins for indulgence without caffeine 100% Arabica Single-Origin
+    brew_methods:
+      - espresso
+  - id: the-thinker-100-arabica-medium-roasted-coffee-beans-250-gram
+    name: The Thinker | 100% Arabica | Medium Roasted Coffee Beans | 250g
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.kup.world/products/the-thinker-100-arabica-medium-roasted-coffee-beans-250-grams
+    retrieved: 2027-01-01
+    roast_level: medium
+    brew_methods:
+      - cold-brew
+      - espresso
+  - id: the-dreamer-80-20-arabica-robusta-blend-medium-roasted-coffe
+    name: The Dreamer | 80:20 Arabica-Robusta Blend Medium Roasted Coffee Beans | 250g
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.kup.world/products/the-dreamer-80-20-arabica-robusta-blend-medium-roasted-coffee-beans-250-grams
+    retrieved: 2027-01-01
+    roast_level: medium
+    blend: true
+    varieties:
+      - robusta
+    brew_methods:
+      - cold-brew
+      - french-press

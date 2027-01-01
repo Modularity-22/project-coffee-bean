@@ -1,0 +1,117 @@
+id: soul-brew-coffee
+name: Soul Brew Coffee
+country: IN
+city: Vadodara
+website: https://soulbrewcoffee.in
+verified: false
+sources:
+  - url: https://soulbrewcoffee.in
+    retrieved: 2027-01-01
+    note: "Collected automatically from the shop's Shopify product feed; not yet checked by a person. The site has a page that may list cafes: https://soulbrewcoffee.in/pages/store-locator"
+beans:
+  - id: 250gm-rum-barrel-aged
+    name: 250gm Rum Barrel Aged
+    forms:
+      - whole_bean
+      - ground
+    url: https://soulbrewcoffee.in/products/250gm-medium-roast-copy-1
+    retrieved: 2027-01-01
+    roast_level: light
+    process: experimental
+    origins:
+      - country: IN
+        region: Chikmagalur
+    flavor_notes:
+      - alcohol-fermented
+      - molasses
+      - raisin
+      - overall-sweet
+    roaster_notes: Rum, Molasses, Raisins & subtle sweetness
+  - id: 250gm-whiskey-barrel-aged-light-roast
+    name: 250gm Whiskey Barrel Aged
+    forms:
+      - whole_bean
+      - ground
+    url: https://soulbrewcoffee.in/products/250gm-whiskey-barrel-aged-light-roast
+    retrieved: 2027-01-01
+    roast_level: light
+    process: experimental
+    origins:
+      - country: IN
+        region: Chikmagalur
+    flavor_notes:
+      - whiskey
+      - vanilla
+      - overall-sweet
+    roaster_notes: Whiskey, Vanilla, Wood & subtle sweetness
+  - id: 1kg-medium-roast
+    name: 1kg Medium Roast
+    forms:
+      - whole_bean
+      - ground
+    url: https://soulbrewcoffee.in/products/250gm-medium-roast-copy-2
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: washed
+    origins:
+      - country: IN
+        region: Chikmagalur
+    flavor_notes:
+      - chocolate
+      - nutty
+    roaster_notes: Chocolate, Nutty
+  - id: 250gm-monsoon-malabar-light-roast
+    name: 250gm Monsoon Malabar
+    forms:
+      - whole_bean
+      - ground
+    url: https://soulbrewcoffee.in/products/250gm-monsoon-malabar-light-roast
+    retrieved: 2027-01-01
+    roast_level: light
+    process: monsooned
+    origins:
+      - country: IN
+        region: Mangalore
+    flavor_notes:
+      - nutty
+    roaster_notes: Hay, Earthiness & Toasted Nuts
+  - id: 1kg-dark-roast
+    name: 1kg Dark Roast
+    forms:
+      - whole_bean
+      - ground
+    url: https://soulbrewcoffee.in/products/copy-of-espresso-roast-medium-dark
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    process: washed
+    origins:
+      - country: IN
+        region: Chikmagalur
+    flavor_notes:
+      - dark-chocolate
+    roaster_notes: Dark Chocolate
+  - id: 250gm-red-wine-barrel-aged
+    name: 250gm Red Wine Barrel Aged
+    forms:
+      - whole_bean
+      - ground
+    url: https://soulbrewcoffee.in/products/250gm-rum-barrel-aged-light-roast-copy
+    retrieved: 2027-01-01
+    roast_level: light
+    process: experimental
+    origins:
+      - country: IN
+        region: Chikmagalur
+  - id: 250gm-decaf
+    name: 250gm DECAF
+    forms:
+      - whole_bean
+      - ground
+    url: https://soulbrewcoffee.in/products/250gm-medium-roast-copy
+    retrieved: 2027-01-01
+    roast_level: dark
+    process: washed
+    decaf: true
+    origins:
+      - country: IN
+        region: Chikmagalur

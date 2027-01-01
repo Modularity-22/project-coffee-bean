@@ -1,0 +1,93 @@
+id: caffena-coffee
+name: Caffena Coffee
+country: IN
+website: https://caffenacoffee.com
+verified: false
+sources:
+  - url: https://caffenacoffee.com
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: nikola-100-arabica
+    name: 'Nikola Light-Med Roast: Baarbara Estate | Naturals | 100% Arabica Coffee'
+    forms:
+      - whole_bean
+      - ground
+    url: https://caffenacoffee.com/products/nikola-100-arabica
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    process: natural
+    flavor_notes:
+      - jasmine
+      - orange
+      - nutty
+    roaster_notes: jasmine, oranges, and nuts
+    brew_methods:
+      - french-press
+      - aeropress
+      - pour-over
+      - espresso
+  - id: newton-100-arabica
+    name: Newton Med Roast – Honey Sun Dried | Attikan Estate | 100% Arabica Coffee
+    forms:
+      - whole_bean
+      - ground
+    url: https://caffenacoffee.com/products/newton-100-arabica
+    retrieved: 2027-01-01
+    process: honey
+    altitude_m:
+      min: 1100
+      max: 1100
+    flavor_notes:
+      - chocolate
+      - almond
+      - apple
+    roaster_notes: chocolate, almonds, apples
+    brew_methods:
+      - cold-brew
+      - espresso
+      - aeropress
+  - id: houseblends-ca-80-20
+    name: 'HouseBlend 8/2 Blend: 80% Arabica Mysore Nuggets (Udaygiri Estate) with 20% Robusta from (Baarbara Estate) Coffee'
+    forms:
+      - whole_bean
+      - ground
+    url: https://caffenacoffee.com/products/houseblends-ca-80-20
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    blend: true
+    varieties:
+      - robusta
+    flavor_notes:
+      - dark-chocolate
+      - caramelized
+    roaster_notes: dark chocolate and caramel
+  - id: da-vinci-100-arabica
+    name: 'Da Vinci Med-Dark Roast : Udaygiri Estate | Washed | 100% Arabica Coffee'
+    forms:
+      - whole_bean
+      - ground
+    url: https://caffenacoffee.com/products/da-vinci-100-arabica
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    process: washed
+    altitude_m:
+      min: 1600
+      max: 1600
+    roaster_notes: cocoa, almonds, pepper
+    serve: either
+    brew_methods:
+      - espresso
+      - moka-pot
+      - french-press
+  - id: houseblends-ca-7-3
+    name: 'HouseBlend 7/3 Blend: 70% Arabica Mysore Nuggets (Udaygiri Estate) with 30% Robusta from (Baarbara Estate) Coffee'
+    forms:
+      - whole_bean
+      - ground
+    url: https://caffenacoffee.com/products/houseblends-ca-7-3
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    blend: true
+    varieties:
+      - robusta

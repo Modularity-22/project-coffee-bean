@@ -1,0 +1,44 @@
+id: diviniti
+name: Diviniti Coffee
+country: IN
+website: https://diviniti.one
+verified: false
+sources:
+  - url: https://diviniti.one
+    retrieved: 2027-01-01
+    note: Entered by hand from the roaster's own product pages; not yet checked by a second person.
+beans:
+  - id: dawn
+    name: Dawn
+    forms:
+      - whole_bean
+      - ground
+    url: https://diviniti.one/shop/dawn
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    process: natural
+    origins:
+      - country: IN
+        region: Chikmagalur
+  - id: day
+    name: Day
+    forms:
+      - whole_bean
+      - ground
+    url: https://diviniti.one/shop/day
+    retrieved: 2027-01-01
+    blend: true
+    flavor_notes:
+      - chocolate
+    roaster_notes: milk chocolate notes
+  - id: dusk
+    name: Dusk
+    forms:
+      - whole_bean
+      - ground
+    url: https://diviniti.one/shop/dusk
+    retrieved: 2027-01-01
+    blend: true
+    flavor_notes:
+      - dark-chocolate
+    roaster_notes: dark chocolate body

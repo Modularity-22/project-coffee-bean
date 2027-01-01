@@ -1,0 +1,114 @@
+id: hill-tiller
+name: Hill Tiller Coffee Roasters
+country: IN
+website: https://hilltiller.com
+verified: false
+sources:
+  - url: https://hilltiller.com
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: jacaranda-tales
+    name: Jacaranda Tales
+    forms:
+      - whole_bean
+    url: https://hilltiller.com/products/jacaranda-tales
+    retrieved: 2027-01-01
+    roast_level: omni
+    flavor_notes:
+      - raspberry
+      - berry
+      - caramelized
+      - winey
+    roaster_notes: raspberry pulp, yoghurt and berries lean in with a satiny smooth mouthfeel, finishing off with notes of toffee and raspberry wine
+  - id: limoncello-afternoons
+    name: Limoncello Afternoons
+    forms:
+      - whole_bean
+    url: https://hilltiller.com/products/limoncello-afternoons
+    retrieved: 2027-01-01
+    roast_level: medium
+    flavor_notes:
+      - raisin
+      - caramelized
+      - chocolate
+    roaster_notes: raisins, caramelized toffee, and velvety milk chocolate, creating a melody that lingers on your palate
+    serve: black
+  - id: toffee-bliss
+    name: Toffee Bliss
+    forms:
+      - whole_bean
+    url: https://hilltiller.com/products/toffee-bliss
+    retrieved: 2027-01-01
+    roast_level: light
+    flavor_notes:
+      - honey
+      - caramelized
+      - dried-fruit
+    roaster_notes: honey-like toffee and succulent dates take center stage
+  - id: berry-blast
+    name: Berry Blast
+    forms:
+      - whole_bean
+    url: https://hilltiller.com/products/berry-blast
+    retrieved: 2027-01-01
+    roast_level: omni
+    flavor_notes:
+      - raisin
+      - grape
+      - dark-chocolate
+    roaster_notes: a sensory journey through dark raisins, black grapes, and the richness of dark chocolate
+  - id: brown-sugar
+    name: Brown Sugar
+    forms:
+      - whole_bean
+    url: https://hilltiller.com/products/brown-sugar
+    retrieved: 2027-01-01
+    roast_level: omni
+    flavor_notes:
+      - lemon
+      - lime
+    roaster_notes: lemon and sweet lime, all served in a clean, crisp cup
+    serve: either
+  - id: marmalade
+    name: Marmalade
+    forms:
+      - whole_bean
+    url: https://hilltiller.com/products/marmalade
+    retrieved: 2027-01-01
+    roast_level: medium
+    profile:
+      acidity: 1
+  - id: old-gold
+    name: Old Gold
+    forms:
+      - whole_bean
+    url: https://hilltiller.com/products/old-gold
+    retrieved: 2027-01-01
+    flavor_notes:
+      - chocolate
+      - almond
+    roaster_notes: milk chocolate and almonds
+  - id: deep-dark-secrets
+    name: DEEP DARK SECRETS
+    forms:
+      - whole_bean
+    url: https://hilltiller.com/products/deep-dark-secrets
+    retrieved: 2027-01-01
+    roast_level: medium-light
+  - id: orchardale-gold
+    name: Orchardale Gold
+    forms:
+      - whole_bean
+    url: https://hilltiller.com/products/orchardale-gold
+    retrieved: 2027-01-01
+    roast_level: medium
+    blend: true
+  - id: stanmore-gold
+    name: Stanmore Gold
+    forms:
+      - whole_bean
+    url: https://hilltiller.com/products/stanmore-gold
+    retrieved: 2027-01-01
+    roast_level: medium
+    blend: true

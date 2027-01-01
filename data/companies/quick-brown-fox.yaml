@@ -1,0 +1,122 @@
+id: quick-brown-fox
+name: Quick Brown Fox Coffee Roasters
+country: IN
+website: https://qbfcoffee.com
+verified: false
+sources:
+  - url: https://qbfcoffee.com
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: colombia-decaf
+    name: Colombia Decaf [Espresso Roast]
+    forms:
+      - whole_bean
+      - ground
+    url: https://qbfcoffee.com/products/colombia-decaf
+    retrieved: 2027-01-01
+    decaf: true
+    origins:
+      - country: CO
+    varieties:
+      - colombia
+    flavor_notes:
+      - orange
+      - hazelnut
+      - chocolate
+    roaster_notes: Mandarin, Hazelnut, Chocolate Fudge
+  - id: badnekhan-estate
+    name: Badnekhan Estate SLN 9 [Washed] [Espresso Roast]
+    forms:
+      - whole_bean
+      - ground
+    url: https://qbfcoffee.com/products/badnekhan-estate
+    retrieved: 2027-01-01
+    process: washed
+    varieties:
+      - sln-9
+    altitude_m:
+      min: 1400
+      max: 1400
+    flavor_notes:
+      - other-fruit
+      - cocoa
+      - brown-sugar
+    roaster_notes: stone fruit sit alongside cacao and brown sugar sweetness
+  - id: middle-ground-espresso-blend
+    name: Middle Ground [Espresso Blend]
+    forms:
+      - whole_bean
+      - ground
+    url: https://qbfcoffee.com/products/middle-ground-espresso-blend
+    retrieved: 2027-01-01
+    process: natural
+    blend: true
+    varieties:
+      - sln-795
+      - chandragiri
+    flavor_notes:
+      - other-fruit
+      - caramelized
+      - dark-chocolate
+    roaster_notes: Ripe stone-fruit, Toffee, Bittersweet Chocolate
+  - id: m-s-estate-sln-9-washed-espresso-roast
+    name: M. S. Estate SLN 9 [Washed] [Espresso Roast]
+    forms:
+      - whole_bean
+      - ground
+    url: https://qbfcoffee.com/products/m-s-estate-sln-9-washed-espresso-roast
+    retrieved: 2027-01-01
+    process: washed
+    varieties:
+      - sln-9
+  - id: gungegiri-estate-vcr-fruit-culture-honey-filter-roast-micro
+    name: Gungegiri Estate Catimor [Fruit-Culture Honey] [Filter Roast] [Micro-Lot]
+    forms:
+      - whole_bean
+      - ground
+    url: https://qbfcoffee.com/products/gungegiri-estate-vcr-fruit-culture-honey-filter-roast-micro-lot
+    retrieved: 2027-01-01
+    process: honey
+    varieties:
+      - catimor
+  - id: ratnagiri-estate-sln-9-oro-inoculated-bioreactor-natural-fil
+    name: Ratnagiri Estate SLN 9 [ORO-Inoculated Bioreactor Natural] [Filter Roast] [Micro-Lot]
+    forms:
+      - whole_bean
+      - ground
+    url: https://qbfcoffee.com/products/ratnagiri-estate-sln-9-oro-inoculated-bioreactor-natural-filter-roast-micro-lot
+    retrieved: 2027-01-01
+    process: experimental
+    varieties:
+      - sln-9
+  - id: melkodige-estate-vcr-saccharomyces-inoculated-anaerobic-natu
+    name: Melkodige Estate VCR [Saccharomyces-Inoculated Anaerobic Natural] [Filter Roast] [Micro-Lot]
+    forms:
+      - whole_bean
+      - ground
+    url: https://qbfcoffee.com/products/melkodige-estate-vcr-saccharomyces-inoculated-anaerobic-natural-filter-roast-micro-lot
+    retrieved: 2027-01-01
+    process: anaerobic-natural
+  - id: melkodige-estate-sln-9-washed-espresso-roast
+    name: Melkodige Estate SLN 9 [Washed] [Espresso Roast]
+    forms:
+      - whole_bean
+      - ground
+    url: https://qbfcoffee.com/products/melkodige-estate-sln-9-washed-espresso-roast
+    retrieved: 2027-01-01
+    process: washed
+    varieties:
+      - sln-9
+  - id: badnekhan-estate-sl13-washed-espresso-roast
+    name: Badnekhan Estate SLN 13 [Washed] [Espresso Roast]
+    forms:
+      - whole_bean
+      - ground
+    url: https://qbfcoffee.com/products/badnekhan-estate-sl13-washed-espresso-roast
+    retrieved: 2027-01-01
+    process: washed
+    altitude_m:
+      min: 1400
+      max: 1400
+    roaster_notes: India Fine Cup competition

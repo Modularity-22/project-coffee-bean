@@ -1,0 +1,81 @@
+id: landour-coffee
+name: Landour Coffee
+country: IN
+city: Mussoorie
+website: https://www.landourcoffee.com
+verified: false
+sources:
+  - url: https://www.landourcoffee.com
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: dark-roast
+    name: Clocktower Roast (Dark)
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.landourcoffee.com/products/dark-roast
+    retrieved: 2027-01-01
+    roast_level: dark
+    flavor_notes:
+      - caramelized
+      - dark-chocolate
+    roaster_notes: caramel and dark chocolate
+  - id: mullingar-roast-medium-dark-2
+    name: Mullingar Roast (Medium-Dark)
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.landourcoffee.com/products/mullingar-roast-medium-dark-2
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    roaster_notes: a darker roast
+    profile:
+      body: 4
+  - id: lal-tibba-roast-medium-light
+    name: Lal Tibba Roast (Medium-Light)
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.landourcoffee.com/products/lal-tibba-roast-medium-light
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    roaster_notes: Indian Arabica to shine through
+  - id: cafe-blend
+    name: Cafe Blend 80/20 (Medium - Dark)
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.landourcoffee.com/products/cafe-blend
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    blend: true
+    roaster_notes: from Landour Coffee
+  - id: camels-back-medium
+    name: Camels Back (Medium)
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.landourcoffee.com/products/camels-back-medium
+    retrieved: 2027-01-01
+    roast_level: medium
+  - id: gun-hill-french
+    name: Gun Hill (French)
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.landourcoffee.com/products/gun-hill-french
+    retrieved: 2027-01-01
+    flavor_notes:
+      - dark-chocolate
+    roaster_notes: caramelisation & dark chocolate in the cup and a lot less acidity
+  - id: breakfast-blend-70-30-medium
+    name: Breakfast Blend 70/30 (Medium)
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.landourcoffee.com/products/breakfast-blend-70-30-medium
+    retrieved: 2027-01-01
+    roast_level: medium
+    blend: true
+    roaster_notes: from Landour Coffee

@@ -72,9 +72,9 @@ validator rejects instant products.
 > **Status: early but working.** The whole pipeline, from data files to the app, runs end to end and
 > CI checks it. The dataset is a first batch: the project needs contributors to grow it.
 
-- **52 roasters** in 9 countries. 41 are in India, the first country covered in depth.
-- **225 beans**, with every tasting note on the same flavour wheel.
-- **39 roasters checked by hand** against their own websites. 13 more are scraped drafts that are
+- **128 roasters** in 9 countries. 117 are in India, the first country covered in depth.
+- **729 beans**, with every tasting note on the same flavour wheel.
+- **39 roasters checked by hand** against their own websites. 89 more are drafts that are
   waiting for a person to check them.
 - **657 coffee shops** in Delhi, Gurugram, Noida and the rest of Delhi NCR. 386 are confirmed by the
   shop itself or a published guide. The other 271 come only from open maps and are marked as not

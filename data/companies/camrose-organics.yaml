@@ -1,0 +1,62 @@
+id: camrose-organics
+name: Camrose Organics
+country: IN
+website: https://www.camroseorganics.com
+verified: false
+sources:
+  - url: https://www.camroseorganics.com
+    retrieved: 2027-01-01
+    note: Entered by hand from the roaster's own product pages; not yet checked by a second person.
+beans:
+  - id: roasted-organic-arabica-coffee-beans
+    name: Roasted Organic Arabica Coffee Beans
+    forms:
+      - whole_bean
+    url: https://www.camroseorganics.com/product-page/roasted-organic-arabica-coffee-beans
+    retrieved: 2027-01-01
+    roast_level: medium
+    origins:
+      - country: IN
+        region: Chikkamagaluru
+    altitude_m:
+      min: 1100
+      max: 1100
+  - id: pure-organic-arabica
+    name: 100% Organic Arabica Coffee Grounds
+    forms:
+      - ground
+    url: https://www.camroseorganics.com/product-page/pure-organic-arabica
+    retrieved: 2027-01-01
+    roast_level: medium
+    origins:
+      - country: IN
+        region: Chikkamagaluru
+    altitude_m:
+      min: 1100
+      max: 1100
+  - id: 80d-organic-coffee-powder
+    name: 80D Organic Coffee Powder
+    forms:
+      - ground
+    url: https://www.camroseorganics.com/product-page/80d-organic-coffee-powder
+    retrieved: 2027-01-01
+    roast_level: medium
+    origins:
+      - country: IN
+        region: Chikkamagaluru
+    altitude_m:
+      min: 1100
+      max: 1100
+  - id: 70d-organic-coffee-powder
+    name: 70D Organic Coffee Powder
+    forms:
+      - ground
+    url: https://www.camroseorganics.com/product-page/70d-organic-coffee-powder
+    retrieved: 2027-01-01
+    roast_level: medium
+    origins:
+      - country: IN
+        region: Chikkamagaluru
+    altitude_m:
+      min: 1100
+      max: 1100

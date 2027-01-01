@@ -1,0 +1,57 @@
+id: co-phi
+name: CO.PHI Coffee Philosophy
+country: IN
+website: https://www.cophi.in
+verified: false
+sources:
+  - url: https://www.cophi.in
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: cinnamystic
+    name: Cinnamystic
+    forms:
+      - ground
+    url: https://www.cophi.in/products/cinnamystic
+    retrieved: 2027-01-01
+    flavor_notes:
+      - cinnamon
+      - caramelized
+      - nutty
+    roaster_notes: sweet cinnamon intertwine with hints of caramel and toasted nuts, creating a layered complexity that finishes with a soft, spiced persistenc
+  - id: la-fortuna
+    name: La Fortuna
+    forms:
+      - ground
+    url: https://www.cophi.in/products/la-fortuna
+    retrieved: 2027-01-01
+    flavor_notes:
+      - caramelized
+    roaster_notes: caramel sweetness
+  - id: genesis-brew
+    name: Genesis Brew
+    forms:
+      - ground
+    url: https://www.cophi.in/products/genesis-brew
+    retrieved: 2027-01-01
+    flavor_notes:
+      - caramelized
+    roaster_notes: caramelized sweetness
+  - id: existential-espresso
+    name: Existential Espresso
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.cophi.in/products/existential-espresso
+    retrieved: 2027-01-01
+    flavor_notes:
+      - musty-earthy
+    roaster_notes: earthy flavours
+  - id: vienna-roast
+    name: Vienna Roast
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.cophi.in/products/vienna-roast
+    retrieved: 2027-01-01
+    roast_level: dark

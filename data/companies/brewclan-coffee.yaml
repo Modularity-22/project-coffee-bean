@@ -1,0 +1,205 @@
+id: brewclan-coffee
+name: BrewClan Coffee Roasters
+country: IN
+website: https://brewclancoffee.com
+verified: false
+sources:
+  - url: https://brewclancoffee.com
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: udaygiri-estate-kenya-washed-specialty-grade-coffee-beans
+    name: Udayagiri Estate Kenya Washed - 100% Arabica Coffee Beans
+    forms:
+      - whole_bean
+      - ground
+    url: https://brewclancoffee.com/products/udaygiri-estate-kenya-washed-specialty-grade-coffee-beans
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    process: washed
+    varieties:
+      - sln-795
+    altitude_m:
+      min: 1200
+      max: 1300
+    flavor_notes:
+      - maple-syrup
+      - raisin
+      - cherry
+    roaster_notes: 'Maple Syrup, Raisin & Cherry Type : 100% Arabica'
+    profile:
+      body: 2
+    brew_methods:
+      - aeropress
+  - id: ratnagiri-estate-yc-17-culture-process-naturals-100-arabica
+    name: Ratnagiri Estate YC-17 Culture Process Naturals
+    forms:
+      - whole_bean
+      - ground
+    url: https://brewclancoffee.com/products/ratnagiri-estate-yc-17-culture-process-naturals-100-arabica-coffee-beans
+    retrieved: 2027-01-01
+    roast_level: light
+    process: natural
+    varieties:
+      - catuai
+    altitude_m:
+      min: 1350
+      max: 1350
+    flavor_notes:
+      - jasmine
+      - floral
+      - raspberry
+      - nutty
+    roaster_notes: 'Jasmine Tea, Raspberry & Nutty Type : 100% Arabica'
+    profile:
+      body: 1
+    brew_methods:
+      - aeropress
+      - siphon
+  - id: baarbara-estate-washed-aa
+    name: Baarbara Estate Washed AA
+    forms:
+      - whole_bean
+      - ground
+    url: https://brewclancoffee.com/products/baarbara-estate-washed-aa
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    process: washed
+    varieties:
+      - sln-795
+    altitude_m:
+      min: 1350
+      max: 1500
+    flavor_notes:
+      - nutty
+      - cocoa
+      - brown-sugar
+    roaster_notes: 'Nutty, Cocoa, & Brown Sugar Type : 100% Arabica'
+    profile:
+      body: 4
+      acidity: 1
+    brew_methods:
+      - espresso
+      - french-press
+      - batch-brew
+  - id: ratnagiri-estate-yb-17-culture-process-naturals-arabica-coff
+    name: Ratnagiri Estate YB-17 Culture Process Naturals - 100% Arabica Coffee Beans
+    forms:
+      - whole_bean
+      - ground
+    url: https://brewclancoffee.com/products/ratnagiri-estate-yb-17-culture-process-naturals-arabica-coffee-beans
+    retrieved: 2027-01-01
+    roast_level: light
+    process: natural
+    varieties:
+      - catuai
+    altitude_m:
+      min: 1350
+      max: 1350
+    flavor_notes:
+      - rose
+      - pomegranate
+      - other-fruit
+    roaster_notes: 'Rose, Pomegranate & Black Plum Type : 100% Arabica'
+    profile:
+      body: 1
+    brew_methods:
+      - cold-brew
+      - aeropress
+  - id: attikan-estate-honey-sun-dried
+    name: Attikan Estate Honey Sun Dried
+    forms:
+      - whole_bean
+      - ground
+    url: https://brewclancoffee.com/products/attikan-estate-honey-sun-dried
+    retrieved: 2027-01-01
+    roast_level: light
+    process: honey
+    varieties:
+      - catimor
+    altitude_m:
+      min: 1100
+      max: 1250
+    flavor_notes:
+      - chocolate
+      - nutty
+      - cocoa
+    roaster_notes: 'Chocolate, Nutty, & Cocoa Type : 100% Arabica'
+    profile:
+      body: 1
+    brew_methods:
+      - cold-brew
+      - pour-over
+  - id: udayagiri-estate-whiskey-barrel-specialty-grade-arabica-coff
+    name: Udayagiri Estate Whiskey Barrel
+    forms:
+      - whole_bean
+      - ground
+    url: https://brewclancoffee.com/products/udayagiri-estate-whiskey-barrel-specialty-grade-arabica-coffee-beans
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: experimental
+    varieties:
+      - chandragiri
+    altitude_m:
+      min: 1200
+      max: 1300
+    flavor_notes:
+      - apple
+      - fermented
+      - black-tea
+    roaster_notes: 'Green Apple, Fermented Fruits & Black Tea Type : 100% Arabica'
+    profile:
+      body: 2
+    brew_methods:
+      - french-press
+  - id: ct-estate-washed-aa
+    name: C&T Estate Washed AA
+    forms:
+      - whole_bean
+      - ground
+    url: https://brewclancoffee.com/products/ct-estate-washed-aa
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    process: washed
+    varieties:
+      - sln-9
+    altitude_m:
+      min: 900
+      max: 1200
+    flavor_notes:
+      - chocolate
+      - nutty
+      - cocoa
+    roaster_notes: 'Chocolate, Nutty, & Cocoa Type : 100% Arabica'
+    profile:
+      body: 4
+    brew_methods:
+      - espresso
+      - moka-pot
+      - french-press
+  - id: mysore-nuggets
+    name: Mysore Nuggets
+    forms:
+      - whole_bean
+      - ground
+    url: https://brewclancoffee.com/products/mysore-nuggets
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    varieties:
+      - sln-9
+    altitude_m:
+      min: 900
+      max: 1200
+    flavor_notes:
+      - chocolate
+      - nutty
+      - cocoa
+    roaster_notes: 'Chocolate, Nutty & Cocoa Type : 100% Arabica'
+    profile:
+      body: 4
+      acidity: 1
+    brew_methods:
+      - espresso
+      - moka-pot
+      - french-press

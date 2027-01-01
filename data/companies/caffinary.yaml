@@ -1,0 +1,108 @@
+id: caffinary
+name: Caffinary
+country: IN
+website: https://caffinary.com
+verified: false
+sources:
+  - url: https://caffinary.com
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: vin-doux
+    name: Garnet Vin Doux
+    forms:
+      - whole_bean
+      - ground
+    url: https://caffinary.com/products/vin-doux
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: anaerobic-natural
+    origins:
+      - country: IN
+        region: Ammikulavi Estate, Pulneys, TN
+        producer: Ammikulavi Estate
+    altitude_m:
+      min: 1280
+      max: 1280
+    profile:
+      body: 4
+      acidity: 1
+      sweetness: 2
+  - id: malnaad-oloroso
+    name: Malnaad Oloroso
+    forms:
+      - whole_bean
+      - ground
+    url: https://caffinary.com/products/malnaad-oloroso
+    retrieved: 2027-01-01
+    roast_level: medium
+    flavor_notes:
+      - fruity
+      - alcohol-fermented
+    roaster_notes: out of this edition of our coffee? That it shall be a fruity, boozy, creamy, moody holiday
+  - id: kora-zinfandel
+    name: Kora Zinfandel
+    forms:
+      - whole_bean
+      - ground
+    url: https://caffinary.com/products/kora-zinfandel
+    retrieved: 2027-01-01
+    roast_level: medium
+  - id: maison-mahua
+    name: Maison Mahua
+    forms:
+      - whole_bean
+      - ground
+    url: https://caffinary.com/products/maison-mahua
+    retrieved: 2027-01-01
+    roast_level: medium
+  - id: tropical-aka-pineapple-ferment
+    name: The Tropical
+    forms:
+      - whole_bean
+      - ground
+    url: https://caffinary.com/products/tropical-aka-pineapple-ferment
+    retrieved: 2027-01-01
+    roast_level: medium-light
+  - id: espresso-yourself
+    name: Espresso Yourself
+    forms:
+      - whole_bean
+      - ground
+    url: https://caffinary.com/products/espresso-yourself
+    retrieved: 2027-01-01
+    roast_level: medium
+  - id: midnight-fuel-blend
+    name: Midnight Fuel
+    forms:
+      - whole_bean
+      - ground
+    url: https://caffinary.com/products/midnight-fuel-blend
+    retrieved: 2027-01-01
+    roast_level: dark
+  - id: afternoon-blend
+    name: Good Afternoon
+    forms:
+      - whole_bean
+      - ground
+    url: https://caffinary.com/products/afternoon-blend
+    retrieved: 2027-01-01
+    roast_level: medium
+  - id: evening-blend
+    name: Good Evening
+    forms:
+      - whole_bean
+      - ground
+    url: https://caffinary.com/products/evening-blend
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    brew_methods:
+      - espresso
+  - id: morning-blend
+    name: Good Morning
+    forms:
+      - whole_bean
+      - ground
+    url: https://caffinary.com/products/morning-blend
+    retrieved: 2027-01-01
+    roast_level: medium

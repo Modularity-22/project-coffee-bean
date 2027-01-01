@@ -1,0 +1,90 @@
+id: babas-beans
+name: Baba's Beans
+country: IN
+website: https://babasbeanscoffee.com
+verified: false
+sources:
+  - url: https://babasbeanscoffee.com
+    retrieved: 2027-01-01
+    note: Entered by hand from the roaster's own product pages; not yet checked by a second person.
+beans:
+  - id: arsenal
+    name: Arsenal
+    forms:
+      - whole_bean
+      - ground
+    url: https://babasbeanscoffee.com/product/arsenal/
+    retrieved: 2027-01-01
+    roast_level: dark
+    blend: true
+    origins:
+      - country: IN
+        region: Chikmagalur, Karnataka
+    flavor_notes:
+      - dark-chocolate
+      - nutty
+    roaster_notes: hints of dark chocolate and nuts
+  - id: beaniology
+    name: Beaniology
+    forms:
+      - whole_bean
+      - ground
+    url: https://babasbeanscoffee.com/product/beaniology/
+    retrieved: 2027-01-01
+    roast_level: medium
+    blend: true
+    origins:
+      - country: IN
+        region: Chikmagalur, Karnataka
+    flavor_notes:
+      - nutty
+      - spices
+    roaster_notes: hints of nuts and spices
+  - id: monsoon-malabar
+    name: Monsoon Malabar
+    forms:
+      - whole_bean
+      - ground
+    url: https://babasbeanscoffee.com/product/monsoon-malabar/
+    retrieved: 2027-01-01
+    roast_level: light
+    process: monsooned
+    origins:
+      - country: IN
+        region: Chikmagalur, Karnataka
+  - id: mysore-nuggets-extra-bold
+    name: Mysore Nuggets Extra Bold
+    forms:
+      - whole_bean
+      - ground
+    url: https://babasbeanscoffee.com/product/mysore-nuggets-extra-bold/
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+    flavor_notes:
+      - chocolate
+      - nutty
+    roaster_notes: chocolaty and nutty notes
+  - id: araku-valley
+    name: Araku Valley
+    forms:
+      - whole_bean
+      - ground
+    url: https://babasbeanscoffee.com/product/aruku-valley/
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+        region: Andhra Pradesh
+  - id: robusta-kaapi-royale
+    name: Robusta Kaapi Royale
+    forms:
+      - whole_bean
+      - ground
+    url: https://babasbeanscoffee.com/product/robusta-kaapi-royale/
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+        region: Manjarabad, Karnataka
+        producer: Harley Estate
+    varieties:
+      - robusta

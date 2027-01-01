@@ -1,0 +1,229 @@
+id: five-roam-coffee
+name: Five Roam Coffee
+country: IN
+city: Delhi
+website: https://fiveroamcoffee.com
+verified: false
+sources:
+  - url: https://fiveroamcoffee.com
+    retrieved: 2027-01-01
+    note: "Collected automatically from the shop's Shopify product feed; not yet checked by a person. The site has a page that may list cafes: https://fiveroamcoffee.com/for-cafes"
+beans:
+  - id: mulberry-wine
+    name: Mulberry Wine
+    forms:
+      - whole_bean
+      - ground
+    url: https://fiveroamcoffee.com/products/mulberry-wine
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    process: washed
+    origins:
+      - country: IN
+        producer: 'Moganad, Yercaud, Tamil Nadu Hills: Shevaroy'
+    varieties:
+      - sln-795
+      - sln-9
+    altitude_m:
+      min: 1380
+      max: 1380
+    flavor_notes:
+      - berry
+      - peach
+      - dried-fruit
+      - floral
+      - winey
+    roaster_notes: mulberry, peach, palm sugar, dried fig, elderflower, sweet wine
+    profile:
+      acidity: 2
+      body: 2
+    brew_methods:
+      - aeropress
+  - id: chocolate-fruit
+    name: Chocolate Fruit
+    forms:
+      - whole_bean
+      - ground
+    url: https://fiveroamcoffee.com/products/chocolate-fruit
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    process: washed
+    origins:
+      - country: IN
+        producer: 'Baarbara, Chikmagalur, Karnataka Hills: Baba Budan Giri'
+    altitude_m:
+      min: 1170
+      max: 1600
+    flavor_notes:
+      - berry
+      - molasses
+      - nutty
+      - dark-chocolate
+      - dried-fruit
+    roaster_notes: ripe berries, molasses, nutty, dark chocolate, dried fruit
+    profile:
+      acidity: 3
+      body: 4
+    brew_methods:
+      - south-indian-filter
+  - id: toasted-walnut
+    name: Toasted Walnut
+    forms:
+      - whole_bean
+      - ground
+    url: https://fiveroamcoffee.com/products/toasted-walnut
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    process: washed
+    origins:
+      - country: IN
+        producer: 'Baarbara, Chikmagalur, Karnataka Hills: Baba Budan Giri'
+    varieties:
+      - sln-795
+    altitude_m:
+      min: 1170
+      max: 1600
+    flavor_notes:
+      - cocoa
+      - dark-chocolate
+      - nutty
+      - molasses
+    roaster_notes: cocoa, dark chocolate, walnut, molasses
+    profile:
+      acidity: 2
+      body: 3
+    brew_methods:
+      - moka-pot
+  - id: honeysuckle-plum
+    name: Honeysuckle Plum
+    forms:
+      - whole_bean
+      - ground
+    url: https://fiveroamcoffee.com/products/honeysuckle-plum
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    process: natural
+    origins:
+      - country: IN
+        producer: 'Moganad, Yercaud, Tamil Nadu Hills: Shevaroy'
+    varieties:
+      - sln-9
+    altitude_m:
+      min: 1380
+      max: 1380
+    flavor_notes:
+      - other-fruit
+      - floral
+      - grape
+      - orange
+      - chocolate
+    roaster_notes: Ripe Plum, Honeysuckle, Passion Fruit, Red Grapes, Orange Chocolate
+    brew_methods:
+      - pour-over
+  - id: blueberry-compote
+    name: Blueberry Compote
+    forms:
+      - whole_bean
+      - ground
+    url: https://fiveroamcoffee.com/products/blueberry-compote
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    process: natural
+    origins:
+      - country: IN
+        producer: 'Orchardale, Yercaud, Tamil Nadu Hills: Shevaroy'
+    varieties:
+      - sln-9
+    altitude_m:
+      min: 1520
+      max: 1520
+    flavor_notes:
+      - cherry
+      - blueberry
+      - raisin
+      - grape
+    roaster_notes: black cherry, blueberry, raisins, dark grapes
+    brew_methods:
+      - pour-over
+  - id: choco-amande
+    name: Choco Amande
+    forms:
+      - whole_bean
+      - ground
+    url: https://fiveroamcoffee.com/products/choco-amande
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    process: washed
+    origins:
+      - country: IN
+        producer: 'Baarbara, Chikmagalur, Karnataka Hills: Baba Budan Giri'
+    altitude_m:
+      min: 1170
+      max: 1600
+    flavor_notes:
+      - almond
+      - chocolate
+      - brown-sugar
+      - cherry
+    roaster_notes: 'Sweet Almond, Milk Chocolate, Brown Sugar & Soft Cherry Cup score: 83 From the estate'
+  - id: brown-sugar-trails
+    name: Brown Sugar Trails
+    forms:
+      - whole_bean
+      - ground
+    url: https://fiveroamcoffee.com/products/brown-sugar-trails
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    process: washed
+    origins:
+      - country: IN
+        producer: 'Bison Valley, Yercaud, Tamil Nadu Hills: Shevaroy'
+    varieties:
+      - sln-795
+      - sln-9
+    altitude_m:
+      min: 1380
+      max: 1380
+    flavor_notes:
+      - brown-sugar
+      - berry
+      - nutty
+    roaster_notes: 'brown sugar, berries, nuts Cup score: 86.25'
+    brew_methods:
+      - aeropress
+  - id: sangria-silk
+    name: Sangria Silk
+    forms:
+      - whole_bean
+      - ground
+    url: https://fiveroamcoffee.com/products/sangria-silk
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    process: natural
+    origins:
+      - country: IN
+        producer: 'Stanmore, Yercaud, Tamil Nadu Hills: Shevaroy'
+    varieties:
+      - sln-795
+      - sln-9
+    altitude_m:
+      min: 1400
+      max: 1400
+    flavor_notes:
+      - fruity
+      - cherry
+      - anise
+    roaster_notes: red fruit, black cherry, candied fennel
+    brew_methods:
+      - pour-over
+  - id: almond-cocoa
+    name: Almond Cocoa
+    forms:
+      - whole_bean
+      - ground
+    url: https://fiveroamcoffee.com/products/almond-cocoa
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    flavor_notes:
+      - fruity
+    roaster_notes: Dark Fruit working underneath rather than competing for attention

@@ -1,0 +1,110 @@
+id: vui-coffee
+name: Vui Coffee Roasters
+country: IN
+city: Mysuru
+website: https://vuivui.in
+verified: false
+sources:
+  - url: https://vuivui.in
+    retrieved: 2027-01-01
+    note: "Collected automatically from the shop's Shopify product feed; not yet checked by a person. The site has a page that may list cafes: https://vuivui.in/pages/vui-cafe"
+beans:
+  - id: black-honey
+    name: Black Honey (Medium - Dark)
+    forms:
+      - whole_bean
+      - ground
+    url: https://vuivui.in/products/black-honey
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    process: honey
+    flavor_notes:
+      - honey
+    roaster_notes: honey
+  - id: naturals
+    name: Naturals (Light-Medium)
+    forms:
+      - whole_bean
+      - ground
+    url: https://vuivui.in/products/naturals
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    process: natural
+    roaster_notes: green
+    profile:
+      bitterness: 1
+  - id: kerehaklu-washed-light-medium
+    name: Kerehaklu Washed (Light - Medium)
+    forms:
+      - whole_bean
+      - ground
+    url: https://vuivui.in/products/kerehaklu-washed-light-medium
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    process: washed
+  - id: naturals-medium-dark
+    name: Naturals (Medium-Dark)
+    forms:
+      - whole_bean
+      - ground
+    url: https://vuivui.in/products/naturals-medium-dark
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    process: natural
+    roaster_notes: green
+  - id: yellow-honey
+    name: Yellow Honey (Medium - Dark)
+    forms:
+      - whole_bean
+      - ground
+    url: https://vuivui.in/products/yellow-honey
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    process: honey
+  - id: carbonic-maceration
+    name: Carbonic Maceration (Light Medium)
+    forms:
+      - whole_bean
+      - ground
+    url: https://vuivui.in/products/carbonic-maceration
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    process: carbonic-maceration
+  - id: double-ferment
+    name: Double Ferment (Light - Medium)
+    forms:
+      - whole_bean
+      - ground
+    url: https://vuivui.in/products/double-ferment
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    profile:
+      bitterness: 1
+  - id: washed
+    name: Washed (Medium-Dark)
+    forms:
+      - whole_bean
+      - ground
+    url: https://vuivui.in/products/washed
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    process: washed
+  - id: madras-blend-dark
+    name: Madras Blend (Dark)
+    forms:
+      - ground
+    url: https://vuivui.in/products/madras-blend-dark
+    retrieved: 2027-01-01
+    roast_level: dark
+    blend: true
+    serve: milk
+  - id: robusta-dark
+    name: Robusta (Dark)
+    forms:
+      - whole_bean
+      - ground
+    url: https://vuivui.in/products/robusta-to-do
+    retrieved: 2027-01-01
+    roast_level: dark
+    varieties:
+      - robusta

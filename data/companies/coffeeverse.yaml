@@ -1,0 +1,105 @@
+id: coffeeverse
+name: Coffeeverse
+country: IN
+website: https://coffeeverse.in
+verified: false
+sources:
+  - url: https://coffeeverse.in
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: sandalkad-honey-yeast-intenso
+    name: Sandalkad Yeast Intenso
+    forms:
+      - whole_bean
+      - ground
+    url: https://coffeeverse.in/products/sandalkad-honey-yeast-intenso
+    retrieved: 2027-01-01
+    process: experimental
+    flavor_notes:
+      - honey
+      - berry
+      - peach
+      - citrus-fruit
+    roaster_notes: amber honey and mulberries, followed by the juicy sweetness of peach and bright hints of yuzu
+  - id: dark-room-naturals
+    name: Dark Room Naturals
+    forms:
+      - whole_bean
+      - ground
+    url: https://coffeeverse.in/products/dark-room-naturals
+    retrieved: 2027-01-01
+    roast_level: dark
+    process: natural
+  - id: sera-riverdale-champagne-naturals
+    name: SERA – Riverdale Champagne Naturals
+    forms:
+      - whole_bean
+      - ground
+    url: https://coffeeverse.in/products/sera-riverdale-champagne-naturals
+    retrieved: 2027-01-01
+    process: natural
+  - id: sera-riverdale-blueberry-co-ferment
+    name: SERA – Riverdale Blueberry Co-Ferment
+    forms:
+      - whole_bean
+      - ground
+    url: https://coffeeverse.in/products/sera-riverdale-blueberry-co-ferment
+    retrieved: 2027-01-01
+    process: experimental
+  - id: yettu-hydro-honey
+    name: Yettu – Hydro Honey
+    forms:
+      - whole_bean
+      - ground
+    url: https://coffeeverse.in/products/yettu-hydro-honey
+    retrieved: 2027-01-01
+    process: honey
+  - id: yettu-mosto-naturals
+    name: Yettu – Mosto Naturals
+    forms:
+      - whole_bean
+      - ground
+    url: https://coffeeverse.in/products/yettu-mosto-naturals
+    retrieved: 2027-01-01
+    process: natural
+  - id: yettu-koji-robusta
+    name: Yettu – Koji Robusta
+    forms:
+      - whole_bean
+      - ground
+    url: https://coffeeverse.in/products/yettu-koji-robusta
+    retrieved: 2027-01-01
+    process: experimental
+    varieties:
+      - robusta
+  - id: ratnagiri-aaa-washed
+    name: Ratnagiri AAA Washed
+    forms:
+      - whole_bean
+      - ground
+    url: https://coffeeverse.in/products/ratnagiri-aaa-washed
+    retrieved: 2027-01-01
+    process: washed
+  - id: rasa-cultured-lab-washed
+    name: RASA – Cultured LAB Washed
+    forms:
+      - whole_bean
+      - ground
+    url: https://coffeeverse.in/products/rasa-cultured-lab-washed
+    retrieved: 2027-01-01
+    process: washed
+    altitude_m:
+      min: 1349
+      max: 1349
+  - id: rasa-n2-anaerobic-maceration
+    name: RASA – N₂ Anaerobic Maceration
+    forms:
+      - whole_bean
+      - ground
+    url: https://coffeeverse.in/products/rasa-n2-anaerobic-maceration
+    retrieved: 2027-01-01
+    process: experimental
+    altitude_m:
+      min: 1356
+      max: 1356

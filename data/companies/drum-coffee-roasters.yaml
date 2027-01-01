@@ -1,0 +1,171 @@
+id: drum-coffee-roasters
+name: Drum Coffee Roasters
+country: IN
+city: Mumbai
+website: https://drumcoffeeroasters.in
+verified: false
+sources:
+  - url: https://drumcoffeeroasters.in
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: classic-misto
+    name: Classico Misto | Single Estate Arabica & Robusta | Medium-Dark Roast | Ground Coffee - 250g
+    forms:
+      - ground
+    url: https://drumcoffeeroasters.in/products/classic-misto
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    blend: true
+    origins:
+      - country: IN
+        producer: Single Estate
+    varieties:
+      - robusta
+    flavor_notes:
+      - nutty
+      - cocoa
+      - spices
+    roaster_notes: roasted nuts, mild cocoa and subtle spice
+    brew_methods:
+      - espresso
+      - moka-pot
+  - id: toasto-intenso-100-robusta
+    name: Tosto Intenso | Single Estate Arabica | Medium-Dark Roast | Ground Coffee - 250g
+    forms:
+      - ground
+    url: https://drumcoffeeroasters.in/products/toasto-intenso-100-robusta
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    process: washed
+    origins:
+      - country: IN
+        producer: Single Estate
+    profile:
+      body: 4
+    serve: either
+    brew_methods:
+      - espresso
+      - moka-pot
+  - id: fresco-uno
+    name: Fresco Uno | Single Estate Arabica | Medium-Dark Roast | Ground Coffee - 250g
+    forms:
+      - ground
+    url: https://drumcoffeeroasters.in/products/fresco-uno
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    process: washed
+    origins:
+      - country: IN
+        producer: Single Estate
+    brew_methods:
+      - moka-pot
+      - french-press
+  - id: caffe-de-cassa
+    name: Caffè di Casa | Single Estate Arabica | Medium-Dark Roast | Whole Beans - 250g
+    forms:
+      - whole_bean
+    url: https://drumcoffeeroasters.in/products/caffe-de-cassa
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    process: washed
+    origins:
+      - country: IN
+        producer: Single Estate
+    serve: either
+  - id: espresso
+    name: Espresso Roast | 70% Arabica & 30% Robusta - 250g
+    forms:
+      - whole_bean
+      - ground
+    url: https://drumcoffeeroasters.in/products/espresso
+    retrieved: 2027-01-01
+    roast_level: dark
+    varieties:
+      - robusta
+    flavor_notes:
+      - dark-chocolate
+      - nutty
+    roaster_notes: dark chocolate and toasted nuts, rich body and thick crema
+    brew_methods:
+      - espresso
+      - moka-pot
+  - id: latte-250g
+    name: Latte Roast | Arabica Beans - 250g
+    forms:
+      - whole_bean
+      - ground
+    url: https://drumcoffeeroasters.in/products/latte-250g
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    flavor_notes:
+      - dark-chocolate
+      - caramelized
+    roaster_notes: dark chocolate and caramel when combined with milk, delivering a smooth, creamy and well-balanced latte or cappuccino
+    brew_methods:
+      - espresso
+      - moka-pot
+  - id: house-blend-1-kg
+    name: House Blend | 80% Arabica & 20% Robusta | Medium-Dark Roast
+    forms:
+      - whole_bean
+      - ground
+    url: https://drumcoffeeroasters.in/products/house-blend-1-kg
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    blend: true
+    varieties:
+      - robusta
+    flavor_notes:
+      - chocolate
+      - nutty
+    roaster_notes: chocolate and roasted nuts, creamy texture and smooth finish
+    brew_methods:
+      - espresso
+      - moka-pot
+  - id: single-origin-city-roast
+    name: Full City Roast | Arabica Coffee | Medium-Dark Roast
+    forms:
+      - whole_bean
+      - ground
+    url: https://drumcoffeeroasters.in/products/single-origin-city-roast
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    flavor_notes:
+      - dark-chocolate
+      - caramelized
+    roaster_notes: dark chocolate and caramel, a rounded body and mellow acidity
+    brew_methods:
+      - espresso
+      - moka-pot
+  - id: espresso-roasts
+    name: City Roast | Arabica Coffee | Medium Roast
+    forms:
+      - whole_bean
+      - ground
+    url: https://drumcoffeeroasters.in/products/espresso-roasts
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    flavor_notes:
+      - chocolate
+      - caramelized
+    roaster_notes: milk chocolate and caramel, a rounded body and mellow acidity
+    brew_methods:
+      - espresso
+      - moka-pot
+  - id: robusta-1-kg
+    name: Robusta | Dark Roast
+    forms:
+      - whole_bean
+      - ground
+    url: https://drumcoffeeroasters.in/products/robusta-1-kg
+    retrieved: 2027-01-01
+    roast_level: dark
+    varieties:
+      - robusta
+    profile:
+      body: 4
+    brew_methods:
+      - south-indian-filter
+      - espresso
+      - moka-pot

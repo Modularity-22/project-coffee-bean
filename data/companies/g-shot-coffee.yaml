@@ -1,0 +1,143 @@
+id: g-shot-coffee
+name: G-Shot Coffee Roastery
+country: IN
+website: https://gshotcoffeeroastery.com
+verified: false
+sources:
+  - url: https://gshotcoffeeroastery.com
+    retrieved: 2027-01-01
+    note: "Collected automatically from the shop's Shopify product feed; not yet checked by a person. The site has a page that may list cafes: https://www.facebook.com/gshotcoffeeandcafe"
+beans:
+  - id: kerehaklu-estate-extended-cultured-washed-microlot
+    name: Kerehaklu estate – Extended Cultured Washed Microlot
+    forms:
+      - whole_bean
+      - ground
+    url: https://gshotcoffeeroastery.com/products/kerehaklu-estate-extended-cultured-washed-microlot
+    retrieved: 2027-01-01
+    roast_level: light
+    process: washed
+    origins:
+      - country: IN
+        region: Chikmagalur, Karnataka
+        producer: Kerehaklu Estate
+    altitude_m:
+      min: 1150
+      max: 1150
+    flavor_notes:
+      - berry
+      - peach
+      - brown-sugar
+      - floral
+    roaster_notes: Berry, Peach, Sugarcane, Yellow florals
+  - id: duduma-fpo-tribal-smallholder-growers
+    name: Duduma FPO – Tribal Smallholder Growers
+    forms:
+      - whole_bean
+      - ground
+    url: https://gshotcoffeeroastery.com/products/duduma-fpo-tribal-smallholder-growers
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    process: washed
+    origins:
+      - country: IN
+        region: Koraput, Odisha
+        producer: Duduma Farmer Producer Company
+    varieties:
+      - chandragiri
+    altitude_m:
+      min: 900
+      max: 900
+    flavor_notes:
+      - dark-chocolate
+      - nutty
+      - other-fruit
+    roaster_notes: Dark chocolate brownie, Roasted nuts, Apricot
+  - id: thipperary-estate-certified-organic
+    name: Thipperary Estate – Certified Organic, Washed
+    forms:
+      - whole_bean
+      - ground
+    url: https://gshotcoffeeroastery.com/products/thipperary-estate-certified-organic
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: washed
+    origins:
+      - country: IN
+        region: Shevaroy Hills, Yercaud, Tamil Nadu
+        producer: Thipperary Estate
+    varieties:
+      - sln-795
+    altitude_m:
+      min: 1400
+      max: 1400
+    flavor_notes:
+      - dark-chocolate
+      - overall-sweet
+      - lemon
+    roaster_notes: Dark chocolate, Milk-cake (Indian Sweet/ Mithai), Lemon tart
+  - id: baarbara-estate-extended-ferment-washed
+    name: Baarbara Estate – Extended Ferment Washed
+    forms:
+      - whole_bean
+      - ground
+    url: https://gshotcoffeeroastery.com/products/baarbara-estate-extended-ferment-washed
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: washed
+    origins:
+      - country: IN
+        region: Chikmagalur, Karnataka
+        producer: Baarbara Estate
+    varieties:
+      - sln-795
+    altitude_m:
+      min: 1500
+      max: 1500
+    flavor_notes:
+      - orange
+      - almond
+      - cocoa
+    roaster_notes: Orange marmalade, Almond, Cocoa nibs Trust is everything in specialty coffee
+  - id: melkodige-estate
+    name: Melkodige Estate - Washed
+    forms:
+      - whole_bean
+      - ground
+    url: https://gshotcoffeeroastery.com/products/melkodige-estate
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: washed
+    origins:
+      - country: IN
+        region: Chikmagalur, Karnataka
+        producer: Melkodige Estate
+    altitude_m:
+      min: 1220
+      max: 1220
+    flavor_notes:
+      - apple
+      - chocolate
+      - nutty
+    roaster_notes: Red apple, Milk chocolate, Pecan
+    brew_methods:
+      - moka-pot
+  - id: zoya-estate
+    name: Zoya Estate - N5 Microlot Naturals
+    forms:
+      - whole_bean
+      - ground
+    url: https://gshotcoffeeroastery.com/products/zoya-estate
+    retrieved: 2027-01-01
+    roast_level: light
+    process: anaerobic-natural
+    origins:
+      - country: IN
+        region: Chikmagalur, Karnataka
+        producer: Zoya Estate
+    varieties:
+      - chandragiri
+    altitude_m:
+      min: 1220
+      max: 1220
+    roaster_notes: Pineapple, Muskmelon, Cocoa nibs, Floral hints

@@ -1,0 +1,74 @@
+id: raw-origins
+name: Raw Origins
+country: IN
+website: https://www.raworigins.in
+verified: false
+sources:
+  - url: https://www.raworigins.in
+    retrieved: 2027-01-01
+    note: Entered by hand from the roaster's own product pages; not yet checked by a second person.
+beans:
+  - id: heritage
+    name: Heritage
+    forms:
+      - ground
+    url: https://www.raworigins.in/product/heritage
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    origins:
+      - country: IN
+        region: Western Ghats
+  - id: velvet-brew
+    name: Velvet Brew
+    forms:
+      - ground
+    url: https://www.raworigins.in/product/velvet-brew
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    origins:
+      - country: IN
+        region: Western Ghats
+  - id: estate-select
+    name: Estate Select
+    forms:
+      - ground
+    url: https://www.raworigins.in/product/estate-select-ground-coffee
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    blend: true
+    origins:
+      - country: IN
+        region: Western Ghats
+  - id: single-origin
+    name: Single Origin
+    forms:
+      - ground
+    url: https://www.raworigins.in/product/single-origin-ground-coffee
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    origins:
+      - country: IN
+        region: Western Ghats
+  - id: highland-reserve
+    name: Highland Reserve
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.raworigins.in/product/highland-reserve
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    origins:
+      - country: IN
+        region: Western Ghats
+  - id: bold-origin
+    name: Bold Origin
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.raworigins.in/product/bold-origin
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    blend: true
+    origins:
+      - country: IN
+        region: Western Ghats

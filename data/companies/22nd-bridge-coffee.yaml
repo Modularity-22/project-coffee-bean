@@ -1,0 +1,100 @@
+id: 22nd-bridge-coffee
+name: 22nd Bridge Coffee Roasters
+country: IN
+website: https://22ndbridgecoffeeroasters.com
+verified: false
+sources:
+  - url: https://22ndbridgecoffeeroasters.com
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's WooCommerce product feed; not yet checked by a person.
+beans:
+  - id: mudigere-anaerobic-naturals-espresso-coffee
+    name: Mudigere Anaerobic Naturals - Espresso Profile
+    forms:
+      - whole_bean
+      - ground
+    url: https://22ndbridgecoffeeroasters.com/product/mudigere-anaerobic-naturals-espresso-coffee/
+    retrieved: 2027-01-01
+    process: anaerobic-natural
+    flavor_notes:
+      - other-fruit
+      - honey
+      - floral
+    roaster_notes: tropical fruit, honey, and white florals
+    profile:
+      acidity: 2
+      body: 2
+  - id: golden-honey
+    name: Biccode Golden Honey
+    forms:
+      - whole_bean
+      - ground
+    url: https://22ndbridgecoffeeroasters.com/product/golden-honey/
+    retrieved: 2027-01-01
+    process: honey
+    flavor_notes:
+      - lime
+      - citrus-fruit
+      - honey
+      - raisin
+    roaster_notes: sweet lime and bergamot taking the lead; mid-palate honey sweetness adds roundness and smoothness, while raisin contributes a subtle dried-f
+    profile:
+      body: 2
+  - id: mudigere-anaerobic-naturals-filter-coffee
+    name: Mudigere Anaerobic Naturals - Filter Profile
+    forms:
+      - whole_bean
+      - ground
+    url: https://22ndbridgecoffeeroasters.com/product/mudigere-anaerobic-naturals-filter-coffee/
+    retrieved: 2027-01-01
+    process: anaerobic-natural
+    profile:
+      acidity: 2
+      body: 1
+  - id: nbrc-blend
+    name: NBrC Blend
+    forms:
+      - whole_bean
+      - ground
+    url: https://22ndbridgecoffeeroasters.com/product/nbrc-blend/
+    retrieved: 2027-01-01
+    blend: true
+    flavor_notes:
+      - other-fruit
+      - pomegranate
+    roaster_notes: ripe watermelon and pomegranate
+    profile:
+      acidity: 2
+  - id: espressocoffeebeans-blendv
+    name: Blend V
+    forms:
+      - whole_bean
+      - ground
+    url: https://22ndbridgecoffeeroasters.com/product/espressocoffeebeans-blendv/
+    retrieved: 2027-01-01
+    blend: true
+    flavor_notes:
+      - cocoa
+      - orange
+    roaster_notes: cocoa and orange zest
+    profile:
+      body: 2
+  - id: 100-arabica-coffee-beans
+    name: Bold Passage
+    forms:
+      - whole_bean
+      - ground
+    url: https://22ndbridgecoffeeroasters.com/product/100-arabica-coffee-beans/
+    retrieved: 2027-01-01
+    flavor_notes:
+      - dark-chocolate
+      - pomegranate
+    roaster_notes: dark chocolate and pomegranate
+  - id: viennaroast
+    name: Vienna
+    forms:
+      - whole_bean
+      - ground
+    url: https://22ndbridgecoffeeroasters.com/product/viennaroast/
+    retrieved: 2027-01-01
+    roast_level: dark

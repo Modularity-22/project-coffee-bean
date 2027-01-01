@@ -1,0 +1,86 @@
+id: 7-elements-coffee
+name: 7 Elements Coffee Roasters
+country: IN
+website: https://7elementscoffee.com
+verified: false
+sources:
+  - url: https://7elementscoffee.com
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's WooCommerce product feed; not yet checked by a person.
+beans:
+  - id: jackfruit-fermented-whole-beans
+    name: Jackfruit Fermented | Whole Beans
+    forms:
+      - whole_bean
+    url: https://7elementscoffee.com/product/jackfruit-fermented-whole-beans/
+    retrieved: 2027-01-01
+    roast_level: light
+    process: natural
+    origins:
+      - country: IN
+        region: Tamil Nadu
+        producer: PKC Kudiraipanjan Estate
+    altitude_m:
+      min: 1170
+      max: 1600
+    flavor_notes:
+      - citrus-fruit
+      - honey
+      - nutty
+    roaster_notes: 'Citrus, Honey, Nuts Format: Cold Brew Pack: 5 Bags'
+    profile:
+      acidity: 4
+    brew_methods:
+      - cold-brew
+  - id: monsoon-malabar-3
+    name: Jackfruit Fermented | Ground Coffee
+    forms:
+      - ground
+    url: https://7elementscoffee.com/product/monsoon-malabar-3/
+    retrieved: 2027-01-01
+    roast_level: light
+    process: natural
+    origins:
+      - country: IN
+        region: Tamil Nadu
+        producer: PKC Kudiraipanjan Estate
+    altitude_m:
+      min: 1170
+      max: 1600
+    flavor_notes:
+      - citrus-fruit
+      - honey
+      - nutty
+    roaster_notes: 'Citrus, Honey, Nuts Format: Cold Brew Pack: 5 Bags'
+    profile:
+      acidity: 4
+    brew_methods:
+      - cold-brew
+  - id: monsoon-malabar-ground-coffee
+    name: Monsoon Malabar | Ground Coffee
+    forms:
+      - ground
+    url: https://7elementscoffee.com/product/monsoon-malabar-ground-coffee/
+    retrieved: 2027-01-01
+    process: monsooned
+  - id: honey-sun-dried-ground-coffee
+    name: Honey Sun Dried | Ground Coffee
+    forms:
+      - ground
+    url: https://7elementscoffee.com/product/honey-sun-dried-ground-coffee/
+    retrieved: 2027-01-01
+    process: honey
+  - id: carbonic-naturals-ground-coffee
+    name: Carbonic Naturals | Ground Coffee
+    forms:
+      - ground
+    url: https://7elementscoffee.com/product/carbonic-naturals-ground-coffee/
+    retrieved: 2027-01-01
+    process: carbonic-maceration
+  - id: anaerobic-naturals-ground-coffee
+    name: Anaerobic Naturals | Ground Coffee
+    forms:
+      - ground
+    url: https://7elementscoffee.com/product/anaerobic-naturals-ground-coffee/
+    retrieved: 2027-01-01
+    process: anaerobic-natural

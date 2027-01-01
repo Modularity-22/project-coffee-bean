@@ -1,0 +1,101 @@
+id: coffee-mechanics
+name: Coffee Mechanics
+country: IN
+city: Bengaluru
+website: https://www.coffeemechanics.co.in
+verified: false
+sources:
+  - url: https://www.coffeemechanics.co.in
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: srilakshmi-estate
+    name: Srilakshmi Estate
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.coffeemechanics.co.in/products/srilakshmi-estate
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+        region: Chikkamagaluru
+        producer: Srilakshmi Estate
+    altitude_m:
+      min: 1219
+      max: 1219
+    flavor_notes:
+      - berry
+      - dark-chocolate
+      - caramelized
+    roaster_notes: Goose Berries, Dark Chocolate, Caramel
+    profile:
+      body: 1
+  - id: left-hook
+    name: Left Hook
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.coffeemechanics.co.in/products/left-hook
+    retrieved: 2027-01-01
+    roast_level: dark
+    origins:
+      - country: IN
+        region: Chikkamagaluru
+    altitude_m:
+      min: 1158
+      max: 1158
+    flavor_notes:
+      - burnt
+      - caramelized
+      - vanilla
+    roaster_notes: Burnt Caramel & Vanilla
+  - id: dark-knight
+    name: Dark Knight
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.coffeemechanics.co.in/products/dark-knight
+    retrieved: 2027-01-01
+    roast_level: dark
+    origins:
+      - country: IN
+        region: Chikkamagaluru
+    altitude_m:
+      min: 1067
+      max: 1067
+    flavor_notes:
+      - cocoa
+      - caramelized
+      - floral
+    roaster_notes: Cocoa Nibs, Caramel Sauce with Hints of Floral
+  - id: bhadrapura-estate
+    name: Bhadrapura Estate
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.coffeemechanics.co.in/products/bhadrapura-estate
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+        region: Chikkamagaluru
+        producer: Bhadrapura Estate
+    altitude_m:
+      min: 1067
+      max: 1067
+    flavor_notes:
+      - apple
+      - brown-sugar
+    roaster_notes: Green Apple & Jaggery
+  - id: house-blend
+    name: House Blend
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.coffeemechanics.co.in/products/house-blend
+    retrieved: 2027-01-01
+    blend: true
+    flavor_notes:
+      - dark-chocolate
+      - cinnamon
+      - vanilla
+    roaster_notes: Bitter Chocolate, Sweet Cinnamon with Hints of Vanilla

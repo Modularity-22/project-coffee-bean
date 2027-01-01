@@ -1,0 +1,194 @@
+id: zupreme-coffee
+name: Zupreme Coffee
+country: IN
+website: https://zupremecoffee.com
+verified: false
+sources:
+  - url: https://zupremecoffee.com
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: red-wine-barrel-aged-signature-oak-barrel-aged-coffee
+    name: Red Wine Barrel Aged – Signature Oak Barrel-Aged Coffee
+    forms:
+      - whole_bean
+      - ground
+    url: https://zupremecoffee.com/products/red-wine-barrel-aged-signature-oak-barrel-aged-coffee
+    retrieved: 2027-01-01
+    process: experimental
+    flavor_notes:
+      - berry
+      - cherry
+      - other-fruit
+      - woody
+      - cocoa
+      - winey
+    roaster_notes: red berries, cherry, plum, oak wood, mild cocoa, and subtle wine-like sweetness with a refined finish
+  - id: whisky-barrel-aged-signature-oak-barrel-aged-coffee
+    name: Whisky Barrel Aged – Signature Oak Barrel-Aged Coffee
+    forms:
+      - whole_bean
+      - ground
+    url: https://zupremecoffee.com/products/whisky-barrel-aged-signature-oak-barrel-aged-coffee
+    retrieved: 2027-01-01
+    process: experimental
+    flavor_notes:
+      - woody
+      - vanilla
+      - caramelized
+      - dark-chocolate
+      - smoky
+    roaster_notes: oak wood, vanilla, caramel, dark chocolate, and subtle smoky warmth with a long, smooth finish
+  - id: honey-sun-dried-signature-specialty-coffee
+    name: Honey Sun-Dried – Signature Specialty Coffee
+    forms:
+      - whole_bean
+      - ground
+    url: https://zupremecoffee.com/products/honey-sun-dried-signature-specialty-coffee
+    retrieved: 2027-01-01
+    process: honey
+    flavor_notes:
+      - honey
+      - fruity
+      - caramelized
+      - citrus-fruit
+      - floral
+    roaster_notes: honey, ripe fruit, caramel, mild citrus, and floral undertones with a clean finish
+  - id: rum-barrel-aged-signature-oak-barrel-aged-coffee
+    name: Rum Barrel Aged – Signature Oak Barrel-Aged Coffee
+    forms:
+      - whole_bean
+      - ground
+    url: https://zupremecoffee.com/products/rum-barrel-aged-signature-oak-barrel-aged-coffee
+    retrieved: 2027-01-01
+    process: experimental
+    flavor_notes:
+      - woody
+      - molasses
+      - caramelized
+      - other-fruit
+    roaster_notes: oak, molasses, caramel, and tropical warmth — without alcohol
+  - id: monsoon-malabar-signature-indian-specialty-coffee
+    name: Monsoon Malabar – Signature Indian Specialty Coffee
+    forms:
+      - whole_bean
+      - ground
+    url: https://zupremecoffee.com/products/monsoon-malabar-signature-indian-specialty-coffee
+    retrieved: 2027-01-01
+    process: monsooned
+    flavor_notes:
+      - chocolate
+      - nutty
+      - caramelized
+    roaster_notes: mild chocolate, roasted nuts, and subtle caramel with a clean, lingering finish
+    profile:
+      bitterness: 1
+    brew_methods:
+      - south-indian-filter
+      - espresso
+      - moka-pot
+      - french-press
+      - pour-over
+      - batch-brew
+  - id: intenso-signature-dark-roast-robusta-coffee
+    name: Intenso – Signature Dark Roast Robusta Coffee
+    forms:
+      - whole_bean
+      - ground
+    url: https://zupremecoffee.com/products/intenso-signature-dark-roast-robusta-coffee
+    retrieved: 2027-01-01
+    roast_level: dark
+    varieties:
+      - robusta
+    flavor_notes:
+      - dark-chocolate
+      - grain
+      - spices
+      - musty-earthy
+    roaster_notes: dark chocolate, roasted grains, spice, and earthy richness with a powerful finish
+    brew_methods:
+      - south-indian-filter
+      - espresso
+      - moka-pot
+  - id: onyx-premium-100-arabica-coffee-beans-medium-roast
+    name: Onyx – Premium 100% Arabica Coffee Beans | Medium Roast
+    forms:
+      - whole_bean
+      - ground
+    url: https://zupremecoffee.com/products/onyx-premium-100-arabica-coffee-beans-medium-roast
+    retrieved: 2027-01-01
+    roast_level: medium
+    flavor_notes:
+      - chocolate
+      - nutty
+      - caramelized
+    roaster_notes: mild chocolate, roasted nuts, and subtle caramel with a clean, lingering finish
+    profile:
+      bitterness: 1
+    brew_methods:
+      - south-indian-filter
+      - espresso
+      - moka-pot
+      - french-press
+      - pour-over
+      - batch-brew
+  - id: titan-roast-signature-80-20-arabica-robusta-blend
+    name: Titan Roast – Signature 80:20 Arabica Robusta Blend
+    forms:
+      - whole_bean
+      - ground
+    url: https://zupremecoffee.com/products/titan-roast-signature-80-20-arabica-robusta-blend
+    retrieved: 2027-01-01
+    blend: true
+    varieties:
+      - robusta
+    flavor_notes:
+      - cocoa
+      - nutty
+      - caramelized
+      - spices
+    roaster_notes: cocoa, roasted nuts, caramel, and mild spice with a satisfying, long-lasting finish
+    brew_methods:
+      - south-indian-filter
+      - espresso
+      - moka-pot
+  - id: noir-blend-signature-90-10-arabica-robusta-coffee
+    name: Noir Blend – Signature 90:10 Arabica Robusta Coffee
+    forms:
+      - whole_bean
+      - ground
+    url: https://zupremecoffee.com/products/noir-blend-signature-90-10-arabica-robusta-coffee
+    retrieved: 2027-01-01
+    blend: true
+    varieties:
+      - robusta
+    flavor_notes:
+      - dark-chocolate
+      - nutty
+      - caramelized
+      - spices
+    roaster_notes: dark chocolate, roasted nuts, caramel, and subtle spice with a lingering, luxurious finish
+    brew_methods:
+      - south-indian-filter
+      - espresso
+      - moka-pot
+  - id: house-blend-signature-60-40-arabica-robusta-coffee
+    name: House Blend – Signature 60:40 Arabica Robusta Coffee
+    forms:
+      - whole_bean
+      - ground
+    url: https://zupremecoffee.com/products/house-blend-signature-60-40-arabica-robusta-coffee
+    retrieved: 2027-01-01
+    blend: true
+    varieties:
+      - robusta
+    flavor_notes:
+      - dark-chocolate
+      - grain
+      - caramelized
+      - spices
+    roaster_notes: dark chocolate, roasted grains, caramel, and spice — cuts through milk beautifully
+    brew_methods:
+      - south-indian-filter
+      - espresso
+      - moka-pot

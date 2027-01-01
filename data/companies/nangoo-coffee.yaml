@@ -1,0 +1,34 @@
+id: nangoo-coffee
+name: Nangoo Coffee
+country: IN
+website: https://nangoo.in
+verified: false
+sources:
+  - url: https://nangoo.in
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: anahitian
+    name: 80:20 Blend
+    forms:
+      - whole_bean
+      - ground
+    url: https://nangoo.in/products/anahitian
+    retrieved: 2027-01-01
+    process: natural
+    blend: true
+    origins:
+      - country: IN
+        producer: Badra Estates
+    varieties:
+      - sln-795
+    flavor_notes:
+      - fruity
+      - cocoa
+      - brown-roast
+    roaster_notes: fruit cream, cacao nibs and toasted maize
+    brew_methods:
+      - south-indian-filter
+      - cold-brew
+      - aeropress
+      - pour-over

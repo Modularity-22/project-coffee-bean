@@ -1,0 +1,95 @@
+id: navees-farm
+name: Navees Farm & Roastery
+country: IN
+website: https://naveesfarm.in
+verified: false
+sources:
+  - url: https://naveesfarm.in
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's WooCommerce product feed; not yet checked by a person.
+beans:
+  - id: navees-coffee-robusta
+    name: 100% Robusta Coffee Powder, Chikmagalur, Dark Roast
+    forms:
+      - ground
+    url: https://naveesfarm.in/product/navees-coffee-robusta/
+    retrieved: 2027-01-01
+    roast_level: dark
+    process: anaerobic-natural
+    origins:
+      - country: IN
+    varieties:
+      - robusta
+    flavor_notes:
+      - cocoa
+      - molasses
+      - citrus-fruit
+      - chocolate
+      - musty-earthy
+    roaster_notes: Cocoa nibs, molasses and hints of citrus, with deep chocolate, earthy undertones and a bold finish
+  - id: navees-premium-blend
+    name: Premium Blend, 70% Arabica 30% Robusta, Chikmagalur, No Chicory
+    forms:
+      - whole_bean
+      - ground
+    url: https://naveesfarm.in/product/navees-premium-blend/
+    retrieved: 2027-01-01
+    process: washed
+    blend: true
+    origins:
+      - country: IN
+    varieties:
+      - robusta
+    flavor_notes:
+      - floral
+      - citrus-fruit
+      - nutty
+      - chocolate
+      - musty-earthy
+    roaster_notes: Floral, citrus and nutty (arabica) + chocolaty, earthy and full body (Robusta) ☕
+    profile:
+      body: 4
+  - id: arabica-coffee
+    name: 100% Arabica Specialty Coffee, Chikmagalur, Medium Dark Roast
+    forms:
+      - whole_bean
+      - ground
+    url: https://naveesfarm.in/product/arabica-coffee/
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    process: mixed
+    origins:
+      - country: IN
+    flavor_notes:
+      - floral
+      - citrus-fruit
+      - nutty
+    roaster_notes: Floral, citrus and nutty ☕
+  - id: navees-coffee-chicory-blend
+    name: Filter Coffee Powder, 80% Arabica 20% Chicory Blend, Chikmagalur
+    forms:
+      - ground
+    url: https://naveesfarm.in/product/navees-coffee-chicory-blend/
+    retrieved: 2027-01-01
+    process: washed
+    blend: true
+    origins:
+      - country: IN
+    flavor_notes:
+      - floral
+      - citrus-fruit
+      - nutty
+    roaster_notes: Floral, citrus and nutty ☕
+  - id: arabica-dark-roast-coffee
+    name: 100% Arabica Specialty Coffee, Chikmagalur, Dark Roast
+    forms:
+      - whole_bean
+      - ground
+    url: https://naveesfarm.in/product/arabica-dark-roast-coffee/
+    retrieved: 2027-01-01
+    roast_level: dark
+    process: washed
+    origins:
+      - country: IN
+        region: Chikmagalur
+    roaster_notes: Dark chocolate, nutty, cocoa, oaky

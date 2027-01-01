@@ -1,0 +1,144 @@
+id: roastudio
+name: Roastudio
+country: IN
+website: https://roastudiocoffee.com
+verified: false
+sources:
+  - url: https://roastudiocoffee.com
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: christmas-blend-100-arabica-specialty-coffee-250g
+    name: Christmas Blend – 100% Arabica Specialty Coffee | 250g
+    forms:
+      - whole_bean
+      - ground
+    url: https://roastudiocoffee.com/products/christmas-blend-100-arabica-specialty-coffee-250g
+    retrieved: 2027-01-01
+    blend: true
+    flavor_notes:
+      - raspberry
+      - strawberry
+      - raisin
+      - chocolate
+    roaster_notes: raspberry, strawberry, raisins and smooth milk chocolate, this blend offers a beautifully balanced and flavourful coffee experience
+    brew_methods:
+      - espresso
+      - moka-pot
+      - pour-over
+  - id: summer-breeze-dark-roast
+    name: Summer Breeze - Dark Roast
+    forms:
+      - whole_bean
+      - ground
+    url: https://roastudiocoffee.com/products/summer-breeze-dark-roast
+    retrieved: 2027-01-01
+    roast_level: dark
+    flavor_notes:
+      - almond
+      - caramelized
+      - chocolate
+    roaster_notes: roasted almonds, rich caramel, and deep chocolate, creating a well-rounded cup with a satisfying finish
+    brew_methods:
+      - cold-brew
+      - espresso
+      - moka-pot
+      - french-press
+  - id: roasters-choice-medium-dark-roast
+    name: Roaster's Choice - Medium Dark Roast
+    forms:
+      - whole_bean
+      - ground
+    url: https://roastudiocoffee.com/products/roasters-choice-medium-dark-roast
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    flavor_notes:
+      - honey
+      - nutty
+      - dark-chocolate
+    roaster_notes: honey, roasted nuts, and dark chocolate
+    brew_methods:
+      - cold-brew
+      - espresso
+      - moka-pot
+      - french-press
+  - id: bold-brew-dark-roast
+    name: Bold Brew - Dark Roast
+    forms:
+      - whole_bean
+      - ground
+    url: https://roastudiocoffee.com/products/crimson-vice-medium-dark-copy
+    retrieved: 2027-01-01
+    roast_level: dark
+    flavor_notes:
+      - molasses
+      - cocoa
+      - dark-chocolate
+    roaster_notes: Molasses, Cocoa Nibs, Dark Chocolate
+    brew_methods:
+      - cold-brew
+      - espresso
+      - moka-pot
+  - id: vienna-roast-dark-roast
+    name: Vienna Roast - Dark Roast
+    forms:
+      - whole_bean
+      - ground
+    url: https://roastudiocoffee.com/products/bold-brew-copy
+    retrieved: 2027-01-01
+    roast_level: dark
+    flavor_notes:
+      - dark-chocolate
+      - molasses
+      - spices
+    roaster_notes: dark chocolate, velvety molasses, and a hint of warm, sweet spices that linger with every sip
+    brew_methods:
+      - cold-brew
+      - espresso
+      - moka-pot
+      - french-press
+  - id: brew-bliss
+    name: Brew Bliss
+    forms:
+      - whole_bean
+      - ground
+    url: https://roastudiocoffee.com/products/india-s-pride-south-indian-filter-blend-copy
+    retrieved: 2027-01-01
+    flavor_notes:
+      - orange
+      - grapefruit
+      - nutty
+    roaster_notes: orange and grapefruit, beautifully balanced by a smooth, nutty finish that lingers pleasantly
+    brew_methods:
+      - aeropress
+      - pour-over
+      - batch-brew
+  - id: india-s-pride-south-indian-filter-blend
+    name: India’s Pride - South Indian Filter Blend
+    forms:
+      - ground
+    url: https://roastudiocoffee.com/products/tropical-tango-light-roast-copy
+    retrieved: 2027-01-01
+    blend: true
+    origins:
+      - country: IN
+    brew_methods:
+      - south-indian-filter
+      - espresso
+      - moka-pot
+  - id: crimson-vice-medium-dark
+    name: Crimson Vice - Medium Dark
+    forms:
+      - whole_bean
+      - ground
+    url: https://roastudiocoffee.com/products/summer-breeze-dark-roast-copy
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    flavor_notes:
+      - berry
+    roaster_notes: ripe berries, delivering a balanced cup with a velvety finish and lingering warmth
+    brew_methods:
+      - espresso
+      - moka-pot
+      - french-press
+      - pour-over

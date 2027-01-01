@@ -1,0 +1,49 @@
+id: coffee-nirvana
+name: Coffee Nirvana
+country: IN
+website: https://www.coffeenirvana.co.in
+verified: false
+sources:
+  - url: https://www.coffeenirvana.co.in
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: nirvana-biligeri-100-arabica-roasted-beans
+    name: Nirvana @ Biligeri | 100% Arabica | Roasted Beans
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.coffeenirvana.co.in/products/nirvana-biligeri-100-arabica-roasted-beans
+    retrieved: 2027-01-01
+    process: washed
+    origins:
+      - country: IN
+        region: Biligeri Estate, Madapur, Coorg
+        producer: Biligeri Estate
+    altitude_m:
+      min: 1000
+      max: 1250
+    flavor_notes:
+      - other-fruit
+      - peach
+      - chocolate
+    roaster_notes: Jack fruit/Plum/Peaches/Hint of Milk Chocolate
+  - id: nirvana-biligeri-arabica-robusta-cafe-blend-roasted-beans
+    name: Café Blend | Arabica-Robusta | Roasted Beans
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.coffeenirvana.co.in/products/nirvana-biligeri-arabica-robusta-cafe-blend-roasted-beans
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    process: washed
+    blend: true
+    origins:
+      - country: IN
+        region: Biligeri Estate, Madapur, Coorg
+        producer: Biligeri Estate
+    varieties:
+      - robusta
+    altitude_m:
+      min: 1000
+      max: 1250

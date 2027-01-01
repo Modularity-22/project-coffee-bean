@@ -1,0 +1,26 @@
+id: aromas-of-coorg
+name: Aromas of Coorg
+country: IN
+website: https://www.aromasofcoorg.com
+verified: false
+sources:
+  - url: https://www.aromasofcoorg.com
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's WooCommerce product feed; not yet checked by a person.
+beans:
+  - id: coorg-planters-choice
+    name: Coorg Planter’s Choice
+    forms:
+      - ground
+    url: https://www.aromasofcoorg.com/product/coorg-planters-choice/
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+  - id: monsoon-magic
+    name: Monsoon Magic
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.aromasofcoorg.com/product/monsoon-magic/
+    retrieved: 2027-01-01
+    process: monsooned

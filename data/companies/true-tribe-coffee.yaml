@@ -1,0 +1,73 @@
+id: true-tribe-coffee
+name: True Tribe Coffee Roasters
+country: IN
+city: Bhubaneswar
+website: https://truetribecoffee.com
+verified: false
+sources:
+  - url: https://truetribecoffee.com
+    retrieved: 2027-01-01
+    note: Read from the shop's WooCommerce product feed and entered by hand; not yet checked by a person.
+beans:
+  - id: dhemsa
+    name: Dhemsa
+    forms:
+      - whole_bean
+      - ground
+    url: https://truetribecoffee.com/product/dhemsa/
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+        region: Koraput, Odisha
+    blend: true
+  - id: vanaja
+    name: Vanaja
+    forms:
+      - whole_bean
+      - ground
+    url: https://truetribecoffee.com/product/vanaja/
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+        region: Koraput, Odisha
+    varieties:
+      - robusta
+    flavor_notes:
+      - chocolate
+    roaster_notes: dense, chocolatey and strong
+  - id: prakriti
+    name: Prakriti
+    forms:
+      - whole_bean
+      - ground
+    url: https://truetribecoffee.com/product/prakriti/
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+        region: Koraput, Odisha
+    process: natural
+    flavor_notes:
+      - fruity
+    roaster_notes: Fruit-forward, full-bodied and wild
+  - id: madhumala
+    name: Madhumala
+    forms:
+      - whole_bean
+      - ground
+    url: https://truetribecoffee.com/product/madhumala/
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+        region: Koraput, Odisha
+    process: honey
+  - id: meghadri
+    name: Meghadri
+    forms:
+      - whole_bean
+      - ground
+    url: https://truetribecoffee.com/product/meghadri/
+    retrieved: 2027-01-01
+    origins:
+      - country: IN
+        region: Koraput, Odisha
+    process: washed

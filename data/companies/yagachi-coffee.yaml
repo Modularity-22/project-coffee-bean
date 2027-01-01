@@ -1,0 +1,68 @@
+id: yagachi-coffee
+name: Yagachi Coffee
+country: IN
+website: https://yagachi.coffee
+verified: false
+sources:
+  - url: https://yagachi.coffee
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: orange
+    name: Orange Co-Fermented Coffee
+    forms:
+      - whole_bean
+      - ground
+    url: https://yagachi.coffee/products/orange
+    retrieved: 2027-01-01
+    process: experimental
+    flavor_notes:
+      - other-fruit
+      - peach
+      - jasmine
+      - orange
+      - brown-sugar
+    roaster_notes: papaya and peach, followed by jasmine, tangerine and jaggery-like sweetness
+  - id: rose
+    name: Rose Co-Fermented Coffee
+    forms:
+      - whole_bean
+      - ground
+    url: https://yagachi.coffee/products/rose
+    retrieved: 2027-01-01
+    process: experimental
+    flavor_notes:
+      - orange
+      - other-fruit
+    roaster_notes: orange peel leads the cup, followed by subtle notes of papaya
+  - id: the-estate-classic
+    name: The Estate Classic
+    forms:
+      - whole_bean
+      - ground
+    url: https://yagachi.coffee/products/the-estate-classic
+    retrieved: 2027-01-01
+    flavor_notes:
+      - dried-fruit
+      - raisin
+      - chocolate
+    roaster_notes: dates and raisins, concluded by mellow chocolate undertones and presented in a silken body
+  - id: the-hustler-s-grind
+    name: The Hustler’s Grind
+    forms:
+      - whole_bean
+      - ground
+    url: https://yagachi.coffee/products/the-hustler-s-grind
+    retrieved: 2027-01-01
+    flavor_notes:
+      - almond
+      - dark-chocolate
+    roaster_notes: jamun, woven through layers of roasted almond bitterness and dark chocolate to present the medium bodied blend
+  - id: fig
+    name: Fig Co-Fermented Coffee
+    forms:
+      - whole_bean
+      - ground
+    url: https://yagachi.coffee/products/fig
+    retrieved: 2027-01-01
+    process: experimental

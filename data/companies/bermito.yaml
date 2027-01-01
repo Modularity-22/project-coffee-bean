@@ -1,0 +1,68 @@
+id: bermito
+name: Bermito Coffee Roasters
+country: IN
+city: Kozhikode
+website: https://bermito.com
+verified: false
+sources:
+  - url: https://bermito.com
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: caballero-lot-276
+    name: Caballero Lot 276, Honduras — Anaerobic Washed
+    forms:
+      - whole_bean
+    url: https://bermito.com/products/caballero-lot-276
+    retrieved: 2027-01-01
+    roast_level: light
+    process: anaerobic-washed
+    origins:
+      - country: HN
+  - id: santa-lucia
+    name: Santa Lúcia, Brazil — Natural
+    forms:
+      - whole_bean
+    url: https://bermito.com/products/santa-lucia
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: natural
+    origins:
+      - country: BR
+  - id: nagaland-rice-yeast-naturals
+    name: Nagaland Rice Yeast Natural
+    forms:
+      - whole_bean
+    url: https://bermito.com/products/nagaland-rice-yeast-naturals
+    retrieved: 2027-01-01
+    roast_level: light
+    process: experimental
+    origins:
+      - country: IN
+  - id: los-pocitos-naturals
+    name: Los Pocitos, Nicaragua — Natural
+    forms:
+      - whole_bean
+    url: https://bermito.com/products/los-pocitos-naturals
+    retrieved: 2027-01-01
+    process: natural
+    origins:
+      - country: NI
+  - id: sidamo-bensa-g1
+    name: Sidamo Bensa G1, Ethiopia — Washed
+    forms:
+      - whole_bean
+    url: https://bermito.com/products/sidamo-bensa-g1
+    retrieved: 2027-01-01
+    process: washed
+    origins:
+      - country: ET
+  - id: los-altiplanos
+    name: Los Altiplanos, Nicaragua — Washed
+    forms:
+      - whole_bean
+    url: https://bermito.com/products/los-altiplanos
+    retrieved: 2027-01-01
+    process: washed
+    origins:
+      - country: NI

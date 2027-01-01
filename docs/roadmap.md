@@ -34,7 +34,7 @@ many contributors and a steady review process.
 
 ## Coverage
 
-Roasters, as of 2026-11-20 (`npm run stats`):
+Roasters, as of 2027-01-01 (`npm run stats`):
 
 | Country       | Companies |   Beans | Menu items |
 | ------------- | --------: | ------: | ---------: |
@@ -42,14 +42,14 @@ Roasters, as of 2026-11-20 (`npm run stats`):
 | Canada        |         1 |       4 |          0 |
 | Germany       |         1 |       4 |          8 |
 | Denmark       |         2 |       8 |          0 |
-| India         |        41 |     185 |          1 |
+| India         |       117 |     689 |          1 |
 | Netherlands   |         1 |       3 |          0 |
 | Norway        |         1 |       3 |          1 |
 | New Zealand   |         1 |       3 |          0 |
 | United States |         2 |       8 |          0 |
-| **Total**     |    **52** | **225** |     **10** |
+| **Total**     |   **128** | **729** |     **10** |
 
-Of these, 39 companies were checked by a person against the roaster's own site and 13 are scraped
+Of these, 39 companies were checked by a person against the roaster's own site and 89 are
 drafts marked `verified: false`.
 
 Coffee shops, as of 2026-12-17:

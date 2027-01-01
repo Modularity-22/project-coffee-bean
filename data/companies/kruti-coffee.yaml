@@ -1,0 +1,216 @@
+id: kruti-coffee
+name: Kruti Coffee
+country: IN
+website: https://kruticoffee.com
+verified: false
+sources:
+  - url: https://kruticoffee.com
+    retrieved: 2027-01-01
+    note: Collected automatically from the shop's Shopify product feed; not yet checked by a person.
+beans:
+  - id: kindiriguda-naturals-single-origin-coffee-beans
+    name: Kindiriguda Naturals | Single Origin Coffee Beans | 250 G
+    forms:
+      - whole_bean
+      - ground
+    url: https://kruticoffee.com/products/kindiriguda-naturals-single-origin-coffee-beans
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: natural
+    origins:
+      - country: IN
+    altitude_m:
+      min: 870
+      max: 900
+    flavor_notes:
+      - apple
+      - other-fruit
+      - prune
+      - nutty
+      - almond
+    roaster_notes: Red Apple, Plum, Prune, Roasted Nuts with a Touch of Almonds
+    profile:
+      body: 2
+      sweetness: 4
+  - id: koraput-tropical-bloom-yeast-fermented-single-origin-coffee
+    name: Koraput Tropical Bloom 250gms | Yeast Fermented Single Origin Microlot | From The House Of Madhu Agro
+    forms:
+      - whole_bean
+      - ground
+    url: https://kruticoffee.com/products/koraput-tropical-bloom-yeast-fermented-single-origin-coffee-microlot
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: experimental
+    origins:
+      - country: IN
+    altitude_m:
+      min: 1000
+      max: 1000
+    flavor_notes:
+      - berry
+      - pineapple
+      - other-fruit
+      - caramelized
+    roaster_notes: Mixed Berries, Pineapple, Guava, Caramel
+    profile:
+      body: 2
+      sweetness: 4
+  - id: gungegiritwilight-250g-pack-whole-beans
+    name: Gungegiri Twilight | 250 G
+    forms:
+      - whole_bean
+      - ground
+    url: https://kruticoffee.com/products/gungegiritwilight-250g-pack-whole-beans
+    retrieved: 2027-01-01
+    roast_level: medium-light
+    process: natural
+    origins:
+      - country: IN
+        producer: Gungegiri Coffee Estates
+    altitude_m:
+      min: 1400
+      max: 1450
+    flavor_notes:
+      - other-fruit
+      - raisin
+      - caramelized
+      - orange
+      - nutty
+    roaster_notes: Passion Fruit, Dark Raisin, Caramel, Mandarin, Creamy Mouthfeel, Sweet Nutty Finish
+    profile:
+      body: 2
+  - id: kruti-coffee-kalinga-gold-100-espresso-coffee-beans-medium-d
+    name: Kalinga Gold | Signature Blend | 250 G
+    forms:
+      - whole_bean
+      - ground
+    url: https://kruticoffee.com/products/kruti-coffee-kalinga-gold-100-espresso-coffee-beans-medium-dark-roast-250-gm
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    process: washed
+    blend: true
+    origins:
+      - country: IN
+    altitude_m:
+      min: 870
+      max: 900
+    flavor_notes:
+      - hazelnut
+      - dark-chocolate
+      - orange
+    roaster_notes: Hazelnut, Dark Chocolate, Orange Peel
+    profile:
+      body: 2
+      sweetness: 4
+  - id: attikan-morning-mist-250-g-whole-beans
+    name: Attikan Morning Mist | 250 G
+    forms:
+      - whole_bean
+      - ground
+    url: https://kruticoffee.com/products/attikan-morning-mist-250-g-whole-beans
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: washed
+    origins:
+      - country: IN
+        producer: Attikan Coffee Estates
+    altitude_m:
+      min: 1550
+      max: 1600
+    flavor_notes:
+      - grape
+      - brown-sugar
+      - apple
+    roaster_notes: Green Grapes, Brown Sugar, Green Apple
+    profile:
+      body: 2
+  - id: koraput-light-single-origin-100g
+    name: Koraput Light | Single Origin | 100 G
+    forms:
+      - whole_bean
+      - ground
+    url: https://kruticoffee.com/products/koraput-light-single-origin-100g
+    retrieved: 2027-01-01
+    roast_level: light
+    process: washed
+    origins:
+      - country: IN
+    altitude_m:
+      min: 870
+      max: 900
+    flavor_notes:
+      - berry
+      - honey
+      - nutmeg
+      - spices
+    roaster_notes: Gooseberry, Honey, Nutmeg Bright tart fruit, rounded honey sweetness, finishing with a warm spice complexity
+  - id: koraput-arabica-blend-signature-blend-250-g
+    name: Koraput Arabica Blend | Signature Blend | 250 G
+    forms:
+      - whole_bean
+      - ground
+    url: https://kruticoffee.com/products/koraput-arabica-blend-signature-blend-250-g
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: washed
+    blend: true
+    origins:
+      - country: IN
+    altitude_m:
+      min: 870
+      max: 900
+    flavor_notes:
+      - almond
+      - chocolate
+    roaster_notes: ROASTED ALMONDS AND CHOCOLATE
+  - id: paraja-strong
+    name: Paraja Strong | Single Origin | 250g
+    forms:
+      - whole_bean
+      - ground
+    url: https://kruticoffee.com/products/paraja-strong
+    retrieved: 2027-01-01
+    roast_level: medium-dark
+    process: washed
+    origins:
+      - country: IN
+    altitude_m:
+      min: 870
+      max: 900
+    flavor_notes:
+      - cherry
+      - chocolate
+    roaster_notes: CHERRIES & CHOCOLATE
+  - id: deomali-special
+    name: Deomali Special | Single Origin | 250 G
+    forms:
+      - whole_bean
+      - ground
+    url: https://kruticoffee.com/products/deomali-special
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: washed
+    origins:
+      - country: IN
+    altitude_m:
+      min: 870
+      max: 900
+    flavor_notes:
+      - honey
+      - caramelized
+    roaster_notes: HONEY & CARAMEL
+  - id: bhubaneswar-blend-100-arabica-signature-blend-dark-roasted-2
+    name: Bhubaneswar Blend | Signature Blend | 250 G
+    forms:
+      - whole_bean
+      - ground
+    url: https://kruticoffee.com/products/bhubaneswar-blend-100-arabica-signature-blend-dark-roasted-250-gm-kruti-coffee-freshly-roasted-specialty-coffee-blend
+    retrieved: 2027-01-01
+    roast_level: dark
+    process: washed
+    blend: true
+    origins:
+      - country: IN
+    altitude_m:
+      min: 870
+      max: 900
