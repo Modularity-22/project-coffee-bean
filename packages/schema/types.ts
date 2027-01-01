@@ -117,6 +117,34 @@ export interface ShopFile {
   shops: ShopEntry[];
 }
 
+/** A coffee drink on a shop menu. */
+export interface ShopMenuDrink {
+  id: string;
+  /** As the menu writes it. */
+  name: string;
+  /** Id from data/taxonomy/drink-types.yaml. */
+  drink: string;
+  /** What is in it, as the menu states it. */
+  notes?: string;
+  /** Flavours the menu names; flavour-wheel ids. */
+  flavor_notes?: string[];
+  /** Bean ids from the brand's company file, when the menu names the bean. */
+  beans?: string[];
+}
+
+/** One menu page or PDF and the drinks read from it. */
+export interface ShopMenuPage {
+  url: string;
+  retrieved: string;
+  note?: string;
+  drinks: ShopMenuDrink[];
+}
+
+/** data/shops/menus/**.yaml. Kept in step with menu.schema.json. */
+export interface ShopMenuFile {
+  pages: ShopMenuPage[];
+}
+
 /** 1 low, 2 medium, 3 medium-high, 4 high; only as published. */
 export interface SensoryProfile {
   sweetness?: number;
@@ -170,4 +198,9 @@ export interface Dataset {
   shopBrands: ShopBrand[];
   /** `id` is the district id, '<country>/<district>', taken from the path. */
   shopFiles: Array<{ id: string; file: string; data: ShopFile }>;
+  /**
+   * Menus, from the path: data/shops/menus/<brand>.yaml is a brand's menu and
+   * data/shops/menus/<country>/<district>/<shop>.yaml one shop's.
+   */
+  shopMenus: Array<{ brand?: string; shop?: string; file: string; data: ShopMenuFile }>;
 }

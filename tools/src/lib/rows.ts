@@ -32,6 +32,9 @@ export const TABLE_ORDER = [
   'shop_brand',
   'coffee_shop',
   'coffee_shop_source',
+  'shop_menu_item',
+  'shop_menu_item_flavor_note',
+  'shop_menu_item_bean',
 ] as const;
 
 export type TableName = (typeof TABLE_ORDER)[number];
@@ -242,6 +245,45 @@ export function buildTables(dataset: Dataset): Tables {
           ...parseShopSource(source),
         });
       });
+    }
+  }
+
+  // Menus: a brand's menu is keyed by the brand id, one shop's by the shop id.
+  const companyOf = new Map(dataset.shopBrands.map((b) => [b.id, b.company]));
+  const brandOfShop = new Map(
+    dataset.shopFiles.flatMap(({ id, data }) => data.shops.map((s) => [`${id}/${s.id}`, s.brand])),
+  );
+  for (const menu of dataset.shopMenus) {
+    const key = menu.brand ?? menu.shop!;
+    const brand = menu.brand ?? brandOfShop.get(key);
+    const company = brand ? companyOf.get(brand) : undefined;
+    let position = 0;
+    for (const page of menu.data.pages) {
+      for (const d of page.drinks) {
+        const itemId = `${key}/${d.id}`;
+        t.shop_menu_item.push({
+          id: itemId,
+          brand_id: orNull(menu.brand),
+          coffee_shop_id: orNull(menu.shop),
+          drink_type_id: d.drink,
+          name: d.name,
+          notes: orNull(d.notes),
+          position: ++position,
+          source_url: page.url,
+          source_note: orNull(page.note),
+          retrieved_on: page.retrieved,
+        });
+        (d.flavor_notes ?? []).forEach((n, i) => {
+          t.shop_menu_item_flavor_note.push({
+            shop_menu_item_id: itemId,
+            flavor_note_id: n,
+            position: i + 1,
+          });
+        });
+        for (const b of d.beans ?? []) {
+          t.shop_menu_item_bean.push({ shop_menu_item_id: itemId, bean_id: `${company}/${b}` });
+        }
+      }
     }
   }
 

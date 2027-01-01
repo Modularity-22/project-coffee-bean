@@ -8,6 +8,17 @@ All notable changes to this project are recorded here. The format follows
 
 ### Added
 
+- Coffee shop menus: the coffee drinks of 7 chains (166 drinks), read only from each business's own
+  website or menu images: Blue Tokai, Café Coffee Day, Tim Hortons, Roastery Coffee House, Kenangan
+  Coffee, Matteo Coffea and a selection from Barista. A menu belongs to a brand
+  (`data/shops/menus/<brand>.yaml`) or to one shop, records each drink's type, what is in it and the
+  flavours the menu names, and never prices. New tables `shop_menu_item`,
+  `shop_menu_item_flavor_note` and `shop_menu_item_bean`, the view `shop_menu_item_flavor_family`,
+  graph nodes `ShopMenuItem`, and drink types `frappe`, `iced-cappuccino` and `iced-mocha`
+  ([ADR 0008](docs/adr/0008-coffee-shop-menus.md)).
+- App: shop and chain pages show the chain's coffee menu, grouped by kind of drink, with where and
+  when it was read.
+
 - Coffee shops in Bengaluru: 550 shops in Bengaluru Urban, Bengaluru North and Bengaluru South. 124
   come from Café Coffee Day's, Third Wave Coffee's and Barista's own outlet lists, 26 from published
   guides and 400 from open maps only. 33 new brands, 9 of them linked to roasters in the database.

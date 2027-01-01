@@ -1,0 +1,144 @@
+# Café Coffee Day's coffee drinks, from the menu boards on its own website.
+# Teas, hot and cold chocolate, lemonades and the frappés the menu does not say
+# contain coffee are left out.
+pages:
+  - url: https://www.cafecoffeeday.com/cafe-menu/food
+    retrieved: 2027-01-01
+    note: 'Hot classics. The menu is published as images.'
+    drinks:
+      - id: soya-cappuccino
+        name: Soya Cappuccino
+        drink: cappuccino
+        notes: Espresso with steamed soy milk. Vegan.
+      - id: cappuccino
+        name: Cappuccino
+        drink: cappuccino
+        notes: Dark espresso in thick milk foam.
+      - id: hot-velvet-coffee
+        name: Hot Velvet Coffee
+        drink: signature
+        notes: A hot version of dalgona (whipped) coffee.
+      - id: lemon-green-coffee
+        name: Lemon Green Coffee
+        drink: signature
+        notes: Green (unroasted) coffee with lemon, served hot or cold. Vegan when cold.
+        flavor_notes: [lemon]
+      - id: flat-white
+        name: Flat White
+        drink: flat-white
+        notes: Shots of espresso in steamed milk.
+      - id: cafe-americano
+        name: Café Americano
+        drink: americano
+        notes: Shots of espresso in hot water, standard or strong. Vegan.
+      - id: filter-coffee
+        name: Filter Coffee
+        drink: south-indian-filter
+        notes: South Indian style filter coffee.
+      - id: honey-cinnamon-coffee
+        name: Honey Cinnamon Coffee
+        drink: signature
+        notes: Coffee with honey and cinnamon.
+        flavor_notes: [honey, cinnamon]
+      - id: espresso
+        name: Espresso
+        drink: espresso
+        notes: Vegan.
+      - id: cafe-latte
+        name: Café Latte
+        drink: latte
+        notes: Espresso and steamed milk.
+      - id: inverted-cappuccino
+        name: Inverted Cappuccino
+        drink: signature
+        notes: Steamed milk with a ring of coffee, a cappuccino turned upside down.
+      - id: cafe-mocha
+        name: Café Mocha
+        drink: mocha
+        notes: Espresso layered with chocolate sauce.
+        flavor_notes: [chocolate]
+      - id: vanilla-latte
+        name: Vanilla Latte
+        drink: latte
+        notes: A latte flavoured with vanilla.
+        flavor_notes: [vanilla]
+      - id: vanilla-cappuccino
+        name: Vanilla Cappuccino
+        drink: cappuccino
+        notes: A cappuccino flavoured with vanilla.
+        flavor_notes: [vanilla]
+      - id: tangerine-white-chocolate-cappuccino
+        name: Tangerine White Chocolate Cappuccino
+        drink: cappuccino
+        notes: A cappuccino with tangerine and white chocolate.
+        flavor_notes: [orange, chocolate]
+      - id: turmeric-ginger-cappuccino
+        name: Turmeric Ginger Cappuccino
+        drink: cappuccino
+        notes: A cappuccino with turmeric and ginger.
+        flavor_notes: [pungent]
+  - url: https://www.cafecoffeeday.com/cafe-menu/all-time-chillers
+    retrieved: 2027-01-01
+    note: 'Iced coffees. The menu is published as images.'
+    drinks:
+      - id: tangerine-white-chocolate-iced-coffee
+        name: Tangerine White Chocolate Iced Coffee
+        drink: signature
+        notes: Iced coffee with chocolate and a little citrus.
+        flavor_notes: [chocolate, citrus-fruit]
+      - id: iced-filter-coffee
+        name: Iced Filter Coffee
+        drink: iced-filter
+        notes: South Indian style filter coffee served cold, regular, sugar-free or with no sugar.
+      - id: iced-cappuccino
+        name: Iced Cappuccino
+        drink: iced-cappuccino
+        notes: A cappuccino over ice, regular, sugar-free or with no sugar.
+      - id: iced-latte
+        name: Iced Latte
+        drink: iced-latte
+        notes: Regular, sugar-free or with no sugar.
+      - id: iced-americano
+        name: Iced Americano
+        drink: iced-americano
+        notes: Shots of espresso over ice, regular, sugar-free or with no sugar.
+      - id: iced-mocha
+        name: Iced Mocha
+        drink: iced-mocha
+        notes: Cold chocolate and coffee over ice.
+        flavor_notes: [chocolate]
+  - url: https://www.cafecoffeeday.com/cafe-menu/beverages
+    retrieved: 2027-01-01
+    note: 'Cold coffees and frappés. The menu is published as images.'
+    drinks:
+      - id: tropical-iceberg
+        name: Tropical Iceberg
+        drink: frappe
+        notes: An ice-cold blended coffee with chocolate notes.
+        flavor_notes: [chocolate]
+      - id: signature-cold-coffee
+        name: Signature Cold Coffee
+        drink: frappe
+        notes: Classic cold coffee.
+      - id: vegan-shake
+        name: Vegan Shake
+        drink: frappe
+        notes: A coffee shake made without dairy. Vegan.
+      - id: cold-velvet-coffee
+        name: Cold Velvet Coffee
+        drink: signature
+        notes: Cold coffee topped with milk foam.
+      - id: smoky-dark-chocolate-frappe
+        name: Smoky Dark Chocolate Frappe
+        drink: frappe
+        notes: Coffee frappé with smoked dark chocolate and Oreo cookies. Also made without coffee.
+        flavor_notes: [dark-chocolate, smoky]
+      - id: dark-frappe
+        name: Dark Frappe
+        drink: frappe
+        notes: Cold coffee with chocolate.
+        flavor_notes: [chocolate]
+      - id: cafe-frappe
+        name: Café Frappe
+        drink: frappe
+        notes: Cold coffee blended with cream.

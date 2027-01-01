@@ -144,6 +144,26 @@ export function buildGraph(t: Tables): Graph {
     edge('HAS_OUTLET', 'ShopBrand', r.brand_id ?? null, 'CoffeeShop', r.id ?? null);
     edge('SAME_PLACE_AS', 'CoffeeShop', r.id ?? null, 'Cafe', r.cafe_id ?? null);
   }
+  // What coffee shops serve: see db/migrations/0004_shop_menus.sql.
+  for (const r of t.shop_menu_item) {
+    node('ShopMenuItem', r.id ?? null, clean(r, ['brand_id', 'coffee_shop_id', 'drink_type_id']));
+    edge('SERVES', 'ShopBrand', r.brand_id ?? null, 'ShopMenuItem', r.id ?? null);
+    edge('SERVES', 'CoffeeShop', r.coffee_shop_id ?? null, 'ShopMenuItem', r.id ?? null);
+    edge('IS_A', 'ShopMenuItem', r.id ?? null, 'DrinkType', r.drink_type_id ?? null);
+  }
+  for (const r of t.shop_menu_item_flavor_note) {
+    edge(
+      'HAS_NOTE',
+      'ShopMenuItem',
+      r.shop_menu_item_id ?? null,
+      'FlavorNote',
+      r.flavor_note_id ?? null,
+      { position: r.position ?? null },
+    );
+  }
+  for (const r of t.shop_menu_item_bean) {
+    edge('USES_BEAN', 'ShopMenuItem', r.shop_menu_item_id ?? null, 'Bean', r.bean_id ?? null);
+  }
   return { nodes, edges };
 }
 

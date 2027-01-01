@@ -1,0 +1,143 @@
+# Tim Hortons India's coffee drinks, from the menu on its own website. Teas,
+# matcha, hot and iced chocolate, and the shakes and frappés without coffee are
+# left out.
+pages:
+  - url: https://timhortonsindia.com/menu-list
+    retrieved: 2027-01-01
+    note: 'Hot and cold beverages.'
+    drinks:
+      - id: latte
+        name: Latte
+        drink: latte
+        notes: Espresso, steamed milk and a thin layer of froth.
+      - id: cappuccino
+        name: Cappuccino
+        drink: cappuccino
+        notes: Espresso, steamed milk and foam.
+      - id: americano
+        name: Americano
+        drink: americano
+        notes: Espresso over hot water.
+      - id: cafe-mocha
+        name: Café Mocha
+        drink: mocha
+        notes: Espresso, chocolate sauce and steamed milk, dusted with chocolate powder.
+        flavor_notes: [chocolate]
+      - id: flat-white
+        name: Flat White
+        drink: flat-white
+        notes: Milk and a double espresso.
+      - id: caramel-macchiato
+        name: Caramel Macchiato
+        drink: latte
+        notes: Espresso and steamed milk with a drizzle of caramel.
+        flavor_notes: [caramelized]
+      - id: doppio
+        name: Doppio
+        drink: espresso
+        notes: A double shot of espresso.
+      - id: french-vanilla
+        name: French Vanilla
+        drink: signature
+        notes: A vanilla-flavoured drink with light coffee notes.
+        flavor_notes: [vanilla]
+      - id: double-double-latte
+        name: Double Double™ Latte
+        drink: latte
+        notes: Espresso over creamy, sweet milk.
+      - id: biscoff-latte
+        name: Biscoff Latte
+        drink: latte
+        notes: A latte topped with Biscoff cookie crumble.
+      - id: cold-coffee
+        name: Cold Coffee
+        drink: frappe
+        notes: A creamy iced coffee made with espresso.
+      - id: iced-latte
+        name: Iced Latte
+        drink: iced-latte
+        notes: Espresso and milk over ice.
+      - id: iced-americano
+        name: Iced Americano
+        drink: iced-americano
+        notes: Espresso over iced water.
+      - id: iced-double-double-latte
+        name: Iced Double Double™ Latte
+        drink: iced-latte
+        notes: Espresso over creamy, sweet milk, iced.
+      - id: iced-caramel-macchiato
+        name: Iced Caramel Macchiato
+        drink: iced-latte
+        notes: Espresso over ice with milk and a drizzle of caramel.
+        flavor_notes: [caramelized]
+      - id: frozen-french-vanilla
+        name: Frozen French Vanilla
+        drink: signature
+        notes: A vanilla-flavoured drink with light coffee notes, over ice.
+        flavor_notes: [vanilla]
+      - id: frozen-french-vanilla-with-espresso
+        name: Frozen French Vanilla with Espresso
+        drink: signature
+        notes: A vanilla-flavoured drink over ice with a shot of espresso.
+        flavor_notes: [vanilla]
+      - id: original-iced-capp
+        name: Original Iced Capp™
+        drink: frappe
+        notes: A creamy blended frozen coffee, topped with whipped cream.
+      - id: java-chip-iced-capp
+        name: Java Chip Iced Capp™
+        drink: frappe
+        notes: A blended frozen coffee with chocolate syrup and chips, topped with whipped cream.
+        flavor_notes: [chocolate]
+      - id: caramel-iced-capp
+        name: Caramel Iced Capp™
+        drink: frappe
+        notes: A blended frozen coffee with caramel syrup, topped with whipped cream.
+        flavor_notes: [caramelized]
+      - id: vanilla-iced-capp
+        name: Vanilla Iced Capp™
+        drink: frappe
+        notes: A blended frozen coffee with vanilla syrup, topped with whipped cream.
+        flavor_notes: [vanilla]
+      - id: classic-cold-brew
+        name: Classic Cold Brew
+        drink: cold-brew
+        notes: Steeped for 16 hours and served over ice.
+      - id: vanilla-cold-brew
+        name: Vanilla Cold Brew
+        drink: cold-brew
+        notes: A 16-hour cold brew over ice with vanilla cream.
+        flavor_notes: [vanilla]
+      - id: grapefruit-cold-brew
+        name: Grapefruit Cold Brew
+        drink: cold-brew
+        notes: A medium roast cold brew over ice with grapefruit.
+        flavor_notes: [grapefruit]
+      - id: hibiscus-cold-brew
+        name: Hibiscus Cold Brew
+        drink: cold-brew
+        notes: A medium roast cold brew over ice with hibiscus.
+        flavor_notes: [floral]
+      - id: biscoff-cookie-crunch-cold-coffee
+        name: Biscoff Cookie Crunch Cold Coffee
+        drink: frappe
+        notes: Cold coffee made with espresso and Biscoff spread, topped with whipped cream and cookie crumble.
+      - id: protein-cold-coffee
+        name: Protein Cold Coffee
+        drink: frappe
+        notes: Blended coffee made with high-protein milk.
+      - id: iced-jaggery-protein-latte
+        name: Iced Jaggery Protein Latte
+        drink: iced-latte
+        notes: Espresso, jaggery and protein milk, chilled.
+        flavor_notes: [brown-sugar]
+      - id: iced-maple-cinnamon-latte
+        name: Iced Maple Cinnamon Latte
+        drink: iced-latte
+        notes: An iced latte with protein, maple and cinnamon.
+        flavor_notes: [maple-syrup, cinnamon]
+      - id: strawberry-iced-latte
+        name: Strawberry Iced Latte
+        drink: iced-latte
+        notes: Chilled coffee blended with strawberries.
+        flavor_notes: [strawberry]

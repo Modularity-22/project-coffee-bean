@@ -79,8 +79,10 @@ validator rejects instant products.
 - **1,208 coffee shops** in Delhi NCR (658) and Bengaluru (550). 537 are confirmed by the shop itself
   or a published guide. The other 671 come only from open maps and are marked as not confirmed yet
   ([how the list is made](docs/coffee-shops.md)).
-- **10 cafe drinks**. Which drink uses which bean is the thinnest part of the data so far, because
-  few roasters publish it.
+- **Coffee menus of 7 chains**, 166 coffee drinks in all (Blue Tokai, Café Coffee Day, Tim Hortons,
+  Roastery Coffee House, Kenangan, Matteo and a selection from Barista), read from each business's
+  own website. Shop and chain pages in the app show them. Plus 10 drinks at roasters' own cafes.
+  Which drink uses which bean is still the thinnest part of the data, because few menus name it.
 
 | Part                                             | What it does                                                                                                                                                                          |
 | ------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

@@ -1,0 +1,70 @@
+# Kenangan Coffee's coffee drinks in India, from the menu on its own website.
+# Only names are published there, so most drinks have no notes. Seasonal and
+# festive specials, and frappés, shakes and drinks whose names do not say they
+# contain coffee, are left out.
+pages:
+  - url: https://kenanganglobal.com/in/menu
+    retrieved: 2027-01-01
+    note: 'Hot coffee, iced coffee, frappés and protein drinks. The page lists names without descriptions.'
+    drinks:
+      - id: espresso
+        name: Espresso
+        drink: espresso
+      - id: americano
+        name: Americano
+        drink: americano
+      - id: pour-over
+        name: Pour Over
+        drink: pour-over
+      - id: cappuccino
+        name: Cappuccino
+        drink: cappuccino
+      - id: kenangan-cappuccino
+        name: Kenangan Cappuccino
+        drink: cappuccino
+      - id: latte
+        name: Latte
+        drink: latte
+      - id: flat-white
+        name: Flat White
+        drink: flat-white
+      - id: mocha
+        name: Mocha
+        drink: mocha
+      - id: og-kenangan-latte
+        name: OG Kenangan Latte
+        drink: latte
+      - id: kenangan-thala-filter-coffee
+        name: Kenangan Thala Filter Coffee
+        drink: south-indian-filter
+      - id: guns-and-roses-mocha
+        name: Guns & Roses Mocha
+        drink: mocha
+      - id: iced-americano
+        name: Iced Americano
+        drink: iced-americano
+      - id: cold-brew
+        name: Cold Brew
+        drink: cold-brew
+      - id: iced-latte
+        name: Iced Latte
+        drink: iced-latte
+      - id: iced-mocha
+        name: Iced Mocha
+        drink: iced-mocha
+      - id: iced-avocado-latte
+        name: Iced Avocado Latte
+        drink: iced-latte
+      - id: iced-og-kenangan-latte
+        name: Iced OG Kenangan Latte
+        drink: iced-latte
+      - id: roasted-hazelnut-coffee-frappe
+        name: Roasted Hazelnut Coffee Frappe
+        drink: frappe
+        flavor_notes: [hazelnut]
+      - id: kenangan-cold-coffee
+        name: Kenangan Cold Coffee
+        drink: frappe
+      - id: protein-kenangan-cappuccino
+        name: Protein Kenangan Cappuccino
+        drink: cappuccino

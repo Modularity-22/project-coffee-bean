@@ -1,0 +1,126 @@
+# Blue Tokai's coffee drinks, from the cafe menu on its own website. Teas, hot
+# chocolate and other drinks are left out.
+pages:
+  - url: https://menu.bluetokaicoffee.com/
+    retrieved: 2027-01-01
+    note: 'Brewed coffee, hot and cold. The same drinks were listed for New Friends Colony (Delhi) and Jodhpur Park (Kolkata).'
+    drinks:
+      - id: espresso
+        name: Espresso
+        drink: espresso
+        notes: A single shot of espresso.
+      - id: americano
+        name: Americano
+        drink: americano
+        notes: Espresso and hot water.
+      - id: pour-over
+        name: Pour Over
+        drink: pour-over
+        notes: Hot water poured slowly over ground coffee.
+      - id: cortado
+        name: Cortado
+        drink: cortado
+        notes: Espresso with 60 ml of textured milk.
+        beans: [silver-oak-cafe-blend]
+      - id: flat-white
+        name: Flat White
+        drink: flat-white
+        notes: Espresso with hot milk and a thin layer of microfoam.
+        beans: [silver-oak-cafe-blend]
+      - id: cappuccino
+        name: Cappuccino
+        drink: cappuccino
+        notes: Espresso with steamed milk and foam.
+      - id: latte
+        name: Latte
+        drink: latte
+        notes: Espresso with extra milk and steamed microfoam.
+        beans: [silver-oak-cafe-blend]
+      - id: mocha
+        name: Mocha
+        drink: mocha
+        notes: Espresso with steamed milk and melted handmade chocolate by Darkins.
+        flavor_notes: [chocolate]
+        beans: [silver-oak-cafe-blend]
+      - id: vanilla-bean-latte
+        name: Vanilla Bean Latte
+        drink: latte
+        notes: Espresso and milk with a house-made syrup of real vanilla beans.
+        flavor_notes: [vanilla]
+      - id: spanish-latte
+        name: Spanish Latte
+        drink: latte
+        notes: Espresso, textured milk and sweetened condensed milk, with a touch of cinnamon.
+        flavor_notes: [cinnamon]
+      - id: vienna-latte
+        name: Vienna Latte
+        drink: latte
+        notes: Espresso with steamed and condensed milk, butterscotch and a sweet foam.
+        flavor_notes: [caramelized]
+      - id: iced-espresso
+        name: Iced Espresso
+        drink: espresso
+        notes: Espresso poured over ice.
+        beans: [silver-oak-cafe-blend]
+      - id: iced-americano
+        name: Iced Americano
+        drink: iced-americano
+        notes: Cold espresso and water.
+      - id: iced-pour-over
+        name: Iced Pour Over
+        drink: iced-filter
+        notes: Hot water poured slowly over ground coffee, straight over ice.
+      - id: iced-latte
+        name: Iced Latte
+        drink: iced-latte
+        notes: Espresso and chilled milk.
+      - id: iced-cappuccino
+        name: Iced Cappuccino
+        drink: iced-cappuccino
+        notes: Espresso blended with ice, milk and date syrup.
+        beans: [silver-oak-cafe-blend]
+      - id: iced-mocha
+        name: Iced Mocha
+        drink: iced-mocha
+        notes: Espresso with melted chocolate and milk over ice.
+        flavor_notes: [chocolate]
+        beans: [silver-oak-cafe-blend]
+      - id: iced-vanilla-bean-latte
+        name: Iced Vanilla Bean Latte
+        drink: iced-latte
+        notes: An iced latte with a house-made syrup of real vanilla beans.
+        flavor_notes: [vanilla]
+      - id: iced-vienna-latte
+        name: Iced Vienna Latte
+        drink: iced-latte
+        notes: Espresso of the Vienna Roast with cream, condensed milk and butterscotch, over ice.
+        flavor_notes: [caramelized]
+      - id: spanish-style-iced-coffee
+        name: Spanish Style Iced Coffee
+        drink: iced-latte
+        notes: Espresso poured over milk and sweetened condensed milk, with ice.
+      - id: vietnamese-style-iced-coffee
+        name: Vietnamese Style Iced Coffee
+        drink: cold-brew
+        notes: Concentrated dark cold brew over ice, topped with sweetened condensed milk.
+        beans: [dhak-blend]
+      - id: cold-brew-with-milk
+        name: Cold Brew with Milk
+        drink: cold-brew
+        notes: An 18-hour cold brew with a dash of milk.
+      - id: trioccino-frappe
+        name: Trioccino Frappe
+        drink: frappe
+        notes: Instant coffee, cold brew and espresso, blended with vanilla ice cream.
+        flavor_notes: [vanilla]
+        beans: [dhak-blend]
+      - id: cold-coffee-milkshake
+        name: Cold Coffee Milkshake
+        drink: frappe
+        notes: Espresso, ice cream and milk.
+      - id: affogato
+        name: Affogato
+        drink: affogato
+        notes: Espresso poured over vanilla ice cream.
+        flavor_notes: [vanilla]
+        beans: [silver-oak-cafe-blend]

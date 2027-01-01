@@ -1,5 +1,6 @@
-# Canonical drink types. A company's menu item points at one of these, and a
-# bean's `brew_methods` lists the ones its roaster recommends.
+# Canonical drink types. A company's menu item and a coffee shop's menu drink
+# point at one of these, and a bean's `brew_methods` lists the ones its roaster
+# recommends.
 - id: espresso
   name: Espresso
   category: espresso
@@ -108,6 +109,18 @@
   name: Iced latte
   category: cold
   description: 'Espresso and cold milk over ice.'
+- id: iced-cappuccino
+  name: Iced cappuccino
+  category: cold
+  description: 'Espresso and cold milk over ice, topped with foam or blended.'
+- id: iced-mocha
+  name: Iced mocha
+  category: cold
+  description: 'Espresso, chocolate and cold milk over ice.'
+- id: frappe
+  name: Frappé
+  category: cold
+  description: 'Coffee blended with milk and ice, often with ice cream or syrup; in India also sold as cold coffee.'
 - id: espresso-tonic
   name: Espresso tonic
   category: cold

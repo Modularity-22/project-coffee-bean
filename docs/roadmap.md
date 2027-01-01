@@ -21,8 +21,10 @@ many contributors and a steady review process.
 - [ ] Country-by-country drives, starting with countries that have few entries
 - [ ] Confirm the coffee shops found only on open maps, and add more cities
 - [ ] Re-read the chains' outlet lists on a schedule, to catch openings and closures
-- [ ] Cafe menus and the beans used in each drink. This is the thinnest part of the data, because
-      few companies publish it online. Contributions from people who work at or visit the cafes,
+- [x] Coffee shop menus, one per brand, from the businesses' own websites
+      ([ADR 0008](adr/0008-coffee-shop-menus.md)): 7 chains so far
+- [ ] More menus, and the beans used in each drink. This is the thinnest part of the data, because
+      few businesses publish it online. Contributions from people who work at or visit the cafes,
       with a source, are especially valuable.
 - [ ] Scheduled link checker that flags dead product pages and marks beans as discontinued
 - [ ] In-app "data updated" download from the latest dataset release

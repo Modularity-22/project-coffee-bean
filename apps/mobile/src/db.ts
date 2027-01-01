@@ -140,6 +140,43 @@ export const SHOP_LIST_SQL = `
     LEFT JOIN shop_brand b ON b.id = s.brand_id
     LEFT JOIN company c ON c.id = b.company_id`;
 
+/** A coffee drink on a shop's or a chain's menu (data/shops/menus). */
+export interface MenuDrinkRow {
+  id: string;
+  name: string;
+  notes: string | null;
+  drink: string;
+  /** espresso, espresso-milk, filter, cold or other: how the menu is grouped. */
+  category: string;
+  source_url: string;
+  source_note: string | null;
+  retrieved_on: string;
+  /** "Name|family-id" pairs joined by ";;", as the menu lists them. */
+  flavours: string | null;
+  /** "bean-id|Bean name" pairs joined by ";;", when the menu names the bean. */
+  beans: string | null;
+}
+
+export const MENU_SQL = `
+  SELECT m.id, m.name, m.notes, d.name AS drink, d.category, m.source_url, m.source_note,
+         m.retrieved_on,
+         (SELECT group_concat(pair, ';;') FROM (
+            SELECT n.name || '|' || n.family_id AS pair FROM shop_menu_item_flavor_note f
+              JOIN flavor_note n ON n.id = f.flavor_note_id
+             WHERE f.shop_menu_item_id = m.id ORDER BY f.position)) AS flavours,
+         (SELECT group_concat(pair, ';;') FROM (
+            SELECT b.id || '|' || b.name AS pair FROM shop_menu_item_bean mb
+              JOIN bean b ON b.id = mb.bean_id
+             WHERE mb.shop_menu_item_id = m.id ORDER BY b.name)) AS beans
+    FROM shop_menu_item m JOIN drink_type d ON d.id = m.drink_type_id`;
+
+/** A shop's own menu if it has one, otherwise its chain's. Params: shop id, brand id, shop id. */
+export const SHOP_MENU_SQL = `${MENU_SQL}
+  WHERE m.coffee_shop_id = ?
+     OR (m.brand_id = ? AND NOT EXISTS (
+          SELECT 1 FROM shop_menu_item o WHERE o.coffee_shop_id = ?))
+  ORDER BY m.position`;
+
 // Everyday names that differ from the ones in the data.
 const SHOP_ALIASES: Record<string, string> = {
   gurgaon: 'gurugram',
