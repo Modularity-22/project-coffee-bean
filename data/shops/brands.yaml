@@ -5,6 +5,9 @@
   name: abCoffee
 - id: altogether-experimental
   name: ate | Altogether Experimental
+- id: araku
+  name: Araku Coffee
+  company: araku-coffee
 - id: avaya
   name: Avaya Cafe and Bakery
 - id: barista
@@ -14,14 +17,22 @@
   name: BBR Coffee
 - id: bean-sahab
   name: Bean Sahab
+- id: beanlore
+  name: Beanlore
+- id: benki-coffee
+  name: Benki Coffee
 - id: blue-tokai
   name: Blue Tokai Coffee Roasters
   company: blue-tokai
   outlets_url: https://stores.bluetokaicoffee.com/
 - id: brew-berry
   name: Brew-Berry
+- id: brewing-untold-stories
+  name: Brewing Untold Stories
 - id: buddys-espresso
   name: Café Buddy's Espresso
+- id: by2-coffee
+  name: By2 Coffee
 - id: caarabi-coffee
   name: Caarabi Coffee Roasters
   company: caarabi-coffee
@@ -38,6 +49,15 @@
   name: The Coffee Bean & Tea Leaf
 - id: coffee-bond
   name: Coffee Bond
+- id: coffee-brewery
+  name: The Coffee Brewery
+- id: coffee-chemistry
+  name: Coffee Chemistry
+- id: coffee-mechanics
+  name: Coffee Mechanics
+  company: coffee-mechanics
+- id: coffeefirst
+  name: CoffeeFirst
 - id: common-time
   name: Common Time
 - id: cortasso
@@ -45,6 +65,11 @@
 - id: costa-coffee
   name: Costa Coffee
   outlets_url: https://www.costacoffee.in/store-locator
+- id: cothas-coffee
+  name: Cothas Coffee
+  company: cothas-coffee
+- id: demitasse-coffee
+  name: Demitasse Coffee
 - id: devans
   name: Devan's
   company: devans
@@ -52,13 +77,37 @@
   name: Dohful
 - id: dosa-coffee
   name: Dosa Coffee
+- id: fuku-coffee-commune
+  name: Fuku Coffee Commune
+- id: gosen-coffee-house
+  name: Gosen Coffee House
+- id: green-door-coffee-house
+  name: The Green Door Coffee House
 - id: half-light-coffee
   name: Half Light Coffee
   company: half-light-coffee
   outlets_url: https://halflightcoffee.com/pages/locations
+- id: hatti-kaapi
+  name: Hatti Kaapi
+  company: hatti-kaapi
+- id: humblebean
+  name: HumbleBean Coffee
+  company: humblebean
+- id: hunkal-estate-coffee
+  name: Hunkal Estate Coffee
+  company: hunkal-estate-coffee
+- id: indian-coffee-house
+  name: Indian Coffee House
+- id: isobel
+  name: Isobel
 - id: kaffa-cerrado
   name: Kaffa Cerrado
   company: kaffa-cerrado
+- id: kalmane-koffees
+  name: Kalmane Koffees
+- id: karma-kaapi
+  name: Karma Kaapi
+  company: karma-kaapi
 - id: kenangan-coffee
   name: Kenangan Coffee
 - id: kokoy
@@ -67,10 +116,25 @@
   name: Libertario
 - id: madras-coffee-house
   name: Madras Coffee House
+- id: matteo-coffee
+  name: Matteo Coffee
+- id: maverick-and-farmer
+  name: Maverick & Farmer Coffee
+  company: maverick-and-farmer
+- id: mdp-coffee-house
+  name: MDP Coffee House
 - id: mocha
   name: Mocha
+- id: nerlu
+  name: Nerlu Café
+- id: nombre
+  name: Nombre
 - id: nothing-before-coffee
   name: Nothing Before Coffee
+- id: over-coffee
+  name: O’ver Coffee
+- id: paper-pie
+  name: Paper & Pie
 - id: pour-over-coffee-roasters
   name: Pour Over Coffee Roasters
 - id: quick-brown-fox
@@ -89,8 +153,14 @@
 - id: savorworks
   name: Savorworks
   company: savorworks
+- id: sendhoor-coffee
+  name: Sendhoor Coffee
+- id: slay
+  name: Slay
 - id: starbucks
   name: Starbucks
+- id: still-coffee
+  name: Still Coffee
 - id: subko
   name: Subko
   company: subko
@@ -98,6 +168,11 @@
   name: Suto Cafe
 - id: tan-coffee
   name: Tan Coffee
+- id: the-caffeine-baar
+  name: The Caffeine Baar
+  company: the-caffeine-baar
+- id: the-kind-roastery
+  name: The Kind Roastery & Brew Room
 - id: third-wave-coffee
   name: Third Wave Coffee
   company: third-wave-coffee

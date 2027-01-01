@@ -76,9 +76,9 @@ validator rejects instant products.
 - **889 beans**, with every tasting note on the same flavour wheel.
 - **39 roasters checked by hand** against their own websites. 118 more are drafts that are
   waiting for a person to check them.
-- **657 coffee shops** in Delhi, Gurugram, Noida and the rest of Delhi NCR. 386 are confirmed by the
-  shop itself or a published guide. The other 271 come only from open maps and are marked as not
-  confirmed yet ([how the list is made](docs/coffee-shops.md)).
+- **1,208 coffee shops** in Delhi NCR (658) and Bengaluru (550). 537 are confirmed by the shop itself
+  or a published guide. The other 671 come only from open maps and are marked as not confirmed yet
+  ([how the list is made](docs/coffee-shops.md)).
 - **10 cafe drinks**. Which drink uses which bean is the thinnest part of the data so far, because
   few roasters publish it.
 
@@ -138,7 +138,7 @@ The full rules are in [docs/flavour-vocabulary.md](docs/flavour-vocabulary.md).
 - Check the 13 scraped drafts by hand and mark them verified.
 - Finish India, then run the same drive for more countries. There is nothing yet from Latin America,
   Africa, the Middle East, East or South-East Asia, or the UK.
-- Confirm the Delhi NCR coffee shops that were found only on open maps, then cover more cities.
+- Confirm the coffee shops in Delhi NCR and Bengaluru that were found only on open maps, then cover more cities.
 - Record more cafe menus and the beans each drink uses.
 - Tag the first dataset release, and build the app for the stores with EAS.
 - Add a link checker that marks beans as discontinued when their pages disappear.
@@ -160,7 +160,7 @@ Most of the work is data, and you do not need to write code for it.
 | know a roaster that is missing | Open an [Add a roaster](https://github.com/Modularity-22/project-coffee-bean/issues/new?template=add-company.yml) issue with its website.                                                                 |
 | spot something wrong           | Open a [Data correction](https://github.com/Modularity-22/project-coffee-bean/issues/new?template=data-correction.yml) issue. Companies asking about their own entry are handled first.                   |
 | have 15 minutes                | Check a scraped draft (`verified: false` in [`data/companies/`](data/companies)) against the roaster's site and send a pull request.                                                                      |
-| live in or near Delhi          | Confirm a coffee shop marked "Not confirmed yet", or add a missing one, with a [Coffee shop](https://github.com/Modularity-22/project-coffee-bean/issues/new?template=coffee-shop.yml) issue.             |
+| live in Delhi NCR or Bengaluru | Confirm a coffee shop marked "Not confirmed yet", or add a missing one, with a [Coffee shop](https://github.com/Modularity-22/project-coffee-bean/issues/new?template=coffee-shop.yml) issue.             |
 | work at or visit a cafe        | Add its drinks and the beans they use, with a source.                                                                                                                                                     |
 | live outside India             | Start a roaster list for your country in [`tools/scraper/companies/`](tools/scraper/companies).                                                                                                           |
 | write code                     | Pick an issue labelled [good first issue](https://github.com/Modularity-22/project-coffee-bean/labels/good%20first%20issue). Shop adapters beyond Shopify and WooCommerce, and the tasting log, are open. |

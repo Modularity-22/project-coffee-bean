@@ -106,7 +106,7 @@ export default function ChainScreen() {
           {rows ? (
             <Text style={fonts.muted}>
               {rows.length} {rows.length === 1 ? 'location' : 'locations'}
-              {city ? ` in ${city}` : ' in Delhi NCR'}
+              {city ? ` in ${city}` : ''}
             </Text>
           ) : null}
           <MapCredit />

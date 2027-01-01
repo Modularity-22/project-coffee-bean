@@ -4171,6 +4171,20 @@ shops:
     sources:
       - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-rohini-sector-14-new-delhi
     retrieved: 2026-12-17
+  - id: third-wave-coffee-safdarjung-enclave
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Safdarjung Enclave
+    city: Delhi
+    address: B-6/1, Safdarjung Enclave, Opp. Deer Park, New Delhi, Delhi - 110029
+    postcode: '110029'
+    latitude: 28.564726
+    longitude: 77.194916
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-safdarjung-enclave-new-delhi
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-safdarjung-enclave-new-delhi
+    retrieved: 2027-01-01
   - id: third-wave-coffee-saket
     name: Third Wave Coffee
     brand: third-wave-coffee
