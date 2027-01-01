@@ -21,12 +21,13 @@ Scan the QR code with Expo Go on Android or iOS, or press `w` for the web previe
 
 | Path | What |
 | --- | --- |
-| `src/app/` | Screens (file-based routes). `(tabs)/` holds the five tabs: Discover, Shops, Roasters, Beans, Taste |
+| `src/app/` | Screens (file-based routes). `(tabs)/` holds the six tabs: Discover, Shops, Roasters, Beans, Brew, Taste |
 | `src/components/ui.tsx` | Shared building blocks |
 | `src/catalogue.tsx`, `src/catalogue.web.tsx` | Opens the catalogue: expo-sqlite on phones, sql.js in memory on the web |
 | `src/db.ts` | Query hook and shared SQL |
 | `src/theme.ts` | Colours and type, taken from the logo |
 | `src/layout.ts` | The desktop layout: windows 1024 px and wider get a sidebar (`src/components/Sidebar.tsx`), a centred column, card grids and two-column detail pages. Narrower windows keep the phone layout |
+| `src/brew.ts`, `src/components/BrewArt.tsx` | The Brew tab: each brewing method's guide, the roasts that suit it, and its illustration |
 | `src/install.ts` | Installing the web app: the browser's install prompt, or the iPhone hint |
 | `public/manifest.webmanifest`, `public/icons/` | What makes the web app installable on phones and desktops |
 | `public/coi-serviceworker.js` | The web app's service worker: the offline copy |

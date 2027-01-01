@@ -56,6 +56,10 @@ export default function TabsLayout() {
         options={{ title: 'Beans', tabBarIcon: icon('seed-outline', 'seed') }}
       />
       <Tabs.Screen
+        name="brew"
+        options={{ title: 'Brew', tabBarIcon: icon('coffee-maker-outline', 'coffee-maker') }}
+      />
+      <Tabs.Screen
         name="taste"
         options={{ title: 'Taste', tabBarIcon: icon('coffee-outline', 'coffee') }}
       />

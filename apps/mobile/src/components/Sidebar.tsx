@@ -31,6 +31,13 @@ const SECTIONS: { href: Href; label: string; idle: IconName; active: IconName; m
     active: 'seed',
     match: /^\/(beans|bean|flavour|note)\b/,
   },
+  {
+    href: '/brew',
+    label: 'Brew',
+    idle: 'coffee-maker-outline',
+    active: 'coffee-maker',
+    match: /^\/(brew|method)\b/,
+  },
   { href: '/taste', label: 'Taste', idle: 'coffee-outline', active: 'coffee', match: /^\/taste\b/ },
 ];
 

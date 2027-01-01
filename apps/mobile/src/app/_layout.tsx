@@ -56,6 +56,7 @@ export default function RootLayout() {
                 <Stack.Screen name="bean" options={{ title: 'Bean' }} />
                 <Stack.Screen name="flavour" options={{ title: 'Flavour family' }} />
                 <Stack.Screen name="note" options={{ title: 'Flavour' }} />
+                <Stack.Screen name="method" options={{ title: 'Brew method' }} />
                 <Stack.Screen name="drink" options={{ title: 'Drink' }} />
               </Stack>
             </View>
