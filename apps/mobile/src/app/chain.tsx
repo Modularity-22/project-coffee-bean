@@ -11,7 +11,16 @@ import {
   SearchBox,
   listStyles,
 } from '@/components/ui';
-import { SHOP_LIST_SQL, shopSearch, useQuery, where, type ShopRow } from '@/db';
+import { MenuSection } from '@/components/Menu';
+import {
+  MENU_SQL,
+  SHOP_LIST_SQL,
+  shopSearch,
+  useQuery,
+  where,
+  type MenuDrinkRow,
+  type ShopRow,
+} from '@/db';
 import { fonts } from '@/theme';
 
 /** Every location of one chain, starting from the filters used in the Shops tab. */
@@ -45,6 +54,9 @@ export default function ChainScreen() {
       GROUP BY city ORDER BY n DESC, city`,
     [params.id],
   );
+  const menu = useQuery<MenuDrinkRow>(`${MENU_SQL} WHERE m.brand_id = ? ORDER BY m.position`, [
+    params.id,
+  ]);
   const filter = where([
     ['s.brand_id = ?', [params.id]],
     ["s.status <> 'closed'", []],
@@ -57,7 +69,7 @@ export default function ChainScreen() {
     filter.params,
   );
 
-  if (!chain || !cities) return <Loading />;
+  if (!chain || !cities || !menu) return <Loading />;
   const c = chain[0];
   if (!c) return <Empty text="Coffee chain not found" />;
   const mixed = c.mapped > 0 && c.mapped < c.total;
@@ -79,6 +91,12 @@ export default function ChainScreen() {
               title="See its beans"
               subtitle={c.company}
             />
+          ) : null}
+          <MenuSection drinks={menu} initial={6} />
+          {menu.length > 0 ? (
+            <Text style={[fonts.label, listStyles.sectionTitle]} accessibilityRole="header">
+              Locations
+            </Text>
           ) : null}
           {c.total > 8 || search ? (
             <SearchBox

@@ -1,0 +1,166 @@
+# Roastery Coffee House's coffee drinks, from the cafe menu on its own website.
+# Cascara (coffee cherry husk) drinks, mojitos, shakes and hot chocolate are
+# left out.
+pages:
+  - url: https://roasterycoffee.co.in/menu/
+    retrieved: 2027-01-01
+    note: 'The cafe menu, published as page images uploaded in 2024. It says to ask the server which estate and roast a brew uses.'
+    drinks:
+      - id: french-press-coffee
+        name: French Press Coffee
+        drink: french-press
+        notes: Grounds steeped and pressed, with no paper filter.
+      - id: ice-pour-over-coffee
+        name: Ice Pour Over Coffee
+        drink: iced-filter
+        notes: Hot water poured over coffee grounds and ice, through a filter.
+      - id: aeropress-coffee
+        name: Aeropress Coffee
+        drink: aeropress
+        notes: A medium-fine grind, brewed quickly under plunger pressure.
+      - id: pourover-coffee
+        name: Pourover Coffee
+        drink: pour-over
+        notes: Hot water poured over coffee grounds in a filter.
+      - id: syphon
+        name: Syphon
+        drink: siphon
+        notes: Brewed by vacuum filtration.
+      - id: cold-brew-immersion
+        name: Cold Brew - Immersion
+        drink: cold-brew
+        notes: Coffee grounds steeped in cold water for 14 to 16 hours.
+      - id: cold-brew-drip
+        name: Cold Brew - Drip
+        drink: cold-brew
+        notes: Cold water dripped slowly through ground coffee into a concentrate.
+      - id: honey-cinnamon-cold-brew
+        name: Honey Cinnamon Cold Brew
+        drink: cold-brew
+        notes: Cold brew blended with honey and cinnamon.
+        flavor_notes: [honey, cinnamon]
+      - id: honey-blended-cold-brew
+        name: Honey Blended Cold Brew
+        drink: cold-brew
+        notes: Cold brew blended with honey.
+        flavor_notes: [honey]
+      - id: roastery-ristretto
+        name: Roastery Ristretto
+        drink: ristretto
+        notes: A short shot, about one part coffee to one part water.
+      - id: americano
+        name: Americano
+        drink: americano
+        notes: Ristretto and hot water.
+      - id: macchiato
+        name: Macchiato
+        drink: macchiato
+        notes: Ristretto and milk foam.
+      - id: cappuccino
+        name: Cappuccino
+        drink: cappuccino
+        notes: Ristretto, warm milk and milk foam.
+      - id: cafe-latte
+        name: Cafe Latte
+        drink: latte
+        notes: Ristretto and hot steamed milk.
+      - id: flat-white
+        name: Flat White
+        drink: flat-white
+        notes: Ristretto and hot steamed milk.
+      - id: cinnamon-latte
+        name: Cinnamon Latte
+        drink: latte
+        notes: Ristretto, hot milk and cinnamon.
+        flavor_notes: [cinnamon]
+      - id: cardamom-latte
+        name: Cardamom Latte
+        drink: latte
+        notes: Ristretto, hot milk and cardamom.
+        flavor_notes: [brown-spice]
+      - id: milk-mocha
+        name: Milk Mocha
+        drink: mocha
+        notes: Ristretto, hot chocolate and hot milk.
+        flavor_notes: [chocolate]
+      - id: dairy-free-latte
+        name: Dairy Free Latte
+        drink: latte
+        notes: Ristretto and hot oat milk.
+      - id: ice-cream-blend
+        name: Ice Cream Blend
+        drink: frappe
+        notes: Ristretto and ice cream.
+      - id: chocolate-blend
+        name: Chocolate Blend
+        drink: frappe
+        notes: Ristretto, ice cream and chocolate.
+        flavor_notes: [chocolate]
+      - id: peanut-butter-blend
+        name: Peanut Butter Blend
+        drink: frappe
+        notes: Ristretto, ice cream and peanut butter.
+        flavor_notes: [peanuts]
+      - id: cookie-blend
+        name: Cookie Blend
+        drink: frappe
+        notes: Ristretto, ice cream, chocolate and a cookie. Contains egg.
+        flavor_notes: [chocolate]
+      - id: oreo-blend
+        name: Oreo Blend
+        drink: frappe
+        notes: Ristretto, ice cream and Oreo cookies.
+      - id: brownie-blend
+        name: Brownie Blend
+        drink: frappe
+        notes: Ristretto, ice cream and a brownie. Contains egg.
+      - id: nutella-blend
+        name: Nutella Blend
+        drink: frappe
+        notes: Ristretto, ice cream and Nutella.
+      - id: dark-chocolate-cake-blend
+        name: Dark Chocolate Cake Blend
+        drink: frappe
+        notes: Ristretto, ice cream, chocolate and dark chocolate cake. Contains egg.
+        flavor_notes: [dark-chocolate]
+      - id: iced-americano
+        name: Iced Americano
+        drink: iced-americano
+        notes: Ristretto, water and ice.
+      - id: iced-latte
+        name: Iced Latte
+        drink: iced-latte
+        notes: Ristretto, milk, condensed milk and ice.
+      - id: iced-mocha
+        name: Iced Mocha
+        drink: iced-mocha
+        notes: Ristretto, milk, condensed milk, chocolate and ice.
+        flavor_notes: [chocolate]
+      - id: cranberry-coffee
+        name: Cranberry Coffee
+        drink: signature
+        notes: Ristretto, cranberry juice and sweet aerated water.
+        flavor_notes: [berry]
+      - id: vietnamese-iced-coffee
+        name: Vietnamese Iced Coffee
+        drink: signature
+        notes: Vietnamese coffee extract, milk, condensed milk and ice.
+      - id: guava-coffee
+        name: Guava Coffee
+        drink: signature
+        notes: Ristretto, guava juice and sweet aerated water.
+        flavor_notes: [other-fruit]
+      - id: litchi-coffee
+        name: Litchi Coffee
+        drink: signature
+        notes: Ristretto, litchi juice and sweet aerated water.
+        flavor_notes: [other-fruit]
+      - id: nara-bari-coffee
+        name: Nara Bari Coffee
+        drink: signature
+        notes: Vietnamese coffee extract, dairy-free cream, coconut cream, sugar syrup and ice.
+        flavor_notes: [coconut]
+      - id: dairy-free-iced-latte
+        name: Dairy Free Iced Latte
+        drink: iced-latte
+        notes: Ristretto, oat milk and ice.

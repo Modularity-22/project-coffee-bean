@@ -1,10 +1,13 @@
 import assert from 'node:assert/strict';
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 import { test } from 'node:test';
 import { PGlite } from '@electric-sql/pglite';
 import initSqlJs from 'sql.js';
 import type { CompanyFile, Dataset, ShopFile } from '../../packages/schema/types.ts';
 import { buildGraph, toCypher, toJsonLd, toTurtle } from '../src/lib/graph.ts';
-import { loadDataset, loadTaxonomy } from '../src/lib/load.ts';
+import { loadDataset, loadMenus, loadTaxonomy } from '../src/lib/load.ts';
 import { TABLE_ORDER, buildTables, parseShopSource, slugify } from '../src/lib/rows.ts';
 import { readMigrations, seedSql, sqlLiteral } from '../src/lib/sql.ts';
 import { validateDataset, validateTaxonomy } from '../src/lib/validate.ts';
@@ -52,6 +55,7 @@ const datasetOf = (...companies: CompanyFile[]): Dataset => ({
   companies: companies.map((data) => ({ file: `${data.id}.yaml`, data })),
   shopBrands: [],
   shopFiles: [],
+  shopMenus: [],
 });
 
 const sampleShops = (): ShopFile => ({
@@ -318,4 +322,158 @@ test('coffee shop mistakes are caught', () => {
     check((f) => (f.country = 'AE')),
     /must match the folder name/,
   );
+});
+
+const sampleMenus = (): Dataset['shopMenus'] => [
+  {
+    brand: 'test-roasters',
+    file: 'menus/test-roasters.yaml',
+    data: {
+      pages: [
+        {
+          url: 'https://example.com/menu',
+          retrieved: '2027-01-01',
+          drinks: [
+            {
+              id: 'flat-white',
+              name: 'Flat White',
+              drink: 'flat-white',
+              notes: 'Espresso and steamed milk.',
+              beans: ['house'],
+            },
+            {
+              id: 'vanilla-latte',
+              name: 'Vanilla Latte',
+              drink: 'latte',
+              flavor_notes: ['vanilla'],
+            },
+          ],
+        },
+      ],
+    },
+  },
+  {
+    shop: 'in/testpur/corner-coffee',
+    file: 'menus/in/testpur/corner-coffee.yaml',
+    data: {
+      pages: [
+        {
+          url: 'https://corner.example/menu.pdf',
+          retrieved: '2027-01-01',
+          drinks: [{ id: 'filter-coffee', name: 'Filter Coffee', drink: 'south-indian-filter' }],
+        },
+      ],
+    },
+  },
+];
+
+const withMenus = (menus = sampleMenus()): Dataset => ({
+  ...withShops(sampleShops()),
+  shopMenus: menus,
+});
+
+test('menus become rows and graph nodes for a brand or a single shop', () => {
+  const dataset = withMenus();
+  assert.deepEqual(validateDataset(dataset), []);
+  const t = buildTables(dataset);
+  assert.deepEqual(
+    t.shop_menu_item.map((r) => [r.id, r.brand_id, r.coffee_shop_id, r.position]),
+    [
+      ['test-roasters/flat-white', 'test-roasters', null, 1],
+      ['test-roasters/vanilla-latte', 'test-roasters', null, 2],
+      ['in/testpur/corner-coffee/filter-coffee', null, 'in/testpur/corner-coffee', 1],
+    ],
+  );
+  assert.equal(t.shop_menu_item[0]!.source_url, 'https://example.com/menu');
+  assert.deepEqual(t.shop_menu_item_bean, [
+    { shop_menu_item_id: 'test-roasters/flat-white', bean_id: 'test-roasters/house' },
+  ]);
+  assert.equal(t.shop_menu_item_flavor_note[0]!.flavor_note_id, 'vanilla');
+
+  const graph = buildGraph(t);
+  const keys = new Set(graph.nodes.map((n) => `${n.label}:${n.id}`));
+  for (const e of graph.edges) {
+    assert.ok(keys.has(`${e.from.label}:${e.from.id}`), `missing ${e.from.label}:${e.from.id}`);
+    assert.ok(keys.has(`${e.to.label}:${e.to.id}`), `missing ${e.to.label}:${e.to.id}`);
+  }
+  const serves = graph.edges.filter((e) => e.type === 'SERVES' && e.to.label === 'ShopMenuItem');
+  assert.deepEqual(
+    serves.map((e) => e.from.label),
+    ['ShopBrand', 'ShopBrand', 'CoffeeShop'],
+  );
+  assert.ok(graph.edges.some((e) => e.type === 'USES_BEAN' && e.from.label === 'ShopMenuItem'));
+});
+
+test('menu mistakes are caught', () => {
+  const check = (change: (m: Dataset['shopMenus']) => void): string => {
+    const menus = sampleMenus();
+    change(menus);
+    return validateDataset(withMenus(menus)).join('\n');
+  };
+  const drink = (m: Dataset['shopMenus']) => m[0]!.data.pages[0]!.drinks[0]!;
+  assert.match(
+    check((m) => (m[0]!.brand = 'nobody')),
+    /"nobody" is not in shops\/brands.yaml/,
+  );
+  assert.match(
+    check((m) => (m[1]!.shop = 'in/testpur/nowhere')),
+    /no shop "in\/testpur\/nowhere"/,
+  );
+  assert.match(
+    check((m) => (drink(m).drink = 'kettle')),
+    /unknown drink type "kettle"/,
+  );
+  assert.match(
+    check((m) => (drink(m).flavor_notes = ['jaggery'])),
+    /"jaggery" is not on the flavour wheel; use "brown-sugar"/,
+  );
+  assert.match(
+    check((m) => (drink(m).notes = 'Espresso and milk, ₹240')),
+    /leave prices out/,
+  );
+  assert.match(
+    check((m) => (m[0]!.data.pages[0]!.url = 'https://www.zomato.com/ncr/x/menu')),
+    /not from www.zomato.com/,
+  );
+  assert.match(
+    check((m) => (drink(m).beans = ['missing'])),
+    /bean "missing" is not in companies\/test-roasters.yaml/,
+  );
+  assert.match(
+    check((m) => (m[1]!.data.pages[0]!.drinks[0]!.beans = ['house'])),
+    /beans can only be named for a brand whose company is in data\/companies/,
+  );
+  assert.match(
+    check((m) => m[0]!.data.pages[0]!.drinks.push({ ...drink(m) })),
+    /duplicate drink id/,
+  );
+  assert.match(
+    check((m) => Object.assign(drink(m), { price: 240 })),
+    /must NOT have additional properties/,
+  );
+});
+
+test('menu files are found by path: a brand at the top, a shop in its district folder', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'menus-'));
+  try {
+    const menus = join(dir, 'shops', 'menus');
+    mkdirSync(join(menus, 'in', 'testpur'), { recursive: true });
+    const yaml =
+      'pages:\n  - url: https://example.com\n    retrieved: 2027-01-01\n    drinks: []\n';
+    writeFileSync(join(menus, 'test-roasters.yaml'), yaml);
+    writeFileSync(join(menus, 'in', 'testpur', 'corner-coffee.yaml'), yaml);
+    assert.deepEqual(
+      loadMenus(dir).map(({ brand, shop, file }) => ({ brand, shop, file })),
+      [
+        {
+          brand: undefined,
+          shop: 'in/testpur/corner-coffee',
+          file: 'menus/in/testpur/corner-coffee.yaml',
+        },
+        { brand: 'test-roasters', shop: undefined, file: 'menus/test-roasters.yaml' },
+      ],
+    );
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
 });

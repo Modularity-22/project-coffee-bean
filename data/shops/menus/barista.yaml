@@ -1,0 +1,34 @@
+# Barista's coffee drinks, from the drinks page of its own website. The page
+# shows a selection of 15 drinks, not the whole menu. Teas, milkshakes and the
+# frappés it does not say contain coffee are left out.
+pages:
+  - url: https://www.barista.co.in/drink-products
+    retrieved: 2027-01-01
+    note: 'A selection of drinks, not the full menu.'
+    drinks:
+      - id: vanilla-mist-latte
+        name: Vanilla Mist Latte
+        drink: latte
+        notes: A latte with a hint of vanilla.
+        flavor_notes: [vanilla]
+      - id: iced-tiramisu-latte
+        name: Iced Tiramisu Latte
+        drink: iced-latte
+        notes: An iced latte flavoured like tiramisu.
+      - id: espresso-tonic
+        name: Espresso Tonic
+        drink: espresso-tonic
+        notes: Espresso and tonic water.
+      - id: coffee-bubble-tea
+        name: Coffee Bubble Tea
+        drink: signature
+        notes: Bubble tea made with coffee.
+      - id: cortado-coffee
+        name: Cortado Coffee
+        drink: cortado
+        notes: Espresso and milk.
+      - id: orange-zest-latte
+        name: Orange Zest Latte
+        drink: latte
+        notes: A latte with orange zest.
+        flavor_notes: [orange]

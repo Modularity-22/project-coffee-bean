@@ -5,6 +5,7 @@ import type {
   CompanyFile,
   Dataset,
   ShopFile,
+  ShopMenuFile,
   Taxonomy,
   WheelNode,
   FamilyWeights,
@@ -28,20 +29,12 @@ export function countryName(code: string): string | undefined {
   }
 }
 
-export function validateDataset(dataset: Dataset): string[] {
-  const errors: string[] = [];
-  const schema = JSON.parse(
-    readFileSync(join(ROOT, 'packages/schema/company.schema.json'), 'utf8'),
-  );
-  const validate = new Ajv({ allErrors: true }).compile<CompanyFile>(schema);
+type NoteCheck = (notes: string[] | undefined, where: string, err: (m: string) => void) => void;
 
-  const { taxonomy } = dataset;
-  errors.push(...validateTaxonomy(taxonomy));
+/** The strict flavour rule: only wheel ids, with a suggestion when a word is close. */
+function noteChecker(taxonomy: Taxonomy): NoteCheck {
   const vocab = new FlavourVocabulary(taxonomy);
-  const drinks = new Set(taxonomy.drinkTypes.map((d) => d.id));
-
-  /** The strict flavour rule: only wheel ids, with a suggestion when a word is close. */
-  const checkNotes = (notes: string[] | undefined, where: string, err: (m: string) => void) => {
+  return (notes, where, err) => {
     for (const n of notes ?? []) {
       if (vocab.has(n)) continue;
       const suggestion = vocab.lookup(n.replace(/-/g, ' '));
@@ -55,6 +48,22 @@ export function validateDataset(dataset: Dataset): string[] {
       );
     }
   };
+}
+
+/** Mobile numbers as India writes them, with or without a country code. */
+const PHONE_PATTERN = /(\+\d{1,3}[ -]?)?\b\d{5}[ -]?\d{5}\b/;
+
+export function validateDataset(dataset: Dataset): string[] {
+  const errors: string[] = [];
+  const schema = JSON.parse(
+    readFileSync(join(ROOT, 'packages/schema/company.schema.json'), 'utf8'),
+  );
+  const validate = new Ajv({ allErrors: true }).compile<CompanyFile>(schema);
+
+  const { taxonomy } = dataset;
+  errors.push(...validateTaxonomy(taxonomy));
+  const checkNotes = noteChecker(taxonomy);
+  const drinks = new Set(taxonomy.drinkTypes.map((d) => d.id));
   const processes = new Set(taxonomy.processes.map((p) => p.id));
   const roasts = new Set(taxonomy.roastLevels.map((r) => r.id));
   const varieties = new Set(taxonomy.varieties.map((v) => v.id));
@@ -132,6 +141,7 @@ export function validateDataset(dataset: Dataset): string[] {
     }
   }
   errors.push(...validateShops(dataset));
+  errors.push(...validateMenus(dataset));
   return errors;
 }
 
@@ -192,7 +202,7 @@ export function validateShops({ companies, shopBrands, shopFiles }: Dataset): st
         err(`${where}: evidence "${s.evidence}" needs the page it was read on in sources`);
       }
       // Map listings of small shops often carry the owner's mobile number.
-      if (/(\+\d{1,3}[ -]?)?\b\d{5}[ -]?\d{5}\b/.test(`${s.name} ${s.address ?? ''}`)) {
+      if (PHONE_PATTERN.test(`${s.name} ${s.address ?? ''}`)) {
         err(`${where}: looks like it contains a phone number; leave contact details out`);
       }
       if (s.latitude !== undefined && s.longitude !== undefined) {
@@ -207,6 +217,86 @@ export function validateShops({ companies, shopBrands, shopFiles }: Dataset): st
   }
   for (const id of brands.keys()) {
     if (!usedBrands.has(id)) errors.push(`shops/brands.yaml: "${id}" is not used by any shop`);
+  }
+  return errors;
+}
+
+/**
+ * Sites whose terms forbid copying their listings or menus, and sites that copy
+ * menus from others. A menu is read from the business itself.
+ */
+const NOT_FIRST_PARTY =
+  /(^|\.)(zomato\.com|swiggy\.com|magicpin\.in|eazydiner\.com|dineout\.co\.in|district\.in|justdial\.com|tripadvisor\.[a-z.]+|google\.[a-z.]+|goo\.gl|menu-world\.com|menufromindia\.com)$/;
+
+/** Prices change often and differ between outlets, so menus leave them out. */
+const PRICE_PATTERN = /₹|\bRs\.? ?\d|\bINR\b/;
+
+/** Checks data/shops/menus: who each menu belongs to, its drinks and its sources. */
+export function validateMenus({
+  taxonomy,
+  companies,
+  shopBrands,
+  shopFiles,
+  shopMenus,
+}: Dataset): string[] {
+  const errors: string[] = [];
+  const schema = JSON.parse(readFileSync(join(ROOT, 'packages/schema/menu.schema.json'), 'utf8'));
+  const validate = new Ajv({ allErrors: true }).compile<ShopMenuFile>(schema);
+  const checkNotes = noteChecker(taxonomy);
+  const drinks = new Set(taxonomy.drinkTypes.map((d) => d.id));
+  const brands = new Map(shopBrands.map((b) => [b.id, b]));
+  const shops = new Map<string, (typeof shopFiles)[number]['data']['shops'][number]>(
+    shopFiles.flatMap(({ id, data }) => data.shops.map((s) => [`${id}/${s.id}`, s] as const)),
+  );
+  const beansOf = new Map(
+    companies.map((c) => [c.data.id, new Set(c.data.beans.map((b) => b.id))] as const),
+  );
+
+  for (const { brand, shop, file, data } of shopMenus) {
+    const err = (msg: string) => errors.push(`shops/${file}: ${msg}`);
+    if (!validate(data)) {
+      for (const e of validate.errors ?? []) err(`${e.instancePath || '/'} ${e.message}`);
+      continue;
+    }
+    if (brand && !brands.has(brand)) {
+      err(`"${brand}" is not in shops/brands.yaml; name the file after a brand id`);
+    }
+    if (shop && !shops.has(shop)) {
+      err(`no shop "${shop}"; a shop's menu goes in menus/<country>/<district>/<shop id>.yaml`);
+    }
+    const brandId = brand ?? (shop ? shops.get(shop)?.brand : undefined);
+    const company = brandId ? brands.get(brandId)?.company : undefined;
+
+    const seen = new Set<string>();
+    for (const page of data.pages) {
+      let host = '';
+      try {
+        host = new URL(page.url).hostname.toLowerCase();
+      } catch {
+        err(`"${page.url}" is not a valid URL`);
+      }
+      if (NOT_FIRST_PARTY.test(host)) {
+        err(`${page.url}: menus come from the business's own site, not from ${host}`);
+      }
+      for (const d of page.drinks) {
+        const where = `drink "${d.id}"`;
+        if (seen.has(d.id)) err(`${where}: duplicate drink id`);
+        seen.add(d.id);
+        if (!drinks.has(d.drink)) err(`${where}: unknown drink type "${d.drink}"`);
+        checkNotes(d.flavor_notes, where, err);
+        const text = `${d.name} ${d.notes ?? ''}`;
+        if (PRICE_PATTERN.test(text)) err(`${where}: leave prices out`);
+        if (PHONE_PATTERN.test(text)) err(`${where}: looks like it contains a phone number`);
+        if (d.beans?.length && !company) {
+          err(`${where}: beans can only be named for a brand whose company is in data/companies`);
+        }
+        for (const b of d.beans ?? []) {
+          if (company && !beansOf.get(company)?.has(b)) {
+            err(`${where}: bean "${b}" is not in companies/${company}.yaml`);
+          }
+        }
+      }
+    }
   }
   return errors;
 }

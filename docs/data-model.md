@@ -32,8 +32,9 @@ then records `beans_known = false`, which is different from "uses no bean".
 Menu items take the same `flavor_notes` and `profile` as beans. Ratings are columns on `bean`
 and `menu_item`. `flavor_note` has `tier` (1 category, 2 group, 3 descriptor), `parent_id` and
 `family_id` (the tier-1 category). See [flavour-vocabulary.md](flavour-vocabulary.md).
-The views `bean_flavor_family` and `menu_item_flavor_family` give, for each bean or drink, the
-number of its notes in each flavour-wheel family: the data behind the app's flavour profile.
+The views `bean_flavor_family`, `menu_item_flavor_family` and `shop_menu_item_flavor_family` give,
+for each bean or drink, the number of its notes in each flavour-wheel family: the data behind the
+app's flavour profile.
 
 For beans without tasting notes, the build fills `bean_flavor_estimate` (`bean_id`, `family_id`,
 `strength` 1–3) and `bean_flavor_estimate_basis` (what the estimate was based on, in order) from the
@@ -62,6 +63,26 @@ collected is described in [coffee-shops.md](coffee-shops.md).
 `data/shops/brands.yaml` lists brands: `id`, `name`, optional `company` (when its beans are in
 `data/companies/`) and `outlets_url` (its own outlet list, when that was used).
 
+## Coffee shop menu reference
+
+`data/shops/menus/<brand>.yaml` is the menu served across a brand's shops, and
+`data/shops/menus/<country>/<district>/<shop>.yaml` the menu of one shop, which replaces its brand's
+there. Only coffee drinks, and only from the business's own website or published menu. Never prices.
+See [ADR 0008](adr/0008-coffee-shop-menus.md).
+
+| Field                     | Required | Meaning                                                                                              |
+| ------------------------- | -------- | ---------------------------------------------------------------------------------------------------- |
+| `pages[]`                 | yes      | The menu pages, PDFs or menu images the drinks were read from                                        |
+| `pages[].url`             | yes      | The business's own page. Delivery, listing and menu-copying sites are rejected                       |
+| `pages[].retrieved`       | yes      | Date the page was read                                                                               |
+| `pages[].note`            | no       | Which outlet or section the page covers, or that it shows only a selection                           |
+| `pages[].drinks[].id`     | yes      | Slug, unique in the file                                                                             |
+| `drinks[].name`           | yes      | As the menu writes it                                                                                |
+| `drinks[].drink`          | yes      | Id from `drink-types.yaml`                                                                           |
+| `drinks[].notes`          | no       | What is in the drink, as the menu states it, in plain words. Not the menu's marketing copy           |
+| `drinks[].flavor_notes[]` | no       | Flavours the menu names (a tasting note, or a flavouring such as vanilla). Flavour-wheel ids only    |
+| `drinks[].beans[]`        | no       | Bean ids from the brand's company file, when the menu names the bean. Only for brands with a company |
+
 ## Relational schema
 
 Defined in [`db/migrations/`](../db/migrations), applied in file-name order. The same SQL runs on
@@ -86,6 +107,10 @@ coffee_shop ──▶ district ──▶ country
      ├──▶ shop_brand ──▶ company (when the brand's beans are listed)
      ├──▶ cafe (when a company file lists the same place)
      └──▶ coffee_shop_source
+
+shop_menu_item ──▶ shop_brand or coffee_shop, drink_type
+     ├──▶ shop_menu_item_flavor_note ──▶ flavor_note
+     └──▶ shop_menu_item_bean ──▶ bean (when the menu names it)
 ```
 
 ### Example queries
@@ -122,6 +147,20 @@ SELECT s.name, s.area, s.evidence, count(b.id) AS beans
  WHERE s.city = 'Gurugram' AND s.evidence <> 'map' AND s.status = 'open'
  GROUP BY s.id, s.name, s.area, s.evidence
  ORDER BY s.area, s.name;
+```
+
+What a shop serves: its own menu if it has one, otherwise its brand's:
+
+```sql
+SELECT m.name, d.name AS type, m.notes, m.source_url
+  FROM coffee_shop s
+  JOIN shop_menu_item m
+    ON m.coffee_shop_id = s.id
+    OR (m.brand_id = s.brand_id
+        AND NOT EXISTS (SELECT 1 FROM shop_menu_item o WHERE o.coffee_shop_id = s.id))
+  JOIN drink_type d ON d.id = m.drink_type_id
+ WHERE s.id = 'in/delhi/blue-tokai-chhatarpur'
+ ORDER BY m.position;
 ```
 
 ## Knowledge graph

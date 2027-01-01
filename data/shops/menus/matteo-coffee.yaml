@@ -1,0 +1,100 @@
+# Matteo Coffea's coffee drinks, from the "Our Coffee" page of its own website.
+# Teas, hot cocoa and the shakes without espresso are left out.
+pages:
+  - url: https://www.matteocoffea.com/coffee.html
+    retrieved: 2027-01-01
+    note: 'The page is signed © 2018, so the menu may be older than the date it was read. Drinks marked seasonal there are noted.'
+    drinks:
+      - id: espresso
+        name: Espresso
+        drink: espresso
+        notes: A blend of Arabica beans.
+      - id: ristretto
+        name: Ristretto
+        drink: ristretto
+        notes: A short pull of espresso.
+      - id: chocolate-espresso
+        name: Chocolate Espresso
+        drink: signature
+        notes: Chocolate sauce with a shot of espresso.
+        flavor_notes: [chocolate]
+      - id: caffe-latte
+        name: Caffe Latté
+        drink: latte
+      - id: caffe-mocha
+        name: Caffe Mocha
+        drink: mocha
+        notes: Espresso, chocolate sauce and steamed milk, topped with whipped cream and chocolate sauce.
+        flavor_notes: [chocolate]
+      - id: cappuccino
+        name: Cappuccino
+        drink: cappuccino
+        notes: Espresso with a little milk and plenty of froth.
+      - id: caramel-latte
+        name: Caramel Latté
+        drink: latte
+        notes: Espresso, caramel sauce and steamed milk, topped with caramel sauce.
+        flavor_notes: [caramelized]
+      - id: white-chocolate-mocha
+        name: White Chocolate Mocha
+        drink: mocha
+        notes: Espresso, white chocolate powder and steamed milk, topped with whipped cream and cinnamon. Seasonal.
+        flavor_notes: [chocolate, cinnamon]
+      - id: iced-espresso-latte
+        name: Iced Espresso Latte
+        drink: iced-latte
+        notes: Espresso over ice with cold milk, sugar syrup on the side.
+      - id: flavored-lattes
+        name: Flavored Lattés (Vanilla / Hazelnut / Coconut)
+        drink: latte
+        notes: Steamed milk and espresso with vanilla, hazelnut or coconut syrup.
+        flavor_notes: [vanilla, hazelnut, coconut]
+      - id: cafe-americano
+        name: Café Americano
+        drink: americano
+        notes: A shot of espresso and hot water.
+      - id: espresso-shekerato
+        name: Espresso Shekerato
+        drink: frappe
+        notes: Chilled espresso, ice cream, milk and ice, blended and topped with whipped cream and cinnamon.
+        flavor_notes: [cinnamon]
+      - id: white-mocha-shekerato
+        name: White Mocha Shekerato
+        drink: frappe
+        notes: Chilled espresso, ice cream, milk and white chocolate, blended with ice and topped with whipped cream and cinnamon. Seasonal.
+        flavor_notes: [chocolate, cinnamon]
+      - id: date-shekerato
+        name: Date Shekerato
+        drink: frappe
+        notes: Chilled espresso, ice cream, milk, caramel sauce and dates, blended with ice.
+        flavor_notes: [caramelized, dried-fruit]
+      - id: black-and-white-shekerato
+        name: Black & White Shekerato
+        drink: frappe
+        notes: Chilled espresso, ice cream, milk, white chocolate and chocolate sauce, blended with ice and topped with cinnamon. Seasonal.
+        flavor_notes: [chocolate, cinnamon]
+      - id: mocha-shekerato
+        name: Mocha Shekerato
+        drink: frappe
+        notes: Chilled espresso, ice cream, milk and chocolate sauce, blended with ice.
+        flavor_notes: [chocolate]
+      - id: caramel-shekerato
+        name: Caramel Shekerato
+        drink: frappe
+        notes: Chilled espresso, ice cream, milk and caramel sauce, blended with ice.
+        flavor_notes: [caramelized]
+      - id: hawaiian-coconut-shekerato
+        name: Hawaiian Coconut Shekerato
+        drink: frappe
+        notes: Chilled espresso, vanilla ice cream, coconut syrup, coconut milk powder and milk, blended with ice.
+        flavor_notes: [coconut, vanilla]
+      - id: butter-scotch-n-honey-delight
+        name: Butter Scotch 'n Honey Delight
+        drink: frappe
+        notes: Chilled espresso, butterscotch ice cream, honey and milk, blended with ice.
+        flavor_notes: [caramelized, honey]
+      - id: vanilla-hazelnut-shekerato
+        name: Vanilla / Hazelnut Shekerato
+        drink: frappe
+        notes: Chilled espresso, vanilla ice cream, vanilla or hazelnut syrup and milk, blended with ice.
+        flavor_notes: [vanilla, hazelnut]

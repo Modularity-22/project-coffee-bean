@@ -78,6 +78,38 @@ That is why a map listing alone is never called confirmed, and why weaker listin
 - A chain's own coordinates were dropped when they contradicted its address. Such shops have no
   `latitude` and `longitude` until someone adds them.
 
+## Menus
+
+`data/shops/menus/` holds what the shops serve: the coffee drinks on a chain's menu
+(`<brand>.yaml`), or on one shop's own menu (`<country>/<district>/<shop>.yaml`), which replaces its
+chain's on that shop's page. Read on 2027-01-01:
+
+| Chain                 | Drinks | Read from                                                                       |
+| --------------------- | -----: | ------------------------------------------------------------------------------- |
+| Roastery Coffee House |     36 | [Its cafe menu](https://roasterycoffee.co.in/menu/), published as page images   |
+| Tim Hortons           |     30 | [Its India menu](https://timhortonsindia.com/menu-list)                         |
+| Café Coffee Day       |     29 | [Its menu boards](https://www.cafecoffeeday.com/cafe-menu/food), as images      |
+| Blue Tokai            |     25 | [Its cafe menu](https://menu.bluetokaicoffee.com/), which also names the blends |
+| Kenangan Coffee       |     20 | [Its India menu](https://kenanganglobal.com/in/menu), names only                |
+| Matteo Coffea         |     20 | [Its coffee page](https://www.matteocoffea.com/coffee.html), dated 2018         |
+| Barista               |      6 | [Its drinks page](https://www.barista.co.in/drink-products), a selection of 15  |
+
+Only coffee drinks are recorded: teas, hot chocolate and shakes are left out, and so is any drink the
+menu does not say contains coffee. `notes` say what is in a drink in plain words, from what the menu
+states. Prices are never recorded: they change often and differ between outlets.
+
+Not read, and why:
+
+- **Starbucks India** shows its menu only inside online ordering, behind bot protection, like its
+  store finder.
+- **Costa Coffee India**'s site did not respond on 2027-01-01.
+- **Third Wave Coffee**, **Subko**, **ARAKU** and **The Coffee Bean & Tea Leaf** publish no cafe menu
+  on their own sites (ARAKU describes its cafe menus only in general terms).
+
+Menus from Zomato, Swiggy, magicpin, EazyDiner, Google Maps and similar services are never used: their
+terms do not allow copying, and the validator rejects them. A menu must come from the business itself:
+its website, a PDF it publishes, or its own menu images.
+
 ## Confirm, correct or add a shop
 
 The most useful thing you can do is confirm a `map` entry near you.

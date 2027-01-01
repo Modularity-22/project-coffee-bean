@@ -15,7 +15,15 @@ import {
   ShopCard,
   TextLink,
 } from '@/components/ui';
-import { EVIDENCE, SHOP_LIST_SQL, useQuery, type ShopRow } from '@/db';
+import { MenuSection } from '@/components/Menu';
+import {
+  EVIDENCE,
+  SHOP_LIST_SQL,
+  SHOP_MENU_SQL,
+  useQuery,
+  type MenuDrinkRow,
+  type ShopRow,
+} from '@/db';
 import { colors, fonts, space } from '@/theme';
 
 interface SourceRow {
@@ -90,7 +98,9 @@ export default function ShopScreen() {
     [s?.brand_id ?? ''],
   );
 
-  if (!shops || !sources || !nearby || !outlets) return <Loading />;
+  const menu = useQuery<MenuDrinkRow>(SHOP_MENU_SQL, [id, s?.brand_id ?? '', id]);
+
+  if (!shops || !sources || !nearby || !outlets || !menu) return <Loading />;
   if (!s) return <Empty text="Coffee shop not found" />;
   const others = (outlets[0]?.n ?? 0) - 1;
 
@@ -135,6 +145,8 @@ export default function ShopScreen() {
           />
         </Section>
       ) : null}
+
+      <MenuSection drinks={menu} chainWide={menu.some((d) => !d.id.startsWith(`${s.id}/`))} />
 
       {nearby.length > 0 ? (
         <Section title="Nearby">
