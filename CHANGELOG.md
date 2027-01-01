@@ -8,6 +8,11 @@ All notable changes to this project are recorded here. The format follows
 
 ### Added
 
+- App: a Brew tab with ten brewing methods (espresso, pour-over, French press, AeroPress, moka pot,
+  South Indian filter, cold brew, drip machine, Turkish coffee and siphon), each with its own
+  illustration and a starting recipe. A method's page lists the beans their roasters recommend for
+  it, then others whose roast level generally suits it, labelled as a general guide.
+
 - The web app can be installed like an app, on phones (Add to Home Screen, or Install on Android)
   and on desktops, and opens offline once visited. It has a web app manifest and icons, and its
   service worker keeps a copy of each build.
