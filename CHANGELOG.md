@@ -8,6 +8,10 @@ All notable changes to this project are recorded here. The format follows
 
 ### Added
 
+- Coffee shops in Bengaluru: 686 shops in Bengaluru Urban, Bengaluru North and Bengaluru South. 260
+  come from Café Coffee Day's, Third Wave Coffee's and Barista's own outlet lists, 26 from published
+  guides and 400 from open maps only. 33 new brands, 9 of them linked to roasters in the database.
+
 - Data: 105 more roasters from India (2027-01-01).
 
 - Flavour estimates for the 67 beans whose roasters list no tasting notes, from their origin,
@@ -69,6 +73,8 @@ All notable changes to this project are recorded here. The format follows
 
 ### Changed
 
+- App: coffee shop headings and counts no longer say "Delhi NCR", and search understands "Bangalore"
+  and "BLR".
 - App: the flavour families chart is now a wheel of nine fixed slices instead of a radar, so a coffee
   with notes in only a few families no longer looks like a broken line.
 

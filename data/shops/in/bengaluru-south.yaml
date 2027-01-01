@@ -1,0 +1,32 @@
+district: Bengaluru South
+state: Karnataka
+country: IN
+shops:
+  - id: cafe-coffee-day-bidadi
+    name: Café Coffee Day
+    brand: cafe-coffee-day
+    area: Bidadi
+    city: Ketaganahalli
+    address: Survey No. 51/2, Ground Floor, Ikon Nursing College Bhemanahalli, Bidadi, Karnataka
+    postcode: '562109'
+    latitude: 12.814291
+    longitude: 77.405414
+    url: https://www.cafecoffeeday.com/store-locator/karnataka/bidadi/mysore-road/bidadi-2
+    evidence: official
+    sources:
+      - https://www.cafecoffeeday.com/store-locator/karnataka/bidadi/mysore-road/bidadi-2
+    retrieved: 2027-01-01
+  - id: cafe-coffee-day-bidadi-2
+    name: Café Coffee Day
+    brand: cafe-coffee-day
+    area: Bidadi
+    city: Mayaganahalli
+    address: Jungle Resorts, Mysore - Bangalore Highway, Bengaluru, Karnataka
+    postcode: '560097'
+    latitude: 12.76823
+    longitude: 77.33523
+    url: https://www.cafecoffeeday.com/store-locator/karnataka/bengaluru/mysore-road/bidadi-1
+    evidence: official
+    sources:
+      - https://www.cafecoffeeday.com/store-locator/karnataka/bengaluru/mysore-road/bidadi-1
+    retrieved: 2027-01-01

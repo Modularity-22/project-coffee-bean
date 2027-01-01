@@ -1,0 +1,188 @@
+district: Bengaluru North
+state: Karnataka
+country: IN
+shops:
+  - id: cafe-coffee-day-bangalore-airport
+    name: Café Coffee Day
+    brand: cafe-coffee-day
+    area: Bangalore Airport
+    city: Anneshvara
+    address: Departure Hall, Bangalore Airport, Devanahalli, Bengaluru, Karnataka
+    postcode: '560300'
+    latitude: 13.201107
+    longitude: 77.708232
+    url: https://www.cafecoffeeday.com/store-locator/karnataka/bengaluru/bangalore-airport/bangalore-airport
+    evidence: official
+    sources:
+      - https://www.cafecoffeeday.com/store-locator/karnataka/bengaluru/bangalore-airport/bangalore-airport
+    retrieved: 2027-01-01
+  - id: cafe-coffee-day-bial-parking
+    name: Café Coffee Day
+    brand: cafe-coffee-day
+    area: Bial Parking
+    city: Anneshvara
+    address: Quad Parking Area, Kempegowda International Airport Devanahalli, Bengaluru, Karnataka
+    postcode: '560300'
+    latitude: 13.200375
+    longitude: 77.709215
+    url: https://www.cafecoffeeday.com/store-locator/karnataka/bengaluru/bangalore-airport/bial-parking
+    evidence: official
+    sources:
+      - https://www.cafecoffeeday.com/store-locator/karnataka/bengaluru/bangalore-airport/bial-parking
+    retrieved: 2027-01-01
+  - id: cafe-coffee-day-hpcl-devanahalli
+    name: Café Coffee Day
+    brand: cafe-coffee-day
+    area: Hpcl Devanahalli
+    city: Attibele
+    address: Hpcl, Devanahalli, Bengaluru, Karnataka
+    postcode: '562110'
+    latitude: 13.282834
+    longitude: 77.72234
+    url: https://www.cafecoffeeday.com/store-locator/karnataka/bengaluru/devanahalli/hpcl-devanahalli
+    evidence: official
+    sources:
+      - https://www.cafecoffeeday.com/store-locator/karnataka/bengaluru/devanahalli/hpcl-devanahalli
+    retrieved: 2027-01-01
+  - id: cafe-coffee-day-inside-kial
+    name: Café Coffee Day
+    brand: cafe-coffee-day
+    area: Inside Kial
+    city: Anneshvara
+    address: Kempegowda International Airport Bengaluru Arrival Hall Devanahalli, Bengaluru, Karnataka
+    postcode: '560300'
+    latitude: 13.200672
+    longitude: 77.708947
+    url: https://www.cafecoffeeday.com/store-locator/karnataka/bengaluru/bangalore-airport/inside-kial
+    evidence: official
+    sources:
+      - https://www.cafecoffeeday.com/store-locator/karnataka/bengaluru/bangalore-airport/inside-kial
+    retrieved: 2027-01-01
+  - id: cafe-espresso
+    name: Cafe Espresso
+    city: Anneshvara
+    latitude: 13.200957
+    longitude: 77.710079
+    evidence: map
+    sources:
+      - osm:node/11069650916
+    retrieved: 2027-01-01
+  - id: cafe-sokolade
+    name: Café Šokolāde
+    city: Devanahalli
+    address: '@ The Arcade , Near Brigade orchards North gate , Devanahalli'
+    postcode: '562110'
+    latitude: 13.250109
+    longitude: 77.707981
+    evidence: map
+    sources:
+      - overture:efc3327b-cc47-43b4-9e63-8ab08b1c6c26
+    retrieved: 2027-01-01
+  - id: hatti-kaapi
+    name: Hatti Kaapi
+    brand: hatti-kaapi
+    city: Anneshvara
+    address: Kempegowda International Airport Bengaluru, Terminal 1, Arrivals, Bengaluru
+    postcode: '560300'
+    latitude: 13.200815
+    longitude: 77.709797
+    evidence: map
+    sources:
+      - overture:3d611148-d000-4794-9b70-0aff9f8a9745
+    retrieved: 2027-01-01
+  - id: hms-vunachuru
+    name: HMS
+    area: Vunachuru
+    city: Anneshvara
+    latitude: 13.199302
+    longitude: 77.718606
+    evidence: map
+    sources:
+      - osm:node/11962610285
+    retrieved: 2027-01-01
+  - id: starbucks
+    name: Starbucks
+    brand: starbucks
+    city: Anneshvara
+    address: Kempegowda International Airport Bengaluru, Quad Area, Bengaluru
+    postcode: '560300'
+    latitude: 13.199592
+    longitude: 77.709628
+    evidence: map
+    sources:
+      - osm:node/9722887370
+      - overture:570ab232-1b56-4809-8271-3d6de690851c
+    retrieved: 2027-01-01
+  - id: starbucks-2
+    name: Starbucks
+    brand: starbucks
+    city: Anneshvara
+    latitude: 13.200964
+    longitude: 77.709021
+    evidence: map
+    sources:
+      - osm:node/11069650937
+    retrieved: 2027-01-01
+  - id: starbucks-3
+    name: Starbucks
+    brand: starbucks
+    city: Nileri
+    address: No 2, Gr Floor, Empire Building, NH 44,Tadipatri Bangalore Hwy, Bengaluru
+    postcode: '562110'
+    latitude: 13.263289
+    longitude: 77.718079
+    url: https://tsb-stores.starbucksindia.net/starbucks-coffee-shop-kurubarakunte-bengaluru-345766/Home
+    evidence: map
+    sources:
+      - osm:node/13325785438
+      - overture:5d074d5e-9446-49d8-907c-480fb5f3b0ef
+    retrieved: 2027-01-01
+  - id: starbucks-4
+    name: Starbucks
+    brand: starbucks
+    city: Anneshvara
+    latitude: 13.201074
+    longitude: 77.710952
+    evidence: map
+    sources:
+      - osm:node/13511758964
+    retrieved: 2027-01-01
+  - id: starbucks-vunachuru
+    name: Starbucks
+    brand: starbucks
+    area: Vunachuru
+    city: Anneshvara
+    latitude: 13.198238
+    longitude: 77.71901
+    evidence: map
+    sources:
+      - osm:way/1338627859
+    retrieved: 2027-01-01
+  - id: third-wave-coffee-bangalore-airport-outside
+    name: Third Wave Coffee
+    brand: third-wave-coffee
+    area: Bangalore Airport Outside
+    city: Anneshvara
+    address: Exterior East Curbside, Bengaluru International Airport New West Terminal Boulevard, Bengaluru, Karnataka - 560300
+    postcode: '560300'
+    latitude: 13.200017
+    longitude: 77.708488
+    url: https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-bangalore-airport-outside-bengaluru
+    evidence: official
+    sources:
+      - https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-bangalore-airport-outside-bengaluru
+    retrieved: 2027-01-01
+  - id: tim-hortons-vunachuru
+    name: Tim Hortons
+    brand: tim-hortons
+    area: Vunachuru
+    city: Anneshvara
+    address: T2 Domestic Departure Kempegowda International Airport, Bangalore, Karnataka - 560300, Gangamuthanahalli
+    postcode: '560300'
+    latitude: 13.198253
+    longitude: 77.717649
+    evidence: map
+    sources:
+      - osm:way/1219495917
+      - overture:b4c5ab57-241a-428c-b9e6-5760242187be
+    retrieved: 2027-01-01

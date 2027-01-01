@@ -114,7 +114,7 @@ export default function CompanyScreen() {
 
       {shops.length > 0 ? (
         <Section
-          title={`Coffee shops in Delhi NCR (${shops.length})`}
+          title={`Coffee shops (${shops.length})`}
           action={
             shops.length > SHOPS_SHOWN ? (
               <TextLink

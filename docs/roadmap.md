@@ -8,7 +8,7 @@
 - [x] First batch of roasters, checked against their own websites
 - [x] Scraper that drafts company files from roasters' online shops ([scraper.md](scraper.md))
 - [x] India: first pass over the company list (41 companies; see the list for what is still missing)
-- [x] Coffee shop directory, starting with Delhi NCR ([coffee-shops.md](coffee-shops.md))
+- [x] Coffee shop directory for Delhi NCR and Bengaluru ([coffee-shops.md](coffee-shops.md))
 - [ ] Reach about 150–200 well-known roasters across every region (see coverage below)
 - [x] Put the repository on GitHub, enable CI, Discussions and private vulnerability reporting
 - [ ] First tagged dataset release and first app build through EAS
@@ -52,17 +52,17 @@ Roasters, as of 2027-01-01 (`npm run stats`):
 Of these, 39 companies were checked by a person against the roaster's own site and 118 are
 drafts marked `verified: false`.
 
-Coffee shops, as of 2026-12-17:
+Coffee shops, as of 2027-01-01:
 
 | District                           | Coffee shops | Official | In a guide | Map only |
 | ---------------------------------- | -----------: | -------: | ---------: | -------: |
+| Bengaluru Urban, Karnataka         |          669 |      253 |         26 |      390 |
 | Delhi                              |          340 |      143 |         30 |      167 |
 | Gurugram, Haryana                  |          158 |       88 |         23 |       47 |
 | Gautam Buddha Nagar, Uttar Pradesh |           85 |       54 |         11 |       20 |
-| Faridabad, Haryana                 |           16 |        9 |          0 |        7 |
-| Ghaziabad, Uttar Pradesh           |           15 |       11 |          0 |        4 |
-| 13 other NCR districts             |           43 |       17 |          0 |       26 |
-| **Total**                          |      **657** |  **322** |     **64** |  **271** |
+| Bengaluru North and South          |           17 |        7 |          0 |       10 |
+| 15 other NCR districts             |           74 |       37 |          0 |       37 |
+| **Total**                          |    **1,343** |  **582** |     **90** |  **671** |
 
 Known gaps:
 
@@ -74,7 +74,8 @@ Known gaps:
   read so far states it on its website.
 - Outside India the dataset is still the first batch of 11 roasters, with nothing from Latin
   America, Africa, the Middle East, East or South-East Asia, or the UK.
-- 271 of the coffee shops are not confirmed, and 37 have no position on the map.
+- 671 of the coffee shops are not confirmed, and 38 have no position on the map. Bengaluru has no Blue
+  Tokai or Costa Coffee shops yet, because their outlet lists could not be read.
 - City, founding year and cafes are missing for many companies because the pages read did not state them.
 
 ## Wanted next

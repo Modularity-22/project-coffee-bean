@@ -220,10 +220,7 @@ function Browse() {
         </View>
       </Section>
 
-      <Section
-        title="Coffee shops in Delhi NCR"
-        action={<TextLink label="See all" href="/shops" />}
-      >
+      <Section title="Coffee shops by city" action={<TextLink label="See all" href="/shops" />}>
         <ChipRow>
           {cities.map((c) => (
             <Link key={c.id} href={{ pathname: '/shops', params: { city: c.id } }} asChild>

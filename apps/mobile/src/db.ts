@@ -144,6 +144,8 @@ export const SHOP_LIST_SQL = `
 const SHOP_ALIASES: Record<string, string> = {
   gurgaon: 'gurugram',
   ggn: 'gurugram',
+  bangalore: 'bengaluru',
+  blr: 'bengaluru',
   ccd: 'cafe coffee day',
   cp: 'connaught place',
   gk: 'greater kailash',

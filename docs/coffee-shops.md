@@ -1,12 +1,16 @@
 # Coffee shops
 
-`data/shops/` lists places to drink coffee, whether or not they sell their own beans. The first area
-covered is Delhi and the National Capital Region (NCR): Gurugram, Noida, Greater Noida, Ghaziabad,
-Faridabad and the outer districts.
+`data/shops/` lists places to drink coffee, whether or not they sell their own beans. Two areas are
+covered so far:
 
-**657 shops on 2026-12-17.** 386 are confirmed: 322 by the business's own site or outlet list and 64
-by a published guide. The other 271 were found only on open maps and are marked `evidence: map`.
-Run `npm run stats` for the count per district.
+- **Delhi and the National Capital Region (NCR):** Delhi, Gurugram, Noida, Greater Noida, Ghaziabad,
+  Faridabad and the outer districts. 657 shops, read on 2026-12-17.
+- **Bengaluru:** the districts of Bengaluru Urban, Bengaluru North and Bengaluru South. 686 shops,
+  read on 2027-01-01.
+
+**1,343 shops in all.** 672 are confirmed: 582 by the business's own site or outlet list and 90 by a
+published guide. The other 671 were found only on open maps and are marked `evidence: map`. Run
+`npm run stats` for the count per district.
 
 No list like this is ever complete. Shops open and close every week, and small ones often appear
 nowhere that can be read openly.
@@ -28,11 +32,20 @@ Left out on purpose:
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------------------------------------------------------------------- |
 | Outlet lists of [Blue Tokai](https://stores.bluetokaicoffee.com/), [Third Wave Coffee](https://stores.thirdwavecoffeeroasters.com/), [Barista](https://stores.barista.co.in/), [Café Coffee Day](https://www.cafecoffeeday.com/store-locator) and [Costa Coffee](https://www.costacoffee.in/store-locator)                                                                           | `official` | No other shops of these brands are recorded                                 |
 | Guides by [Time Out Delhi](https://www.timeout.com/delhi/restaurants/the-best-coffee-shops-in-delhi), [Outlook Traveller](https://www.outlooktraveller.com/ot-pours/7-unique-coffee-experiences-in-delhi-you-need-to-try), [District](https://www.district.in/blog/specialty-coffee-destinations-gurugram), SHEE Power and Stanza Living. Each shop links to the guides that name it | `guide`    | Address and position added from a matching map listing, where there was one |
+| Guides to Bengaluru by [Time Out](https://www.timeout.com/bangalore/restaurants/best-cafes), [District](https://www.district.in/blog/speciality-coffee-places-bangalore), [Outlook Traveller](https://www.outlooktraveller.com/amp/story/destinations/india/experiences/food-and-drink/places-to-visit-in-bengaluru-for-the-best-coffee), Curly Tales, LBB and Homegrown             | `guide`    | Only their picks where coffee is the point, not bakeries or restaurants     |
 | [OpenStreetMap](https://www.openstreetmap.org/copyright)                                                                                                                                                                                                                                                                                                                             | `map`      | Coffee shops edited since 2023, or also listed in Overture                  |
 | [Overture Maps](https://overturemaps.org/) places, release 2026-12-16.0                                                                                                                                                                                                                                                                                                              | `map`      | Coffee listings with a confidence of 0.75 or more, or also in OpenStreetMap |
 
 Brands such as Starbucks, Tim Hortons and Nothing Before Coffee are `map` entries because their
 store finders do not allow automated reading. Their websites were not worked around.
+
+Bengaluru has no Blue Tokai or Costa Coffee shops yet. On 2027-01-01 Blue Tokai's outlet finder had a
+security certificate that expired on 2026-12-24, and Costa's did not respond. Their map listings were
+not used instead, because open maps keep many closed outlets. They will be added once their lists can
+be read.
+
+Zomato, Swiggy, Google Maps and similar services are never used: their terms do not allow their
+listings or menus to be copied into an open database.
 
 ### How far to trust a map listing
 
@@ -54,6 +67,8 @@ That is why a map listing alone is never called confirmed, and why weaker listin
 - `area` is the market, mall, sector or neighbourhood in the shop's name or address. When neither
   says, it is the nearest neighbourhood on the map.
 - `city` is the name people use. Delhi is one file, not split into its districts.
+- Bengaluru shops are filed by district using the boundaries in Overture Maps (divisions, release
+  2026-12-16.0). Shops outside the three Bengaluru districts, such as in Hosur, are left out.
 - A chain's own coordinates were dropped when they contradicted its address. Such shops have no
   `latitude` and `longitude` until someone adds them.
 

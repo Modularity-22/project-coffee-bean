@@ -87,7 +87,7 @@ export default function ShopsScreen() {
           {rows ? (
             <Text style={fonts.muted}>
               {rows.length} coffee {rows.length === 1 ? 'shop' : 'shops'}
-              {city ? ` in ${city}` : ' in Delhi NCR'}
+              {city ? ` in ${city}` : ''}
             </Text>
           ) : null}
           <MapCredit />
