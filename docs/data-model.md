@@ -35,6 +35,11 @@ and `menu_item`. `flavor_note` has `tier` (1 category, 2 group, 3 descriptor), `
 The views `bean_flavor_family` and `menu_item_flavor_family` give, for each bean or drink, the
 number of its notes in each flavour-wheel family: the data behind the app's flavour profile.
 
+For beans without tasting notes, the build fills `bean_flavor_estimate` (`bean_id`, `family_id`,
+`strength` 1–3) and `bean_flavor_estimate_basis` (what the estimate was based on, in order) from the
+rules in `data/taxonomy/flavor-estimates.yaml`. These rows are never entered by hand and never mixed
+into `bean_flavor_note`. See [flavour-vocabulary.md](flavour-vocabulary.md#beans-without-tasting-notes).
+
 ## Coffee shop file reference
 
 `data/shops/<country>/<district>.yaml` holds the coffee shops of one district. How the entries are
@@ -70,6 +75,7 @@ country ◀── company ──▶ source
                │     ├──▶ bean_origin ──▶ origin ──▶ country
                │     ├──▶ bean_variety ──▶ variety
                │     ├──▶ bean_flavor_note ──▶ flavor_note (wheel term) ──▶ parent term, family
+               │     ├──▶ bean_flavor_estimate ──▶ flavor_note (family), only without notes
                │     └──▶ bean_brew_method ──▶ drink_type
                ├──▶ cafe
                └──▶ menu_item ──▶ drink_type

@@ -136,7 +136,7 @@ export function NoteChip({ note, href }: { note: Note; href?: Href }) {
   );
 }
 
-/** Quiet text tag. Tone carries meaning only: ok = verified, warn = unverified. */
+/** Quiet text tag. Tone carries meaning only: ok = checked, warn = worth checking first. */
 export function Badge({
   label,
   tone = 'neutral',
@@ -190,7 +190,6 @@ export function CompanyCard({ company }: { company: CompanyRow }) {
       <View style={[styles.chipRow, styles.cardDetail]}>
         <Badge label={`${company.bean_count} ${company.bean_count === 1 ? 'bean' : 'beans'}`} />
         {company.has_cafes ? <Badge label={cafesLabel(company)} /> : null}
-        {company.verified ? null : <Badge label="Unverified" tone="warn" />}
       </View>
     </Card>
   );

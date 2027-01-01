@@ -11,7 +11,6 @@ import {
   Fact,
   Loading,
   NoteChip,
-  Notice,
   Screen,
   Section,
 } from '@/components/ui';
@@ -23,7 +22,6 @@ interface BeanDetail {
   name: string;
   company_id: string;
   company: string;
-  company_verified: number;
   roast: string | null;
   roast_order: number | null;
   process: string | null;
@@ -47,7 +45,7 @@ interface BeanDetail {
 export default function BeanScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const bean = useQuery<BeanDetail>(
-    `SELECT b.*, c.name AS company, c.verified AS company_verified,
+    `SELECT b.*, c.name AS company,
             r.name AS roast, r.sort_order AS roast_order, p.name AS process
        FROM bean b JOIN company c ON c.id = b.company_id
        LEFT JOIN roast_level r ON r.id = b.roast_level_id
@@ -59,6 +57,15 @@ export default function BeanScreen() {
     `SELECT n.id, n.name, n.family_id AS family FROM bean_flavor_note bfn
        JOIN flavor_note n ON n.id = bfn.flavor_note_id
       WHERE bfn.bean_id = ? ORDER BY bfn.position`,
+    [id],
+  );
+  // Only beans without tasting notes have an estimate (see data/taxonomy/flavor-estimates.yaml).
+  const estimate = useQuery<{ family: string; strength: number }>(
+    'SELECT family_id AS family, strength FROM bean_flavor_estimate WHERE bean_id = ?',
+    [id],
+  );
+  const basis = useQuery<{ basis: string }>(
+    'SELECT basis FROM bean_flavor_estimate_basis WHERE bean_id = ? ORDER BY position',
     [id],
   );
   const brew = useQuery<{ id: string; name: string }>(
@@ -99,7 +106,18 @@ export default function BeanScreen() {
     [id, id],
   );
 
-  if (!bean || !notes || !brew || !origins || !varieties || !drinks || !similar) return <Loading />;
+  if (
+    !bean ||
+    !notes ||
+    !estimate ||
+    !basis ||
+    !brew ||
+    !origins ||
+    !varieties ||
+    !drinks ||
+    !similar
+  )
+    return <Loading />;
   const b = bean[0];
   if (!b) return <Empty text="Bean not found" />;
 
@@ -130,9 +148,6 @@ export default function BeanScreen() {
         title={b.company}
         subtitle="Roasted by"
       />
-      {b.company_verified ? null : (
-        <Notice text="Collected automatically and not yet checked by a person. Compare with the roaster’s page before relying on it." />
-      )}
 
       <Section title="Flavour profile">
         <FlavourProfile
@@ -142,6 +157,12 @@ export default function BeanScreen() {
             acidity: b.acidity,
             body: b.body,
             bitterness: b.bitterness,
+            estimate: estimate.length
+              ? {
+                  families: Object.fromEntries(estimate.map((e) => [e.family, e.strength])),
+                  basis: basis.map((x) => x.basis),
+                }
+              : undefined,
           }}
           serving={{
             roast: b.roast,

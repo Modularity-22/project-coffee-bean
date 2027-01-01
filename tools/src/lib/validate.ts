@@ -7,6 +7,8 @@ import type {
   ShopFile,
   Taxonomy,
   WheelNode,
+  FamilyWeights,
+  FlavorEstimateRules,
 } from '../../../packages/schema/types.ts';
 import { FlavourVocabulary } from './flavour.ts';
 import { ROOT } from './load.ts';
@@ -266,11 +268,57 @@ export function validateTaxonomy(taxonomy: Taxonomy): string[] {
       errors.push(`taxonomy/sensory-attributes.yaml: "${word}" maps to ${value}, outside 1-4`);
     }
   }
+  errors.push(...validateEstimateRules(taxonomy));
   for (const [word, id] of Object.entries(taxonomy.flavorAliases)) {
     if (id !== null && !seen.has(id)) {
       errors.push(
         `taxonomy/flavor-aliases.yaml: "${word}" points at "${id}", which is not on the wheel`,
       );
+    }
+  }
+  return errors;
+}
+
+/** data/taxonomy/flavor-estimates.yaml: every id must exist and every weight be 1 or 2. */
+function validateEstimateRules(taxonomy: Taxonomy): string[] {
+  const errors: string[] = [];
+  const file = 'taxonomy/flavor-estimates.yaml';
+  const rules = taxonomy.flavorEstimates;
+  const families = new Set(taxonomy.flavorWheel.map((f) => f.id));
+  const checkWeights = (where: string, weights: FamilyWeights | undefined) => {
+    if (!weights || !Object.keys(weights).length)
+      errors.push(`${file}: ${where} adds to no family`);
+    for (const [family, w] of Object.entries(weights ?? {})) {
+      if (!families.has(family))
+        errors.push(`${file}: ${where}: "${family}" is not a flavour family`);
+      if (w !== 1 && w !== 2)
+        errors.push(`${file}: ${where}: weight ${w} for "${family}" is not 1 or 2`);
+    }
+  };
+  const sections: Array<[keyof FlavorEstimateRules, (id: string) => boolean]> = [
+    ['roast_levels', (id) => taxonomy.roastLevels.some((r) => r.id === id)],
+    ['processes', (id) => taxonomy.processes.some((p) => p.id === id)],
+    ['origins', (id) => countryName(id) !== undefined],
+    ['varieties', (id) => taxonomy.varieties.some((v) => v.id === id)],
+  ];
+  for (const [section, known] of sections) {
+    for (const [id, weights] of Object.entries(rules[section] ?? {})) {
+      if (!known(id)) errors.push(`${file}: ${section}: "${id}" is not a known id`);
+      checkWeights(`${section}.${id}`, weights as FamilyWeights);
+    }
+  }
+  const seenWords = new Set<string>();
+  for (const [i, group] of (rules.words ?? []).entries()) {
+    checkWeights(`words[${i}]`, group.families);
+    for (const w of group.words ?? []) {
+      if (w !== w.toLowerCase().trim()) errors.push(`${file}: "${w}" must be lower case`);
+      if (seenWords.has(w)) errors.push(`${file}: "${w}" is listed twice`);
+      seenWords.add(w);
+    }
+  }
+  for (const phrase of rules.ignore ?? []) {
+    if (![...seenWords].some((w) => ` ${phrase} `.includes(` ${w} `))) {
+      errors.push(`${file}: ignore: "${phrase}" contains none of the words, so it does nothing`);
     }
   }
   return errors;

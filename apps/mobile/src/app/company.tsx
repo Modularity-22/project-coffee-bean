@@ -9,7 +9,6 @@ import {
   Empty,
   Loading,
   LocationCard,
-  Notice,
   Screen,
   Section,
   TextLink,
@@ -84,9 +83,6 @@ export default function CompanyScreen() {
         <Badge label={cafesLabel(c)} />
         {c.verified ? <Badge label="Verified" tone="ok" /> : null}
       </ChipRow>
-      {c.verified ? null : (
-        <Notice text="Collected automatically from this roaster’s online shop and not yet checked by a person. Details may be incomplete." />
-      )}
       {c.description ? <Text style={fonts.body}>{c.description}</Text> : null}
       <Button label="Visit website" icon="open-in-new" onPress={() => Linking.openURL(c.website)} />
 

@@ -137,6 +137,21 @@ export interface SensoryScale {
   scale_words: Record<string, number>;
 }
 
+/** Flavour family id (tier 1 of the wheel) -> weight. */
+export type FamilyWeights = Record<string, number>;
+
+/** data/taxonomy/flavor-estimates.yaml */
+export interface FlavorEstimateRules {
+  roast_levels: Record<string, FamilyWeights>;
+  processes: Record<string, FamilyWeights>;
+  /** By ISO country code. */
+  origins: Record<string, FamilyWeights>;
+  varieties: Record<string, FamilyWeights>;
+  words: Array<{ words: string[]; families: FamilyWeights }>;
+  /** Phrases removed before words are looked for, such as 'extra bold' (a size grade). */
+  ignore?: string[];
+}
+
 export interface Taxonomy {
   flavorWheel: WheelNode[];
   /** Roaster word -> wheel id, or null for words that are not flavours. */
@@ -146,6 +161,7 @@ export interface Taxonomy {
   processes: Array<{ id: string; name: string; description?: string }>;
   roastLevels: Array<{ id: string; name: string; sort_order: number }>;
   varieties: Array<{ id: string; name: string; species: string }>;
+  flavorEstimates: FlavorEstimateRules;
 }
 
 export interface Dataset {

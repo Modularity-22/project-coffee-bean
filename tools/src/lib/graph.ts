@@ -67,8 +67,19 @@ export function buildGraph(t: Tables): Graph {
     node('Origin', r.id ?? null, { name, ...clean(r, ['country_code']) });
     edge('LOCATED_IN', 'Origin', r.id ?? null, 'Country', r.country_code ?? null);
   }
+  const estimateBasis = new Map<Value, string[]>();
+  for (const r of t.bean_flavor_estimate_basis) {
+    estimateBasis.set(r.bean_id ?? null, [
+      ...(estimateBasis.get(r.bean_id ?? null) ?? []),
+      String(r.basis),
+    ]);
+  }
   for (const r of t.bean) {
-    node('Bean', r.id ?? null, clean(r, ['company_id', 'roast_level_id', 'process_id']));
+    const basis = estimateBasis.get(r.id ?? null);
+    node('Bean', r.id ?? null, {
+      ...clean(r, ['company_id', 'roast_level_id', 'process_id']),
+      ...(basis ? { flavor_estimate_basis: basis.join('; ') } : {}),
+    });
     edge('ROASTS', 'Company', r.company_id ?? null, 'Bean', r.id ?? null);
     edge('ROASTED_TO', 'Bean', r.id ?? null, 'RoastLevel', r.roast_level_id ?? null);
     edge('PROCESSED_BY', 'Bean', r.id ?? null, 'Process', r.process_id ?? null);
@@ -89,6 +100,12 @@ export function buildGraph(t: Tables): Graph {
   for (const r of t.bean_flavor_note) {
     edge('HAS_NOTE', 'Bean', r.bean_id ?? null, 'FlavorNote', r.flavor_note_id ?? null, {
       position: r.position ?? null,
+    });
+  }
+  // Estimates, for beans without tasting notes: see db/migrations/0003_flavor_estimates.sql.
+  for (const r of t.bean_flavor_estimate) {
+    edge('LIKELY_IN_FAMILY', 'Bean', r.bean_id ?? null, 'FlavorNote', r.family_id ?? null, {
+      strength: r.strength ?? null,
     });
   }
   for (const r of t.bean_brew_method) {
