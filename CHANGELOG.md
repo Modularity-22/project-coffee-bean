@@ -75,3 +75,8 @@ All notable changes to this project are recorded here. The format follows
 ### Removed
 
 - App: the notices and "Unverified" badges saying that data was collected automatically.
+
+### Security
+
+- App: the dependencies no longer include versions of `css-select`, `css-what`, `domutils` and
+  `minimatch` with known vulnerabilities. None of them was part of the built app.
