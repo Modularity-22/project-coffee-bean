@@ -20,7 +20,7 @@ All notable changes to this project are recorded here. The format follows
   guides and 400 from open maps only. 33 new brands, 9 of them linked to roasters in the database.
 - Delhi NCR: the chains' outlet lists were read again on 2027-01-01. One new Third Wave Coffee, and
   five outlets (three Barista, two Third Wave) marked closed.
-- Data: 54 more roasters from India (2027-01-02).
+- Data: 55 more roasters from India (2027-01-02).
 - Data: 105 more roasters from India (2027-01-01).
 
 - Flavour estimates for the 67 beans whose roasters list no tasting notes, from their origin,

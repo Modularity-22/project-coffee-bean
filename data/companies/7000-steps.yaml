@@ -1,0 +1,155 @@
+id: 7000-steps
+name: 7000 Steps
+country: IN
+website: https://www.7000steps.com
+verified: false
+sources:
+  - url: https://www.7000steps.com
+    retrieved: 2027-01-01
+    note: Read from the roaster's own product pages; not yet checked by a person. These coffees were shown as sold out when read.
+beans:
+  - id: northeast-peak
+    name: Northeast Peak
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.7000steps.com/products/blue-sunrise-250gm
+    retrieved: 2027-01-01
+    process: natural
+    origins:
+      - country: IN
+        region: Assam
+      - country: IN
+        region: Meghalaya
+      - country: IN
+        region: Nagaland
+    altitude_m:
+      min: 800
+      max: 1300
+    flavor_notes:
+      - honey
+      - lime
+    roaster_notes: Sweet, honey-like with citrus (lime) undertones
+    brew_methods:
+      - pour-over
+      - french-press
+      - moka-pot
+      - espresso
+  - id: northeast-canyon-culture
+    name: Northeast Canyon Culture
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.7000steps.com/products/canyon-blend-250g
+    retrieved: 2027-01-01
+    roast_level: medium
+    process: natural
+    blend: true
+    origins:
+      - country: IN
+        region: Northeast India
+    altitude_m:
+      min: 800
+      max: 1400
+    flavor_notes:
+      - fruity
+      - dark-chocolate
+    roaster_notes: Fruity with hints of dark chocolate
+    brew_methods:
+      - pour-over
+      - french-press
+      - moka-pot
+      - espresso
+  - id: northeast-fusion
+    name: Northeast Fusion
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.7000steps.com/products/earthy-tropical-250gm
+    retrieved: 2027-01-01
+    process: natural
+    blend: true
+    origins:
+      - country: IN
+        region: Meghalaya
+      - country: IN
+        region: Assam
+      - country: IN
+        region: Mizoram
+    altitude_m:
+      min: 800
+      max: 1400
+    flavor_notes:
+      - lime
+      - nutty
+      - chocolate
+    roaster_notes: Fruity lime with slightly nutty and chocolate hints
+    brew_methods:
+      - pour-over
+      - french-press
+      - moka-pot
+      - espresso
+  - id: northeast-adventures
+    name: Northeast Adventures
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.7000steps.com/products/adventure-blend-250gm
+    retrieved: 2027-01-01
+    process: natural
+    origins:
+      - country: IN
+        region: Meghalaya
+      - country: IN
+        region: Assam
+      - country: IN
+        region: Nagaland
+    altitude_m:
+      min: 800
+      max: 1400
+    flavor_notes:
+      - lime
+      - nutty
+      - chocolate
+    roaster_notes: Fruity lime hints with slightly nutty and chocolate hints
+    brew_methods:
+      - pour-over
+      - french-press
+      - moka-pot
+      - espresso
+  - id: single-origin-arabica-meghalaya
+    name: Single Origin Arabica - Meghalaya
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.7000steps.com/products/single-origin-arabica-meghalaya-250g
+    retrieved: 2027-01-01
+    roast_level: medium
+    origins:
+      - country: IN
+        region: Meghalaya
+    flavor_notes:
+      - lime
+      - grapefruit
+    roaster_notes: Sweet lime with a hint of grapefruit
+    brew_methods:
+      - pour-over
+  - id: assam-speciality-arabica
+    name: Assam Speciality Arabica Coffee
+    forms:
+      - whole_bean
+      - ground
+    url: https://www.7000steps.com/products/assam-speciality-arabica-coffee-250g
+    retrieved: 2027-01-01
+    roast_level: medium
+    origins:
+      - country: IN
+        region: Dima Hasao, Assam
+    flavor_notes:
+      - citrus-fruit
+      - orange
+      - brown-sugar
+      - nutty
+      - dark-chocolate
+      - other-fruit
+    roaster_notes: Bright citrus and mandarin, brown sugar, roasted nuts and dark chocolate, a hint of stone fruit
