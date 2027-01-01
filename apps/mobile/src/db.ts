@@ -1,22 +1,11 @@
-import { useSQLiteContext, type SQLiteBindValue } from 'expo-sqlite';
+import type { SQLiteBindValue } from 'expo-sqlite';
 import { useEffect, useState } from 'react';
 
-import { DATABASE_VERSION } from './db-version';
-
-/**
- * The bundled, read-only catalogue built by `npm run build:sqlite` at the repo
- * root. Its on-device copy is named after a fingerprint of its content and is
- * copied only when that file does not exist yet. Copying over a database that
- * is open (on every start, or from a second browser tab) is what caused the
- * "no such table" and "Error finalizing statement" errors on the web.
- */
-export const DATABASE_NAME = `coffee-${DATABASE_VERSION}.db`;
-export const DATABASE_ASSET = require('../assets/data/coffee.db');
-export const DATABASE_SOURCE = { assetId: DATABASE_ASSET, forceOverwrite: false };
+import { useCatalogue } from './catalogue';
 
 /** Runs a read query and re-runs it when the SQL or parameters change. */
 export function useQuery<T>(sql: string, params: SQLiteBindValue[] = []): T[] | null {
-  const db = useSQLiteContext();
+  const db = useCatalogue();
   const [rows, setRows] = useState<T[] | null>(null);
   const key = JSON.stringify(params);
 

@@ -1,15 +1,12 @@
-import '@/release-database-on-leave'; // must come before expo-sqlite
-
 import { Stack, type ErrorBoundaryProps } from 'expo-router';
 import * as SplashScreen from 'expo-splash-screen';
-import { SQLiteProvider } from 'expo-sqlite';
 import { StatusBar } from 'expo-status-bar';
 import { Suspense, useCallback, useEffect, useState } from 'react';
 import { Image, Platform, StyleSheet, Text, View } from 'react-native';
 import { Intro } from '@/components/Intro';
 import { Sidebar } from '@/components/Sidebar';
 import { Button } from '@/components/ui';
-import { DATABASE_NAME, DATABASE_SOURCE } from '@/db';
+import { CatalogueProvider } from '@/catalogue';
 import '@/install'; // catches the browser's install prompt as early as possible
 import { useWide } from '@/layout';
 import { colors, fonts, space } from '@/theme';
@@ -35,10 +32,9 @@ export default function RootLayout() {
     <View style={styles.root}>
       <StatusBar style="dark" />
       <Suspense fallback={null}>
-        {/* The catalogue is read-only. Its on-device copy is named after the
-            data version and copied only once (see src/db.ts). User data
-            (tasting logs, planned) must live in a separate database. */}
-        <SQLiteProvider databaseName={DATABASE_NAME} assetSource={DATABASE_SOURCE} useSuspense>
+        {/* The read-only catalogue (src/catalogue.tsx, and catalogue.web.tsx on
+            the web). User data (tasting logs, planned) must live elsewhere. */}
+        <CatalogueProvider>
           <Ready onReady={markReady} />
           <View style={styles.shell}>
             {wide ? <Sidebar /> : null}
@@ -64,7 +60,7 @@ export default function RootLayout() {
               </Stack>
             </View>
           </View>
-        </SQLiteProvider>
+        </CatalogueProvider>
       </Suspense>
       {introDone ? null : <Intro ready={ready} onFinish={finishIntro} />}
     </View>
@@ -76,9 +72,8 @@ export function ErrorBoundary({ error, retry }: ErrorBoundaryProps) {
   useEffect(() => {
     SplashScreen.hide();
   }, []);
-  // expo-sqlite remembers a failed open, so on the web only a reload tries again.
+  // A failed open is remembered, so on the web only a reload tries again.
   const tryAgain = Platform.OS === 'web' ? () => window.location.reload() : retry;
-  const otherTab = /access handle|createSyncAccessHandle|locked|busy/i.test(error.message);
   return (
     <View style={[styles.root, styles.error]}>
       <Image
@@ -88,9 +83,7 @@ export function ErrorBoundary({ error, retry }: ErrorBoundaryProps) {
       />
       <Text style={fonts.title}>Couldn’t open the coffee catalogue</Text>
       <Text style={[fonts.body, styles.errorText]}>
-        {otherTab
-          ? 'Coffee Bean is already open in another browser tab. Close that tab, then try again.'
-          : 'Something went wrong while loading. Try again, and if it keeps happening, restart the app.'}
+        Something went wrong while loading. Try again, and if it keeps happening, restart the app.
       </Text>
       <Button label="Try again" icon="refresh" variant="primary" onPress={tryAgain} />
       <Text style={[fonts.muted, styles.errorText]}>{error.message}</Text>
