@@ -1,5 +1,17 @@
 import type { SQLiteBindValue } from 'expo-sqlite';
 
+export type BrewMethodId =
+  | 'espresso'
+  | 'pour-over'
+  | 'french-press'
+  | 'aeropress'
+  | 'moka-pot'
+  | 'south-indian-filter'
+  | 'cold-brew'
+  | 'batch-brew'
+  | 'turkish'
+  | 'siphon';
+
 /**
  * Brewing methods for the Brew tab. Ids are drink types from
  * data/taxonomy/drink-types.yaml, so they match the brew methods roasters
@@ -10,7 +22,7 @@ import type { SQLiteBindValue } from 'expo-sqlite';
  * apart from those the roaster itself recommends, and say so.
  */
 export interface BrewMethod {
-  id: string;
+  id: BrewMethodId;
   name: string;
   /** One line on what it makes. */
   blurb: string;
@@ -140,7 +152,7 @@ export const BREW_METHODS: BrewMethod[] = [
 export const brewMethod = (id: string | undefined): BrewMethod | undefined =>
   BREW_METHODS.find((m) => m.id === id);
 
-const CHICORY = `(lower(b.name) LIKE '%chicory%' OR lower(coalesce(b.roaster_notes, '')) LIKE '%chicory%')`;
+export const CHICORY = `(lower(b.name) LIKE '%chicory%' OR lower(coalesce(b.roaster_notes, '')) LIKE '%chicory%')`;
 
 /** SQL conditions on `bean b`: the roaster recommends the method. */
 export const recommendedBy = (m: BrewMethod): [string, SQLiteBindValue[]] => [

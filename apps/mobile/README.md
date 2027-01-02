@@ -28,6 +28,7 @@ Scan the QR code with Expo Go on Android or iOS, or press `w` for the web previe
 | `src/theme.ts` | Colours and type, taken from the logo |
 | `src/layout.ts` | The desktop layout: windows 1024 px and wider get a sidebar (`src/components/Sidebar.tsx`), a centred column, card grids and two-column detail pages. Narrower windows keep the phone layout |
 | `src/brew.ts`, `src/components/BrewArt.tsx` | The Brew tab: each brewing method's guide, the roasts that suit it, and its illustration |
+| `src/tasting.ts`, `src/components/TasteCharts.tsx` | The Taste tab: what a cup should taste like by method, roast and type of coffee, and its charts. Sources: `docs/tasting-guide.md` |
 | `src/install.ts` | Installing the web app: the browser's install prompt, or the iPhone hint |
 | `public/manifest.webmanifest`, `public/icons/` | What makes the web app installable on phones and desktops |
 | `public/coi-serviceworker.js` | The web app's service worker: the offline copy |

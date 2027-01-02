@@ -15,9 +15,11 @@ import {
   NoteChip,
   Screen,
   Section,
+  TextLink,
 } from '@/components/ui';
 import { BEAN_LIST_SQL, useQuery, type BeanRow } from '@/db';
 import { useWide } from '@/layout';
+import { cupForBean } from '@/tasting';
 import { fonts, space } from '@/theme';
 
 interface BeanDetail {
@@ -25,6 +27,8 @@ interface BeanDetail {
   name: string;
   company_id: string;
   company: string;
+  roast_level_id: string | null;
+  process_id: string | null;
   roast: string | null;
   roast_order: number | null;
   process: string | null;
@@ -177,6 +181,14 @@ export default function BeanScreen() {
       }}
     />
   );
+  const cup = cupForBean({
+    name: b.name,
+    notes: b.roaster_notes,
+    roast: b.roast_level_id,
+    process: b.process_id,
+    varieties: varieties.map((v) => v.name),
+    brewMethods: brew.map((m) => m.id),
+  });
   const tasting = (
     <>
       {notes.length > 0 ? (
@@ -191,6 +203,7 @@ export default function BeanScreen() {
       {b.roaster_notes ? (
         <Text style={fonts.muted}>In the roaster’s words: “{b.roaster_notes}”</Text>
       ) : null}
+      <TextLink label="How to taste it" href={{ pathname: '/taste', params: cup }} />
     </>
   );
   const rest = (

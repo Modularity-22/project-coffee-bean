@@ -8,6 +8,13 @@ All notable changes to this project are recorded here. The format follows
 
 ### Added
 
+- App: the Taste tab is now a tasting guide. Choose the brewing method, roast and type of coffee
+  (washed, natural, honey, anaerobic, monsooned, robusta, with chicory) to see how the cup should
+  feel, which notes to look for, how to taste it, what is normal and what should not be there. Four
+  charts: the feel of the cup, the flavour families roasters list for such beans, what stands out as
+  it cools, and a map for fixing a sour, bitter, weak or too strong cup. Beans and brewing methods
+  link to it. Sources are in [docs/tasting-guide.md](docs/tasting-guide.md).
+
 - App: a Brew tab with ten brewing methods (espresso, pour-over, French press, AeroPress, moka pot,
   South Indian filter, cold brew, drip machine, Turkish coffee and siphon), each with its own
   illustration and a starting recipe. A method's page lists the beans their roasters recommend for

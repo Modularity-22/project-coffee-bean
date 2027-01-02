@@ -12,6 +12,7 @@ export const colors = {
   note: '#D49A1E', // tasting notes on the flavour profile
   attribute: '#5C9AA8', // sweetness, acidity, body, bitterness
   ring: '#D7E5E3',
+  chart: '#B4703F', // bars of a chart with a single series
   ok: '#3F7A4E',
   warn: '#9A6A12',
   warnBg: '#FBF0D6',

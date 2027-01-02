@@ -29,7 +29,7 @@ many contributors and a steady review process.
 
 ## Phase 3: tasting
 
-- [ ] Guided walkthrough on how to taste coffee
+- [x] Guide to tasting coffee by brewing method, roast and type ([tasting-guide.md](tasting-guide.md))
 - [ ] Personal tasting log for a bean or a cafe drink ([ADR 0003](adr/0003-tasting-logs.md))
 
 ## Coverage

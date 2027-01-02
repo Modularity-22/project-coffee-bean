@@ -13,6 +13,7 @@ import {
   Loading,
   Screen,
   Section,
+  TextLink,
 } from '@/components/ui';
 import { brewMethod, recommendedBy, suitedByRoast } from '@/brew';
 import { BEAN_LIST_SQL, useQuery, where, type BeanRow } from '@/db';
@@ -60,6 +61,10 @@ export default function MethodScreen() {
       <Fact label="Coffee to water" value={m.ratio} />
       <Fact label="Time" value={m.time} />
       <Fact label="Water" value={m.water} />
+      <TextLink
+        label="How it should taste"
+        href={{ pathname: '/taste', params: { method: m.id, roast: m.roasts[0]! } }}
+      />
     </View>
   );
   const lists = (
