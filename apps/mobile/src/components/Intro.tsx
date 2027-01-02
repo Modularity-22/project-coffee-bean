@@ -27,12 +27,12 @@ const native = Platform.OS !== 'web';
 export function Intro({ ready, onFinish }: { ready: boolean; onFinish: () => void }) {
   const [mark] = useState(() => new Animated.Value(0));
   const [words] = useState(() => new Animated.Value(0));
-  const [tagline] = useState(() => new Animated.Value(0));
+  const [footer] = useState(() => new Animated.Value(0));
   const [exit] = useState(() => new Animated.Value(0));
   const [entered, setEntered] = useState(false);
   const [reduceMotion, setReduceMotion] = useState(false);
 
-  // Enter: the mark settles, the wordmark rises in, then the tagline.
+  // Enter: the mark settles, the wordmark rises in, then the footer.
   useEffect(() => {
     let cancelled = false;
     SplashScreen.hide();
@@ -52,14 +52,14 @@ export function Intro({ ready, onFinish }: { ready: boolean; onFinish: () => voi
         Animated.parallel([
           timing(mark, 700),
           timing(words, 600, 350),
-          timing(tagline, 500, 750),
+          timing(footer, 500, 750),
         ]).start();
         setTimeout(() => !cancelled && setEntered(true), reduce ? 300 : MIN_SHOW_MS);
       });
     return () => {
       cancelled = true;
     };
-  }, [mark, words, tagline]);
+  }, [mark, words, footer]);
 
   // Exit once the logo has had its moment and the app is ready underneath.
   useEffect(() => {
@@ -111,11 +111,8 @@ export function Intro({ ready, onFinish }: { ready: boolean; onFinish: () => voi
         >
           <Image source={WORDMARK} resizeMode="contain" style={styles.wordmark} />
         </Animated.View>
-        <Animated.Text style={[styles.tagline, { opacity: tagline }]}>
-          Know what is in your cup, and who roasted it
-        </Animated.Text>
       </View>
-      <Animated.View style={[styles.footer, { opacity: tagline }]}>
+      <Animated.View style={[styles.footer, { opacity: footer }]}>
         <Text style={styles.footerText}>An open database of coffee</Text>
       </Animated.View>
     </Animated.View>
@@ -138,12 +135,6 @@ const styles = StyleSheet.create({
   // Same width as the native splash image, so the hand-over is seamless.
   mark: { width: 200, height: 200 },
   wordmark: { width: 250, height: 76, marginTop: space.sm },
-  tagline: {
-    marginTop: space.lg,
-    fontSize: 15,
-    color: colors.textMuted,
-    textAlign: 'center',
-  },
   footer: { position: 'absolute', bottom: 48 },
   footerText: { fontSize: 13, color: colors.textMuted },
 });
