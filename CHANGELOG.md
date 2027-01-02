@@ -103,6 +103,7 @@ All notable changes to this project are recorded here. The format follows
 
 ### Removed
 
+- App: the tagline under the logo on the start-up screen.
 - App: the notices and "Unverified" badges saying that data was collected automatically.
 
 ### Security
